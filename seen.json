@@ -29,6 +29,7 @@
   "Intel:JR0288343",
   "Intel:JR0288649-1",
   "Intel:JR0288920",
+  "LinkedIn:4395479256",
   "LinkedIn:4395482230",
   "LinkedIn:4422723139",
   "LinkedIn:4423145834",
@@ -64,6 +65,7 @@
   "LinkedIn:4486698553",
   "LinkedIn:4486699128",
   "LinkedIn:4487114001",
+  "LinkedIn:4487119196",
   "LinkedIn:4487635696",
   "LinkedIn:4487641697",
   "LinkedIn:4487645403",
@@ -513,8 +515,14 @@
    "title": "System Test Engineer",
    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4486691502/"
+  },
+  {
+   "company": "VEXARA",
+   "title": "Creative DSP Engineer",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4487119196/"
   }
  ],
- "tg_offset": 188715555,
+ "tg_offset": 188715556,
  "subs": []
 }
