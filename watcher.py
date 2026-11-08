@@ -205,32 +205,68 @@ def load_env():
                 os.environ.setdefault(k.strip(), v.strip().strip('"\''))
 
 
-def telegram(msg):
-    token, chat = os.environ.get("TELEGRAM_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
-    if not token or not chat:
+def telegram(msg, chat=None):
+    """Send to `chat` (default: owner). Owner errors exit loudly; subscriber errors raise for the caller."""
+    token, owner = os.environ.get("TELEGRAM_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
+    if not token or not owner:
         sys.exit("Set TELEGRAM_TOKEN and TELEGRAM_CHAT_ID (in .env or environment).")
+    chat = str(chat or owner)
     for i in range(0, len(msg), 4000):  # Telegram caps messages at 4096 chars
         data = urllib.parse.urlencode({"chat_id": chat, "text": msg[i:i + 4000],
                                        "disable_web_page_preview": "true"}).encode()
         try:
             urllib.request.urlopen(f"https://api.telegram.org/bot{token}/sendMessage", data, timeout=30).read()
         except urllib.error.HTTPError as e:  # Telegram explains itself, e.g. "Unauthorized", "chat not found"
+            if chat != owner:
+                raise
             sys.exit(f"Telegram rejected the message ({e.code}): {e.read().decode('utf-8', 'replace')}")
 
 
+def broadcast(msg, state):
+    """Send to owner, then every subscriber; drop subscribers who blocked the bot."""
+    telegram(msg)
+    for c in list(state.get("subs", [])):
+        try:
+            telegram(msg, c)
+        except urllib.error.HTTPError as e:
+            print(f"Subscriber {c} failed ({e.code})")
+            if e.code in (400, 403):  # blocked the bot / deleted account
+                state["subs"].remove(c)
+
+
 def answer_commands(state, cfg):
-    """Reply to /sites and /seen sent since the last run (replies arrive with the next scheduled run)."""
-    token, chat = os.environ.get("TELEGRAM_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
-    if not token or not chat:
+    """Handle messages sent since the last run (replies arrive with the next scheduled run).
+    Anyone who messages the bot subscribes to job alerts; /stop unsubscribes."""
+    token, owner = os.environ.get("TELEGRAM_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
+    if not token or not owner:
         return
+    subs = state.setdefault("subs", [])
     q = urllib.parse.urlencode({"offset": state.get("tg_offset", 0), "timeout": 0})
     for u in json.loads(http(f"https://api.telegram.org/bot{token}/getUpdates?{q}"))["result"]:
         state["tg_offset"] = u["update_id"] + 1
         m = u.get("message") or {}
-        if str(m.get("chat", {}).get("id")) != chat:
-            continue  # ignore anyone who isn't you
+        chat = str(m.get("chat", {}).get("id", ""))
+        if not chat:
+            continue
+        def reply(t, chat=chat):
+            try:
+                telegram(t, chat)
+            except urllib.error.HTTPError as e:  # one broken chat shouldn't stall everyone else's replies
+                print(f"Reply to {chat} failed ({e.code})")
         words = (m.get("text") or "").split()
         cmd = words[0].split("@")[0].lower() if words else ""
+        if chat != owner and cmd == "/stop":
+            if chat in subs:
+                subs.remove(chat)
+            reply("Unsubscribed. Send any message to subscribe again.")
+            continue
+        if chat != owner and chat not in subs:
+            subs.append(chat)
+            who = m.get("from", {})
+            telegram(f"👤 New subscriber: {who.get('first_name', '')} @{who.get('username', '-')} ({chat})")
+            reply("Subscribed: you'll get new junior jobs in Israel as they appear.\n"
+                  "/sites - tracked sites\n/seen - recent matching jobs\n/stop - unsubscribe")
+            continue
         if cmd == "/sites":
             counts = {}
             for k in state["seen"]:
@@ -242,16 +278,16 @@ def answer_commands(state, cfg):
                 if s["name"] in state["fails"]:
                     line += f" ⚠️ failing {state['fails'][s['name']]}x"
                 lines.append(f"{line}\n{s['page']}")
-            telegram("Tracked sites:\n\n" + "\n\n".join(lines))
+            reply("Tracked sites:\n\n" + "\n\n".join(lines))
         elif cmd == "/seen":
             ms = state.get("matches", [])[-30:]
             if not ms:
-                telegram("No matching jobs recorded yet.")
+                reply("No matching jobs recorded yet.")
             else:
-                telegram(f"Last {len(ms)} matching jobs (of {len(state['seen'])} jobs seen):\n\n" + "\n\n".join(
+                reply(f"Last {len(ms)} matching jobs (of {len(state['seen'])} jobs seen):\n\n" + "\n\n".join(
                     f"{j['company']}: {j['title']}\n📍 {j['location']}\n{j['url']}" for j in reversed(ms)))
         else:
-            telegram("Commands:\n/sites - tracked sites\n/seen - recent matching jobs\n"
+            reply("Commands:\n/sites - tracked sites\n/seen - recent matching jobs\n"
                      "(I reply on my next check, up to ~15 min.)")
 
 
@@ -307,7 +343,7 @@ def main():
     if not dry and not quiet:
         for j in sorted(found, key=is_qa):  # R&D first, QA after
             src = "🔗 via LinkedIn" if j.get("via") else "🏢 via company careers site"
-            telegram(f"{'🧪 QA' if is_qa(j) else '🆕'} {j['company']}: {j['title']}\n📍 {j['location']}\n{src}\n{j['url']}")
+            broadcast(f"{'🧪 QA' if is_qa(j) else '🆕'} {j['company']}: {j['title']}\n📍 {j['location']}\n{src}\n{j['url']}", state)
 
     if not dry:
         state["seen"] = sorted(seen)
