@@ -29,6 +29,51 @@
   "Intel:JR0288343",
   "Intel:JR0288649-1",
   "Intel:JR0288920",
+  "LinkedIn:4395482230",
+  "LinkedIn:4422723139",
+  "LinkedIn:4423145834",
+  "LinkedIn:4424528133",
+  "LinkedIn:4435116425",
+  "LinkedIn:4437899292",
+  "LinkedIn:4440845950",
+  "LinkedIn:4443438593",
+  "LinkedIn:4443860816",
+  "LinkedIn:4450820092",
+  "LinkedIn:4453278549",
+  "LinkedIn:4460764424",
+  "LinkedIn:4460996006",
+  "LinkedIn:4461921674",
+  "LinkedIn:4465533754",
+  "LinkedIn:4465635334",
+  "LinkedIn:4477797988",
+  "LinkedIn:4479645444",
+  "LinkedIn:4479697308",
+  "LinkedIn:4479920675",
+  "LinkedIn:4483383155",
+  "LinkedIn:4483539100",
+  "LinkedIn:4484439409",
+  "LinkedIn:4486683593",
+  "LinkedIn:4486684593",
+  "LinkedIn:4486688512",
+  "LinkedIn:4486688627",
+  "LinkedIn:4486690473",
+  "LinkedIn:4486691502",
+  "LinkedIn:4486693364",
+  "LinkedIn:4486694212",
+  "LinkedIn:4486697599",
+  "LinkedIn:4486698553",
+  "LinkedIn:4486699128",
+  "LinkedIn:4487114001",
+  "LinkedIn:4487635696",
+  "LinkedIn:4487641697",
+  "LinkedIn:4487645403",
+  "LinkedIn:4487651176",
+  "LinkedIn:4488757935",
+  "LinkedIn:4488764824",
+  "LinkedIn:4488765783",
+  "LinkedIn:4488767969",
+  "LinkedIn:4488778085",
+  "LinkedIn:4488800238",
   "Mobileye:032848ce-2904-4aeb-9caf-3374ddbe8ac4",
   "Mobileye:0540e217-a692-4847-8c81-46d1c9c02c6e",
   "Mobileye:0568658c-174c-43ff-86c8-7a42202cbd8f",
@@ -330,6 +375,145 @@
    "title": "(16274) \u05de\u05d4\u05e0\u05d3\u05e1/\u05ea \u05e4\u05d9\u05ea\u05d5\u05d7 \u05d0\u05d5\u05d8\u05d5\u05de\u05e6\u05d9\u05d4",
    "location": "Israel",
    "url": "https://yaelgroup.com/jobs/korn_order/16274/"
+  },
+  {
+   "company": "GE HealthCare",
+   "title": "Software Engineer- C++",
+   "location": "Haifa, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4435116425/"
+  },
+  {
+   "company": "ERGO NEXT Insurance",
+   "title": "Backend Software Engineer",
+   "location": "Kfar Saba, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4487641697/"
+  },
+  {
+   "company": "Corgi",
+   "title": "Software Engineer (Operations Team)",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4486688627/"
+  },
+  {
+   "company": "ZEDGE",
+   "title": "Junior Full Stack Engineer",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4486694212/"
+  },
+  {
+   "company": "AppsFlyer",
+   "title": "Backend Software Engineer- 2938",
+   "location": "Herzliya, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4479697308/"
+  },
+  {
+   "company": "MDA Space",
+   "title": "Embedded Software Engineer",
+   "location": "Rehovot, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4422723139/"
+  },
+  {
+   "company": "EngRadar",
+   "title": "Software Engineer, Cloud Platforms",
+   "location": "Yokneam Ilit, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4488800238/"
+  },
+  {
+   "company": "Lev Hai Genetics",
+   "title": "Genomic AI Engineer",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4486697599/"
+  },
+  {
+   "company": "NVIDIA",
+   "title": "Software Design Engineer - SONiC Group",
+   "location": "Raanana, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4395482230/"
+  },
+  {
+   "company": "Lev Hai Genetics",
+   "title": "React Native Developer | Innovative Biotech Company",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4487114001/"
+  },
+  {
+   "company": "OnTarget Communications",
+   "title": "Embedded Software Engineer",
+   "location": "Herzliya, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4487635696/"
+  },
+  {
+   "company": "Confidential",
+   "title": "Web QA Engineer",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4486684593/"
+  },
+  {
+   "company": "JFrog",
+   "title": "QA Engineer, Salesforce",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4487651176/"
+  },
+  {
+   "company": "Moveo Source",
+   "title": "Manual QA Engineer",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4487645403/"
+  },
+  {
+   "company": "Yael Korentec Technologies",
+   "title": "QA Automation Engineer",
+   "location": "North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4483383155/"
+  },
+  {
+   "company": "INGIMA",
+   "title": "QA Engineer \u2013 Web & Mobile (5516)",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4488757935/"
+  },
+  {
+   "company": "ZEDGE",
+   "title": "Junior Full Stack Developer (QA Automation)",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4486683593/"
+  },
+  {
+   "company": "Elbit Systems Israel",
+   "title": "\u05de\u05d4\u05e0\u05d3\u05e1.\u05ea \u05d0\u05d9\u05db\u05d5\u05ea",
+   "location": "Yavne, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4477797988/"
+  },
+  {
+   "company": "Flex",
+   "title": "Quality Engineer",
+   "location": "Migdal HaEmek, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4443860816/"
+  },
+  {
+   "company": "Qualcomm",
+   "title": "PHY/Radio Validation Engineer - Kfar-Netter - Israel",
+   "location": "Kfar Netter, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4460996006/"
+  },
+  {
+   "company": "Cyera",
+   "title": "Automation Infrastructure Engineer",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4483539100/"
+  },
+  {
+   "company": "Yael Korentec Technologies",
+   "title": "Quality Control Inspector",
+   "location": "Yehud Monosson, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4484439409/"
+  },
+  {
+   "company": "Alstom",
+   "title": "System Test Engineer",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4486691502/"
   }
- ]
+ ],
+ "tg_offset": 188715554
 }
