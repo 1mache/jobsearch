@@ -155,8 +155,47 @@ def telegram(msg):
     token, chat = os.environ.get("TELEGRAM_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
     if not token or not chat:
         sys.exit("Set TELEGRAM_TOKEN and TELEGRAM_CHAT_ID (in .env or environment).")
-    data = urllib.parse.urlencode({"chat_id": chat, "text": msg, "disable_web_page_preview": "true"}).encode()
-    urllib.request.urlopen(f"https://api.telegram.org/bot{token}/sendMessage", data, timeout=30).read()
+    for i in range(0, len(msg), 4000):  # Telegram caps messages at 4096 chars
+        data = urllib.parse.urlencode({"chat_id": chat, "text": msg[i:i + 4000],
+                                       "disable_web_page_preview": "true"}).encode()
+        urllib.request.urlopen(f"https://api.telegram.org/bot{token}/sendMessage", data, timeout=30).read()
+
+
+def answer_commands(state, cfg):
+    """Reply to /sites and /seen sent since the last run (replies arrive with the next scheduled run)."""
+    token, chat = os.environ.get("TELEGRAM_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
+    if not token or not chat:
+        return
+    q = urllib.parse.urlencode({"offset": state.get("tg_offset", 0), "timeout": 0})
+    for u in json.loads(http(f"https://api.telegram.org/bot{token}/getUpdates?{q}"))["result"]:
+        state["tg_offset"] = u["update_id"] + 1
+        m = u.get("message") or {}
+        if str(m.get("chat", {}).get("id")) != chat:
+            continue  # ignore anyone who isn't you
+        words = (m.get("text") or "").split()
+        cmd = words[0].split("@")[0].lower() if words else ""
+        if cmd == "/sites":
+            counts = {}
+            for k in state["seen"]:
+                name = k.split(":", 1)[0]
+                counts[name] = counts.get(name, 0) + 1
+            lines = []
+            for s in cfg["site"]:
+                line = f"{'✋' if s['type'] == 'manual' else '✅'} {s['name']} ({s['type']}, {counts.get(s['name'], 0)} jobs seen)"
+                if s["name"] in state["fails"]:
+                    line += f" ⚠️ failing {state['fails'][s['name']]}x"
+                lines.append(f"{line}\n{s['page']}")
+            telegram("Tracked sites:\n\n" + "\n\n".join(lines))
+        elif cmd == "/seen":
+            ms = state.get("matches", [])[-30:]
+            if not ms:
+                telegram("No matching jobs recorded yet.")
+            else:
+                telegram(f"Last {len(ms)} matching jobs (of {len(state['seen'])} jobs seen):\n\n" + "\n\n".join(
+                    f"{j['company']}: {j['title']}\n📍 {j['location']}\n{j['url']}" for j in reversed(ms)))
+        else:
+            telegram("Commands:\n/sites - tracked sites\n/seen - recent matching jobs\n"
+                     "(I reply on my next check, up to ~15 min.)")
 
 
 def main():
@@ -172,7 +211,7 @@ def main():
         return print(chats or "No messages yet: send any message to your bot in Telegram, then rerun.")
     cfg = tomllib.loads((ROOT / "sites.toml").read_text(encoding="utf-8"))
     first_run = not STATE.exists()
-    state = json.loads(STATE.read_text()) if not first_run else {"seen": [], "fails": {}}
+    state = json.loads(STATE.read_text()) if not first_run else {"seen": [], "fails": {}, "matches": []}
     seen = set(state["seen"])
     quiet = first_run and "--notify-existing" not in args
 
@@ -196,10 +235,17 @@ def main():
             print(f"   + {j['title']} | {j['location']} | {j['url']}")
             if not dry and not quiet:
                 telegram(f"🆕 {j['company']}: {j['title']}\n📍 {j['location']}\n{j['url']}")
+        state.setdefault("matches", []).extend(
+            {k: j[k] for k in ("company", "title", "location", "url")} for j in hits)
         seen.update(j["key"] for j in new)
 
     if not dry:
         state["seen"] = sorted(seen)
+        state["matches"] = state["matches"][-200:]
+        try:
+            answer_commands(state, cfg)
+        except Exception as e:
+            print(f"Telegram commands failed: {e!r}")
         STATE.write_text(json.dumps(state, indent=1))
         if quiet:
             print("First run: recorded existing jobs, no messages sent.")
