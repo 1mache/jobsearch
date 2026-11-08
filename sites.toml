@@ -52,3 +52,19 @@ page = "https://www.infinidat.com/en/careers"
 name = "Check Point"
 type = "manual"           # blocks automated requests (403) - check by hand
 page = "https://careers.checkpoint.com/jobs?sort=MOST_RECENT&country=Israel"
+
+[[site]]
+name = "Intel"
+type = "workday"
+host = "intel.wd1.myworkdayjobs.com"
+tenant = "intel"
+board = "External"
+facets = { locations = ["1e4a4eb3adf101aaeda8a474bf818ecd", "1e4a4eb3adf101cb242c9e74bf8189cd", "1e4a4eb3adf101f41cd29774bf8184cd", "1e4a4eb3adf1013563ba9174bf817fcd"] }   # Israel sites
+page = "https://intel.wd1.myworkdayjobs.com/en-US/External?locations=1e4a4eb3adf101aaeda8a474bf818ecd&locations=1e4a4eb3adf101cb242c9e74bf8189cd&locations=1e4a4eb3adf101f41cd29774bf8184cd&locations=1e4a4eb3adf1013563ba9174bf817fcd"
+
+[[site]]
+name = "Next Insurance"
+type = "radancy"          # jobs listed on parent Munich Re's careers site
+base = "https://careers.munichre.com"
+keyword = "Israel"
+page = "https://careers.munichre.com/en/search-jobs/Israel"

@@ -119,8 +119,23 @@ def fetch_infinidat_html(site, seen):
             yield j
 
 
-FETCHERS = {"lever": fetch_lever, "workday": fetch_workday,
-            "eightfold": fetch_eightfold, "infinidat_html": fetch_infinidat_html}
+def fetch_radancy(site, seen):
+    base, p, pages = site["base"], 1, 1
+    row = re.compile(r'href="(/en/job/[^"]+)" data-job-id="(\d+)"[^>]*>([^<]+)</a>.*?'
+                     r'job-info--location"><i class="icon"></i>\s*<span>([^<]*)</span>', re.S)
+    while p <= pages:
+        page = http(f"{base}/en/search-jobs?" + urllib.parse.urlencode({"k": site["keyword"], "p": p}))
+        pages = int((re.search(r'data-total-pages="(\d+)"', page) or [0, 1])[1])
+        for href, id, title, loc in row.findall(page):
+            j = job(site, id, html.unescape(title), html.unescape(loc).strip(), base + href)
+            if j["key"] not in seen and ISRAEL.search(j["location"]):
+                j["desc"] = text(re.sub(r"(?s)<(script|style).*?</\1>", "", http(j["url"])))
+            yield j
+        p += 1
+
+
+FETCHERS = {"lever": fetch_lever, "workday": fetch_workday, "eightfold": fetch_eightfold,
+            "infinidat_html": fetch_infinidat_html, "radancy": fetch_radancy}
 
 ISRAEL = re.compile(r"israel|\bIL\b|tel aviv|herzliya|haifa|jerusalem|yokne|petah|ra'?anana|"
                     r"netanya|beer sheva|be'er sheva|rehovot|hod hasharon|kfar saba|caesarea|ramat gan|airport city",
