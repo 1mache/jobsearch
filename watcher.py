@@ -111,7 +111,7 @@ def fetch_infinidat_html(site, seen):
                      r'<a href="([^"]+)"[^>]*>([^<]+)</a>.*?field-department-1"><div class="field-content">([^<]*)<',
                      re.S)
     for loc, url, title, dept in row.findall(page):
-        if html.unescape(dept).strip() == site.get("department", html.unescape(dept).strip()):
+        if html.unescape(dept).strip() in site["departments"]:
             j = job(site, url.rstrip("/").rsplit("/", 1)[-1], html.unescape(title), html.unescape(loc).strip(), url)
             if j["key"] not in seen:  # Comeet page embeds description fields as JSON strings
                 fields = re.findall(r'"value":\s*"((?:\\.|[^"\\])*)"', http(url))
@@ -134,14 +134,26 @@ def fetch_radancy(site, seen):
         p += 1
 
 
+def fetch_yael_html(site, seen):
+    for c in http(site["url"]).split('class="job_item"')[1:]:  # every job + description is on one page
+        domains = (re.search(r"data-domain='([^']*)'", c) or [0, ""])[1].split(",")
+        url = re.search(r"data-copy='([^']+)'", c)
+        if not url or not set(domains) & set(site["domains"]):
+            continue
+        desc = re.search(r'(?s)job_description">(.*?)</div>', c)
+        yield job(site, url[1].rstrip("/").rsplit("/", 1)[-1], html.unescape(re.search(r'data-title="([^"]*)"', c)[1]),
+                  "Israel", url[1], text(desc[1]) if desc else "")
+
+
 FETCHERS = {"lever": fetch_lever, "workday": fetch_workday, "eightfold": fetch_eightfold,
-            "infinidat_html": fetch_infinidat_html, "radancy": fetch_radancy}
+            "infinidat_html": fetch_infinidat_html, "radancy": fetch_radancy, "yael_html": fetch_yael_html}
 
 ISRAEL = re.compile(r"israel|\bIL\b|tel aviv|herzliya|haifa|jerusalem|yokne|petah|ra'?anana|"
                     r"netanya|beer sheva|be'er sheva|rehovot|hod hasharon|kfar saba|caesarea|ramat gan|airport city",
                     re.I)
-YEARS = re.compile(r"(\d{1,2})\s*\+?\s*(?:[-–]|to)?\s*(?:\d{1,2})?\s*\+?\s*years?", re.I)
-JUNIOR = re.compile(r"\b(junior|jr\.?|graduate|grad|student|intern|entry)\b", re.I)
+YEARS = re.compile(r"(\d{1,2})\s*\+?\s*(?:[-–]|to)?\s*(?:\d{1,2})?\s*\+?\s*(?:years?|שנ)", re.I)  # שנים/שנות = years
+JUNIOR = re.compile(r"\b(junior|jr\.?|graduate|grad|student|intern|entry|ג'וניור|סטודנט)", re.I)
+QA = re.compile(r"\b(qa|qc|tests?|testing|tester|validation|verification|quality)\b|בודק|בדיקות", re.I)
 
 
 def matches(j, f):
@@ -152,7 +164,12 @@ def matches(j, f):
         return True
     if any(w in title for w in f["title_exclude"]):
         return False
-    return all(int(n) < f["max_years"] for n in YEARS.findall(j["desc"]))
+    years = [int(n) for n in YEARS.findall(j["desc"])] + [2] * j["desc"].count("שנתיים")  # "two years"
+    return all(n < f["max_years"] for n in years)
+
+
+def is_qa(j):
+    return bool(QA.search(j["title"]))
 
 
 # --- notifications ---
@@ -229,6 +246,7 @@ def main():
     state = json.loads(STATE.read_text()) if not first_run else {"seen": [], "fails": {}, "matches": []}
     seen = set(state["seen"])
     quiet = first_run and "--notify-existing" not in args
+    found = []
 
     for site in cfg["site"]:
         fetch = FETCHERS.get(site["type"])
@@ -248,11 +266,14 @@ def main():
         print(f"[{site['name']}] {len(jobs)} jobs, {len(new)} new, {len(hits)} match")
         for j in hits:
             print(f"   + {j['title']} | {j['location']} | {j['url']}")
-            if not dry and not quiet:
-                telegram(f"🆕 {j['company']}: {j['title']}\n📍 {j['location']}\n{j['url']}")
+        found += hits
         state.setdefault("matches", []).extend(
             {k: j[k] for k in ("company", "title", "location", "url")} for j in hits)
         seen.update(j["key"] for j in new)
+
+    if not dry and not quiet:
+        for j in sorted(found, key=is_qa):  # R&D first, QA after
+            telegram(f"{'🧪 QA' if is_qa(j) else '🆕'} {j['company']}: {j['title']}\n📍 {j['location']}\n{j['url']}")
 
     if not dry:
         state["seen"] = sorted(seen)
@@ -280,6 +301,14 @@ def selftest():
     assert matches(j("Algorithm Student"), f)
     assert not matches(j("Software Engineer", loc="Pune, India"), f)
     assert matches(j("Engineer", loc="Israel, Yokneam"), f)
+    f["title_exclude"].append("בכיר")
+    assert not matches(j("מפתח/ת בכיר/ה"), f)
+    assert not matches(j("מפתח/ת", "לפחות 3 שנות ניסיון"), f)
+    assert not matches(j("מפתח/ת", "לפחות שנתיים ניסיון"), f)
+    assert matches(j("מפתח/ת", "ניסיון של שנה - יתרון"), f)
+    jobs = [j("QA Engineer"), j("Software Engineer"), j("בודק/ת תוכנה"), j("Algorithm Developer")]
+    assert [x["title"] for x in sorted(jobs, key=is_qa)] == [
+        "Software Engineer", "Algorithm Developer", "QA Engineer", "בודק/ת תוכנה"]
     print("selftest ok")
 
 

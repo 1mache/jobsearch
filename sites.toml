@@ -9,7 +9,8 @@
 # --- Filters applied to every site ---
 [filter]
 # Job titles containing any of these words are skipped.
-title_exclude = ["senior", "sr.", "lead", "staff", "principal", "manager", "director", "architect", "head of", "expert"]
+title_exclude = ["senior", "sr.", "lead", "staff", "principal", "manager", "director", "architect", "head of", "expert",
+                 "בכיר", "ראש צוות", "מנהל", "ארכיטקט", "מומחה"]   # Hebrew: senior, team lead, manager, architect, expert
 # Skip jobs whose description asks for at least this many years of experience.
 max_years = 2
 
@@ -45,7 +46,7 @@ page = "https://jobs.nvidia.com/careers?query=Engineer&start=0&location=israel&p
 name = "Infinidat"
 type = "infinidat_html"   # one-off HTML scrape of their careers page
 url = "https://www.infinidat.com/en/careers"
-department = "R&D"
+departments = ["R&D", "System Validation & Verification"]
 page = "https://www.infinidat.com/en/careers"
 
 [[site]]
@@ -68,3 +69,19 @@ type = "radancy"          # jobs listed on parent Munich Re's careers site
 base = "https://careers.munichre.com"
 keyword = "Israel"
 page = "https://careers.munichre.com/en/search-jobs/Israel"
+
+[[site]]
+name = "Red Hat"
+type = "workday"
+host = "redhat.wd5.myworkdayjobs.com"
+tenant = "redhat"
+board = "jobs"
+facets = { a = ["084562884af243748dad7c84c304d89a"] }   # Country = Israel
+page = "https://redhat.wd5.myworkdayjobs.com/jobs/"
+
+[[site]]
+name = "Yael Group"
+type = "yael_html"        # one-off HTML scrape, all jobs on one Hebrew page
+url = "https://yaelgroup.com/jobs/"
+domains = ["300", "46", "600", "3"]   # software dev, algorithms/AI, QA testing (x2)
+page = "https://yaelgroup.com/jobs/"
