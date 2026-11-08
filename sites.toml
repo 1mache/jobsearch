@@ -1,0 +1,54 @@
+# Career sites tracked by the job watcher.
+#
+# To add a site: copy a [[site]] block and edit it.
+#   - Same `type` as an existing block (lever / workday / eightfold) = no code change needed.
+#   - A different job platform = needs a new fetcher in watcher.py.
+#   - Unsure what platform it is? Use type = "manual" and paste the link in `page`;
+#     it will be listed but not scraped until a fetcher exists.
+
+# --- Filters applied to every site ---
+[filter]
+# Job titles containing any of these words are skipped.
+title_exclude = ["senior", "sr.", "lead", "staff", "principal", "manager", "director", "architect", "head of", "expert"]
+# Skip jobs whose description asks for at least this many years of experience.
+max_years = 2
+
+# --- Sites ---
+
+[[site]]
+name = "Mobileye"
+type = "lever"            # Lever public API
+company = "mobileye"
+region = "eu"
+params = { location = "Jerusalem, Israel", department = "R&D", commitment = "Full time" }
+page = "https://jobs.eu.lever.co/mobileye?location=Jerusalem%2C%20Israel&department=R%26D&commitment=Full%20time"
+
+[[site]]
+name = "PTC"
+type = "workday"          # Workday job board
+host = "ptc.wd1.myworkdayjobs.com"
+tenant = "ptc"
+board = "PTC"
+facets = { jobFamilyGroup = ["7cd4266003a701078367cea293bc0000"] }   # R&D
+location_contains = "Israel"
+page = "https://ptc.wd1.myworkdayjobs.com/PTC?jobFamilyGroup=7cd4266003a701078367cea293bc0000"
+
+[[site]]
+name = "Nvidia"
+type = "eightfold"        # Eightfold careers site
+host = "jobs.nvidia.com"
+domain = "nvidia.com"
+params = { query = "Engineer", location = "israel", sort_by = "timestamp", filter_include_remote = "1" }
+page = "https://jobs.nvidia.com/careers?query=Engineer&start=0&location=israel&pid=893398059856&sort_by=timestamp&filter_include_remote=1&filter_include_relocation=0"
+
+[[site]]
+name = "Infinidat"
+type = "infinidat_html"   # one-off HTML scrape of their careers page
+url = "https://www.infinidat.com/en/careers"
+department = "R&D"
+page = "https://www.infinidat.com/en/careers"
+
+[[site]]
+name = "Check Point"
+type = "manual"           # blocks automated requests (403) - check by hand
+page = "https://careers.checkpoint.com/jobs?sort=MOST_RECENT&country=Israel"
