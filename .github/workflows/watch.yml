@@ -2,7 +2,7 @@ name: watch jobs
 
 on:
   schedule:
-    - cron: "*/10 * * * *"   # GitHub may delay scheduled runs by several minutes
+    - cron: "7,22,37,52 * * * *"   # GitHub may delay scheduled runs by several minutes
   workflow_dispatch:
 
 permissions:
