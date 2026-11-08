@@ -212,7 +212,10 @@ def telegram(msg):
     for i in range(0, len(msg), 4000):  # Telegram caps messages at 4096 chars
         data = urllib.parse.urlencode({"chat_id": chat, "text": msg[i:i + 4000],
                                        "disable_web_page_preview": "true"}).encode()
-        urllib.request.urlopen(f"https://api.telegram.org/bot{token}/sendMessage", data, timeout=30).read()
+        try:
+            urllib.request.urlopen(f"https://api.telegram.org/bot{token}/sendMessage", data, timeout=30).read()
+        except urllib.error.HTTPError as e:  # Telegram explains itself, e.g. "Unauthorized", "chat not found"
+            sys.exit(f"Telegram rejected the message ({e.code}): {e.read().decode('utf-8', 'replace')}")
 
 
 def answer_commands(state, cfg):
@@ -263,6 +266,10 @@ def main():
         chats = {u["message"]["chat"]["id"]: u["message"]["chat"].get("first_name", "")
                  for u in updates["result"] if "message" in u}
         return print(chats or "No messages yet: send any message to your bot in Telegram, then rerun.")
+    if not dry and not (os.environ.get("TELEGRAM_TOKEN") and os.environ.get("TELEGRAM_CHAT_ID")):
+        # fail before doing any work: otherwise the run dies at the first message and never saves seen.json
+        sys.exit("TELEGRAM_TOKEN / TELEGRAM_CHAT_ID missing. Locally: put them in .env. "
+                 "GitHub: Settings > Secrets and variables > Actions > New repository secret.")
     cfg = tomllib.loads((ROOT / "sites.toml").read_text(encoding="utf-8"))
     first_run = not STATE.exists()
     state = json.loads(STATE.read_text()) if not first_run else {"seen": [], "fails": {}, "matches": []}
