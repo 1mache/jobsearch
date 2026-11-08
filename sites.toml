@@ -85,3 +85,11 @@ type = "yael_html"        # one-off HTML scrape, all jobs on one Hebrew page
 url = "https://yaelgroup.com/jobs/"
 domains = ["300", "46", "600", "3"]   # software dev, algorithms/AI, QA testing (x2)
 page = "https://yaelgroup.com/jobs/"
+
+[[site]]
+name = "LinkedIn"
+type = "linkedin"         # public guest search, no login; may get rate-limited (429)
+keywords = ["software engineer", "developer", "QA"]
+max_pages = 2             # 10 jobs per page, per keyword
+params = { location = "Israel", f_TPR = "r86400", f_E = "1,2" }   # last 24h; internship + entry level
+page = "https://www.linkedin.com/jobs/search/?keywords=software%20engineer&location=Israel&f_TPR=r86400&f_E=1%2C2"

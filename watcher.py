@@ -145,8 +145,30 @@ def fetch_yael_html(site, seen):
                   "Israel", url[1], text(desc[1]) if desc else "")
 
 
+def fetch_linkedin(site, seen):
+    """Public guest search (no login). Title/company/location only: opening each job invites blocking."""
+    card = re.compile(r'(?s)jobPosting:(\d+)".*?base-search-card__title">(.*?)</h3>.*?'
+                      r'base-search-card__subtitle">(.*?)</h4>.*?job-search-card__location">(.*?)</span>')
+    ids = set()
+    for kw in site["keywords"]:
+        for page in range(site.get("max_pages", 2)):
+            q = urllib.parse.urlencode({"keywords": kw, "start": page * 10, **site["params"]})
+            cards = card.findall(http(f"https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?{q}"))
+            for id, title, company, loc in cards:
+                if id in ids:  # same job found by two keywords
+                    continue
+                ids.add(id)
+                j = job(site, id, text(title), text(loc).strip(), f"https://www.linkedin.com/jobs/view/{id}/")
+                j["company"], j["via"] = " ".join(text(company).split()), "LinkedIn"
+                yield j
+            time.sleep(3)  # ponytail: fixed pause, LinkedIn may still 429 from CI IPs; failure alert covers it
+            if len(cards) < 10:
+                break
+
+
 FETCHERS = {"lever": fetch_lever, "workday": fetch_workday, "eightfold": fetch_eightfold,
-            "infinidat_html": fetch_infinidat_html, "radancy": fetch_radancy, "yael_html": fetch_yael_html}
+            "infinidat_html": fetch_infinidat_html, "radancy": fetch_radancy, "yael_html": fetch_yael_html,
+            "linkedin": fetch_linkedin}
 
 ISRAEL = re.compile(r"israel|\bIL\b|tel aviv|herzliya|haifa|jerusalem|yokne|petah|ra'?anana|"
                     r"netanya|beer sheva|be'er sheva|rehovot|hod hasharon|kfar saba|caesarea|ramat gan|airport city",
@@ -254,12 +276,16 @@ def main():
             continue  # manual / unknown types are listed only
         try:
             jobs = list(fetch(site, seen))
-            state["fails"].pop(site["name"], None)
+            if not jobs:  # blocks and changed page layouts usually parse to nothing instead of erroring
+                raise RuntimeError("0 jobs returned: blocked, page layout changed, or really no openings")
+            if state["fails"].pop(site["name"], 0) >= 3 and not dry:
+                telegram(f"✅ Job watcher: {site['name']} is working again.")
         except Exception as e:
             n = state["fails"][site["name"]] = state["fails"].get(site["name"], 0) + 1
             print(f"[{site['name']}] FAILED ({n}x): {e!r}")
-            if n == 3 and not dry:
-                telegram(f"⚠️ Job watcher: {site['name']} failed 3 runs in a row. Check {site['page']}")
+            if (n == 3 or n % 144 == 0) and not dry:  # first alert after ~30 min, then a daily reminder
+                telegram(f"⚠️ Job watcher: {site['name']} failed {n} runs in a row.\n"
+                         f"Error: {e!r:.300}\nCheck {site['page']}")
             continue
         new = [j for j in jobs if j["key"] not in seen]
         hits = [j for j in new if matches(j, cfg["filter"])]
@@ -273,7 +299,8 @@ def main():
 
     if not dry and not quiet:
         for j in sorted(found, key=is_qa):  # R&D first, QA after
-            telegram(f"{'🧪 QA' if is_qa(j) else '🆕'} {j['company']}: {j['title']}\n📍 {j['location']}\n{j['url']}")
+            src = "🔗 via LinkedIn" if j.get("via") else "🏢 via company careers site"
+            telegram(f"{'🧪 QA' if is_qa(j) else '🆕'} {j['company']}: {j['title']}\n📍 {j['location']}\n{src}\n{j['url']}")
 
     if not dry:
         state["seen"] = sorted(seen)
