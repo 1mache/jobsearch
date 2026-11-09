@@ -353,7 +353,8 @@ def main():
     if not dry and not quiet:
         for j in sorted(found, key=is_qa):  # R&D first, QA after
             src = "🔗 via LinkedIn" if j.get("via") else "🏢 via company careers site"
-            broadcast(f"{'🧪 QA' if is_qa(j) else '🆕'} {j['company']}: {j['title']}\n📍 {j['location']}\n{src}\n{j['url']}", state)
+            alert = "‼‼CHUD ALERT‼‼\n" if "c++" in (j["title"] + j["desc"]).lower() else ""
+            broadcast(f"{alert}{'🧪 QA' if is_qa(j) else '🆕'} {j['company']}: {j['title']}\n📍 {j['location']}\n{src}\n{j['url']}", state)
 
     if not dry:
         state["seen"] = sorted(seen)
