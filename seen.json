@@ -96,6 +96,7 @@
   "LinkedIn:4487651176",
   "LinkedIn:4487652211",
   "LinkedIn:4487683696",
+  "LinkedIn:4487685931",
   "LinkedIn:4487687803",
   "LinkedIn:4487689127",
   "LinkedIn:4487738352",
@@ -116,6 +117,7 @@
   "LinkedIn:4488835359",
   "LinkedIn:4488837412",
   "LinkedIn:4488845137",
+  "LinkedIn:4488845551",
   "Mobileye:032848ce-2904-4aeb-9caf-3374ddbe8ac4",
   "Mobileye:0540e217-a692-4847-8c81-46d1c9c02c6e",
   "Mobileye:0568658c-174c-43ff-86c8-7a42202cbd8f",
@@ -326,7 +328,7 @@
   "Yael Group:25988"
  ],
  "fails": {
-  "Infinidat": 1
+  "Yael Group": 1
  },
  "matches": [
   {
@@ -730,6 +732,12 @@
    "title": "Test Validation Engineer",
    "location": "Ness Ziona, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4487143414/"
+  },
+  {
+   "company": "CodeValue",
+   "title": "Java Software Engineer",
+   "location": "Yokneam Ilit, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4488845551/"
   }
  ],
  "tg_offset": 188715556,
