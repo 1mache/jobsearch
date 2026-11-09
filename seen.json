@@ -47,6 +47,7 @@
   "LinkedIn:4465533754",
   "LinkedIn:4465635334",
   "LinkedIn:4477797988",
+  "LinkedIn:4478285903",
   "LinkedIn:4479645444",
   "LinkedIn:4479697308",
   "LinkedIn:4479920675",
@@ -66,6 +67,7 @@
   "LinkedIn:4486699128",
   "LinkedIn:4487114001",
   "LinkedIn:4487119196",
+  "LinkedIn:4487120875",
   "LinkedIn:4487635696",
   "LinkedIn:4487641697",
   "LinkedIn:4487645403",
@@ -153,6 +155,7 @@
   "Nvidia:893398194176",
   "Nvidia:893398196717",
   "Nvidia:893398241740",
+  "Nvidia:893398286090",
   "Nvidia:893398410730",
   "Nvidia:893398414626",
   "Nvidia:893398414640",
@@ -522,6 +525,12 @@
    "title": "Creative DSP Engineer",
    "location": "Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4487119196/"
+  },
+  {
+   "company": "Wayve",
+   "title": "Software Engineer, Embedded Automotive Platform",
+   "location": "Herzliya, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4487120875/"
   }
  ],
  "tg_offset": 188715556,
