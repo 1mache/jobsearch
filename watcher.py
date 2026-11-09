@@ -174,9 +174,22 @@ def fetch_linkedin(site, seen):
                 break
 
 
+def fetch_dou(site, seen):
+    """DOU.ua RSS feed. Item title is "<job> в <company>, [salary,] <cities>"; Ukraine/remote, so no Israel filter."""
+    item = re.compile(r"(?s)<item><title>(.*?)</title><link>(.*?)</link><description>(.*?)</description>")
+    for raw, url, desc in item.findall(http(site["feed"])):
+        full = text(html.unescape(raw))  # feed double-escapes: &amp;amp;
+        m = re.match(r"(.*) в ([^,]+), (.*)", full) or re.match(r"(.*)()()", full)
+        title, company, loc = m.groups()
+        j = job(site, re.search(r"vacancies/(\d+)", url)[1], title, loc, url.split("?")[0], text(html.unescape(desc)))
+        j["company"], j["via"], j["anywhere"] = company or site["name"], "DOU", True
+        j["remote"] = "віддалено" in loc.lower()
+        yield j
+
+
 FETCHERS = {"lever": fetch_lever, "workday": fetch_workday, "eightfold": fetch_eightfold,
             "infinidat_html": fetch_infinidat_html, "radancy": fetch_radancy, "yael_html": fetch_yael_html,
-            "linkedin": fetch_linkedin}
+            "linkedin": fetch_linkedin, "dou": fetch_dou}
 
 ISRAEL = re.compile(r"israel|\bIL\b|tel aviv|herzliya|haifa|jerusalem|yokne|petah|ra'?anana|"
                     r"netanya|beer sheva|be'er sheva|rehovot|hod hasharon|kfar saba|caesarea|ramat gan|airport city",
@@ -188,7 +201,7 @@ QA = re.compile(r"\b(qa|qc|tests?|testing|tester|validation|verification|quality
 
 def matches(j, f):
     title = j["title"].lower()
-    if not ISRAEL.search(j["location"]):
+    if not j.get("anywhere") and not ISRAEL.search(j["location"]):
         return False
     if JUNIOR.search(title):
         return True
@@ -202,6 +215,10 @@ def matches(j, f):
 
 def is_qa(j):
     return bool(QA.search(j["title"]))
+
+
+def is_chud(j):  # C++ (also with Cyrillic С, common on DOU) or a remote DOU job
+    return bool(re.search(r"[cс]\+\+", (j["title"] + j["desc"]).lower())) or j.get("remote", False)
 
 
 # --- notifications ---
@@ -352,9 +369,10 @@ def main():
 
     if not dry and not quiet:
         for j in sorted(found, key=is_qa):  # R&D first, QA after
-            src = "🔗 via LinkedIn" if j.get("via") else "🏢 via company careers site"
-            alert = "‼‼CHUD ALERT‼‼\n" if "c++" in (j["title"] + j["desc"]).lower() else ""
-            broadcast(f"{alert}{'🧪 QA' if is_qa(j) else '🆕'} {j['company']}: {j['title']}\n📍 {j['location']}\n{src}\n{j['url']}", state)
+            src = f"🔗 via {j['via']}" if j.get("via") else "🏢 via company careers site"
+            alert = "‼‼CHUD ALERT‼‼\n" if is_chud(j) else ""
+            flag = "🇺🇦 " if j.get("via") == "DOU" else ""
+            broadcast(f"{alert}{flag}{'🧪 QA' if is_qa(j) else '🆕'} {j['company']}: {j['title']}\n📍 {j['location']}\n{src}\n{j['url']}", state)
 
     if not dry:
         state["seen"] = sorted(seen)
@@ -386,6 +404,9 @@ def selftest():
     assert matches(j("Algorithm Student"), f)
     assert not matches(j("Software Engineer", loc="Pune, India"), f)
     assert matches(j("Engineer", loc="Israel, Yokneam"), f)
+    assert matches({**j("Engineer", loc="Київ"), "anywhere": True}, f)
+    assert is_chud(j("C++ Developer")) and is_chud(j("Dev", "Сучасний С++17"))  # second one: Cyrillic С
+    assert is_chud({**j("Python Dev"), "remote": True}) and not is_chud(j("Python Dev"))
     f["title_exclude"].append("בכיר")
     assert not matches(j("מפתח/ת בכיר/ה"), f)
     assert not matches(j("מפתח/ת", "לפחות 3 שנות ניסיון"), f)

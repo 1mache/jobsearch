@@ -93,3 +93,9 @@ keywords = ["software engineer", "developer", "QA"]
 max_pages = 2             # 10 jobs per page, per keyword
 params = { location = "Israel", f_TPR = "r86400", f_E = "1,2" }   # last 24h; internship + entry level
 page = "https://www.linkedin.com/jobs/search/?keywords=software%20engineer&location=Israel&f_TPR=r86400&f_E=1%2C2"
+
+[[site]]
+name = "DOU"
+type = "dou"              # DOU.ua RSS feed (Ukraine); C++, 0-1 years. Also covers the first-job page's C++ jobs
+feed = "https://jobs.dou.ua/vacancies/feeds/?category=C%2B%2B&exp=0-1"
+page = "https://jobs.dou.ua/vacancies/?category=C%2B%2B&exp=0-1"
