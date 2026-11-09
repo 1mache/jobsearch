@@ -39,6 +39,7 @@
   "LinkedIn:4440845950",
   "LinkedIn:4443438593",
   "LinkedIn:4443860816",
+  "LinkedIn:4445675230",
   "LinkedIn:4450820092",
   "LinkedIn:4453278549",
   "LinkedIn:4460764424",
@@ -289,9 +290,7 @@
   "Yael Group:25980",
   "Yael Group:25988"
  ],
- "fails": {
-  "LinkedIn": 2
- },
+ "fails": {},
  "matches": [
   {
    "company": "Mobileye",
@@ -550,6 +549,12 @@
    "title": "Backend Software Engineer",
    "location": "Kfar Saba, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4487689127/"
+  },
+  {
+   "company": "ISCAR ISRAEL",
+   "title": "Software Engineer",
+   "location": "Migdal Tefen, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4445675230/"
   }
  ],
  "tg_offset": 188715556,
