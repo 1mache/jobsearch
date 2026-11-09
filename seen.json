@@ -55,6 +55,7 @@
   "LinkedIn:4479645444",
   "LinkedIn:4479697308",
   "LinkedIn:4479920675",
+  "LinkedIn:4479969781",
   "LinkedIn:4483383155",
   "LinkedIn:4483539100",
   "LinkedIn:4484439409",
@@ -92,7 +93,10 @@
   "LinkedIn:4488800238",
   "LinkedIn:4488819060",
   "LinkedIn:4488830671",
+  "LinkedIn:4488832827",
   "LinkedIn:4488835359",
+  "LinkedIn:4488837412",
+  "LinkedIn:4488845137",
   "Mobileye:032848ce-2904-4aeb-9caf-3374ddbe8ac4",
   "Mobileye:0540e217-a692-4847-8c81-46d1c9c02c6e",
   "Mobileye:0568658c-174c-43ff-86c8-7a42202cbd8f",
@@ -607,6 +611,12 @@
    "title": "Real Time Embedded Engineer",
    "location": "Lod, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4487146303/"
+  },
+  {
+   "company": "ServiceNow",
+   "title": "Associate Software Engineer",
+   "location": "Petah Tikva, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4488832827/"
   }
  ],
  "tg_offset": 188715556,
