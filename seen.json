@@ -28,6 +28,7 @@
   "Intel:JR0287702",
   "Intel:JR0288341-1",
   "Intel:JR0288343",
+  "Intel:JR0288605",
   "Intel:JR0288649-1",
   "Intel:JR0288920",
   "LinkedIn:4395479256",
@@ -75,6 +76,7 @@
   "LinkedIn:4487114001",
   "LinkedIn:4487119196",
   "LinkedIn:4487120875",
+  "LinkedIn:4487132813",
   "LinkedIn:4487146303",
   "LinkedIn:4487148020",
   "LinkedIn:4487635696",
@@ -82,6 +84,7 @@
   "LinkedIn:4487642874",
   "LinkedIn:4487645403",
   "LinkedIn:4487651176",
+  "LinkedIn:4487683696",
   "LinkedIn:4487689127",
   "LinkedIn:4488757935",
   "LinkedIn:4488764824",
@@ -171,6 +174,7 @@
   "Nvidia:893398024832",
   "Nvidia:893398059856",
   "Nvidia:893398060198",
+  "Nvidia:893398072067",
   "Nvidia:893398147472",
   "Nvidia:893398194176",
   "Nvidia:893398196717",
@@ -617,6 +621,24 @@
    "title": "Associate Software Engineer",
    "location": "Petah Tikva, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4488832827/"
+  },
+  {
+   "company": "Intel",
+   "title": "Manufacturing Technician for Intel Kiryat Gat",
+   "location": "Israel, Kiryat-Gat / Israel",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Manufacturing-Technician-for-Intel-Kiryat-Gat_JR0288605"
+  },
+  {
+   "company": "Mobileye",
+   "title": "Experience Python Developer",
+   "location": "Jerusalem District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4487683696/"
+  },
+  {
+   "company": "StarHunter",
+   "title": "iOS Developer",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4487132813/"
   }
  ],
  "tg_offset": 188715556,
