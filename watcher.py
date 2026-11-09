@@ -146,7 +146,7 @@ def fetch_yael_html(site, seen):
 
 
 def fetch_linkedin(site, seen):
-    """Public guest search (no login). Title/company/location only: opening each job invites blocking."""
+    """Public guest search (no login), plus the guest job page for each new job's description."""
     card = re.compile(r'(?s)jobPosting:(\d+)".*?base-search-card__title">(.*?)</h3>.*?'
                       r'base-search-card__subtitle">(.*?)</h4>.*?job-search-card__location">(.*?)</span>')
     ids = set()
@@ -160,6 +160,14 @@ def fetch_linkedin(site, seen):
                 ids.add(id)
                 j = job(site, id, text(title), text(loc).strip(), f"https://www.linkedin.com/jobs/view/{id}/")
                 j["company"], j["via"] = " ".join(text(company).split()), "LinkedIn"
+                if j["key"] not in seen:  # one detail call per new job, so the years filter sees the description
+                    try:
+                        page_ = http(f"https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/{id}")
+                        m = re.search(r'(?s)show-more-less-html__markup[^>]*>(.*?)</div>', page_)
+                        j["desc"] = text(m[1]) if m else ""
+                    except Exception as e:  # ponytail: rate-limited detail = no years check for that job
+                        print(f"[LinkedIn] description {id} failed: {e!r}")
+                    time.sleep(1)
                 yield j
             time.sleep(3)  # ponytail: fixed pause, LinkedIn may still 429 from CI IPs; failure alert covers it
             if len(cards) < 10:
