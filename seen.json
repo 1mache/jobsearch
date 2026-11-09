@@ -262,6 +262,7 @@
   "Nvidia:893398592751",
   "Nvidia:893398621171",
   "Nvidia:893398628172",
+  "Nvidia:893398637404",
   "PTC:JR110649",
   "PTC:JR111744",
   "PTC:JR112187-1",
@@ -823,6 +824,12 @@
    "title": "Backend Engineer",
    "location": "Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4487150943/"
+  },
+  {
+   "company": "Nvidia",
+   "title": "DFT ATPG Engineer",
+   "location": "Israel, Yokneam; Israel, Tel Aviv",
+   "url": "https://jobs.nvidia.com/careers/job/893398637404"
   }
  ],
  "tg_offset": 188715557,
