@@ -173,7 +173,7 @@ FETCHERS = {"lever": fetch_lever, "workday": fetch_workday, "eightfold": fetch_e
 ISRAEL = re.compile(r"israel|\bIL\b|tel aviv|herzliya|haifa|jerusalem|yokne|petah|ra'?anana|"
                     r"netanya|beer sheva|be'er sheva|rehovot|hod hasharon|kfar saba|caesarea|ramat gan|airport city",
                     re.I)
-YEARS = re.compile(r"(\d{1,2})\s*\+?\s*(?:[-–]|to)?\s*(?:\d{1,2})?\s*\+?\s*(?:years?|שנ)", re.I)  # שנים/שנות = years
+YEARS = re.compile(r"(\d{1,2})\s*\+?\s*(?:[-–]|to)?\s*(\d{1,2})?\s*\+?\s*(?:years?|שנ)", re.I)  # שנים/שנות = years
 JUNIOR = re.compile(r"\b(junior|jr\.?|graduate|grad|student|intern|entry|ג'וניור|סטודנט)", re.I)
 QA = re.compile(r"\b(qa|qc|tests?|testing|tester|validation|verification|quality)\b|בודק|בדיקות", re.I)
 
@@ -186,7 +186,8 @@ def matches(j, f):
         return True
     if any(w in title for w in f["title_exclude"]):
         return False
-    years = [int(n) for n in YEARS.findall(j["desc"])] + [2] * j["desc"].count("שנתיים")  # "two years"
+    # range "1-2 years" counts as 2; שנתיים = "two years"
+    years = [int(hi or lo) for lo, hi in YEARS.findall(j["desc"])] + [2] * j["desc"].count("שנתיים")
     return all(n < f["max_years"] for n in years)
 
 
@@ -365,6 +366,8 @@ def selftest():
     assert matches(j("Software Engineer", "B.Sc in CS, 0-1 years experience"), f)
     assert not matches(j("Software Engineer", "3+ years of experience in C++"), f)
     assert not matches(j("Software Engineer", "At least 5 years"), f)
+    assert not matches(j("Software Engineer", "1-2 years experience as a SW developer"), f)
+    assert not matches(j("Software Engineer", "1 – 2 years of experience"), f)
     assert not matches(j("Senior Software Engineer"), f)
     assert not matches(j("Team Lead"), f)
     assert matches(j("Junior Developer", "2+ years nice to have"), f)
