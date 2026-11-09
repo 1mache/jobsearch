@@ -33,6 +33,8 @@
   "Intel:JR0288920",
   "LinkedIn:4395479256",
   "LinkedIn:4395482230",
+  "LinkedIn:4406255122",
+  "LinkedIn:4417053910",
   "LinkedIn:4422723139",
   "LinkedIn:4423145834",
   "LinkedIn:4424528133",
@@ -46,10 +48,13 @@
   "LinkedIn:4453278549",
   "LinkedIn:4460764424",
   "LinkedIn:4460996006",
+  "LinkedIn:4461099499",
+  "LinkedIn:4461831416",
   "LinkedIn:4461921674",
   "LinkedIn:4461923595",
   "LinkedIn:4465533754",
   "LinkedIn:4465635334",
+  "LinkedIn:4475664249",
   "LinkedIn:4477797988",
   "LinkedIn:4478285903",
   "LinkedIn:4478763967",
@@ -66,6 +71,7 @@
   "LinkedIn:4486688627",
   "LinkedIn:4486690473",
   "LinkedIn:4486691502",
+  "LinkedIn:4486692788",
   "LinkedIn:4486693364",
   "LinkedIn:4486694212",
   "LinkedIn:4486694687",
@@ -77,6 +83,10 @@
   "LinkedIn:4487119196",
   "LinkedIn:4487120875",
   "LinkedIn:4487132813",
+  "LinkedIn:4487138527",
+  "LinkedIn:4487143414",
+  "LinkedIn:4487144406",
+  "LinkedIn:4487145285",
   "LinkedIn:4487146303",
   "LinkedIn:4487148020",
   "LinkedIn:4487635696",
@@ -84,16 +94,22 @@
   "LinkedIn:4487642874",
   "LinkedIn:4487645403",
   "LinkedIn:4487651176",
+  "LinkedIn:4487652211",
   "LinkedIn:4487683696",
+  "LinkedIn:4487687803",
   "LinkedIn:4487689127",
+  "LinkedIn:4487738352",
   "LinkedIn:4488757935",
   "LinkedIn:4488764824",
   "LinkedIn:4488765783",
   "LinkedIn:4488767969",
+  "LinkedIn:4488774539",
   "LinkedIn:4488778085",
+  "LinkedIn:4488785404",
   "LinkedIn:4488788078",
   "LinkedIn:4488798215",
   "LinkedIn:4488800238",
+  "LinkedIn:4488803053",
   "LinkedIn:4488819060",
   "LinkedIn:4488830671",
   "LinkedIn:4488832827",
@@ -309,7 +325,9 @@
   "Yael Group:25980",
   "Yael Group:25988"
  ],
- "fails": {},
+ "fails": {
+  "Infinidat": 1
+ },
  "matches": [
   {
    "company": "Mobileye",
@@ -640,6 +658,78 @@
    "title": "iOS Developer",
    "location": "Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4487132813/"
+  },
+  {
+   "company": "Elad Software Systems",
+   "title": "Manual QA Engineer (1008201)",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4488785404/"
+  },
+  {
+   "company": "Experis Israel",
+   "title": "QA Tester (Manual QA)",
+   "location": "Holon, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4487138527/"
+  },
+  {
+   "company": "Elbit Systems Israel",
+   "title": "Junior QA Engineer",
+   "location": "Ramat HaSharon, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4417053910/"
+  },
+  {
+   "company": "abra",
+   "title": "Manual QA Engineer \u2013 Web & Mobile",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4487652211/"
+  },
+  {
+   "company": "Amanet Management and Systems LTD",
+   "title": "We are Hiring: Manual QA Engineer (On-Site in Tel Aviv) #9088 \ud83d\ude80",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4487738352/"
+  },
+  {
+   "company": "Sela",
+   "title": "Manual QA Engineer",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4486692788/"
+  },
+  {
+   "company": "Neuray Labs",
+   "title": "QA / Validation Engineer",
+   "location": "Herzliya, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4487145285/"
+  },
+  {
+   "company": "Altshuler Shaham",
+   "title": "QA Engineer & Production Support 198801",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4487687803/"
+  },
+  {
+   "company": "Dialog",
+   "title": "QA Engineer",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4487144406/"
+  },
+  {
+   "company": "Elbit Systems Israel",
+   "title": "Quality Engineer",
+   "location": "Modiin-Maccabim-Reut, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4461831416/"
+  },
+  {
+   "company": "Medtronic",
+   "title": "Software QA Automation Engineer",
+   "location": "Kfar Saba, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4461099499/"
+  },
+  {
+   "company": "IRP Systems",
+   "title": "Test Validation Engineer",
+   "location": "Ness Ziona, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4487143414/"
   }
  ],
  "tg_offset": 188715556,
