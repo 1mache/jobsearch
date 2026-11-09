@@ -186,8 +186,9 @@ def matches(j, f):
         return True
     if any(w in title for w in f["title_exclude"]):
         return False
-    # range "1-2 years" counts as 2; שנתיים = "two years"
-    years = [int(hi or lo) for lo, hi in YEARS.findall(j["desc"])] + [2] * j["desc"].count("שנתיים")
+    # ranges: "0-2 years" fits 0 experience (counts as 0), "1-2 years" doesn't (counts as 2); שנתיים = "two years"
+    years = [0 if int(lo) == 0 else int(hi or lo) for lo, hi in YEARS.findall(j["desc"])]
+    years += [2] * j["desc"].count("שנתיים")
     return all(n < f["max_years"] for n in years)
 
 
@@ -368,6 +369,8 @@ def selftest():
     assert not matches(j("Software Engineer", "At least 5 years"), f)
     assert not matches(j("Software Engineer", "1-2 years experience as a SW developer"), f)
     assert not matches(j("Software Engineer", "1 – 2 years of experience"), f)
+    assert matches(j("Software Engineer", "0-2 years of experience"), f)
+    assert matches(j("Software Engineer", "0 to 3 years of experience"), f)
     assert not matches(j("Senior Software Engineer"), f)
     assert not matches(j("Team Lead"), f)
     assert matches(j("Junior Developer", "2+ years nice to have"), f)
