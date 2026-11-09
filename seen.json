@@ -13,6 +13,7 @@
   "Infinidat:AE.C62",
   "Infinidat:C6.D60",
   "Infinidat:C6.D61",
+  "Intel:JR0281401",
   "Intel:JR0282959",
   "Intel:JR0284348",
   "Intel:JR0285825",
@@ -298,9 +299,7 @@
   "Yael Group:25980",
   "Yael Group:25988"
  ],
- "fails": {
-  "Yael Group": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "Mobileye",
@@ -595,6 +594,12 @@
    "title": "RA/QA Associate",
    "location": "Netanya, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4487100245/"
+  },
+  {
+   "company": "Intel",
+   "title": "Practical Engineering Student -  Kiryat Gat",
+   "location": "Israel, Kiryat-Gat / Israel",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Practical-Engineering-Student----Kiryat-Gat_JR0281401"
   }
  ],
  "tg_offset": 188715556,
