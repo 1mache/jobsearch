@@ -72,13 +72,16 @@
   "LinkedIn:4487641697",
   "LinkedIn:4487645403",
   "LinkedIn:4487651176",
+  "LinkedIn:4487689127",
   "LinkedIn:4488757935",
   "LinkedIn:4488764824",
   "LinkedIn:4488765783",
   "LinkedIn:4488767969",
   "LinkedIn:4488778085",
+  "LinkedIn:4488788078",
   "LinkedIn:4488800238",
   "LinkedIn:4488819060",
+  "LinkedIn:4488835359",
   "Mobileye:032848ce-2904-4aeb-9caf-3374ddbe8ac4",
   "Mobileye:0540e217-a692-4847-8c81-46d1c9c02c6e",
   "Mobileye:0568658c-174c-43ff-86c8-7a42202cbd8f",
@@ -103,6 +106,7 @@
   "Mobileye:99456421-9f43-4f5b-98d1-4f2e0695ba04",
   "Mobileye:998b921e-04c5-4aef-b86d-1c13d518e53c",
   "Mobileye:a2369d4c-e0ef-41e7-bf8a-db12cc46c79e",
+  "Mobileye:a262af21-b179-42a9-b8e4-1b1a32eb66f4",
   "Mobileye:a6cf562b-dca7-4708-9772-7539a13b9a37",
   "Mobileye:b105f36b-5fe8-43c5-a89e-4c8dd64d6732",
   "Mobileye:b279801b-89b2-4e67-a095-0c8435580997",
@@ -531,6 +535,18 @@
    "title": "Software Engineer, Embedded Automotive Platform",
    "location": "Herzliya, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4487120875/"
+  },
+  {
+   "company": "Mobileye",
+   "title": "Experience Python Developer",
+   "location": "Jerusalem, Israel",
+   "url": "https://jobs.eu.lever.co/mobileye/a262af21-b179-42a9-b8e4-1b1a32eb66f4"
+  },
+  {
+   "company": "ERGO NEXT Insurance",
+   "title": "Backend Software Engineer",
+   "location": "Kfar Saba, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4487689127/"
   }
  ],
  "tg_offset": 188715556,
