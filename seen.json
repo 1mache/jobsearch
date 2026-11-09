@@ -31,6 +31,7 @@
   "Intel:JR0288605",
   "Intel:JR0288649-1",
   "Intel:JR0288920",
+  "Intel:JR0289021",
   "LinkedIn:4395479256",
   "LinkedIn:4395482230",
   "LinkedIn:4406255122",
@@ -100,6 +101,7 @@
   "LinkedIn:4487685931",
   "LinkedIn:4487687803",
   "LinkedIn:4487689127",
+  "LinkedIn:4487695953",
   "LinkedIn:4487738352",
   "LinkedIn:4488757935",
   "LinkedIn:4488764824",
@@ -329,9 +331,7 @@
   "Yael Group:25980",
   "Yael Group:25988"
  ],
- "fails": {
-  "Intel": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "Mobileye",
@@ -754,6 +754,6 @@
    "url": "https://www.linkedin.com/jobs/view/4488850460/"
   }
  ],
- "tg_offset": 188715556,
+ "tg_offset": 188715557,
  "subs": []
 }
