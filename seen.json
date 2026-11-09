@@ -119,6 +119,7 @@
   "LinkedIn:4488837412",
   "LinkedIn:4488845137",
   "LinkedIn:4488845551",
+  "LinkedIn:4488850460",
   "Mobileye:032848ce-2904-4aeb-9caf-3374ddbe8ac4",
   "Mobileye:0540e217-a692-4847-8c81-46d1c9c02c6e",
   "Mobileye:0568658c-174c-43ff-86c8-7a42202cbd8f",
@@ -329,7 +330,7 @@
   "Yael Group:25988"
  ],
  "fails": {
-  "LinkedIn": 1
+  "Intel": 1
  },
  "matches": [
   {
@@ -745,6 +746,12 @@
    "title": "Software Engineer",
    "location": "Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4487135948/"
+  },
+  {
+   "company": "\u05de\u05e8\u05d8\u05e0\u05e1 | Mertens \u2013 \u05de\u05e7\u05d1\u05d5\u05e6\u05ea \u05de\u05dc\u05dd \u05ea\u05d9\u05dd",
+   "title": "ERP Software QA Tester (37989)",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4488850460/"
   }
  ],
  "tg_offset": 188715556,
