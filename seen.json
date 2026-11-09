@@ -45,10 +45,12 @@
   "LinkedIn:4460764424",
   "LinkedIn:4460996006",
   "LinkedIn:4461921674",
+  "LinkedIn:4461923595",
   "LinkedIn:4465533754",
   "LinkedIn:4465635334",
   "LinkedIn:4477797988",
   "LinkedIn:4478285903",
+  "LinkedIn:4478763967",
   "LinkedIn:4479645444",
   "LinkedIn:4479697308",
   "LinkedIn:4479920675",
@@ -63,14 +65,18 @@
   "LinkedIn:4486691502",
   "LinkedIn:4486693364",
   "LinkedIn:4486694212",
+  "LinkedIn:4486694687",
   "LinkedIn:4486697599",
   "LinkedIn:4486698553",
   "LinkedIn:4486699128",
+  "LinkedIn:4487100245",
   "LinkedIn:4487114001",
   "LinkedIn:4487119196",
   "LinkedIn:4487120875",
+  "LinkedIn:4487148020",
   "LinkedIn:4487635696",
   "LinkedIn:4487641697",
+  "LinkedIn:4487642874",
   "LinkedIn:4487645403",
   "LinkedIn:4487651176",
   "LinkedIn:4487689127",
@@ -80,8 +86,10 @@
   "LinkedIn:4488767969",
   "LinkedIn:4488778085",
   "LinkedIn:4488788078",
+  "LinkedIn:4488798215",
   "LinkedIn:4488800238",
   "LinkedIn:4488819060",
+  "LinkedIn:4488830671",
   "LinkedIn:4488835359",
   "Mobileye:032848ce-2904-4aeb-9caf-3374ddbe8ac4",
   "Mobileye:0540e217-a692-4847-8c81-46d1c9c02c6e",
@@ -290,7 +298,9 @@
   "Yael Group:25980",
   "Yael Group:25988"
  ],
- "fails": {},
+ "fails": {
+  "Yael Group": 1
+ },
  "matches": [
   {
    "company": "Mobileye",
@@ -555,6 +565,36 @@
    "title": "Software Engineer",
    "location": "Migdal Tefen, North District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4445675230/"
+  },
+  {
+   "company": "NVIDIA",
+   "title": "Software Verification Engineer",
+   "location": "Yokneam Ilit, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4461923595/"
+  },
+  {
+   "company": "QualityAI",
+   "title": "24297 - Test Automation Developer",
+   "location": "Karmiel, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4488798215/"
+  },
+  {
+   "company": "Fayrix",
+   "title": "System Integration Engineer - IL",
+   "location": "Netanya, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4487148020/"
+  },
+  {
+   "company": "BlueBird Aero Systems Ltd.",
+   "title": "Quality Control Inspector",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4486694687/"
+  },
+  {
+   "company": "SENSICA",
+   "title": "RA/QA Associate",
+   "location": "Netanya, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4487100245/"
   }
  ],
  "tg_offset": 188715556,
