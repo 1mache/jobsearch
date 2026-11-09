@@ -83,6 +83,7 @@
   "LinkedIn:4487119196",
   "LinkedIn:4487120875",
   "LinkedIn:4487132813",
+  "LinkedIn:4487135948",
   "LinkedIn:4487138527",
   "LinkedIn:4487143414",
   "LinkedIn:4487144406",
@@ -327,9 +328,7 @@
   "Yael Group:25980",
   "Yael Group:25988"
  ],
- "fails": {
-  "Yael Group": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "Mobileye",
@@ -738,6 +737,12 @@
    "title": "Java Software Engineer",
    "location": "Yokneam Ilit, North District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4488845551/"
+  },
+  {
+   "company": "Dialog",
+   "title": "Software Engineer",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4487135948/"
   }
  ],
  "tg_offset": 188715556,
