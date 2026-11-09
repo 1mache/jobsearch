@@ -99,8 +99,10 @@
   "LinkedIn:4487146303",
   "LinkedIn:4487148020",
   "LinkedIn:4487148786",
+  "LinkedIn:4487150943",
   "LinkedIn:4487153632",
   "LinkedIn:4487163319",
+  "LinkedIn:4487164333",
   "LinkedIn:4487635696",
   "LinkedIn:4487641697",
   "LinkedIn:4487642874",
@@ -113,6 +115,8 @@
   "LinkedIn:4487689127",
   "LinkedIn:4487695953",
   "LinkedIn:4487738352",
+  "LinkedIn:4487911457",
+  "LinkedIn:4487914474",
   "LinkedIn:4488757935",
   "LinkedIn:4488764824",
   "LinkedIn:4488765783",
@@ -347,7 +351,9 @@
   "Yael Group:25980",
   "Yael Group:25988"
  ],
- "fails": {},
+ "fails": {
+  "Yael Group": 1
+ },
  "matches": [
   {
    "company": "Mobileye",
@@ -798,6 +804,12 @@
    "title": "\u0422\u0435\u0445\u043d\u0456\u043a \u0437 \u043f\u0440\u043e\u0448\u0438\u0432\u043a\u0438 \u0442\u0430 \u0442\u0435\u0441\u0442\u0443\u0432\u0430\u043d\u043d\u044f (\u041b\u0456\u0432\u0438\u0439 \u0431\u0435\u0440\u0435\u0433)",
    "location": "$900\u20131100, \u041a\u0438\u0457\u0432",
    "url": "https://jobs.dou.ua/companies/ugv-robotics/vacancies/360247/"
+  },
+  {
+   "company": "Gotfriends",
+   "title": "Backend Engineer",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4487150943/"
   }
  ],
  "tg_offset": 188715557,
