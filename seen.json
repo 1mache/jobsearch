@@ -298,6 +298,8 @@
   "Nvidia:893398621171",
   "Nvidia:893398628172",
   "Nvidia:893398637404",
+  "Nvidia:893398651863",
+  "Nvidia:893398651864",
   "PTC:JR110649",
   "PTC:JR111744",
   "PTC:JR112145",
@@ -403,7 +405,9 @@
   "Yael Group:25980",
   "Yael Group:25988"
  ],
- "fails": {},
+ "fails": {
+  "PTC": 1
+ },
  "matches": [
   {
    "company": "Mobileye",
@@ -890,6 +894,12 @@
    "title": "Embedded Software Application Engineer",
    "location": "Jerusalem District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4471335495/"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Chip Design Engineer",
+   "location": "Israel, Tel Aviv; Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893398651863"
   }
  ],
  "tg_offset": 188715557,
