@@ -252,6 +252,7 @@
   "Nvidia:893398194176",
   "Nvidia:893398196717",
   "Nvidia:893398241740",
+  "Nvidia:893398257062",
   "Nvidia:893398286090",
   "Nvidia:893398410730",
   "Nvidia:893398414626",
@@ -386,9 +387,7 @@
   "Yael Group:25980",
   "Yael Group:25988"
  ],
- "fails": {
-  "Yael Group": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "Mobileye",
@@ -863,6 +862,12 @@
    "title": "Airline Systems QA Engineer",
    "location": "Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4488869273/"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Signal and Power Integrity Student",
+   "location": "Israel, Yokneam; Israel, Tel Aviv",
+   "url": "https://jobs.nvidia.com/careers/job/893398257062"
   }
  ],
  "tg_offset": 188715557,
