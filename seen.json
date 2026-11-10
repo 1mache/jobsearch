@@ -63,6 +63,7 @@
   "LinkedIn:4465533754",
   "LinkedIn:4465635334",
   "LinkedIn:4469677242",
+  "LinkedIn:4470464828",
   "LinkedIn:4471093163",
   "LinkedIn:4472422980",
   "LinkedIn:4472450411",
@@ -155,12 +156,14 @@
   "LinkedIn:4488862646",
   "LinkedIn:4488866520",
   "LinkedIn:4488867956",
+  "LinkedIn:4488869273",
   "LinkedIn:4488871300",
   "LinkedIn:4488874179",
   "LinkedIn:4488882189",
   "LinkedIn:4489192992",
   "LinkedIn:4489417774",
   "LinkedIn:4489420736",
+  "LinkedIn:4489431623",
   "LinkedIn:4489432389",
   "Mobileye:032848ce-2904-4aeb-9caf-3374ddbe8ac4",
   "Mobileye:0540e217-a692-4847-8c81-46d1c9c02c6e",
@@ -377,9 +380,7 @@
   "Yael Group:25980",
   "Yael Group:25988"
  ],
- "fails": {
-  "LinkedIn": 2
- },
+ "fails": {},
  "matches": [
   {
    "company": "Mobileye",
@@ -848,6 +849,12 @@
    "title": "Software QA Student",
    "location": "Israel, Yokneam",
    "url": "https://jobs.nvidia.com/careers/job/893397960028"
+  },
+  {
+   "company": "comblack",
+   "title": "Airline Systems QA Engineer",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4488869273/"
   }
  ],
  "tg_offset": 188715557,
