@@ -85,6 +85,7 @@
   "LinkedIn:4472422980",
   "LinkedIn:4472450411",
   "LinkedIn:4472450777",
+  "LinkedIn:4472766039",
   "LinkedIn:4475664249",
   "LinkedIn:4477797988",
   "LinkedIn:4478240278",
@@ -112,6 +113,7 @@
   "LinkedIn:4486693364",
   "LinkedIn:4486694212",
   "LinkedIn:4486694687",
+  "LinkedIn:4486697412",
   "LinkedIn:4486697599",
   "LinkedIn:4486698553",
   "LinkedIn:4486699128",
@@ -195,6 +197,7 @@
   "LinkedIn:4489490069",
   "LinkedIn:4489491271",
   "LinkedIn:4489492597",
+  "LinkedIn:4489495551",
   "Mobileye:0029e8b1-bdf1-4d0a-9895-7b5ee22c4837",
   "Mobileye:02a48a84-5044-42c0-b179-cda1399dbdd2",
   "Mobileye:032848ce-2904-4aeb-9caf-3374ddbe8ac4",
@@ -527,7 +530,9 @@
   "Yael Group:25980",
   "Yael Group:25988"
  ],
- "fails": {},
+ "fails": {
+  "Infinidat": 1
+ },
  "matches": [
   {
    "company": "Mobileye",
@@ -1062,6 +1067,18 @@
    "title": "System Product Quality & Reliability (Q&R) Engineer, Annapurna Q&R",
    "location": "Haifa, Haifa District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4472450777/"
+  },
+  {
+   "company": "Picker Agrobotics",
+   "title": "Software Engineer (Generalist), Robotics",
+   "location": "Emek Izrael Regional Council, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4486697412/"
+  },
+  {
+   "company": "QualityAI",
+   "title": "24345 - Manual Software tester -IAF Simulator instructor",
+   "location": "Netanya, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4489495551/"
   }
  ],
  "tg_offset": 188715557,
