@@ -235,6 +235,7 @@
   "Nvidia:893393336796",
   "Nvidia:893393489359",
   "Nvidia:893393561562",
+  "Nvidia:893395478487",
   "Nvidia:893395525951",
   "Nvidia:893395620205",
   "Nvidia:893396228481",
@@ -396,7 +397,9 @@
   "Yael Group:25980",
   "Yael Group:25988"
  ],
- "fails": {},
+ "fails": {
+  "LinkedIn": 1
+ },
  "matches": [
   {
    "company": "Mobileye",
