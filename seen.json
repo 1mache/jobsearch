@@ -75,10 +75,13 @@
   "LinkedIn:4469677242",
   "LinkedIn:4470464828",
   "LinkedIn:4471093163",
+  "LinkedIn:4471285407",
   "LinkedIn:4471335495",
+  "LinkedIn:4471385571",
   "LinkedIn:4471392924",
   "LinkedIn:4472422980",
   "LinkedIn:4472450411",
+  "LinkedIn:4472450777",
   "LinkedIn:4475664249",
   "LinkedIn:4477797988",
   "LinkedIn:4478240278",
@@ -141,6 +144,7 @@
   "LinkedIn:4487689127",
   "LinkedIn:4487695953",
   "LinkedIn:4487738352",
+  "LinkedIn:4487800023",
   "LinkedIn:4487907726",
   "LinkedIn:4487911457",
   "LinkedIn:4487914474",
@@ -185,6 +189,7 @@
   "LinkedIn:4489432389",
   "LinkedIn:4489448579",
   "LinkedIn:4489470619",
+  "LinkedIn:4489490069",
   "Mobileye:0029e8b1-bdf1-4d0a-9895-7b5ee22c4837",
   "Mobileye:02a48a84-5044-42c0-b179-cda1399dbdd2",
   "Mobileye:032848ce-2904-4aeb-9caf-3374ddbe8ac4",
@@ -517,7 +522,9 @@
   "Yael Group:25980",
   "Yael Group:25988"
  ],
- "fails": {},
+ "fails": {
+  "Yael Group": 1
+ },
  "matches": [
   {
    "company": "Mobileye",
@@ -1046,6 +1053,12 @@
    "title": "(16974) \u05de\u05d4\u05e0\u05d3\u05e1/\u05ea \u05d4\u05e0\u05d3\u05e1\u05d0\u05d9/\u05ea \u05d7\u05d5\u05de\u05e8\u05d4",
    "location": "Israel",
    "url": "https://yaelgroup.com/jobs/korn_order/16974/"
+  },
+  {
+   "company": "Annapurna Labs",
+   "title": "System Product Quality & Reliability (Q&R) Engineer, Annapurna Q&R",
+   "location": "Haifa, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4472450777/"
   }
  ],
  "tg_offset": 188715557,
