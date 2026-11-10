@@ -5,6 +5,9 @@ Usage:
   python watcher.py --dry-run     fetch + filter, print matches, send nothing, write nothing
   python watcher.py --notify-existing   on first run, send current matches instead of staying quiet
   python watcher.py --selftest    run filter checks
+  python watcher.py --chat-id     print chat ids that messaged the bot (to fill TELEGRAM_CHAT_ID)
+
+State (seen jobs, failure counts, recent matches, subscribers) lives in seen.json.
 """
 import html
 import json
@@ -24,6 +27,8 @@ UA = {"User-Agent": "jobsearch-watcher/1.0"}
 
 
 def http(url, data=None):
+    """GET `url`, or POST `data` as JSON when given. Returns the response body as text.
+    Retries twice on HTTP 429 (rate limit); any other error is raised."""
     body = json.dumps(data).encode() if data is not None else None
     headers = {**UA, "Accept": "application/json, text/html;q=0.9, */*;q=0.8"}
     if body:
@@ -39,17 +44,24 @@ def http(url, data=None):
 
 
 def text(s):
+    """Strip HTML tags and decode entities. Accepts None (returns "")."""
     return html.unescape(re.sub(r"<[^>]+>", " ", s or ""))
 
 
 def job(site, id, title, location, url, desc=""):
+    """Build the job dict every fetcher yields. `key` is unique across sites and is what seen.json stores.
+    Optional keys set by some fetchers: `via` (aggregator name), `anywhere` (skip Israel check), `remote`."""
     return {"key": f"{site['name']}:{id}", "company": site["name"], "title": title.strip(),
             "location": location, "url": url, "desc": desc}
 
 
-# --- fetchers: each yields jobs; `seen` lets slow ones skip detail calls for known jobs ---
+# --- fetchers ---
+# Each takes (site config from sites.toml, set of seen job keys) and yields job dicts.
+# `seen` lets slow ones skip the extra per-job description request for jobs already known.
+# Picked by the site's `type` via FETCHERS below.
 
 def fetch_lever(site, seen):
+    """Lever public postings API. One request returns every job with its description."""
     q = urllib.parse.urlencode({"mode": "json", **site.get("params", {})})
     host = "api.eu.lever.co" if site.get("region") == "eu" else "api.lever.co"
     for p in json.loads(http(f"https://{host}/v0/postings/{site['company']}?{q}")):
@@ -58,6 +70,8 @@ def fetch_lever(site, seen):
 
 
 def fetch_workday(site, seen):
+    """Workday careers JSON API, 20 jobs per page. The list has no description, so each new job
+    costs one extra request (which also gives the full location list and country)."""
     base = f"https://{site['host']}/wday/cxs/{site['tenant']}/{site['board']}"
     offset = 0
     while True:
@@ -80,9 +94,10 @@ def fetch_workday(site, seen):
 
 
 def fetch_eightfold(site, seen):
+    """Eightfold careers API. Pages through newest jobs; fetches descriptions only for new Israel jobs."""
     base = f"https://{site['host']}/api/pcsx"
     start = 0
-    for _ in range(site.get("max_pages", 5)):  # newest ~50 jobs is plenty when run every 10 min
+    for _ in range(site.get("max_pages", 5)):  # newest few pages is plenty when run every 15 min
         q = urllib.parse.urlencode({"domain": site["domain"], "start": start, **site.get("params", {})})
         positions = json.loads(http(f"{base}/search?{q}"))["data"]["positions"]
         if not positions:
@@ -106,6 +121,7 @@ def fetch_eightfold(site, seen):
 
 
 def fetch_infinidat_html(site, seen):
+    """Scrape Infinidat's careers page, keeping only rows whose department is in site["departments"]."""
     page = http(site["url"])
     row = re.compile(r'field-location"><div class="field-content">([^<]*)</div>.*?'
                      r'<a href="([^"]+)"[^>]*>([^<]+)</a>.*?field-department-1"><div class="field-content">([^<]*)<',
@@ -120,6 +136,8 @@ def fetch_infinidat_html(site, seen):
 
 
 def fetch_radancy(site, seen):
+    """Scrape a Radancy (TalentBrew) search results page for site["keyword"], all pages.
+    Descriptions come from the job's HTML page, fetched only for new Israel jobs."""
     base, p, pages = site["base"], 1, 1
     row = re.compile(r'href="(/en/job/[^"]+)" data-job-id="(\d+)"[^>]*>([^<]+)</a>.*?'
                      r'job-info--location"><i class="icon"></i>\s*<span>([^<]*)</span>', re.S)
@@ -135,6 +153,7 @@ def fetch_radancy(site, seen):
 
 
 def fetch_yael_html(site, seen):
+    """Scrape Yael's careers page, keeping jobs tagged with one of site["domains"]. Location is always Israel."""
     for c in http(site["url"]).split('class="job_item"')[1:]:  # every job + description is on one page
         domains = (re.search(r"data-domain='([^']*)'", c) or [0, ""])[1].split(",")
         url = re.search(r"data-copy='([^']+)'", c)
@@ -200,6 +219,9 @@ QA = re.compile(r"\b(qa|qc|tests?|testing|tester|validation|verification|quality
 
 
 def matches(j, f):
+    """True if job `j` is worth sending, using the [filter] table `f` from sites.toml.
+    Order matters: location first, then a junior title wins outright, then excluded title words,
+    then every "N years" in the description must be below f["max_years"]."""
     title = j["title"].lower()
     if not j.get("anywhere") and not ISRAEL.search(j["location"]):
         return False
@@ -214,16 +236,19 @@ def matches(j, f):
 
 
 def is_qa(j):
+    """True for testing/QA titles. Used as a sort key so R&D jobs are sent first."""
     return bool(QA.search(j["title"]))
 
 
-def is_chud(j):  # C++ (also with Cyrillic С, common on DOU) or a remote DOU job
+def is_chud(j):
+    """True for C++ jobs (also spelled with Cyrillic С, common on DOU) or remote DOU jobs; these get a loud header."""
     return bool(re.search(r"[cс]\+\+", (j["title"] + j["desc"]).lower())) or j.get("remote", False)
 
 
 # --- notifications ---
 
 def load_env():
+    """Load KEY=value lines from .env into os.environ. Real environment variables win (used in CI)."""
     env = ROOT / ".env"
     if env.exists():
         for line in env.read_text().splitlines():
@@ -319,6 +344,8 @@ def answer_commands(state, cfg):
 
 
 def main():
+    """One check: fetch every site, record new jobs, alert on matches, answer bot commands, save state.
+    Sites that fail or return nothing count toward a failure alert instead of stopping the run."""
     args = sys.argv[1:]
     if "--selftest" in args:
         return selftest()
@@ -348,12 +375,13 @@ def main():
             jobs = list(fetch(site, seen))
             if not jobs:  # blocks and changed page layouts usually parse to nothing instead of erroring
                 raise RuntimeError("0 jobs returned: blocked, page layout changed, or really no openings")
+            # only announce recovery if we earlier sent a failure alert (sent at 3 fails)
             if state["fails"].pop(site["name"], 0) >= 3 and not dry:
                 telegram(f"✅ Job watcher: {site['name']} is working again.")
         except Exception as e:
             n = state["fails"][site["name"]] = state["fails"].get(site["name"], 0) + 1
             print(f"[{site['name']}] FAILED ({n}x): {e!r}")
-            if (n == 3 or n % 144 == 0) and not dry:  # first alert after ~30 min, then a daily reminder
+            if (n == 3 or n % 144 == 0) and not dry:  # first alert after 3 runs (~45 min), then every 144 runs (~36 h)
                 telegram(f"⚠️ Job watcher: {site['name']} failed {n} runs in a row.\n"
                          f"Error: {e!r:.300}\nCheck {site['page']}")
             continue
@@ -365,7 +393,7 @@ def main():
         found += hits
         state.setdefault("matches", []).extend(
             {k: j[k] for k in ("company", "title", "location", "url")} for j in hits)
-        seen.update(j["key"] for j in new)
+        seen.update(j["key"] for j in new)  # non-matching jobs too, so they are never rechecked
 
     if not dry and not quiet:
         for j in sorted(found, key=is_qa):  # R&D first, QA after
@@ -375,7 +403,7 @@ def main():
             broadcast(f"{alert}{flag}{'🧪 QA' if is_qa(j) else '🆕'} {j['company']}: {j['title']}\n📍 {j['location']}\n{src}\n{j['url']}", state)
 
     if not dry:
-        state["seen"] = sorted(seen)
+        state["seen"] = sorted(seen)  # ponytail: grows forever; prune old keys if seen.json gets too big
         state["matches"] = state["matches"][-200:]
         try:
             answer_commands(state, cfg)
@@ -387,6 +415,7 @@ def main():
 
 
 def selftest():
+    """Assert-based checks for matches(), is_chud() and QA sort order. Network-free."""
     f = {"title_exclude": ["senior", "lead", "manager"], "max_years": 2}
     il = "Jerusalem, Israel"
     j = lambda t, d="", loc=il: {"title": t, "desc": d, "location": loc}
