@@ -112,6 +112,7 @@
   "LinkedIn:4487163319",
   "LinkedIn:4487164333",
   "LinkedIn:4487195309",
+  "LinkedIn:4487421998",
   "LinkedIn:4487635696",
   "LinkedIn:4487641697",
   "LinkedIn:4487642874",
@@ -374,9 +375,7 @@
   "Yael Group:25980",
   "Yael Group:25988"
  ],
- "fails": {
-  "LinkedIn": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "Mobileye",
