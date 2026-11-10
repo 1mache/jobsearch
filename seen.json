@@ -234,6 +234,7 @@
   "Nvidia:893397662276",
   "Nvidia:893397891053",
   "Nvidia:893397953674",
+  "Nvidia:893397960028",
   "Nvidia:893398023838",
   "Nvidia:893398024832",
   "Nvidia:893398059856",
@@ -377,7 +378,7 @@
   "Yael Group:25988"
  ],
  "fails": {
-  "LinkedIn": 1
+  "LinkedIn": 2
  },
  "matches": [
   {
@@ -841,6 +842,12 @@
    "title": "DFT ATPG Engineer",
    "location": "Israel, Yokneam; Israel, Tel Aviv",
    "url": "https://jobs.nvidia.com/careers/job/893398637404"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Software QA Student",
+   "location": "Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893397960028"
   }
  ],
  "tg_offset": 188715557,
