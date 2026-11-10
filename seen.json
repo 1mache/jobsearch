@@ -42,8 +42,10 @@
   "Intel:JR0289033",
   "LinkedIn:4374289767",
   "LinkedIn:4375541152",
+  "LinkedIn:4375560446",
   "LinkedIn:4395477258",
   "LinkedIn:4395479256",
+  "LinkedIn:4395481203",
   "LinkedIn:4395482230",
   "LinkedIn:4406255122",
   "LinkedIn:4406764072",
@@ -69,7 +71,9 @@
   "LinkedIn:4460764424",
   "LinkedIn:4460996006",
   "LinkedIn:4461099499",
+  "LinkedIn:4461812860",
   "LinkedIn:4461831416",
+  "LinkedIn:4461838344",
   "LinkedIn:4461921674",
   "LinkedIn:4461923595",
   "LinkedIn:4464602105",
@@ -136,6 +140,7 @@
   "LinkedIn:4487164333",
   "LinkedIn:4487195309",
   "LinkedIn:4487421998",
+  "LinkedIn:4487459887",
   "LinkedIn:4487470296",
   "LinkedIn:4487635696",
   "LinkedIn:4487641697",
@@ -150,6 +155,8 @@
   "LinkedIn:4487695953",
   "LinkedIn:4487738352",
   "LinkedIn:4487800023",
+  "LinkedIn:4487801223",
+  "LinkedIn:4487806082",
   "LinkedIn:4487907726",
   "LinkedIn:4487911457",
   "LinkedIn:4487914474",
@@ -158,6 +165,7 @@
   "LinkedIn:4488305314",
   "LinkedIn:4488306122",
   "LinkedIn:4488311119",
+  "LinkedIn:4488392238",
   "LinkedIn:4488757935",
   "LinkedIn:4488764824",
   "LinkedIn:4488765783",
@@ -187,6 +195,7 @@
   "LinkedIn:4488871300",
   "LinkedIn:4488874179",
   "LinkedIn:4488882189",
+  "LinkedIn:4488887635",
   "LinkedIn:4489192992",
   "LinkedIn:4489417774",
   "LinkedIn:4489420736",
@@ -194,6 +203,7 @@
   "LinkedIn:4489432389",
   "LinkedIn:4489448579",
   "LinkedIn:4489470619",
+  "LinkedIn:4489480452",
   "LinkedIn:4489490069",
   "LinkedIn:4489491271",
   "LinkedIn:4489492597",
@@ -530,9 +540,7 @@
   "Yael Group:25980",
   "Yael Group:25988"
  ],
- "fails": {
-  "Infinidat": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "Mobileye",
@@ -1079,6 +1087,18 @@
    "title": "24345 - Manual Software tester -IAF Simulator instructor",
    "location": "Netanya, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4489495551/"
+  },
+  {
+   "company": "Mobileye",
+   "title": "Junior Validation & Integration Engineer",
+   "location": "Jerusalem District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4488392238/"
+  },
+  {
+   "company": "XJet 3D",
+   "title": "QA Operator",
+   "location": "Rehovot, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4487806082/"
   }
  ],
  "tg_offset": 188715557,
