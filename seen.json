@@ -41,6 +41,7 @@
   "Intel:JR0289021",
   "Intel:JR0289033",
   "LinkedIn:4374289767",
+  "LinkedIn:4375541152",
   "LinkedIn:4395477258",
   "LinkedIn:4395479256",
   "LinkedIn:4395482230",
@@ -52,6 +53,7 @@
   "LinkedIn:4422723139",
   "LinkedIn:4423145834",
   "LinkedIn:4424528133",
+  "LinkedIn:4425729579",
   "LinkedIn:4435116425",
   "LinkedIn:4437899292",
   "LinkedIn:4440035079",
@@ -70,6 +72,7 @@
   "LinkedIn:4461831416",
   "LinkedIn:4461921674",
   "LinkedIn:4461923595",
+  "LinkedIn:4464602105",
   "LinkedIn:4465533754",
   "LinkedIn:4465635334",
   "LinkedIn:4469677242",
@@ -522,9 +525,7 @@
   "Yael Group:25980",
   "Yael Group:25988"
  ],
- "fails": {
-  "Yael Group": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "Mobileye",
