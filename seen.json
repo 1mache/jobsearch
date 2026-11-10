@@ -53,6 +53,7 @@
   "LinkedIn:4443438593",
   "LinkedIn:4443860816",
   "LinkedIn:4445675230",
+  "LinkedIn:4445912160",
   "LinkedIn:4450820092",
   "LinkedIn:4453278549",
   "LinkedIn:4460764424",
@@ -66,6 +67,7 @@
   "LinkedIn:4469677242",
   "LinkedIn:4470464828",
   "LinkedIn:4471093163",
+  "LinkedIn:4471335495",
   "LinkedIn:4471392924",
   "LinkedIn:4472422980",
   "LinkedIn:4472450411",
@@ -210,6 +212,7 @@
   "Mobileye:cf198663-8759-4f08-96c3-e564aca85d8d",
   "Mobileye:de4739b8-eda9-4262-ae5b-c3ee15d86a3c",
   "Mobileye:e58368d8-ec21-4e5e-871d-40707762b959",
+  "Mobileye:e5d147ca-0420-4483-94ad-63e2ea8265bd",
   "Mobileye:eb0fa8ab-c69b-495b-87e2-67ce9bf6b61a",
   "Mobileye:f3de4dd1-fed7-4d16-825a-562746ccfe79",
   "Mobileye:f405d1be-1fde-4d92-8710-96d8ed0cc620",
@@ -873,6 +876,12 @@
    "title": "Signal and Power Integrity Student",
    "location": "Israel, Yokneam; Israel, Tel Aviv",
    "url": "https://jobs.nvidia.com/careers/job/893398257062"
+  },
+  {
+   "company": "Mobileye",
+   "title": "Embedded Software Application Engineer",
+   "location": "Jerusalem District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4471335495/"
   }
  ],
  "tg_offset": 188715557,
