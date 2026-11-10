@@ -62,7 +62,7 @@ def job(site, id, title, location, url, desc=""):
 
 def fetch_lever(site, seen):
     """Lever public postings API. One request returns every job with its description."""
-    q = urllib.parse.urlencode({"mode": "json", **site.get("params", {})})
+    q = urllib.parse.urlencode({"mode": "json", **site.get("params", {})}, doseq=True)  # list value = repeated param = OR
     host = "api.eu.lever.co" if site.get("region") == "eu" else "api.lever.co"
     for p in json.loads(http(f"https://{host}/v0/postings/{site['company']}?{q}")):
         yield job(site, p["id"], p["text"], p["categories"].get("location", ""), p["hostedUrl"],

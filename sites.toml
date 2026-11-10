@@ -21,8 +21,8 @@ name = "Mobileye"
 type = "lever"            # Lever public API
 company = "mobileye"
 region = "eu"
-params = { location = "Jerusalem, Israel", department = "R&D", commitment = "Full time" }
-page = "https://jobs.eu.lever.co/mobileye?location=Jerusalem%2C%20Israel&department=R%26D&commitment=Full%20time"
+params = { department = ["R&D", "QA", "Integration & Operation Engineering"], commitment = "Full time" }   # all locations; ISRAEL regex in watcher.py drops non-Israel. "QA" = guessed name, none open now
+page = "https://jobs.eu.lever.co/mobileye?department=R%26D&commitment=Full%20time"
 
 [[site]]
 name = "PTC"
@@ -39,14 +39,14 @@ name = "Nvidia"
 type = "eightfold"        # Eightfold careers site
 host = "jobs.nvidia.com"
 domain = "nvidia.com"
-params = { query = "Engineer", location = "israel", sort_by = "timestamp", filter_include_remote = "1" }
-page = "https://jobs.nvidia.com/careers?query=Engineer&start=0&location=israel&pid=893398059856&sort_by=timestamp&filter_include_remote=1&filter_include_relocation=0"
+params = { location = "israel", sort_by = "timestamp", filter_include_remote = "1" }
+page = "https://jobs.nvidia.com/careers?start=0&location=israel&pid=893398059856&sort_by=timestamp&filter_include_remote=1&filter_include_relocation=0"
 
 [[site]]
 name = "Infinidat"
 type = "infinidat_html"   # one-off HTML scrape of their careers page
 url = "https://www.infinidat.com/en/careers"
-departments = ["R&D", "System Validation & Verification"]
+departments = ["R&D", "System Validation & Verification", "Applications & Infrastructure", "Operations", "IT"]
 page = "https://www.infinidat.com/en/careers"
 
 [[site]]
@@ -83,7 +83,7 @@ page = "https://redhat.wd5.myworkdayjobs.com/jobs/"
 name = "Yael Group"
 type = "yael_html"        # one-off HTML scrape, all jobs on one Hebrew page
 url = "https://yaelgroup.com/jobs/"
-domains = ["300", "46", "600", "3"]   # software dev, algorithms/AI, QA testing (x2)
+domains = ["300", "46", "600", "3", "450", "6", "2"]   # software dev, matlab dev, QA testing (x2), devops, BI dev, test-systems dev / integration
 page = "https://yaelgroup.com/jobs/"
 
 [[site]]
