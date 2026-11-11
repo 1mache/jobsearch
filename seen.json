@@ -136,6 +136,7 @@
   "LinkedIn:4486697599",
   "LinkedIn:4486698553",
   "LinkedIn:4486699128",
+  "LinkedIn:4486839421",
   "LinkedIn:4487100245",
   "LinkedIn:4487114001",
   "LinkedIn:4487119196",
@@ -172,6 +173,7 @@
   "LinkedIn:4487800023",
   "LinkedIn:4487801223",
   "LinkedIn:4487806082",
+  "LinkedIn:4487888951",
   "LinkedIn:4487907726",
   "LinkedIn:4487911457",
   "LinkedIn:4487914474",
@@ -578,9 +580,7 @@
   "Yael Group:26001",
   "Yael Group:26006"
  ],
- "fails": {
-  "Yael Group": 3
- },
+ "fails": {},
  "matches": [
   {
    "company": "Mobileye",
@@ -1163,6 +1163,12 @@
    "title": "Software Engineering Student",
    "location": "Israel, Yokneam; Israel, Tel Aviv",
    "url": "https://jobs.nvidia.com/careers/job/893398542727"
+  },
+  {
+   "company": "Tesnet Group Ltd",
+   "title": "\ud83d\ude80 We Are Hiring: Junior Data Quality Analyst! #6867",
+   "location": "Sderot, South District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4486839421/"
   }
  ],
  "tg_offset": 188715557,
