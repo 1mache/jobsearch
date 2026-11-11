@@ -203,6 +203,7 @@
   "LinkedIn:4488212360",
   "LinkedIn:4488219051",
   "LinkedIn:4488222651",
+  "LinkedIn:4488230837",
   "LinkedIn:4488305314",
   "LinkedIn:4488306122",
   "LinkedIn:4488311119",
@@ -210,6 +211,7 @@
   "LinkedIn:4488392238",
   "LinkedIn:4488602921",
   "LinkedIn:4488607694",
+  "LinkedIn:4488644060",
   "LinkedIn:4488657808",
   "LinkedIn:4488662607",
   "LinkedIn:4488680378",
@@ -244,6 +246,7 @@
   "LinkedIn:4488874179",
   "LinkedIn:4488882189",
   "LinkedIn:4488887635",
+  "LinkedIn:4489016307",
   "LinkedIn:4489018265",
   "LinkedIn:4489192992",
   "LinkedIn:4489198997",
@@ -624,7 +627,9 @@
   "Yael Group:26001",
   "Yael Group:26006"
  ],
- "fails": {},
+ "fails": {
+  "PTC": 1
+ },
  "matches": [
   {
    "company": "Mobileye",
