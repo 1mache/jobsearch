@@ -494,6 +494,7 @@
   "Nvidia:893398651864",
   "Nvidia:893398660945",
   "Nvidia:893398660955",
+  "Nvidia:893398674911",
   "PTC:JR110649",
   "PTC:JR111744",
   "PTC:JR112145",
@@ -610,9 +611,7 @@
   "Yael Group:26001",
   "Yael Group:26006"
  ],
- "fails": {
-  "Yael Group": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "Mobileye",
