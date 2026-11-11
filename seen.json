@@ -40,6 +40,7 @@
   "Intel:JR0288920",
   "Intel:JR0289021",
   "Intel:JR0289033",
+  "Intel:JR0289159",
   "LinkedIn:4374289767",
   "LinkedIn:4375541152",
   "LinkedIn:4375560446",
@@ -481,6 +482,7 @@
   "PTC:JR112498",
   "PTC:JR112513",
   "PTC:JR112534",
+  "PTC:JR112592",
   "PTC:JR112638",
   "PTC:JR112674",
   "PTC:JR112681",
@@ -1172,6 +1174,12 @@
    "title": "\ud83d\ude80 We Are Hiring: Junior Data Quality Analyst! #6867",
    "location": "Sderot, South District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4486839421/"
+  },
+  {
+   "company": "Intel",
+   "title": "Mechanical\\Materials\\Chemical Engineering Student for Intel Kiryat Gat",
+   "location": "Israel, Kiryat-Gat / Israel",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Mechanical-Materials-Chemical-Engineering-Student-for-Intel-Kiryat-Gat_JR0289159"
   }
  ],
  "tg_offset": 188715557,
