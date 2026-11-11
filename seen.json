@@ -180,6 +180,7 @@
   "LinkedIn:4487914474",
   "LinkedIn:4487931131",
   "LinkedIn:4487986291",
+  "LinkedIn:4488202570",
   "LinkedIn:4488212360",
   "LinkedIn:4488219051",
   "LinkedIn:4488305314",
@@ -241,6 +242,7 @@
   "LinkedIn:4489907717",
   "LinkedIn:4489916564",
   "LinkedIn:4489928066",
+  "LinkedIn:4489940405",
   "Mobileye:0029e8b1-bdf1-4d0a-9895-7b5ee22c4837",
   "Mobileye:02a48a84-5044-42c0-b179-cda1399dbdd2",
   "Mobileye:032848ce-2904-4aeb-9caf-3374ddbe8ac4",
@@ -413,6 +415,7 @@
   "Nvidia:893396754730",
   "Nvidia:893396961728",
   "Nvidia:893397067286",
+  "Nvidia:893397075751",
   "Nvidia:893397165033",
   "Nvidia:893397346885",
   "Nvidia:893397606437",
@@ -585,7 +588,9 @@
   "Yael Group:26001",
   "Yael Group:26006"
  ],
- "fails": {},
+ "fails": {
+  "PTC": 1
+ },
  "matches": [
   {
    "company": "Mobileye",
@@ -1180,6 +1185,12 @@
    "title": "Mechanical\\Materials\\Chemical Engineering Student for Intel Kiryat Gat",
    "location": "Israel, Kiryat-Gat / Israel",
    "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Mechanical-Materials-Chemical-Engineering-Student-for-Intel-Kiryat-Gat_JR0289159"
+  },
+  {
+   "company": "Rivhit - \u05e8\u05d9\u05d5\u05d5\u05d7\u05d9\u05ea \u05e4\u05ea\u05e8\u05d5\u05e0\u05d5\u05ea \u05dc\u05e0\u05d9\u05d4\u05d5\u05dc \u05e2\u05e1\u05e7\u05d9\u05dd",
+   "title": "\u05de\u05e4\u05ea\u05d7/\u05ea Full Stack Junior (.NET + React",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4488202570/"
   }
  ],
  "tg_offset": 188715557,
