@@ -566,9 +566,7 @@
   "Yael Group:26001",
   "Yael Group:26006"
  ],
- "fails": {
-  "Infinidat": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "Mobileye",
