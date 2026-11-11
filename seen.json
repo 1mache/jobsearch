@@ -439,6 +439,7 @@
   "Nvidia:893398503842",
   "Nvidia:893398503845",
   "Nvidia:893398512086",
+  "Nvidia:893398542780",
   "Nvidia:893398544443",
   "Nvidia:893398590969",
   "Nvidia:893398591336",
@@ -1135,6 +1136,12 @@
    "title": "Supplier Quality Engineer",
    "location": "Rehovot, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4484377698/"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Software Verification Engineer, Bluefield BMC",
+   "location": "Israel, Tel Aviv; Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893398542780"
   }
  ],
  "tg_offset": 188715557,
