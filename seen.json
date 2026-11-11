@@ -388,6 +388,7 @@
   "Next Insurance:46372570560",
   "Next Insurance:46391712704",
   "Next Insurance:46721568704",
+  "Next Insurance:46809153472",
   "Nvidia:893383731678",
   "Nvidia:893392931372",
   "Nvidia:893393316255",
@@ -573,7 +574,9 @@
   "Yael Group:26001",
   "Yael Group:26006"
  ],
- "fails": {},
+ "fails": {
+  "LinkedIn": 1
+ },
  "matches": [
   {
    "company": "Mobileye",
