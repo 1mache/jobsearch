@@ -503,6 +503,7 @@
   "Nvidia:893398660955",
   "Nvidia:893398674911",
   "Nvidia:893398674922",
+  "Nvidia:893398674993",
   "Nvidia:893398675007",
   "Nvidia:893398675012",
   "Nvidia:893398675019",
@@ -1230,6 +1231,12 @@
    "title": "Junior QA tester",
    "location": "Kfar Saba, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4488222651/"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Chip Design HW Emulation Engineer",
+   "location": "Israel, Tel Aviv; Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893398674993"
   }
  ],
  "tg_offset": 188715557,
