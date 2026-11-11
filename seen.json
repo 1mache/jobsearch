@@ -565,9 +565,7 @@
   "Yael Group:26001",
   "Yael Group:26006"
  ],
- "fails": {
-  "Yael Group": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "Mobileye",
