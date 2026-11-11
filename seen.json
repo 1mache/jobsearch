@@ -115,7 +115,11 @@
   "LinkedIn:4483383155",
   "LinkedIn:4483539100",
   "LinkedIn:4483868031",
+  "LinkedIn:4484377698",
+  "LinkedIn:4484377721",
   "LinkedIn:4484384409",
+  "LinkedIn:4484387327",
+  "LinkedIn:4484388313",
   "LinkedIn:4484390239",
   "LinkedIn:4484439409",
   "LinkedIn:4486683593",
@@ -445,6 +449,7 @@
   "Nvidia:893398651863",
   "Nvidia:893398651864",
   "Nvidia:893398660945",
+  "Nvidia:893398660955",
   "PTC:JR110649",
   "PTC:JR111744",
   "PTC:JR112145",
@@ -1119,6 +1124,12 @@
    "title": "QA Operator",
    "location": "Rehovot, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4487806082/"
+  },
+  {
+   "company": "Applied Materials - Israel",
+   "title": "Supplier Quality Engineer",
+   "location": "Rehovot, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4484377698/"
   }
  ],
  "tg_offset": 188715557,
