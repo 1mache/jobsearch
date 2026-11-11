@@ -443,6 +443,7 @@
   "Nvidia:893398503842",
   "Nvidia:893398503845",
   "Nvidia:893398512086",
+  "Nvidia:893398542727",
   "Nvidia:893398542780",
   "Nvidia:893398544443",
   "Nvidia:893398590969",
@@ -575,7 +576,9 @@
   "Yael Group:26001",
   "Yael Group:26006"
  ],
- "fails": {},
+ "fails": {
+  "Yael Group": 1
+ },
  "matches": [
   {
    "company": "Mobileye",
@@ -1152,6 +1155,12 @@
    "title": "Electro Optics Student",
    "location": "Israel, Yokneam",
    "url": "https://jobs.nvidia.com/careers/job/893398251502"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Software Engineering Student",
+   "location": "Israel, Yokneam; Israel, Tel Aviv",
+   "url": "https://jobs.nvidia.com/careers/job/893398542727"
   }
  ],
  "tg_offset": 188715557,
