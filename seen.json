@@ -105,10 +105,13 @@
   "LinkedIn:4462904122",
   "LinkedIn:4463889539",
   "LinkedIn:4464040283",
+  "LinkedIn:4464140618",
+  "LinkedIn:4464154309",
   "LinkedIn:4464602105",
   "LinkedIn:4464645596",
   "LinkedIn:4465533754",
   "LinkedIn:4465635334",
+  "LinkedIn:4465638608",
   "LinkedIn:4465644082",
   "LinkedIn:4469677242",
   "LinkedIn:4470464828",
@@ -702,7 +705,9 @@
   "Yael Group:26006",
   "Yael Group:26012"
  ],
- "fails": {},
+ "fails": {
+  "PTC": 1
+ },
  "matches": [
   {
    "company": "Mobileye",
