@@ -134,8 +134,10 @@
   "LinkedIn:4480247899",
   "LinkedIn:4480746139",
   "LinkedIn:4480748150",
+  "LinkedIn:4480785807",
   "LinkedIn:4480790517",
   "LinkedIn:4480792458",
+  "LinkedIn:4480794354",
   "LinkedIn:4480933649",
   "LinkedIn:4481735495",
   "LinkedIn:4483379654",
@@ -304,6 +306,7 @@
   "LinkedIn:4490001925",
   "LinkedIn:4490028991",
   "LinkedIn:4490090542",
+  "LinkedIn:4490337394",
   "Mobileye:0029e8b1-bdf1-4d0a-9895-7b5ee22c4837",
   "Mobileye:02a48a84-5044-42c0-b179-cda1399dbdd2",
   "Mobileye:032848ce-2904-4aeb-9caf-3374ddbe8ac4",
@@ -554,6 +557,7 @@
   "PTC:JR112212",
   "PTC:JR112219",
   "PTC:JR112294",
+  "PTC:JR112318",
   "PTC:JR112342",
   "PTC:JR112360",
   "PTC:JR112475",
@@ -666,7 +670,9 @@
   "Yael Group:26006",
   "Yael Group:26012"
  ],
- "fails": {},
+ "fails": {
+  "Yael Group": 1
+ },
  "matches": [
   {
    "company": "Mobileye",
