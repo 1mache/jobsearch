@@ -407,6 +407,7 @@
   "LinkedIn:4490563590",
   "LinkedIn:4490598380",
   "LinkedIn:4490723990",
+  "LinkedIn:4490734606",
   "Mobileye:0029e8b1-bdf1-4d0a-9895-7b5ee22c4837",
   "Mobileye:02a48a84-5044-42c0-b179-cda1399dbdd2",
   "Mobileye:032848ce-2904-4aeb-9caf-3374ddbe8ac4",
@@ -783,7 +784,8 @@
   "Yael Group:26030"
  ],
  "fails": {
-  "Red Hat": 3
+  "Red Hat": 4,
+  "Yael Group": 1
  },
  "matches": [
   {
