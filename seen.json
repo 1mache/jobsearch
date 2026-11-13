@@ -137,6 +137,7 @@
   "LinkedIn:4465638608",
   "LinkedIn:4465644082",
   "LinkedIn:4466169218",
+  "LinkedIn:4468260752",
   "LinkedIn:4469677242",
   "LinkedIn:4470464828",
   "LinkedIn:4470983510",
@@ -244,6 +245,7 @@
   "LinkedIn:4487195309",
   "LinkedIn:4487219840",
   "LinkedIn:4487265533",
+  "LinkedIn:4487281942",
   "LinkedIn:4487421998",
   "LinkedIn:4487459887",
   "LinkedIn:4487470296",
@@ -339,6 +341,7 @@
   "LinkedIn:4488913470",
   "LinkedIn:4488926068",
   "LinkedIn:4488948189",
+  "LinkedIn:4488998056",
   "LinkedIn:4489016307",
   "LinkedIn:4489018265",
   "LinkedIn:4489028103",
@@ -780,7 +783,7 @@
   "Yael Group:26030"
  ],
  "fails": {
-  "Red Hat": 2
+  "Red Hat": 3
  },
  "matches": [
   {
@@ -1454,6 +1457,12 @@
    "title": "Founding Full-Stack Engineer \u2013 Autonomous Robots",
    "location": "Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4490598380/"
+  },
+  {
+   "company": "QualityAI",
+   "title": "22810 - Sustaining Engineering",
+   "location": "Haifa, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4487281942/"
   }
  ],
  "tg_offset": 188715557,
