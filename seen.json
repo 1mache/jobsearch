@@ -95,6 +95,7 @@
   "LinkedIn:4455302163",
   "LinkedIn:4455771383",
   "LinkedIn:4455903010",
+  "LinkedIn:4455905012",
   "LinkedIn:4455916068",
   "LinkedIn:4458700044",
   "LinkedIn:4460764424",
@@ -136,6 +137,7 @@
   "LinkedIn:4472422980",
   "LinkedIn:4472450411",
   "LinkedIn:4472450777",
+  "LinkedIn:4472554872",
   "LinkedIn:4472750822",
   "LinkedIn:4472766039",
   "LinkedIn:4475664249",
@@ -737,9 +739,7 @@
   "Yael Group:26026",
   "Yael Group:26030"
  ],
- "fails": {
-  "Yael Group": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "Mobileye",
@@ -1388,6 +1388,12 @@
    "title": "\u05e8\u05d5\u05e7\u05d7/\u05ea \u05d4\u05d1\u05d8\u05d7\u05ea \u05d0\u05d9\u05db\u05d5\u05ea",
    "location": "Shoham, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4458700044/"
+  },
+  {
+   "company": "Qualcomm",
+   "title": "FY27 - AI Driven Test Automation Engineering Intern",
+   "location": "Hod HaSharon, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4472554872/"
   }
  ],
  "tg_offset": 188715557,
