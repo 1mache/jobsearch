@@ -124,9 +124,11 @@
   "LinkedIn:4462904122",
   "LinkedIn:4463418796",
   "LinkedIn:4463506569",
+  "LinkedIn:4463858253",
   "LinkedIn:4463889539",
   "LinkedIn:4464040283",
   "LinkedIn:4464140618",
+  "LinkedIn:4464145614",
   "LinkedIn:4464154309",
   "LinkedIn:4464602105",
   "LinkedIn:4464645596",
@@ -167,6 +169,7 @@
   "LinkedIn:4478763967",
   "LinkedIn:4478994867",
   "LinkedIn:4479444630",
+  "LinkedIn:4479549216",
   "LinkedIn:4479645444",
   "LinkedIn:4479697308",
   "LinkedIn:4479920675",
@@ -1429,6 +1432,12 @@
    "title": "Software Test Engineer - Student Position",
    "location": "Haifa, Haifa District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4490305960/"
+  },
+  {
+   "company": "Arm",
+   "title": "Machine Learning Software Engineer",
+   "location": "Raanana, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4463858253/"
   }
  ],
  "tg_offset": 188715557,
