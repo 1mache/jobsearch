@@ -60,6 +60,7 @@
   "LinkedIn:4406255122",
   "LinkedIn:4406764072",
   "LinkedIn:4406926160",
+  "LinkedIn:4409942047",
   "LinkedIn:4417053910",
   "LinkedIn:4417591982",
   "LinkedIn:4420292899",
@@ -95,9 +96,11 @@
   "LinkedIn:4454456244",
   "LinkedIn:4455302163",
   "LinkedIn:4455771383",
+  "LinkedIn:4455798569",
   "LinkedIn:4455903010",
   "LinkedIn:4455905012",
   "LinkedIn:4455916068",
+  "LinkedIn:4455920703",
   "LinkedIn:4458700044",
   "LinkedIn:4460764424",
   "LinkedIn:4460996006",
@@ -168,6 +171,7 @@
   "LinkedIn:4480792458",
   "LinkedIn:4480794354",
   "LinkedIn:4480933649",
+  "LinkedIn:4481367290",
   "LinkedIn:4481377341",
   "LinkedIn:4481386019",
   "LinkedIn:4481735495",
@@ -745,7 +749,10 @@
   "Yael Group:26026",
   "Yael Group:26030"
  ],
- "fails": {},
+ "fails": {
+  "Infinidat": 1,
+  "Yael Group": 1
+ },
  "matches": [
   {
    "company": "Mobileye",
