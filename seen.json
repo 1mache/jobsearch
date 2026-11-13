@@ -81,6 +81,7 @@
   "LinkedIn:4442888404",
   "LinkedIn:4443438593",
   "LinkedIn:4443860816",
+  "LinkedIn:4445199739",
   "LinkedIn:4445349313",
   "LinkedIn:4445619017",
   "LinkedIn:4445675230",
@@ -89,6 +90,7 @@
   "LinkedIn:4450820092",
   "LinkedIn:4452260085",
   "LinkedIn:4453278549",
+  "LinkedIn:4453419569",
   "LinkedIn:4453422464",
   "LinkedIn:4453422566",
   "LinkedIn:4454238735",
@@ -362,6 +364,7 @@
   "LinkedIn:4490028991",
   "LinkedIn:4490063538",
   "LinkedIn:4490090542",
+  "LinkedIn:4490305960",
   "LinkedIn:4490332978",
   "LinkedIn:4490335990",
   "LinkedIn:4490337394",
@@ -373,6 +376,7 @@
   "LinkedIn:4490365403",
   "LinkedIn:4490367464",
   "LinkedIn:4490380920",
+  "LinkedIn:4490387466",
   "LinkedIn:4490520166",
   "LinkedIn:4490551073",
   "LinkedIn:4490559785",
@@ -749,10 +753,7 @@
   "Yael Group:26026",
   "Yael Group:26030"
  ],
- "fails": {
-  "Infinidat": 1,
-  "Yael Group": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "Mobileye",
@@ -1407,6 +1408,12 @@
    "title": "FY27 - AI Driven Test Automation Engineering Intern",
    "location": "Hod HaSharon, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4472554872/"
+  },
+  {
+   "company": "Medtronic",
+   "title": "Software Test Engineer - Student Position",
+   "location": "Haifa, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4490305960/"
   }
  ],
  "tg_offset": 188715557,
