@@ -193,6 +193,7 @@
   "LinkedIn:4481635320",
   "LinkedIn:4481735495",
   "LinkedIn:4482152132",
+  "LinkedIn:4482473319",
   "LinkedIn:4482703094",
   "LinkedIn:4483379654",
   "LinkedIn:4483383155",
@@ -246,6 +247,7 @@
   "LinkedIn:4487219840",
   "LinkedIn:4487265533",
   "LinkedIn:4487281942",
+  "LinkedIn:4487408681",
   "LinkedIn:4487421998",
   "LinkedIn:4487459887",
   "LinkedIn:4487470296",
@@ -784,8 +786,8 @@
   "Yael Group:26030"
  ],
  "fails": {
-  "Red Hat": 6,
-  "PTC": 1
+  "Red Hat": 7,
+  "Intel": 1
  },
  "matches": [
   {
@@ -1465,6 +1467,18 @@
    "title": "22810 - Sustaining Engineering",
    "location": "Haifa, Haifa District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4487281942/"
+  },
+  {
+   "company": "Ethosia",
+   "title": "System Engineer \u2013 Production Support for Laser and Observation Systems",
+   "location": "Modiin-Maccabim-Reut, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4487408681/"
+  },
+  {
+   "company": "Altera",
+   "title": "Post-si LAB support",
+   "location": "Jerusalem District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4482473319/"
   }
  ],
  "tg_offset": 188715557,
