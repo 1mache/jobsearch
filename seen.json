@@ -159,6 +159,7 @@
   "LinkedIn:4464602105",
   "LinkedIn:4464645596",
   "LinkedIn:4465086350",
+  "LinkedIn:4465095653",
   "LinkedIn:4465096641",
   "LinkedIn:4465533754",
   "LinkedIn:4465635334",
@@ -826,7 +827,7 @@
   "Yael Group:26030"
  ],
  "fails": {
-  "Intel": 63
+  "Intel": 64
  },
  "matches": [
   {
@@ -1578,6 +1579,12 @@
    "title": "QC team",
    "location": "Migdal HaEmek, North District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4465086350/"
+  },
+  {
+   "company": "Annapurna Labs",
+   "title": "Software Engineer in Test , Graviton Team",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4465095653/"
   }
  ],
  "tg_offset": 188715557,
