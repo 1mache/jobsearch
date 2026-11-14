@@ -176,6 +176,7 @@
   "LinkedIn:4479549216",
   "LinkedIn:4479645444",
   "LinkedIn:4479697308",
+  "LinkedIn:4479772260",
   "LinkedIn:4479920675",
   "LinkedIn:4479923740",
   "LinkedIn:4479964657",
@@ -376,6 +377,7 @@
   "LinkedIn:4489492597",
   "LinkedIn:4489495551",
   "LinkedIn:4489550828",
+  "LinkedIn:4489575829",
   "LinkedIn:4489611119",
   "LinkedIn:4489635459",
   "LinkedIn:4489647081",
@@ -791,9 +793,9 @@
   "Yael Group:26030"
  ],
  "fails": {
-  "Intel": 23,
-  "PTC": 22,
-  "Red Hat": 20
+  "Intel": 24,
+  "PTC": 23,
+  "Red Hat": 21
  },
  "matches": [
   {
@@ -1485,6 +1487,12 @@
    "title": "Post-si LAB support",
    "location": "Jerusalem District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4482473319/"
+  },
+  {
+   "company": "Implant Direct",
+   "title": "CNC Quality Control",
+   "location": "Israel",
+   "url": "https://www.linkedin.com/jobs/view/4479772260/"
   }
  ],
  "tg_offset": 188715557,
