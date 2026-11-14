@@ -121,6 +121,7 @@
   "LinkedIn:4455799737",
   "LinkedIn:4455903010",
   "LinkedIn:4455905012",
+  "LinkedIn:4455905865",
   "LinkedIn:4455907039",
   "LinkedIn:4455909367",
   "LinkedIn:4455910198",
@@ -408,6 +409,7 @@
   "LinkedIn:4489635459",
   "LinkedIn:4489647081",
   "LinkedIn:4489696992",
+  "LinkedIn:4489817023",
   "LinkedIn:4489866143",
   "LinkedIn:4489883330",
   "LinkedIn:4489907717",
@@ -821,8 +823,8 @@
   "Yael Group:26030"
  ],
  "fails": {
-  "Intel": 58,
-  "PTC": 57
+  "Intel": 59,
+  "PTC": 58
  },
  "matches": [
   {
@@ -1556,6 +1558,12 @@
    "title": "SW Automation Student, Annapurna Labs",
    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4455910198/"
+  },
+  {
+   "company": "GE Vernova",
+   "title": "ADMS Solution Integrator",
+   "location": "Herzliya, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4489817023/"
   }
  ],
  "tg_offset": 188715557,
