@@ -793,9 +793,9 @@
   "Yael Group:26030"
  ],
  "fails": {
-  "Intel": 26,
-  "PTC": 25,
-  "Red Hat": 23
+  "Intel": 27,
+  "PTC": 26,
+  "Red Hat": 24
  },
  "matches": [
   {
