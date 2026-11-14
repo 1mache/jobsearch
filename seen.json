@@ -44,6 +44,7 @@
   "Intel:JR0289159",
   "LinkedIn:3951420920",
   "LinkedIn:4288912418",
+  "LinkedIn:4369678841",
   "LinkedIn:4374289767",
   "LinkedIn:4375541152",
   "LinkedIn:4375558537",
@@ -829,7 +830,8 @@
   "Yael Group:26030"
  ],
  "fails": {
-  "Intel": 68
+  "Intel": 69,
+  "Yael Group": 1
  },
  "matches": [
   {
