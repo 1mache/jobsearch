@@ -112,6 +112,7 @@
   "LinkedIn:4454437443",
   "LinkedIn:4454456244",
   "LinkedIn:4454999709",
+  "LinkedIn:4455178923",
   "LinkedIn:4455302163",
   "LinkedIn:4455771383",
   "LinkedIn:4455778878",
@@ -156,6 +157,7 @@
   "LinkedIn:4464523846",
   "LinkedIn:4464602105",
   "LinkedIn:4464645596",
+  "LinkedIn:4465086350",
   "LinkedIn:4465096641",
   "LinkedIn:4465533754",
   "LinkedIn:4465635334",
@@ -823,8 +825,8 @@
   "Yael Group:26030"
  ],
  "fails": {
-  "Intel": 59,
-  "PTC": 58
+  "Intel": 60,
+  "PTC": 59
  },
  "matches": [
   {
@@ -1564,6 +1566,18 @@
    "title": "ADMS Solution Integrator",
    "location": "Herzliya, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4489817023/"
+  },
+  {
+   "company": "Johnson & Johnson MedTech",
+   "title": "Supplier Quality Engineer",
+   "location": "Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4455178923/"
+  },
+  {
+   "company": "Stanley Black & Decker, Inc.",
+   "title": "QC team",
+   "location": "Migdal HaEmek, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4465086350/"
   }
  ],
  "tg_offset": 188715557,
