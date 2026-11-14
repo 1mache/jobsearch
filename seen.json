@@ -49,6 +49,7 @@
   "LinkedIn:4375558537",
   "LinkedIn:4375560446",
   "LinkedIn:4375577052",
+  "LinkedIn:4376646829",
   "LinkedIn:4377246659",
   "LinkedIn:4395477258",
   "LinkedIn:4395479256",
@@ -59,6 +60,7 @@
   "LinkedIn:4395484276",
   "LinkedIn:4395485118",
   "LinkedIn:4395489214",
+  "LinkedIn:4399721956",
   "LinkedIn:4406255122",
   "LinkedIn:4406764072",
   "LinkedIn:4406926160",
@@ -162,6 +164,8 @@
   "LinkedIn:4472766039",
   "LinkedIn:4472833687",
   "LinkedIn:4473769865",
+  "LinkedIn:4474505261",
+  "LinkedIn:4474792133",
   "LinkedIn:4475664249",
   "LinkedIn:4475831010",
   "LinkedIn:4476290117",
@@ -794,9 +798,10 @@
   "Yael Group:26030"
  ],
  "fails": {
-  "Intel": 41,
-  "PTC": 40,
-  "Red Hat": 38
+  "Intel": 42,
+  "PTC": 41,
+  "Red Hat": 39,
+  "Yael Group": 1
  },
  "matches": [
   {
@@ -1494,6 +1499,18 @@
    "title": "CNC Quality Control",
    "location": "Israel",
    "url": "https://www.linkedin.com/jobs/view/4479772260/"
+  },
+  {
+   "company": "GE HealthCare",
+   "title": "AI Algorithm Developer \u2014 Point of Care Ultrasound",
+   "location": "Haifa, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4474505261/"
+  },
+  {
+   "company": "Elbit Systems Israel",
+   "title": "\u05e8\u05d0\u05e9.\u05ea \u05e6\u05d5\u05d5\u05ea \u05d1\u05d7\u05d9\u05e0\u05ea \u05d0\u05d9\u05db\u05d5\u05ea",
+   "location": "Ramat HaSharon, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4399721956/"
   }
  ],
  "tg_offset": 188715557,
