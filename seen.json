@@ -74,11 +74,14 @@
   "LinkedIn:4425729579",
   "LinkedIn:4428613419",
   "LinkedIn:4428732095",
+  "LinkedIn:4428733112",
   "LinkedIn:4432284289",
   "LinkedIn:4434565973",
   "LinkedIn:4435116425",
   "LinkedIn:4436034431",
+  "LinkedIn:4436594863",
   "LinkedIn:4436937664",
+  "LinkedIn:4437383686",
   "LinkedIn:4437872735",
   "LinkedIn:4437899292",
   "LinkedIn:4438259179",
@@ -113,12 +116,14 @@
   "LinkedIn:4455771383",
   "LinkedIn:4455778878",
   "LinkedIn:4455797144",
+  "LinkedIn:4455797307",
   "LinkedIn:4455798569",
   "LinkedIn:4455799737",
   "LinkedIn:4455903010",
   "LinkedIn:4455905012",
   "LinkedIn:4455907039",
   "LinkedIn:4455909367",
+  "LinkedIn:4455910198",
   "LinkedIn:4455915351",
   "LinkedIn:4455916068",
   "LinkedIn:4455918437",
@@ -147,6 +152,7 @@
   "LinkedIn:4464140618",
   "LinkedIn:4464145614",
   "LinkedIn:4464154309",
+  "LinkedIn:4464523846",
   "LinkedIn:4464602105",
   "LinkedIn:4464645596",
   "LinkedIn:4465096641",
@@ -815,9 +821,9 @@
   "Yael Group:26030"
  ],
  "fails": {
-  "Intel": 54,
-  "PTC": 53,
-  "Red Hat": 51
+  "Intel": 55,
+  "PTC": 54,
+  "Red Hat": 52
  },
  "matches": [
   {
@@ -1533,6 +1539,24 @@
    "title": "V&V Test Technician",
    "location": "Ahihud, North District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4472829781/"
+  },
+  {
+   "company": "Mobileye",
+   "title": "Algorithm Developer for Objects Modeling",
+   "location": "Jerusalem District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4464523846/"
+  },
+  {
+   "company": "Mobileye",
+   "title": "Algorithm Developer for Radar/Lidar Group",
+   "location": "Jerusalem District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4436594863/"
+  },
+  {
+   "company": "Annapurna Labs",
+   "title": "SW Automation Student, Annapurna Labs",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4455910198/"
   }
  ],
  "tg_offset": 188715557,
