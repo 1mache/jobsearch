@@ -73,6 +73,7 @@
   "LinkedIn:4424528133",
   "LinkedIn:4425729579",
   "LinkedIn:4428613419",
+  "LinkedIn:4428732095",
   "LinkedIn:4432284289",
   "LinkedIn:4435116425",
   "LinkedIn:4436034431",
@@ -110,6 +111,7 @@
   "LinkedIn:4455798569",
   "LinkedIn:4455903010",
   "LinkedIn:4455905012",
+  "LinkedIn:4455907039",
   "LinkedIn:4455916068",
   "LinkedIn:4455920703",
   "LinkedIn:4458700044",
@@ -164,6 +166,7 @@
   "LinkedIn:4472554872",
   "LinkedIn:4472750822",
   "LinkedIn:4472766039",
+  "LinkedIn:4472829781",
   "LinkedIn:4472833687",
   "LinkedIn:4473769865",
   "LinkedIn:4474505261",
@@ -801,9 +804,9 @@
   "Yael Group:26030"
  ],
  "fails": {
-  "Intel": 46,
-  "PTC": 45,
-  "Red Hat": 43
+  "Intel": 47,
+  "PTC": 46,
+  "Red Hat": 44
  },
  "matches": [
   {
@@ -1513,6 +1516,12 @@
    "title": "\u05e8\u05d0\u05e9.\u05ea \u05e6\u05d5\u05d5\u05ea \u05d1\u05d7\u05d9\u05e0\u05ea \u05d0\u05d9\u05db\u05d5\u05ea",
    "location": "Ramat HaSharon, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4399721956/"
+  },
+  {
+   "company": "Nextpower",
+   "title": "V&V Test Technician",
+   "location": "Ahihud, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4472829781/"
   }
  ],
  "tg_offset": 188715557,
