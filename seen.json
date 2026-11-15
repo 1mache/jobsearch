@@ -651,6 +651,7 @@
   "Nvidia:893395478487",
   "Nvidia:893395525951",
   "Nvidia:893395620205",
+  "Nvidia:893395672300",
   "Nvidia:893396228481",
   "Nvidia:893396340838",
   "Nvidia:893396414623",
@@ -754,6 +755,7 @@
   "PTC:JR112685",
   "PTC:JR112698",
   "PTC:JR112707",
+  "PTC:JR112731",
   "PTC:JR112751",
   "PTC:JR112776-2",
   "PTC:JR112777",
@@ -858,7 +860,9 @@
   "Yael Group:26026",
   "Yael Group:26030"
  ],
- "fails": {},
+ "fails": {
+  "Infinidat": 1
+ },
  "matches": [
   {
    "company": "Mobileye",
@@ -1645,6 +1649,12 @@
    "title": "Quality Engineer",
    "location": "Ness Ziona, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4489386378/"
+  },
+  {
+   "company": "PTC",
+   "title": "R&D Geometry Creo Intern",
+   "location": "Herzliya, Israel / Israel",
+   "url": "https://ptc.wd1.myworkdayjobs.com/PTC/job/Herzliya-Israel/R-D-Geometry-CREO_JR112731"
   }
  ],
  "tg_offset": 188715557,
