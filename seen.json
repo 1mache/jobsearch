@@ -484,6 +484,7 @@
   "LinkedIn:4491073571",
   "LinkedIn:4491222650",
   "LinkedIn:4491225769",
+  "LinkedIn:4491229784",
   "LinkedIn:4491234557",
   "LinkedIn:4491239344",
   "LinkedIn:4491241267",
@@ -869,7 +870,8 @@
   "Yael Group:26030"
  ],
  "fails": {
-  "PTC": 3
+  "PTC": 4,
+  "Yael Group": 1
  },
  "matches": [
   {
