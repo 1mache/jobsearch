@@ -916,7 +916,9 @@
   "Yael Group:26040",
   "Yael Group:26041"
  ],
- "fails": {},
+ "fails": {
+  "Next Insurance": 1
+ },
  "matches": [
   {
    "company": "Mobileye",
