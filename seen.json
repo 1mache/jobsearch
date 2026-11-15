@@ -518,6 +518,7 @@
   "LinkedIn:4491244936",
   "LinkedIn:4491246902",
   "LinkedIn:4491247883",
+  "LinkedIn:4491248932",
   "LinkedIn:4491249450",
   "LinkedIn:4491250468",
   "LinkedIn:4491251589",
@@ -907,7 +908,11 @@
   "Yael Group:26021",
   "Yael Group:26023",
   "Yael Group:26026",
-  "Yael Group:26030"
+  "Yael Group:26030",
+  "Yael Group:26037",
+  "Yael Group:26038",
+  "Yael Group:26040",
+  "Yael Group:26041"
  ],
  "fails": {},
  "matches": [
@@ -1726,6 +1731,12 @@
    "title": "QA Automation Engineer",
    "location": "Rosh HaAyin, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4491249450/"
+  },
+  {
+   "company": "Yael Group",
+   "title": "\u05de\u05e4\u05ea\u05d7/\u05ea \u05d1\u05d3\u05d9\u05e7\u05d5\u05ea \u05d0\u05d5\u05d8\u05d5\u05de\u05e6\u05d9\u05d4 - \u05d2'\u05d5\u05e0\u05d9\u05d5\u05e8/\u05d9\u05ea",
+   "location": "Israel",
+   "url": "https://yaelgroup.com/jobs/order/26037/"
   }
  ],
  "tg_offset": 188715557,
