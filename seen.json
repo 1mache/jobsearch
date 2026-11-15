@@ -208,6 +208,7 @@
   "LinkedIn:4472766039",
   "LinkedIn:4472829781",
   "LinkedIn:4472833687",
+  "LinkedIn:4473478879",
   "LinkedIn:4473769865",
   "LinkedIn:4473807573",
   "LinkedIn:4474505261",
@@ -475,6 +476,7 @@
   "LinkedIn:4490218812",
   "LinkedIn:4490224560",
   "LinkedIn:4490230154",
+  "LinkedIn:4490234396",
   "LinkedIn:4490305960",
   "LinkedIn:4490332978",
   "LinkedIn:4490335990",
@@ -507,7 +509,12 @@
   "LinkedIn:4491237953",
   "LinkedIn:4491239344",
   "LinkedIn:4491241267",
+  "LinkedIn:4491242982",
+  "LinkedIn:4491244936",
+  "LinkedIn:4491247883",
+  "LinkedIn:4491249450",
   "LinkedIn:4491250468",
+  "LinkedIn:4491251589",
   "Mobileye:0029e8b1-bdf1-4d0a-9895-7b5ee22c4837",
   "Mobileye:02a48a84-5044-42c0-b179-cda1399dbdd2",
   "Mobileye:032848ce-2904-4aeb-9caf-3374ddbe8ac4",
@@ -1696,6 +1703,18 @@
    "title": "Haifa Lab support student",
    "location": "Israel, Haifa / Israel",
    "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Haifa/Haifa-Lab-support-student_JR0288531"
+  },
+  {
+   "company": "Palo Alto Networks",
+   "title": "System Internals Developer - macOS Platform Engineer (Cortex XDR)",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4473478879/"
+  },
+  {
+   "company": "Shavit Software",
+   "title": "QA Automation Engineer",
+   "location": "Rosh HaAyin, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4491249450/"
   }
  ],
  "tg_offset": 188715557,
