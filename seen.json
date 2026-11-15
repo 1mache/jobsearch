@@ -36,6 +36,7 @@
   "Intel:JR0287702",
   "Intel:JR0288341-1",
   "Intel:JR0288343",
+  "Intel:JR0288531",
   "Intel:JR0288605",
   "Intel:JR0288649-1",
   "Intel:JR0288920",
@@ -431,6 +432,7 @@
   "LinkedIn:4489390189",
   "LinkedIn:4489390618",
   "LinkedIn:4489391033",
+  "LinkedIn:4489399233",
   "LinkedIn:4489417774",
   "LinkedIn:4489420736",
   "LinkedIn:4489431623",
@@ -1687,6 +1689,12 @@
    "title": "Automation Engineer",
    "location": "Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4489378976/"
+  },
+  {
+   "company": "Intel",
+   "title": "Haifa Lab support student",
+   "location": "Israel, Haifa / Israel",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Haifa/Haifa-Lab-support-student_JR0288531"
   }
  ],
  "tg_offset": 188715557,
