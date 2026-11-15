@@ -640,6 +640,7 @@
   "Nvidia:893396228481",
   "Nvidia:893396340838",
   "Nvidia:893396414623",
+  "Nvidia:893396497514",
   "Nvidia:893396513197",
   "Nvidia:893396516915",
   "Nvidia:893396754730",
@@ -843,9 +844,7 @@
   "Yael Group:26026",
   "Yael Group:26030"
  ],
- "fails": {
-  "Infinidat": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "Mobileye",
