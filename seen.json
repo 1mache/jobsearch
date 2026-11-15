@@ -39,6 +39,7 @@
   "Intel:JR0288605",
   "Intel:JR0288649-1",
   "Intel:JR0288920",
+  "Intel:JR0288921",
   "Intel:JR0289021",
   "Intel:JR0289033",
   "Intel:JR0289159",
@@ -868,8 +869,7 @@
   "Yael Group:26030"
  ],
  "fails": {
-  "PTC": 2,
-  "Yael Group": 1
+  "PTC": 3
  },
  "matches": [
   {
