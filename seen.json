@@ -411,6 +411,7 @@
   "LinkedIn:4489361000",
   "LinkedIn:4489380156",
   "LinkedIn:4489381424",
+  "LinkedIn:4489381687",
   "LinkedIn:4489382447",
   "LinkedIn:4489383290",
   "LinkedIn:4489383296",
@@ -454,7 +455,9 @@
   "LinkedIn:4490090542",
   "LinkedIn:4490210671",
   "LinkedIn:4490212728",
+  "LinkedIn:4490218812",
   "LinkedIn:4490224560",
+  "LinkedIn:4490230154",
   "LinkedIn:4490305960",
   "LinkedIn:4490332978",
   "LinkedIn:4490335990",
@@ -480,6 +483,9 @@
   "LinkedIn:4491073571",
   "LinkedIn:4491222650",
   "LinkedIn:4491225769",
+  "LinkedIn:4491234557",
+  "LinkedIn:4491239344",
+  "LinkedIn:4491241267",
   "Mobileye:0029e8b1-bdf1-4d0a-9895-7b5ee22c4837",
   "Mobileye:02a48a84-5044-42c0-b179-cda1399dbdd2",
   "Mobileye:032848ce-2904-4aeb-9caf-3374ddbe8ac4",
@@ -862,7 +868,8 @@
   "Yael Group:26030"
  ],
  "fails": {
-  "PTC": 1
+  "PTC": 2,
+  "Yael Group": 1
  },
  "matches": [
   {
