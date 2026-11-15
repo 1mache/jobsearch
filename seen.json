@@ -458,6 +458,7 @@
   "LinkedIn:4489696992",
   "LinkedIn:4489702018",
   "LinkedIn:4489704037",
+  "LinkedIn:4489705345",
   "LinkedIn:4489710021",
   "LinkedIn:4489817023",
   "LinkedIn:4489866143",
@@ -529,6 +530,7 @@
   "LinkedIn:4491259312",
   "LinkedIn:4491262198",
   "LinkedIn:4491264116",
+  "LinkedIn:4491266094",
   "Mobileye:0029e8b1-bdf1-4d0a-9895-7b5ee22c4837",
   "Mobileye:02a48a84-5044-42c0-b179-cda1399dbdd2",
   "Mobileye:032848ce-2904-4aeb-9caf-3374ddbe8ac4",
@@ -916,9 +918,7 @@
   "Yael Group:26040",
   "Yael Group:26041"
  ],
- "fails": {
-  "Next Insurance": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "Mobileye",
