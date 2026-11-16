@@ -533,6 +533,7 @@
   "LinkedIn:4491262198",
   "LinkedIn:4491264116",
   "LinkedIn:4491266094",
+  "LinkedIn:4491285858",
   "Mobileye:0029e8b1-bdf1-4d0a-9895-7b5ee22c4837",
   "Mobileye:02a48a84-5044-42c0-b179-cda1399dbdd2",
   "Mobileye:032848ce-2904-4aeb-9caf-3374ddbe8ac4",
@@ -925,9 +926,15 @@
   "Yael Group:26037",
   "Yael Group:26038",
   "Yael Group:26040",
-  "Yael Group:26041"
+  "Yael Group:26041",
+  "Yael Group:26043"
  ],
- "fails": {},
+ "fails": {
+  "PTC": 1,
+  "Infinidat": 1,
+  "Intel": 1,
+  "Red Hat": 1
+ },
  "matches": [
   {
    "company": "Mobileye",
@@ -1762,6 +1769,12 @@
    "title": "Deep Learning Algorithm Developer",
    "location": "Ramat Gan, Israel",
    "url": "https://jobs.eu.lever.co/mobileye/c359a528-8058-4393-818b-52e162418a58"
+  },
+  {
+   "company": "ManpowerGroup",
+   "title": "Quality Engineer - 243783",
+   "location": "North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4491285858/"
   }
  ],
  "tg_offset": 188715557,
