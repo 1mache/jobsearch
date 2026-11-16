@@ -54,11 +54,13 @@
   "LinkedIn:4375558537",
   "LinkedIn:4375560446",
   "LinkedIn:4375577052",
+  "LinkedIn:4376637882",
   "LinkedIn:4376644845",
   "LinkedIn:4376646829",
   "LinkedIn:4376647879",
   "LinkedIn:4376650858",
   "LinkedIn:4377246659",
+  "LinkedIn:4377757429",
   "LinkedIn:4388067942",
   "LinkedIn:4395477258",
   "LinkedIn:4395479256",
@@ -261,6 +263,7 @@
   "LinkedIn:4482703094",
   "LinkedIn:4483379654",
   "LinkedIn:4483383155",
+  "LinkedIn:4483383716",
   "LinkedIn:4483539100",
   "LinkedIn:4483868031",
   "LinkedIn:4484369993",
@@ -403,6 +406,7 @@
   "LinkedIn:4488869273",
   "LinkedIn:4488871300",
   "LinkedIn:4488874179",
+  "LinkedIn:4488879289",
   "LinkedIn:4488882189",
   "LinkedIn:4488887635",
   "LinkedIn:4488913470",
@@ -746,6 +750,7 @@
   "Nvidia:893397643317",
   "Nvidia:893397644284",
   "Nvidia:893397662276",
+  "Nvidia:893397830945",
   "Nvidia:893397891053",
   "Nvidia:893397953674",
   "Nvidia:893397960028",
@@ -959,9 +964,9 @@
   "Yael Group:26044"
  ],
  "fails": {
-  "PTC": 3,
-  "Infinidat": 1,
-  "Yael Group": 1
+  "PTC": 4,
+  "Intel": 1,
+  "Red Hat": 1
  },
  "matches": [
   {
@@ -1815,6 +1820,18 @@
    "title": "\u05de\u05e4\u05ea\u05d7/\u05ea \u05ea\u05d5\u05db\u05e0\u05d4 full stack & qa",
    "location": "Israel",
    "url": "https://yaelgroup.com/jobs/order/26044/"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Software Engineer - Python, C++, Video Algorithms",
+   "location": "Israel, Yokneam; Israel, Raanana",
+   "url": "https://jobs.nvidia.com/careers/job/893397830945"
+  },
+  {
+   "company": "AGL - Above Ground Level",
+   "title": "Junior Quality Assurance Manager",
+   "location": "Or Yehuda, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4488879289/"
   }
  ],
  "tg_offset": 188715557,
