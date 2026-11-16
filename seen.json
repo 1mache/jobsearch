@@ -846,6 +846,15 @@
   "PTC:JR113019",
   "PTC:JR113026",
   "PTC:JR113030-1",
+  "PTC:JR113044-1",
+  "PTC:JR113046",
+  "PTC:JR113052",
+  "PTC:JR113054",
+  "PTC:JR113055",
+  "PTC:JR113056",
+  "PTC:JR113059",
+  "PTC:JR113060",
+  "PTC:JR113061-1",
   "PTC:JR113064",
   "Red Hat:R-053694-1",
   "Red Hat:R-055739-1",
@@ -935,8 +944,7 @@
   "Yael Group:26043"
  ],
  "fails": {
-  "PTC": 6,
-  "Red Hat": 1
+  "Red Hat": 2
  },
  "matches": [
   {
