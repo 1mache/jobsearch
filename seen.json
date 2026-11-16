@@ -859,6 +859,10 @@
   "Nvidia:893398741571",
   "Nvidia:893398741573",
   "Nvidia:893398741679",
+  "Nvidia:893398756770",
+  "Nvidia:893398756773",
+  "Nvidia:893398756775",
+  "Nvidia:893398756824",
   "PTC:JR110649",
   "PTC:JR111744",
   "PTC:JR112145",
@@ -1897,6 +1901,18 @@
    "title": "Automation Test Engineer - 245506",
    "location": "Karmiel, North District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4489757961/"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Verification Chip Design Engineer",
+   "location": "Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893398756775"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Verification Chip Design Engineer",
+   "location": "Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893398756775"
   }
  ],
  "tg_offset": 188715557,
