@@ -484,6 +484,7 @@
   "LinkedIn:4490224560",
   "LinkedIn:4490230154",
   "LinkedIn:4490234396",
+  "LinkedIn:4490277153",
   "LinkedIn:4490305960",
   "LinkedIn:4490332978",
   "LinkedIn:4490335990",
@@ -646,6 +647,7 @@
   "Mobileye:c14fbc4f-8047-421b-968f-a3b5bd2c5146",
   "Mobileye:c26290b9-f51a-48dc-b319-45f2c9131b42",
   "Mobileye:c2716689-f812-4b94-a7ed-420bc92b8ca3",
+  "Mobileye:c359a528-8058-4393-818b-52e162418a58",
   "Mobileye:c4572587-c353-43fb-b69a-e43b3fcc595f",
   "Mobileye:c457aba7-5e7c-4085-ae7d-f9e2001621b6",
   "Mobileye:c57aff9f-88fb-4fa2-b970-60c59a16b58b",
@@ -924,7 +926,9 @@
   "Yael Group:26040",
   "Yael Group:26041"
  ],
- "fails": {},
+ "fails": {
+  "Yael Group": 1
+ },
  "matches": [
   {
    "company": "Mobileye",
@@ -1753,6 +1757,12 @@
    "title": "Deep Learning Developer - REM Modeling",
    "location": "Ramat Gan, Israel",
    "url": "https://jobs.eu.lever.co/mobileye/173fb0c4-6d9d-4131-93d4-a41845dc6398"
+  },
+  {
+   "company": "Mobileye",
+   "title": "Deep Learning Algorithm Developer",
+   "location": "Ramat Gan, Israel",
+   "url": "https://jobs.eu.lever.co/mobileye/c359a528-8058-4393-818b-52e162418a58"
   }
  ],
  "tg_offset": 188715557,
