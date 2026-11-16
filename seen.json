@@ -943,9 +943,7 @@
   "Yael Group:26041",
   "Yael Group:26043"
  ],
- "fails": {
-  "Red Hat": 2
- },
+ "fails": {},
  "matches": [
   {
    "company": "Mobileye",
