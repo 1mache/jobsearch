@@ -1000,7 +1000,11 @@
   "Yael Group:26043",
   "Yael Group:26044"
  ],
- "fails": {},
+ "fails": {
+  "PTC": 1,
+  "Intel": 1,
+  "Red Hat": 1
+ },
  "matches": [
   {
    "company": "Mobileye",
