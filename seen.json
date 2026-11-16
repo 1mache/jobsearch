@@ -44,6 +44,7 @@
   "Intel:JR0289021",
   "Intel:JR0289024",
   "Intel:JR0289033",
+  "Intel:JR0289115-1",
   "Intel:JR0289159",
   "LinkedIn:3951420920",
   "LinkedIn:4204803730",
@@ -472,6 +473,7 @@
   "LinkedIn:4489718528",
   "LinkedIn:4489721920",
   "LinkedIn:4489723842",
+  "LinkedIn:4489741474",
   "LinkedIn:4489743080",
   "LinkedIn:4489746106",
   "LinkedIn:4489817023",
@@ -837,6 +839,7 @@
   "PTC:JR112498",
   "PTC:JR112513",
   "PTC:JR112534",
+  "PTC:JR112570",
   "PTC:JR112592",
   "PTC:JR112638",
   "PTC:JR112674",
@@ -965,11 +968,7 @@
   "Yael Group:26043",
   "Yael Group:26044"
  ],
- "fails": {
-  "PTC": 5,
-  "Intel": 2,
-  "Red Hat": 2
- },
+ "fails": {},
  "matches": [
   {
    "company": "Mobileye",
@@ -1834,6 +1833,18 @@
    "title": "Junior Quality Assurance Manager",
    "location": "Or Yehuda, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4488879289/"
+  },
+  {
+   "company": "PTC",
+   "title": "R&D CREO Intern",
+   "location": "Herzliya, Israel / Israel",
+   "url": "https://ptc.wd1.myworkdayjobs.com/PTC/job/Herzliya-Israel/R-D-CREO-Intern_JR112570"
+  },
+  {
+   "company": "Intel",
+   "title": "Practical Engineering Student for Intel Kiryat Gat",
+   "location": "Israel, Kiryat-Gat / Israel",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Practical-Engineering-Student-for-Intel-Kiryat-Gat_JR0289115-1"
   }
  ],
  "tg_offset": 188715557,
