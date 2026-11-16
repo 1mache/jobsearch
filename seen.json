@@ -545,6 +545,8 @@
   "LinkedIn:4491266094",
   "LinkedIn:4491285858",
   "LinkedIn:4491502166",
+  "LinkedIn:4491507304",
+  "LinkedIn:4491507384",
   "LinkedIn:4491512173",
   "Mobileye:0029e8b1-bdf1-4d0a-9895-7b5ee22c4837",
   "Mobileye:02a48a84-5044-42c0-b179-cda1399dbdd2",
@@ -952,12 +954,13 @@
   "Yael Group:26038",
   "Yael Group:26040",
   "Yael Group:26041",
-  "Yael Group:26043"
+  "Yael Group:26043",
+  "Yael Group:26044"
  ],
  "fails": {
-  "PTC": 1,
-  "Intel": 1,
-  "Red Hat": 1
+  "PTC": 2,
+  "Intel": 2,
+  "Red Hat": 2
  },
  "matches": [
   {
@@ -1805,6 +1808,12 @@
    "title": "\u05d1\u05d5\u05d7\u05e0.\u05ea \u05d0\u05d9\u05db\u05d5\u05ea \u05de\u05db\u05d0\u05e0\u05d9",
    "location": "Yavne, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4376647879/"
+  },
+  {
+   "company": "Yael Group",
+   "title": "\u05de\u05e4\u05ea\u05d7/\u05ea \u05ea\u05d5\u05db\u05e0\u05d4 full stack & qa",
+   "location": "Israel",
+   "url": "https://yaelgroup.com/jobs/order/26044/"
   }
  ],
  "tg_offset": 188715557,
