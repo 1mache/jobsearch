@@ -46,6 +46,7 @@
   "Intel:JR0289033",
   "Intel:JR0289159",
   "LinkedIn:3951420920",
+  "LinkedIn:4204803730",
   "LinkedIn:4288912418",
   "LinkedIn:4369678841",
   "LinkedIn:4374289767",
@@ -958,9 +959,9 @@
   "Yael Group:26044"
  ],
  "fails": {
-  "PTC": 2,
-  "Intel": 2,
-  "Red Hat": 2
+  "PTC": 3,
+  "Infinidat": 1,
+  "Yael Group": 1
  },
  "matches": [
   {
