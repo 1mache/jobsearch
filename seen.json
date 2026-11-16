@@ -546,6 +546,7 @@
   "Mobileye:14e467d6-6412-479d-a827-fb9184522869",
   "Mobileye:15ecbd22-fd82-431c-93ff-2ece2caf808e",
   "Mobileye:16bfb65e-79eb-4a25-b803-0a24f40489b8",
+  "Mobileye:173fb0c4-6d9d-4131-93d4-a41845dc6398",
   "Mobileye:18798a36-f350-4166-a3aa-1d863708cfc9",
   "Mobileye:20a11252-02b4-43c0-9449-6247fb6617fe",
   "Mobileye:23239c7c-5aa1-449b-bc44-4b754d4f42c5",
@@ -923,7 +924,9 @@
   "Yael Group:26040",
   "Yael Group:26041"
  ],
- "fails": {},
+ "fails": {
+  "Yael Group": 1
+ },
  "matches": [
   {
    "company": "Mobileye",
@@ -1746,6 +1749,12 @@
    "title": "\u05de\u05e4\u05ea\u05d7/\u05ea \u05d1\u05d3\u05d9\u05e7\u05d5\u05ea \u05d0\u05d5\u05d8\u05d5\u05de\u05e6\u05d9\u05d4 - \u05d2'\u05d5\u05e0\u05d9\u05d5\u05e8/\u05d9\u05ea",
    "location": "Israel",
    "url": "https://yaelgroup.com/jobs/order/26037/"
+  },
+  {
+   "company": "Mobileye",
+   "title": "Deep Learning Developer - REM Modeling",
+   "location": "Ramat Gan, Israel",
+   "url": "https://jobs.eu.lever.co/mobileye/173fb0c4-6d9d-4131-93d4-a41845dc6398"
   }
  ],
  "tg_offset": 188715557,
