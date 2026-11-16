@@ -495,6 +495,7 @@
   "LinkedIn:4490265943",
   "LinkedIn:4490269856",
   "LinkedIn:4490277153",
+  "LinkedIn:4490290386",
   "LinkedIn:4490305960",
   "LinkedIn:4490332978",
   "LinkedIn:4490335990",
@@ -544,6 +545,7 @@
   "LinkedIn:4491266094",
   "LinkedIn:4491285858",
   "LinkedIn:4491502166",
+  "LinkedIn:4491512173",
   "Mobileye:0029e8b1-bdf1-4d0a-9895-7b5ee22c4837",
   "Mobileye:02a48a84-5044-42c0-b179-cda1399dbdd2",
   "Mobileye:032848ce-2904-4aeb-9caf-3374ddbe8ac4",
@@ -952,7 +954,11 @@
   "Yael Group:26041",
   "Yael Group:26043"
  ],
- "fails": {},
+ "fails": {
+  "PTC": 1,
+  "Intel": 1,
+  "Red Hat": 1
+ },
  "matches": [
   {
    "company": "Mobileye",
