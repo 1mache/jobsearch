@@ -646,6 +646,7 @@
   "Mobileye:b7c55f83-ff0c-47ca-aaad-8acea30083a6",
   "Mobileye:b88433c6-bee5-47be-a91b-9bd8ebe50d00",
   "Mobileye:ba1193d8-8c0f-4103-a04c-be61e67c6b5e",
+  "Mobileye:babc54fb-939c-44a4-ba19-fa39b10d6831",
   "Mobileye:be730214-2c22-4acf-aff9-422fb6823f3e",
   "Mobileye:c05b86ac-2deb-4511-aef9-fc9e13a53c45",
   "Mobileye:c14fbc4f-8047-421b-968f-a3b5bd2c5146",
@@ -933,9 +934,8 @@
   "Yael Group:26043"
  ],
  "fails": {
-  "PTC": 4,
-  "Red Hat": 2,
-  "Yael Group": 2
+  "PTC": 5,
+  "Intel": 1
  },
  "matches": [
   {
