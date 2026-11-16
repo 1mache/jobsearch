@@ -227,6 +227,7 @@
   "LinkedIn:4475831010",
   "LinkedIn:4476290117",
   "LinkedIn:4477797988",
+  "LinkedIn:4478172747",
   "LinkedIn:4478240278",
   "LinkedIn:4478265438",
   "LinkedIn:4478285903",
@@ -527,6 +528,7 @@
   "LinkedIn:4490559785",
   "LinkedIn:4490563590",
   "LinkedIn:4490598380",
+  "LinkedIn:4490606266",
   "LinkedIn:4490723990",
   "LinkedIn:4490734606",
   "LinkedIn:4491073571",
@@ -633,6 +635,7 @@
   "Mobileye:78d97259-3100-40d6-a6f1-91d1b490682a",
   "Mobileye:791a4827-bd3e-4942-9e72-b00176e0334c",
   "Mobileye:7bbe8e79-e693-44df-a183-9f875f176d88",
+  "Mobileye:7de4df6f-46b4-4804-8ab3-08811de2e99b",
   "Mobileye:80b92ef7-f2ba-4f92-a029-0731987e95ba",
   "Mobileye:83eaec09-649e-4ea6-b6c8-ace482eb2f59",
   "Mobileye:859b1503-3062-4938-93db-3108e5e04d76",
@@ -974,9 +977,8 @@
   "Yael Group:26044"
  ],
  "fails": {
-  "Red Hat": 4,
-  "PTC": 3,
-  "Intel": 3
+  "PTC": 4,
+  "Intel": 4
  },
  "matches": [
   {
