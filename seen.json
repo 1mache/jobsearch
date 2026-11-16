@@ -53,7 +53,9 @@
   "LinkedIn:4375558537",
   "LinkedIn:4375560446",
   "LinkedIn:4375577052",
+  "LinkedIn:4376644845",
   "LinkedIn:4376646829",
+  "LinkedIn:4376647879",
   "LinkedIn:4376650858",
   "LinkedIn:4377246659",
   "LinkedIn:4388067942",
@@ -67,6 +69,7 @@
   "LinkedIn:4395485118",
   "LinkedIn:4395489214",
   "LinkedIn:4399721956",
+  "LinkedIn:4405966585",
   "LinkedIn:4406255122",
   "LinkedIn:4406764072",
   "LinkedIn:4406926160",
@@ -221,6 +224,7 @@
   "LinkedIn:4476290117",
   "LinkedIn:4477797988",
   "LinkedIn:4478240278",
+  "LinkedIn:4478265438",
   "LinkedIn:4478285903",
   "LinkedIn:4478373878",
   "LinkedIn:4478463145",
@@ -461,6 +465,8 @@
   "LinkedIn:4489705345",
   "LinkedIn:4489710021",
   "LinkedIn:4489718528",
+  "LinkedIn:4489721920",
+  "LinkedIn:4489723842",
   "LinkedIn:4489817023",
   "LinkedIn:4489866143",
   "LinkedIn:4489883330",
@@ -580,6 +586,7 @@
   "Mobileye:422fa926-abc4-4da0-ba57-57ad102f2754",
   "Mobileye:4445a729-d5ec-4ae4-b1f6-5bea979b4dce",
   "Mobileye:46bc20f4-a59e-41a5-996a-a56761167d8e",
+  "Mobileye:48bc6d00-8668-41e4-803d-22fe7c74fcf8",
   "Mobileye:49084f32-4a0d-4641-a034-c22310218bb1",
   "Mobileye:4bed616b-8367-425a-80a2-876ec26b060d",
   "Mobileye:4cd24395-1569-45f1-ae0b-ea11fe97c199",
@@ -946,10 +953,9 @@
   "Yael Group:26043"
  ],
  "fails": {
-  "PTC": 2,
-  "Intel": 1,
-  "Red Hat": 1,
-  "Yael Group": 1
+  "PTC": 3,
+  "Intel": 2,
+  "Red Hat": 2
  },
  "matches": [
   {
@@ -1791,6 +1797,12 @@
    "title": "Quality Engineer - 243783",
    "location": "North District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4491285858/"
+  },
+  {
+   "company": "Elbit Systems Israel",
+   "title": "\u05d1\u05d5\u05d7\u05e0.\u05ea \u05d0\u05d9\u05db\u05d5\u05ea \u05de\u05db\u05d0\u05e0\u05d9",
+   "location": "Yavne, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4376647879/"
   }
  ],
  "tg_offset": 188715557,
