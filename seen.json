@@ -610,6 +610,8 @@
   "LinkedIn:4490367464",
   "LinkedIn:4490380920",
   "LinkedIn:4490387466",
+  "LinkedIn:4490406496",
+  "LinkedIn:4490409129",
   "LinkedIn:4490507316",
   "LinkedIn:4490520166",
   "LinkedIn:4490551073",
@@ -632,6 +634,9 @@
   "LinkedIn:4491109833",
   "LinkedIn:4491110889",
   "LinkedIn:4491121429",
+  "LinkedIn:4491121536",
+  "LinkedIn:4491126262",
+  "LinkedIn:4491129323",
   "LinkedIn:4491222650",
   "LinkedIn:4491225769",
   "LinkedIn:4491226798",
@@ -937,6 +942,7 @@
   "NICE:5036239101",
   "NICE:5036271101",
   "NICE:5036387101",
+  "NICE:5036472101",
   "NICE:5036476101",
   "Next Insurance:41330317312",
   "Next Insurance:41890451264",
@@ -1202,11 +1208,11 @@
   "Yael Group:26040",
   "Yael Group:26041",
   "Yael Group:26043",
-  "Yael Group:26044"
+  "Yael Group:26044",
+  "Yael Group:26050",
+  "Yael Group:26051"
  ],
- "fails": {
-  "LinkedIn": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "Mobileye",
