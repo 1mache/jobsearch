@@ -349,6 +349,7 @@
   "LinkedIn:4483385336",
   "LinkedIn:4483388333",
   "LinkedIn:4483539100",
+  "LinkedIn:4483595126",
   "LinkedIn:4483868031",
   "LinkedIn:4484369993",
   "LinkedIn:4484377698",
@@ -616,7 +617,9 @@
   "LinkedIn:4490409129",
   "LinkedIn:4490420548",
   "LinkedIn:4490427454",
+  "LinkedIn:4490428822",
   "LinkedIn:4490438064",
+  "LinkedIn:4490440281",
   "LinkedIn:4490507316",
   "LinkedIn:4490520166",
   "LinkedIn:4490551073",
@@ -643,6 +646,7 @@
   "LinkedIn:4491126262",
   "LinkedIn:4491129323",
   "LinkedIn:4491129627",
+  "LinkedIn:4491131795",
   "LinkedIn:4491146177",
   "LinkedIn:4491222650",
   "LinkedIn:4491225769",
@@ -693,6 +697,7 @@
   "Mobileye:16bfb65e-79eb-4a25-b803-0a24f40489b8",
   "Mobileye:173fb0c4-6d9d-4131-93d4-a41845dc6398",
   "Mobileye:18798a36-f350-4166-a3aa-1d863708cfc9",
+  "Mobileye:1b3f71b9-fe39-41d3-bd43-4ae7ad18f92e",
   "Mobileye:20a11252-02b4-43c0-9449-6247fb6617fe",
   "Mobileye:23239c7c-5aa1-449b-bc44-4b754d4f42c5",
   "Mobileye:2465ade2-5473-448c-a9ee-0b09e8ec9e58",
@@ -737,6 +742,7 @@
   "Mobileye:6e32e4d7-2df4-4ff2-b404-a6dba0444e84",
   "Mobileye:6fccf6c1-f0c6-4f95-b290-48410598752e",
   "Mobileye:7095ceb2-0f4a-4cb1-a7dd-642d2cff9dcd",
+  "Mobileye:72e986e2-94b4-49f6-be5f-74a48de8a71d",
   "Mobileye:73a2fc5d-ed55-4bd5-b421-ba40955d8247",
   "Mobileye:73a651f5-963c-447d-b0ae-b6c9ee06f684",
   "Mobileye:7418fbe2-8467-4389-b43b-2ae50ef57815",
@@ -768,6 +774,7 @@
   "Mobileye:9a48ee39-91f4-4722-a6b4-0f2800b4863c",
   "Mobileye:9df72c7f-8ae9-420c-a024-c9a3f1cf2998",
   "Mobileye:9ef5fd2f-54b4-4ddd-b7ac-2139d91abd88",
+  "Mobileye:a1aa0e47-f672-4998-b371-8fa0009d5527",
   "Mobileye:a2369d4c-e0ef-41e7-bf8a-db12cc46c79e",
   "Mobileye:a24468db-ec96-48fc-bb2b-fcd576e39ba1",
   "Mobileye:a262af21-b179-42a9-b8e4-1b1a32eb66f4",
@@ -2243,6 +2250,18 @@
    "title": "Embedded Software Engineer",
    "location": "IL, Haifa",
    "url": "https://www.amazon.jobs/en/jobs/10458621/embedded-software-engineer"
+  },
+  {
+   "company": "Mobileye",
+   "title": "Machine Learning Software Engineer",
+   "location": "Jerusalem, Israel",
+   "url": "https://jobs.eu.lever.co/mobileye/1b3f71b9-fe39-41d3-bd43-4ae7ad18f92e"
+  },
+  {
+   "company": "Mobileye",
+   "title": "Machine Learning Software Engineer",
+   "location": "Ramat Gan, Israel",
+   "url": "https://jobs.eu.lever.co/mobileye/72e986e2-94b4-49f6-be5f-74a48de8a71d"
   }
  ],
  "subs": [],
