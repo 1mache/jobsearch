@@ -349,6 +349,7 @@
   "LinkedIn:4482908489",
   "LinkedIn:4483136503",
   "LinkedIn:4483140291",
+  "LinkedIn:4483230612",
   "LinkedIn:4483379654",
   "LinkedIn:4483383155",
   "LinkedIn:4483383716",
@@ -408,6 +409,7 @@
   "LinkedIn:4487219840",
   "LinkedIn:4487265533",
   "LinkedIn:4487281942",
+  "LinkedIn:4487295415",
   "LinkedIn:4487408681",
   "LinkedIn:4487421998",
   "LinkedIn:4487459887",
@@ -663,9 +665,11 @@
   "LinkedIn:4491129627",
   "LinkedIn:4491131795",
   "LinkedIn:4491146177",
+  "LinkedIn:4491153452",
   "LinkedIn:4491154784",
   "LinkedIn:4491164638",
   "LinkedIn:4491180021",
+  "LinkedIn:4491196276",
   "LinkedIn:4491222650",
   "LinkedIn:4491225769",
   "LinkedIn:4491226798",
@@ -1259,7 +1263,9 @@
   "Yael Group:26050",
   "Yael Group:26051"
  ],
- "fails": {},
+ "fails": {
+  "Infinidat": 1
+ },
  "matches": [
   {
    "company": "Mobileye",
@@ -2304,6 +2310,24 @@
    "title": "Applications\u00a0Dev Engineer",
    "location": "Petah Tikva, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4491588258/"
+  },
+  {
+   "company": "DriveNets",
+   "title": "QA Engineer \u2013 Firmware Team",
+   "location": "Raanana, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4491196276/"
+  },
+  {
+   "company": "IAI - Israel Aerospace Industries",
+   "title": "\u05de\u05d4\u05e0\u05d3\u05e1/\u05ea \u05d0\u05d9\u05db\u05d5\u05ea \u05d7\u05d8\u05d9\u05d1\u05ea\u05d9",
+   "location": "Lod, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4491153452/"
+  },
+  {
+   "company": "Siemens",
+   "title": "Quality Professional",
+   "location": "Ashkelon, South District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4483230612/"
   }
  ],
  "subs": [],
