@@ -696,6 +696,7 @@
   "LinkedIn:4491507384",
   "LinkedIn:4491512173",
   "LinkedIn:4491554993",
+  "LinkedIn:4491588258",
   "Mobileye:0029e8b1-bdf1-4d0a-9895-7b5ee22c4837",
   "Mobileye:01a16cde-2ce4-4c80-a6df-fe56bc223816",
   "Mobileye:02a48a84-5044-42c0-b179-cda1399dbdd2",
@@ -1251,7 +1252,9 @@
   "Yael Group:26050",
   "Yael Group:26051"
  ],
- "fails": {},
+ "fails": {
+  "PTC": 1
+ },
  "matches": [
   {
    "company": "Mobileye",
@@ -2290,6 +2293,12 @@
    "title": "Software Engineer, Data",
    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4471168415/"
+  },
+  {
+   "company": "ServiceNow",
+   "title": "Applications\u00a0Dev Engineer",
+   "location": "Petah Tikva, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4491588258/"
   }
  ],
  "subs": [],
