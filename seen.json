@@ -950,6 +950,7 @@
   "NICE:5006178101",
   "NICE:5006290101",
   "NICE:5008300101",
+  "NICE:5009476101",
   "NICE:5009701101",
   "NICE:5010070101",
   "NICE:5010311101",
@@ -1263,9 +1264,7 @@
   "Yael Group:26050",
   "Yael Group:26051"
  ],
- "fails": {
-  "Infinidat": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "Mobileye",
