@@ -206,15 +206,39 @@ def fetch_dou(site, seen):
         yield j
 
 
-FETCHERS = {"lever": fetch_lever, "workday": fetch_workday, "eightfold": fetch_eightfold,
+def fetch_amazon(site, seen):
+    """amazon.jobs search.json, 100 per page; list already has description + basic qualifications."""
+    offset = 0
+    while True:
+        q = urllib.parse.urlencode({**site.get("params", {}), "result_limit": 100, "offset": offset,
+                                    "sort": "recent"}, doseq=True)
+        d = json.loads(http(f"https://www.amazon.jobs/en/search.json?{q}"))
+        for p in d["jobs"]:
+            # preferred_qualifications skipped: its "N+ years" is nice-to-have, would wrongly drop junior jobs
+            yield job(site, p["id_icims"], p["title"], p["location"], "https://www.amazon.jobs" + p["job_path"],
+                      text(p.get("description")) + " " + text(p.get("basic_qualifications")))
+        offset += 100
+        if offset >= d["hits"] or not d["jobs"]:
+            break
+
+
+def fetch_greenhouse(site, seen):
+    """Greenhouse public board API. One request returns every job with its description."""
+    for p in json.loads(http(f"https://boards-api.greenhouse.io/v1/boards/{site['board']}/jobs?content=true"))["jobs"]:
+        # content is HTML-escaped HTML: unescape first so text() can strip the tags
+        yield job(site, p["id"], p["title"], p["location"]["name"], p["absolute_url"],
+                  text(html.unescape(p.get("content") or "")))
+
+
+FETCHERS = {"lever": fetch_lever, "greenhouse": fetch_greenhouse, "workday": fetch_workday, "eightfold": fetch_eightfold,
             "infinidat_html": fetch_infinidat_html, "radancy": fetch_radancy, "yael_html": fetch_yael_html,
-            "linkedin": fetch_linkedin, "dou": fetch_dou}
+            "linkedin": fetch_linkedin, "dou": fetch_dou, "amazon": fetch_amazon}
 
 ISRAEL = re.compile(r"israel|\bIL\b|tel aviv|herzliya|haifa|jerusalem|yokne|petah|ra'?anana|"
                     r"netanya|beer sheva|be'er sheva|rehovot|hod hasharon|kfar saba|caesarea|ramat gan|airport city",
                     re.I)
 YEARS = re.compile(r"(\d{1,2})\s*\+?\s*(?:[-–]|to)?\s*(\d{1,2})?\s*\+?\s*(?:years?|שנ)", re.I)  # שנים/שנות = years
-JUNIOR = re.compile(r"\b(junior|jr\.?|graduate|grad|student|intern|entry|ג'וניור|סטודנט)", re.I)
+JUNIOR = re.compile(r"\b(junior|jr\.?|graduate|grad|student|intern(?:s|ship)?\b|entry|ג'וניור|סטודנט)", re.I)
 QA = re.compile(r"\b(qa|qc|tests?|testing|tester|validation|verification|quality)\b|בודק|בדיקות", re.I)
 
 

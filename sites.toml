@@ -1,7 +1,7 @@
 # Career sites tracked by the job watcher.
 #
 # To add a site: copy a [[site]] block and edit it.
-#   - Same `type` as an existing block (lever / workday / eightfold) = no code change needed.
+#   - Same `type` as an existing block (lever / workday / eightfold / greenhouse) = no code change needed.
 #   - A different job platform = needs a new fetcher in watcher.py.
 #   - Unsure what platform it is? Use type = "manual" and paste the link in `page`;
 #     it will be listed but not scraped until a fetcher exists.
@@ -99,3 +99,15 @@ name = "DOU"
 type = "dou"              # DOU.ua RSS feed (Ukraine); C++, 0-1 years. Also covers the first-job page's C++ jobs
 feed = "https://jobs.dou.ua/vacancies/feeds/?category=C%2B%2B&exp=0-1"
 page = "https://jobs.dou.ua/vacancies/?category=C%2B%2B&exp=0-1"
+
+[[site]]
+name = "Amazon"
+type = "amazon"           # amazon.jobs search.json API
+params = { "category[]" = "software-development", "normalized_country_code[]" = "ISR" }   # all Israel cities (Haifa, Tel Aviv, ...)
+page = "https://www.amazon.jobs/content/en/job-categories/software-development?country%5B%5D=IL"
+
+[[site]]
+name = "NICE"
+type = "greenhouse"       # Greenhouse public board API; all departments, ISRAEL regex in watcher.py drops non-Israel
+board = "nice"
+page = "https://www.nice.com/careers/apply"
