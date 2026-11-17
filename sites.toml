@@ -31,7 +31,6 @@ host = "ptc.wd1.myworkdayjobs.com"
 tenant = "ptc"
 board = "PTC"
 facets = { jobFamilyGroup = ["7cd4266003a701078367cea293bc0000"] }   # R&D
-location_contains = "Israel"
 page = "https://ptc.wd1.myworkdayjobs.com/PTC?jobFamilyGroup=7cd4266003a701078367cea293bc0000"
 
 [[site]]

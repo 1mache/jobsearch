@@ -19,6 +19,7 @@ import tomllib
 import urllib.error
 import urllib.parse
 import urllib.request
+from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).parent
@@ -230,14 +231,19 @@ def fetch_greenhouse(site, seen):
                   text(html.unescape(p.get("content") or "")))
 
 
+# sites.toml `type` -> fetcher. Types not listed here (e.g. "manual") are shown in /sites but never fetched.
 FETCHERS = {"lever": fetch_lever, "greenhouse": fetch_greenhouse, "workday": fetch_workday, "eightfold": fetch_eightfold,
             "infinidat_html": fetch_infinidat_html, "radancy": fetch_radancy, "yael_html": fetch_yael_html,
             "linkedin": fetch_linkedin, "dou": fetch_dou, "amazon": fetch_amazon}
 
+# --- filters ---
+# Job sites spell locations many ways ("IL", "Tel Aviv-Yafo", just a city), so match country or any known city.
 ISRAEL = re.compile(r"israel|\bIL\b|tel aviv|herzliya|haifa|jerusalem|yokne|petah|ra'?anana|"
                     r"netanya|beer sheva|be'er sheva|rehovot|hod hasharon|kfar saba|caesarea|ramat gan|airport city",
                     re.I)
+# "3 years", "3+ years", "1-2 years", "0 to 3 years". Captures (low, high); high is empty for a single number.
 YEARS = re.compile(r"(\d{1,2})\s*\+?\s*(?:[-–]|to)?\s*(\d{1,2})?\s*\+?\s*(?:years?|שנ)", re.I)  # שנים/שנות = years
+# Title words that mark a job as open to beginners, even if the description asks for some years.
 JUNIOR = re.compile(r"\b(junior|jr\.?|graduate|grad|student|intern(?:s|ship)?\b|entry|ג'וניור|סטודנט)", re.I)
 QA = re.compile(r"\b(qa|qc|tests?|testing|tester|validation|verification|quality)\b|בודק|בדיקות", re.I)
 
@@ -271,6 +277,9 @@ def is_chud(j):
 
 # --- notifications ---
 
+HELP = "/sites - tracked sites\n/seen - recent matching jobs"
+
+
 def load_env():
     """Load KEY=value lines from .env into os.environ. Real environment variables win (used in CI)."""
     env = ROOT / ".env"
@@ -283,9 +292,7 @@ def load_env():
 
 def telegram(msg, chat=None):
     """Send to `chat` (default: owner). Owner errors exit loudly; subscriber errors raise for the caller."""
-    token, owner = os.environ.get("TELEGRAM_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
-    if not token or not owner:
-        sys.exit("Set TELEGRAM_TOKEN and TELEGRAM_CHAT_ID (in .env or environment).")
+    token, owner = os.environ["TELEGRAM_TOKEN"], os.environ["TELEGRAM_CHAT_ID"]
     chat = str(chat or owner)
     for i in range(0, len(msg), 4000):  # Telegram caps messages at 4096 chars
         data = urllib.parse.urlencode({"chat_id": chat, "text": msg[i:i + 4000],
@@ -301,7 +308,7 @@ def telegram(msg, chat=None):
 def broadcast(msg, state):
     """Send to owner, then every subscriber; drop subscribers who blocked the bot."""
     telegram(msg)
-    for c in list(state.get("subs", [])):
+    for c in list(state["subs"]):
         try:
             telegram(msg, c)
         except urllib.error.HTTPError as e:
@@ -310,66 +317,103 @@ def broadcast(msg, state):
                 state["subs"].remove(c)
 
 
+def alert_text(j):
+    """The Telegram message for one matching job."""
+    alert = "‼‼CHUD ALERT‼‼\n" if is_chud(j) else ""
+    flag = "🇺🇦 " if j.get("via") == "DOU" else ""
+    kind = "🧪 QA" if is_qa(j) else "🆕"
+    src = f"🔗 via {j['via']}" if j.get("via") else "🏢 via company careers site"
+    return f"{alert}{flag}{kind} {j['company']}: {j['title']}\n📍 {j['location']}\n{src}\n{j['url']}"
+
+
+def sites_report(state, cfg):
+    """Reply to /sites: every tracked site with its seen-job count and failure streak."""
+    counts = Counter(k.split(":", 1)[0] for k in state["seen"])
+    lines = []
+    for s in cfg["site"]:
+        line = f"{'✋' if s['type'] == 'manual' else '✅'} {s['name']} ({s['type']}, {counts[s['name']]} jobs seen)"
+        if s["name"] in state["fails"]:
+            line += f" ⚠️ failing {state['fails'][s['name']]}x"
+        lines.append(f"{line}\n{s['page']}")
+    return "Tracked sites:\n\n" + "\n\n".join(lines)
+
+
+def seen_report(state):
+    """Reply to /seen: the last 30 matching jobs, newest first."""
+    ms = state["matches"][-30:]
+    if not ms:
+        return "No matching jobs recorded yet."
+    return f"Last {len(ms)} matching jobs (of {len(state['seen'])} jobs seen):\n\n" + "\n\n".join(
+        f"{j['company']}: {j['title']}\n📍 {j['location']}\n{j['url']}" for j in reversed(ms))
+
+
 def answer_commands(state, cfg):
     """Handle messages sent since the last run (replies arrive with the next scheduled run).
     Anyone who messages the bot subscribes to job alerts; /stop unsubscribes."""
-    token, owner = os.environ.get("TELEGRAM_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
-    if not token or not owner:
-        return
-    subs = state.setdefault("subs", [])
-    q = urllib.parse.urlencode({"offset": state.get("tg_offset", 0), "timeout": 0})
+    token, owner = os.environ["TELEGRAM_TOKEN"], os.environ["TELEGRAM_CHAT_ID"]
+    subs = state["subs"]
+    q = urllib.parse.urlencode({"offset": state["tg_offset"], "timeout": 0})
     for u in json.loads(http(f"https://api.telegram.org/bot{token}/getUpdates?{q}"))["result"]:
         state["tg_offset"] = u["update_id"] + 1
         m = u.get("message") or {}
         chat = str(m.get("chat", {}).get("id", ""))
         if not chat:
             continue
-        def reply(t, chat=chat):
-            try:
-                telegram(t, chat)
-            except urllib.error.HTTPError as e:  # one broken chat shouldn't stall everyone else's replies
-                print(f"Reply to {chat} failed ({e.code})")
         words = (m.get("text") or "").split()
         cmd = words[0].split("@")[0].lower() if words else ""
         if chat != owner and cmd == "/stop":
             if chat in subs:
                 subs.remove(chat)
-            reply("Unsubscribed. Send any message to subscribe again.")
-            continue
-        if chat != owner and chat not in subs:
+            answer = "Unsubscribed. Send any message to subscribe again."
+        elif chat != owner and chat not in subs:
             subs.append(chat)
             who = m.get("from", {})
             telegram(f"👤 New subscriber: {who.get('first_name', '')} @{who.get('username', '-')} ({chat})")
-            reply("Subscribed: you'll get new junior jobs in Israel as they appear.\n"
-                  "/sites - tracked sites\n/seen - recent matching jobs\n/stop - unsubscribe")
-            continue
-        if cmd == "/sites":
-            counts = {}
-            for k in state["seen"]:
-                name = k.split(":", 1)[0]
-                counts[name] = counts.get(name, 0) + 1
-            lines = []
-            for s in cfg["site"]:
-                line = f"{'✋' if s['type'] == 'manual' else '✅'} {s['name']} ({s['type']}, {counts.get(s['name'], 0)} jobs seen)"
-                if s["name"] in state["fails"]:
-                    line += f" ⚠️ failing {state['fails'][s['name']]}x"
-                lines.append(f"{line}\n{s['page']}")
-            reply("Tracked sites:\n\n" + "\n\n".join(lines))
+            answer = f"Subscribed: you'll get new junior jobs in Israel as they appear.\n{HELP}\n/stop - unsubscribe"
+        elif cmd == "/sites":
+            answer = sites_report(state, cfg)
         elif cmd == "/seen":
-            ms = state.get("matches", [])[-30:]
-            if not ms:
-                reply("No matching jobs recorded yet.")
-            else:
-                reply(f"Last {len(ms)} matching jobs (of {len(state['seen'])} jobs seen):\n\n" + "\n\n".join(
-                    f"{j['company']}: {j['title']}\n📍 {j['location']}\n{j['url']}" for j in reversed(ms)))
+            answer = seen_report(state)
         else:
-            reply("Commands:\n/sites - tracked sites\n/seen - recent matching jobs\n"
-                     "(I reply on my next check, up to ~15 min.)")
+            answer = f"Commands:\n{HELP}\n(I reply on my next check, up to ~15 min.)"
+        try:
+            telegram(answer, chat)
+        except urllib.error.HTTPError as e:  # one broken chat shouldn't stall everyone else's replies
+            print(f"Reply to {chat} failed ({e.code})")
+
+
+# --- main ---
+
+def check_site(site, state, seen, f, dry):
+    """Fetch one site, record its new jobs in `seen` and state["matches"], return the new matches.
+    `f` is the [filter] table; `dry` suppresses Telegram alerts.
+    Failures (including 0 jobs) are counted and alerted on instead of raised, so the run continues."""
+    name = site["name"]
+    try:
+        jobs = list(FETCHERS[site["type"]](site, seen))
+        if not jobs:  # blocks and changed page layouts usually parse to nothing instead of erroring
+            raise RuntimeError("0 jobs returned: blocked, page layout changed, or really no openings")
+    except Exception as e:
+        n = state["fails"][name] = state["fails"].get(name, 0) + 1
+        print(f"[{name}] FAILED ({n}x): {e!r}")
+        if (n == 3 or n % 144 == 0) and not dry:  # first alert after 3 runs (~45 min), then every 144 runs (~36 h)
+            telegram(f"⚠️ Job watcher: {name} failed {n} runs in a row.\nError: {e!r:.300}\nCheck {site['page']}")
+        return []
+    # only announce recovery if we earlier sent a failure alert (sent at 3 fails)
+    if state["fails"].pop(name, 0) >= 3 and not dry:
+        telegram(f"✅ Job watcher: {name} is working again.")
+    new = [j for j in jobs if j["key"] not in seen]
+    hits = [j for j in new if matches(j, f)]
+    print(f"[{name}] {len(jobs)} jobs, {len(new)} new, {len(hits)} match")
+    for j in hits:
+        print(f"   + {j['title']} | {j['location']} | {j['url']}")
+    state["matches"] += [{k: j[k] for k in ("company", "title", "location", "url")} for j in hits]
+    seen.update(j["key"] for j in new)  # non-matching jobs too, so they are never rechecked
+    return hits
 
 
 def main():
-    """One check: fetch every site, record new jobs, alert on matches, answer bot commands, save state.
-    Sites that fail or return nothing count toward a failure alert instead of stopping the run."""
+    """One check: fetch every site, record new jobs, alert on matches, answer bot commands, save state."""
     args = sys.argv[1:]
     if "--selftest" in args:
         return selftest()
@@ -386,56 +430,33 @@ def main():
                  "GitHub: Settings > Secrets and variables > Actions > New repository secret.")
     cfg = tomllib.loads((ROOT / "sites.toml").read_text(encoding="utf-8"))
     first_run = not STATE.exists()
-    state = json.loads(STATE.read_text()) if not first_run else {"seen": [], "fails": {}, "matches": []}
+    # seen: job keys already checked. fails: site name -> failed runs in a row. matches: recent hits for /seen.
+    # subs: subscriber chat ids. tg_offset: next Telegram update id, so old messages aren't answered twice.
+    # Defaults first, so a seen.json from before a key existed still loads.
+    state = {"seen": [], "fails": {}, "matches": [], "subs": [], "tg_offset": 0,
+             **(json.loads(STATE.read_text()) if not first_run else {})}
     seen = set(state["seen"])
-    quiet = first_run and "--notify-existing" not in args
+    quiet = first_run and "--notify-existing" not in args  # first run: every open job is "new"; don't spam them all
+
     found = []
-
     for site in cfg["site"]:
-        fetch = FETCHERS.get(site["type"])
-        if not fetch:
-            continue  # manual / unknown types are listed only
-        try:
-            jobs = list(fetch(site, seen))
-            if not jobs:  # blocks and changed page layouts usually parse to nothing instead of erroring
-                raise RuntimeError("0 jobs returned: blocked, page layout changed, or really no openings")
-            # only announce recovery if we earlier sent a failure alert (sent at 3 fails)
-            if state["fails"].pop(site["name"], 0) >= 3 and not dry:
-                telegram(f"✅ Job watcher: {site['name']} is working again.")
-        except Exception as e:
-            n = state["fails"][site["name"]] = state["fails"].get(site["name"], 0) + 1
-            print(f"[{site['name']}] FAILED ({n}x): {e!r}")
-            if (n == 3 or n % 144 == 0) and not dry:  # first alert after 3 runs (~45 min), then every 144 runs (~36 h)
-                telegram(f"⚠️ Job watcher: {site['name']} failed {n} runs in a row.\n"
-                         f"Error: {e!r:.300}\nCheck {site['page']}")
-            continue
-        new = [j for j in jobs if j["key"] not in seen]
-        hits = [j for j in new if matches(j, cfg["filter"])]
-        print(f"[{site['name']}] {len(jobs)} jobs, {len(new)} new, {len(hits)} match")
-        for j in hits:
-            print(f"   + {j['title']} | {j['location']} | {j['url']}")
-        found += hits
-        state.setdefault("matches", []).extend(
-            {k: j[k] for k in ("company", "title", "location", "url")} for j in hits)
-        seen.update(j["key"] for j in new)  # non-matching jobs too, so they are never rechecked
+        if site["type"] in FETCHERS:  # manual / unknown types are listed only
+            found += check_site(site, state, seen, cfg["filter"], dry)
 
-    if not dry and not quiet:
+    if dry:
+        return
+    if not quiet:
         for j in sorted(found, key=is_qa):  # R&D first, QA after
-            src = f"🔗 via {j['via']}" if j.get("via") else "🏢 via company careers site"
-            alert = "‼‼CHUD ALERT‼‼\n" if is_chud(j) else ""
-            flag = "🇺🇦 " if j.get("via") == "DOU" else ""
-            broadcast(f"{alert}{flag}{'🧪 QA' if is_qa(j) else '🆕'} {j['company']}: {j['title']}\n📍 {j['location']}\n{src}\n{j['url']}", state)
-
-    if not dry:
-        state["seen"] = sorted(seen)  # ponytail: grows forever; prune old keys if seen.json gets too big
-        state["matches"] = state["matches"][-200:]
-        try:
-            answer_commands(state, cfg)
-        except Exception as e:
-            print(f"Telegram commands failed: {e!r}")
-        STATE.write_text(json.dumps(state, indent=1))
-        if quiet:
-            print("First run: recorded existing jobs, no messages sent.")
+            broadcast(alert_text(j), state)
+    state["seen"] = sorted(seen)  # ponytail: grows forever; prune old keys if seen.json gets too big
+    state["matches"] = state["matches"][-200:]
+    try:
+        answer_commands(state, cfg)
+    except Exception as e:
+        print(f"Telegram commands failed: {e!r}")
+    STATE.write_text(json.dumps(state, indent=1))
+    if quiet:
+        print("First run: recorded existing jobs, no messages sent.")
 
 
 def selftest():
