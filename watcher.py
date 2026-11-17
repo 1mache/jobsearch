@@ -9,6 +9,7 @@ Usage:
 
 State (seen jobs, failure counts, recent matches, subscribers) lives in seen.json.
 """
+import email.utils
 import html
 import json
 import os
@@ -49,11 +50,17 @@ def text(s):
     return html.unescape(re.sub(r"<[^>]+>", " ", s or ""))
 
 
-def job(site, id, title, location, url, desc=""):
+def day(ts):
+    """Unix timestamp (seconds) -> "YYYY-MM-DD"."""
+    return time.strftime("%Y-%m-%d", time.gmtime(ts))
+
+
+def job(site, id, title, location, url, desc="", posted=""):
     """Build the job dict every fetcher yields. `key` is unique across sites and is what seen.json stores.
+    `posted` is the date posted as display text, "" when the site doesn't say.
     Optional keys set by some fetchers: `via` (aggregator name), `anywhere` (skip Israel check), `remote`."""
     return {"key": f"{site['name']}:{id}", "company": site["name"], "title": title.strip(),
-            "location": location, "url": url, "desc": desc}
+            "location": location, "url": url, "desc": desc, "posted": posted}
 
 
 # --- fetchers ---
@@ -67,7 +74,8 @@ def fetch_lever(site, seen):
     host = "api.eu.lever.co" if site.get("region") == "eu" else "api.lever.co"
     for p in json.loads(http(f"https://{host}/v0/postings/{site['company']}?{q}")):
         yield job(site, p["id"], p["text"], p["categories"].get("location", ""), p["hostedUrl"],
-                  p.get("descriptionPlain", "") + " " + " ".join(text(l.get("content")) for l in p.get("lists", [])))
+                  p.get("descriptionPlain", "") + " " + " ".join(text(l.get("content")) for l in p.get("lists", [])),
+                  day(p["createdAt"] / 1000) if p.get("createdAt") else "")
 
 
 def fetch_workday(site, seen):
@@ -80,7 +88,8 @@ def fetch_workday(site, seen):
                                               "limit": 20, "offset": offset, "searchText": ""}))
         for p in d["jobPostings"]:
             j = job(site, p["externalPath"].rsplit("_", 1)[-1], p["title"], p.get("locationsText", ""),
-                    f"https://{site['host']}/{site['board']}{p['externalPath']}")
+                    f"https://{site['host']}/{site['board']}{p['externalPath']}",
+                    posted=p.get("postedOn", "").removeprefix("Posted "))  # relative: "Today", "3 Days Ago"
             if j["key"] in seen:
                 yield j
                 continue
@@ -106,7 +115,7 @@ def fetch_eightfold(site, seen):
         new_on_page = False
         for p in positions:
             j = job(site, p["id"], p["name"], "; ".join(p.get("locations", [])),
-                    f"https://{site['host']}{p['positionUrl']}")
+                    f"https://{site['host']}{p['positionUrl']}", posted=day(p["postedTs"]) if p.get("postedTs") else "")
             if j["key"] not in seen:
                 new_on_page = True
                 if "israel" in j["location"].lower():  # only fetch details we might use
@@ -168,17 +177,18 @@ def fetch_yael_html(site, seen):
 def fetch_linkedin(site, seen):
     """Public guest search (no login), plus the guest job page for each new job's description."""
     card = re.compile(r'(?s)jobPosting:(\d+)".*?base-search-card__title">(.*?)</h3>.*?'
-                      r'base-search-card__subtitle">(.*?)</h4>.*?job-search-card__location">(.*?)</span>')
+                      r'base-search-card__subtitle">(.*?)</h4>.*?job-search-card__location">(.*?)</span>'
+                      r'(?:(?:(?!jobPosting:).)*?<time[^>]*datetime="([^"]*)")?')  # optional date, never the next card's
     ids = set()
     for kw in site["keywords"]:
         for page in range(site.get("max_pages", 2)):
             q = urllib.parse.urlencode({"keywords": kw, "start": page * 10, **site["params"]})
             cards = card.findall(http(f"https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?{q}"))
-            for id, title, company, loc in cards:
+            for id, title, company, loc, posted in cards:
                 if id in ids:  # same job found by two keywords
                     continue
                 ids.add(id)
-                j = job(site, id, text(title), text(loc).strip(), f"https://www.linkedin.com/jobs/view/{id}/")
+                j = job(site, id, text(title), text(loc).strip(), f"https://www.linkedin.com/jobs/view/{id}/", posted=posted)
                 j["company"], j["via"] = " ".join(text(company).split()), "LinkedIn"
                 if j["key"] not in seen:  # one detail call per new job, so the years filter sees the description
                     try:
@@ -196,12 +206,14 @@ def fetch_linkedin(site, seen):
 
 def fetch_dou(site, seen):
     """DOU.ua RSS feed. Item title is "<job> в <company>, [salary,] <cities>"; Ukraine/remote, so no Israel filter."""
-    item = re.compile(r"(?s)<item><title>(.*?)</title><link>(.*?)</link><description>(.*?)</description>")
-    for raw, url, desc in item.findall(http(site["feed"])):
+    item = re.compile(r"(?s)<item><title>(.*?)</title><link>(.*?)</link><description>(.*?)</description>"
+                      r"(?:<pubDate>(.*?)</pubDate>)?")
+    for raw, url, desc, pub in item.findall(http(site["feed"])):
         full = text(html.unescape(raw))  # feed double-escapes: &amp;amp;
         m = re.match(r"(.*) в ([^,]+), (.*)", full) or re.match(r"(.*)()()", full)
         title, company, loc = m.groups()
-        j = job(site, re.search(r"vacancies/(\d+)", url)[1], title, loc, url.split("?")[0], text(html.unescape(desc)))
+        j = job(site, re.search(r"vacancies/(\d+)", url)[1], title, loc, url.split("?")[0], text(html.unescape(desc)),
+                email.utils.parsedate_to_datetime(pub).strftime("%Y-%m-%d") if pub else "")
         j["company"], j["via"], j["anywhere"] = company or site["name"], "DOU", True
         j["remote"] = "віддалено" in loc.lower()
         yield j
@@ -217,7 +229,8 @@ def fetch_amazon(site, seen):
         for p in d["jobs"]:
             # preferred_qualifications skipped: its "N+ years" is nice-to-have, would wrongly drop junior jobs
             yield job(site, p["id_icims"], p["title"], p["location"], "https://www.amazon.jobs" + p["job_path"],
-                      text(p.get("description")) + " " + text(p.get("basic_qualifications")))
+                      text(p.get("description")) + " " + text(p.get("basic_qualifications")),
+                      " ".join(p.get("posted_date", "").split()))  # "October 6, 2026"
         offset += 100
         if offset >= d["hits"] or not d["jobs"]:
             break
@@ -228,7 +241,7 @@ def fetch_greenhouse(site, seen):
     for p in json.loads(http(f"https://boards-api.greenhouse.io/v1/boards/{site['board']}/jobs?content=true"))["jobs"]:
         # content is HTML-escaped HTML: unescape first so text() can strip the tags
         yield job(site, p["id"], p["title"], p["location"]["name"], p["absolute_url"],
-                  text(html.unescape(p.get("content") or "")))
+                  text(html.unescape(p.get("content") or "")), (p.get("first_published") or "")[:10])
 
 
 # sites.toml `type` -> fetcher. Types not listed here (e.g. "manual") are shown in /sites but never fetched.
@@ -323,7 +336,8 @@ def alert_text(j):
     flag = "🇺🇦 " if j.get("via") == "DOU" else ""
     kind = "🧪 QA" if is_qa(j) else "🆕"
     src = f"🔗 via {j['via']}" if j.get("via") else "🏢 via company careers site"
-    return f"{alert}{flag}{kind} {j['company']}: {j['title']}\n📍 {j['location']}\n{src}\n{j['url']}"
+    posted = f"\n🗓 Posted: {j['posted']}" if j.get("posted") else ""
+    return f"{alert}{flag}{kind} {j['company']}: {j['title']}\n📍 {j['location']}\n{src}\n{j['url']}{posted}"
 
 
 def sites_report(state, cfg):
@@ -489,6 +503,8 @@ def selftest():
     jobs = [j("QA Engineer"), j("Software Engineer"), j("בודק/ת תוכנה"), j("Algorithm Developer")]
     assert [x["title"] for x in sorted(jobs, key=is_qa)] == [
         "Software Engineer", "Algorithm Developer", "QA Engineer", "בודק/ת תוכנה"]
+    a = {**j("Dev"), "company": "C", "url": "u"}
+    assert alert_text({**a, "posted": "2026-11-13"}).endswith("u\n🗓 Posted: 2026-11-13") and alert_text(a).endswith("u")
     print("selftest ok")
 
 
