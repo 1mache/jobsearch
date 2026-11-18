@@ -764,6 +764,7 @@
   "LinkedIn:4491828968",
   "LinkedIn:4491837810",
   "LinkedIn:4491850254",
+  "LinkedIn:4491860125",
   "LinkedIn:4492011100",
   "LinkedIn:4492012701",
   "LinkedIn:4492016783",
@@ -1354,7 +1355,9 @@
   "Yael Group:26059",
   "Yael Group:26060"
  ],
- "fails": {},
+ "fails": {
+  "PTC": 1
+ },
  "matches": [
   {
    "company": "Mobileye",
@@ -2477,6 +2480,12 @@
    "title": "Intern QA Tester- Manual",
    "location": "Givatayim, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4491837810/"
+  },
+  {
+   "company": "ORNA RAZ NORKIN",
+   "title": "\u05e1\u05de\u05e0\u05db\u05f4\u05dc/\u05d9\u05ea \u05d0\u05d9\u05db\u05d5\u05ea \u05d2\u05dc\u05d5\u05d1\u05dc\u05d9/\u05ea.",
+   "location": "North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4491860125/"
   }
  ],
  "subs": [],
