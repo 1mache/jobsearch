@@ -119,6 +119,7 @@
   "Intel:JR0289159",
   "Intel:JR0289229-1",
   "Intel:JR0289237",
+  "Intel:JR0289260",
   "LinkedIn:3951420920",
   "LinkedIn:4204803730",
   "LinkedIn:4288912418",
@@ -1340,7 +1341,9 @@
   "Yael Group:26059",
   "Yael Group:26060"
  ],
- "fails": {},
+ "fails": {
+  "Next Insurance": 1
+ },
  "matches": [
   {
    "company": "Mobileye",
