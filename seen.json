@@ -1201,6 +1201,9 @@
   "Nvidia:893398757454",
   "Nvidia:893398757456",
   "Nvidia:893398768855",
+  "Nvidia:893398795624",
+  "Nvidia:893398795649",
+  "Nvidia:893398795650",
   "PTC:JR110649",
   "PTC:JR111744",
   "PTC:JR112145",
@@ -1357,7 +1360,8 @@
   "Yael Group:26060"
  ],
  "fails": {
-  "PTC": 2
+  "PTC": 3,
+  "Infinidat": 1
  },
  "matches": [
   {
@@ -2487,6 +2491,12 @@
    "title": "\u05e1\u05de\u05e0\u05db\u05f4\u05dc/\u05d9\u05ea \u05d0\u05d9\u05db\u05d5\u05ea \u05d2\u05dc\u05d5\u05d1\u05dc\u05d9/\u05ea.",
    "location": "North District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4491860125/"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Physical Design Backend Engineer",
+   "location": "Israel, Tel Aviv; Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893398795649"
   }
  ],
  "subs": [],
