@@ -661,6 +661,7 @@
   "LinkedIn:4490723990",
   "LinkedIn:4490734606",
   "LinkedIn:4490833965",
+  "LinkedIn:4490867485",
   "LinkedIn:4490968585",
   "LinkedIn:4490973357",
   "LinkedIn:4490974172",
@@ -681,6 +682,7 @@
   "LinkedIn:4491154784",
   "LinkedIn:4491162725",
   "LinkedIn:4491164638",
+  "LinkedIn:4491165662",
   "LinkedIn:4491180021",
   "LinkedIn:4491196276",
   "LinkedIn:4491198684",
@@ -722,7 +724,9 @@
   "LinkedIn:4491718566",
   "LinkedIn:4491720503",
   "LinkedIn:4491726280",
+  "LinkedIn:4491801955",
   "LinkedIn:4491805530",
+  "LinkedIn:4491821104",
   "Mobileye:0029e8b1-bdf1-4d0a-9895-7b5ee22c4837",
   "Mobileye:01a16cde-2ce4-4c80-a6df-fe56bc223816",
   "Mobileye:02a48a84-5044-42c0-b179-cda1399dbdd2",
@@ -2377,6 +2381,12 @@
    "title": "\u05d1\u05d5\u05d3\u05e7/\u05ea crm",
    "location": "Israel",
    "url": "https://yaelgroup.com/jobs/order/26059/"
+  },
+  {
+   "company": "Yael Korentec Technologies",
+   "title": "QA Engineer",
+   "location": "Holon, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4491801955/"
   }
  ],
  "subs": [],
