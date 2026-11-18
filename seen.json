@@ -1379,9 +1379,7 @@
   "Yael Group:26059",
   "Yael Group:26060"
  ],
- "fails": {
-  "PTC": 4
- },
+ "fails": {},
  "matches": [
   {
    "company": "Mobileye",
