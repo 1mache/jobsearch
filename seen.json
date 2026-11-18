@@ -345,6 +345,7 @@
   "LinkedIn:4481367290",
   "LinkedIn:4481377341",
   "LinkedIn:4481386019",
+  "LinkedIn:4481434562",
   "LinkedIn:4481451027",
   "LinkedIn:4481593106",
   "LinkedIn:4481633363",
@@ -685,6 +686,7 @@
   "LinkedIn:4491131795",
   "LinkedIn:4491136368",
   "LinkedIn:4491146177",
+  "LinkedIn:4491152911",
   "LinkedIn:4491153452",
   "LinkedIn:4491154784",
   "LinkedIn:4491162725",
@@ -1208,6 +1210,8 @@
   "PTC:JR113030-1",
   "PTC:JR113044-1",
   "PTC:JR113046",
+  "PTC:JR113050",
+  "PTC:JR113051",
   "PTC:JR113052",
   "PTC:JR113054",
   "PTC:JR113055",
@@ -1314,7 +1318,7 @@
   "Yael Group:26060"
  ],
  "fails": {
-  "PTC": 1
+  "Yael Group": 1
  },
  "matches": [
   {
@@ -2408,6 +2412,12 @@
    "title": "Automation Engineer - Student Position",
    "location": "Ramat Gan, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4491599531/"
+  },
+  {
+   "company": "Pacaya HR Experts",
+   "title": "\ud83d\ude80 Full Stack Developer | Cybersecurity SaaS",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4491152911/"
   }
  ],
  "subs": [],
