@@ -335,6 +335,7 @@
   "LinkedIn:4478696542",
   "LinkedIn:4478763967",
   "LinkedIn:4478994867",
+  "LinkedIn:4479135601",
   "LinkedIn:4479444630",
   "LinkedIn:4479549216",
   "LinkedIn:4479645444",
@@ -389,6 +390,7 @@
   "LinkedIn:4484390239",
   "LinkedIn:4484439409",
   "LinkedIn:4484441528",
+  "LinkedIn:4484465239",
   "LinkedIn:4484969290",
   "LinkedIn:4486139574",
   "LinkedIn:4486141351",
@@ -687,6 +689,7 @@
   "LinkedIn:4490883334",
   "LinkedIn:4490884187",
   "LinkedIn:4490893389",
+  "LinkedIn:4490896571",
   "LinkedIn:4490968585",
   "LinkedIn:4490973357",
   "LinkedIn:4490974172",
@@ -758,6 +761,8 @@
   "LinkedIn:4491821104",
   "LinkedIn:4491824159",
   "LinkedIn:4491826679",
+  "LinkedIn:4491828968",
+  "LinkedIn:4491837810",
   "LinkedIn:4491850254",
   "LinkedIn:4492011100",
   "LinkedIn:4492012701",
@@ -1345,7 +1350,9 @@
   "Yael Group:26059",
   "Yael Group:26060"
  ],
- "fails": {},
+ "fails": {
+  "Infinidat": 1
+ },
  "matches": [
   {
    "company": "Mobileye",
@@ -2456,6 +2463,18 @@
    "title": "Full Stack Engineer",
    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4491826679/"
+  },
+  {
+   "company": "Cust2Mate - A2Z (NASDAQ: AZ)",
+   "title": "Junior QA Engineer- Manual",
+   "location": "Givatayim, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4491828968/"
+  },
+  {
+   "company": "Cust2Mate - A2Z (NASDAQ: AZ)",
+   "title": "Intern QA Tester- Manual",
+   "location": "Givatayim, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4491837810/"
   }
  ],
  "subs": [],
