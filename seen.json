@@ -833,6 +833,7 @@
   "Mobileye:055a3a86-a6d4-42ae-a09c-8adb41c5b383",
   "Mobileye:0568658c-174c-43ff-86c8-7a42202cbd8f",
   "Mobileye:0786ba33-80e3-4c34-a25f-44b4c5d49723",
+  "Mobileye:08dcd65b-5888-4972-98fb-a4759692a056",
   "Mobileye:0a1d7baf-bfbe-466a-b12b-05ca3936108c",
   "Mobileye:0b514132-2134-473a-bc28-9a7d55ebf0e7",
   "Mobileye:0b872f13-7ed8-4d69-aaf9-0efcb0b5b5b6",
@@ -980,6 +981,7 @@
   "Mobileye:dfa55e17-4bbd-4944-9703-044fc165159b",
   "Mobileye:e0c886ae-e178-4c78-b59c-4a20a70a1048",
   "Mobileye:e190d4bb-4ef0-4aaa-ab44-b55858a29d14",
+  "Mobileye:e30e12dd-f44c-48db-93bf-82835f5cde3d",
   "Mobileye:e58368d8-ec21-4e5e-871d-40707762b959",
   "Mobileye:e5a7fb78-7847-499a-94b8-a66033db3998",
   "Mobileye:e5d147ca-0420-4483-94ad-63e2ea8265bd",
@@ -1439,9 +1441,7 @@
   "Yael Group:26069",
   "Yael Group:26072"
  ],
- "fails": {
-  "LinkedIn": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "Mobileye",
