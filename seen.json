@@ -164,6 +164,7 @@
   "LinkedIn:4412577031",
   "LinkedIn:4417053910",
   "LinkedIn:4417591982",
+  "LinkedIn:4417965433",
   "LinkedIn:4418815019",
   "LinkedIn:4420292899",
   "LinkedIn:4422066404",
@@ -334,6 +335,7 @@
   "LinkedIn:4475664249",
   "LinkedIn:4475831010",
   "LinkedIn:4476290117",
+  "LinkedIn:4477127202",
   "LinkedIn:4477797988",
   "LinkedIn:4478172747",
   "LinkedIn:4478240278",
@@ -407,6 +409,7 @@
   "LinkedIn:4484465239",
   "LinkedIn:4484490183",
   "LinkedIn:4484795709",
+  "LinkedIn:4484796576",
   "LinkedIn:4484969290",
   "LinkedIn:4486139574",
   "LinkedIn:4486141351",
@@ -803,6 +806,7 @@
   "LinkedIn:4492073657",
   "LinkedIn:4492089155",
   "LinkedIn:4492089327",
+  "LinkedIn:4492129588",
   "LinkedIn:4492142381",
   "LinkedIn:4492148236",
   "LinkedIn:4492220179",
@@ -812,6 +816,7 @@
   "LinkedIn:4492400718",
   "LinkedIn:4492402704",
   "LinkedIn:4492409534",
+  "LinkedIn:4492425187",
   "Mobileye:0029e8b1-bdf1-4d0a-9895-7b5ee22c4837",
   "Mobileye:01a16cde-2ce4-4c80-a6df-fe56bc223816",
   "Mobileye:02a48a84-5044-42c0-b179-cda1399dbdd2",
@@ -1426,7 +1431,8 @@
   "Yael Group:26072"
  ],
  "fails": {
-  "DOU": 15
+  "DOU": 16,
+  "Yael Group": 1
  },
  "matches": [
   {
