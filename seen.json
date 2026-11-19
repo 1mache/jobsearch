@@ -153,6 +153,7 @@
   "LinkedIn:4395485118",
   "LinkedIn:4395489214",
   "LinkedIn:4399721956",
+  "LinkedIn:4401260054",
   "LinkedIn:4405966585",
   "LinkedIn:4406255122",
   "LinkedIn:4406764072",
@@ -160,6 +161,7 @@
   "LinkedIn:4407784808",
   "LinkedIn:4409715936",
   "LinkedIn:4409942047",
+  "LinkedIn:4412577031",
   "LinkedIn:4417053910",
   "LinkedIn:4417591982",
   "LinkedIn:4418815019",
@@ -248,6 +250,7 @@
   "LinkedIn:4458244264",
   "LinkedIn:4458550620",
   "LinkedIn:4458700044",
+  "LinkedIn:4458744067",
   "LinkedIn:4460764424",
   "LinkedIn:4460995698",
   "LinkedIn:4460996006",
@@ -800,12 +803,15 @@
   "LinkedIn:4492073657",
   "LinkedIn:4492089155",
   "LinkedIn:4492089327",
+  "LinkedIn:4492142381",
+  "LinkedIn:4492148236",
   "LinkedIn:4492220179",
   "LinkedIn:4492235145",
   "LinkedIn:4492290980",
   "LinkedIn:4492294528",
   "LinkedIn:4492400718",
   "LinkedIn:4492402704",
+  "LinkedIn:4492409534",
   "Mobileye:0029e8b1-bdf1-4d0a-9895-7b5ee22c4837",
   "Mobileye:01a16cde-2ce4-4c80-a6df-fe56bc223816",
   "Mobileye:02a48a84-5044-42c0-b179-cda1399dbdd2",
@@ -1246,6 +1252,14 @@
   "Nvidia:893398795650",
   "Nvidia:893398795701",
   "Nvidia:893398795715",
+  "Nvidia:893398811253",
+  "Nvidia:893398811256",
+  "Nvidia:893398811269",
+  "Nvidia:893398811270",
+  "Nvidia:893398811274",
+  "Nvidia:893398811275",
+  "Nvidia:893398811278",
+  "Nvidia:893398811296",
   "PTC:JR110649",
   "PTC:JR111744",
   "PTC:JR112145",
@@ -1410,7 +1424,9 @@
   "Yael Group:26072"
  ],
  "fails": {
-  "DOU": 13
+  "DOU": 14,
+  "PTC": 1,
+  "Intel": 1
  },
  "matches": [
   {
@@ -2570,6 +2586,18 @@
    "title": "Hardware Quality Assurance",
    "location": "Petah Tikva, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4492400718/"
+  },
+  {
+   "company": "Apple",
+   "title": "Bluetooth SW Developer Engineer in Test",
+   "location": "Herzliya, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4492142381/"
+  },
+  {
+   "company": "Elbit Systems Israel",
+   "title": "(HQA) Design Quality Engineer",
+   "location": "Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4412577031/"
   }
  ],
  "subs": [],
