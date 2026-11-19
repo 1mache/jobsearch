@@ -249,6 +249,7 @@
   "LinkedIn:4458550620",
   "LinkedIn:4458700044",
   "LinkedIn:4460764424",
+  "LinkedIn:4460995698",
   "LinkedIn:4460996006",
   "LinkedIn:4461099499",
   "LinkedIn:4461812860",
@@ -800,7 +801,9 @@
   "LinkedIn:4492089327",
   "LinkedIn:4492220179",
   "LinkedIn:4492235145",
+  "LinkedIn:4492290980",
   "LinkedIn:4492294528",
+  "LinkedIn:4492400718",
   "LinkedIn:4492402704",
   "Mobileye:0029e8b1-bdf1-4d0a-9895-7b5ee22c4837",
   "Mobileye:01a16cde-2ce4-4c80-a6df-fe56bc223816",
@@ -1403,7 +1406,8 @@
   "Yael Group:26060"
  ],
  "fails": {
-  "DOU": 9
+  "DOU": 10,
+  "PTC": 1
  },
  "matches": [
   {
@@ -2557,6 +2561,12 @@
    "title": "Software Engineer",
    "location": "Rehovot, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4491389503/"
+  },
+  {
+   "company": "HR Hadarly",
+   "title": "Hardware Quality Assurance",
+   "location": "Petah Tikva, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4492400718/"
   }
  ],
  "subs": [],
