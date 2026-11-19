@@ -340,6 +340,7 @@
   "LinkedIn:4475831010",
   "LinkedIn:4476290117",
   "LinkedIn:4477127202",
+  "LinkedIn:4477133548",
   "LinkedIn:4477797988",
   "LinkedIn:4478172747",
   "LinkedIn:4478240278",
@@ -936,6 +937,7 @@
   "Mobileye:a6cf562b-dca7-4708-9772-7539a13b9a37",
   "Mobileye:a7431f5c-1723-424f-b6a8-303d39418ecc",
   "Mobileye:a7d5dc9d-6f9f-4572-8932-71f57cc6c7db",
+  "Mobileye:a9dc5853-1894-40c8-ae40-0297a99f352e",
   "Mobileye:ac5edc03-9478-4fef-ae4a-20d2609ca6da",
   "Mobileye:ad23da3b-e74e-4b41-84b5-bb8abfa125a6",
   "Mobileye:adfee845-9356-4f68-8103-c6d24d7f3a3f",
@@ -2618,6 +2620,12 @@
    "title": "Embedded C/C++ Engineer (STM32)",
    "location": "\u041a\u0438\u0457\u0432",
    "url": "https://jobs.dou.ua/companies/quantor-device/vacancies/380428/"
+  },
+  {
+   "company": "Mobileye",
+   "title": "Algorithm Data Analyst - Objects Modeling",
+   "location": "Jerusalem, Israel",
+   "url": "https://jobs.eu.lever.co/mobileye/a9dc5853-1894-40c8-ae40-0297a99f352e"
   }
  ],
  "subs": [],
