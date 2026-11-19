@@ -1284,6 +1284,7 @@
   "PTC:JR113044-1",
   "PTC:JR113046",
   "PTC:JR113047",
+  "PTC:JR113048",
   "PTC:JR113050",
   "PTC:JR113051",
   "PTC:JR113052",
@@ -1396,7 +1397,7 @@
   "Yael Group:26060"
  ],
  "fails": {
-  "DOU": 1
+  "DOU": 2
  },
  "matches": [
   {
