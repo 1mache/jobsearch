@@ -343,6 +343,7 @@
   "LinkedIn:4475427912",
   "LinkedIn:4475527124",
   "LinkedIn:4475664249",
+  "LinkedIn:4475705895",
   "LinkedIn:4475831010",
   "LinkedIn:4476290117",
   "LinkedIn:4477127202",
@@ -394,6 +395,7 @@
   "LinkedIn:4482703094",
   "LinkedIn:4482908489",
   "LinkedIn:4483010948",
+  "LinkedIn:4483060895",
   "LinkedIn:4483136503",
   "LinkedIn:4483140291",
   "LinkedIn:4483205089",
@@ -1465,9 +1467,7 @@
   "Yael Group:26069",
   "Yael Group:26072"
  ],
- "fails": {
-  "Yael Group": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "Mobileye",
@@ -2662,6 +2662,12 @@
    "title": "Android App Developer",
    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4492469065/"
+  },
+  {
+   "company": "NVIDIA",
+   "title": "Advanced Software Development Engineer",
+   "location": "Yokneam Ilit, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4475705895/"
   }
  ],
  "subs": [],
