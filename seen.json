@@ -754,6 +754,8 @@
   "LinkedIn:4491325164",
   "LinkedIn:4491352723",
   "LinkedIn:4491375738",
+  "LinkedIn:4491381746",
+  "LinkedIn:4491389503",
   "LinkedIn:4491425819",
   "LinkedIn:4491502166",
   "LinkedIn:4491507304",
@@ -1399,8 +1401,7 @@
   "Yael Group:26060"
  ],
  "fails": {
-  "DOU": 5,
-  "Yael Group": 1
+  "DOU": 6
  },
  "matches": [
   {
@@ -2548,6 +2549,12 @@
    "title": "Module Engineering Technician for Intel Kiryat Gat",
    "location": "Israel, Kiryat-Gat / Israel",
    "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Module-Engineering-Technician-for-Intel-Kiryat-Gat_JR0287165"
+  },
+  {
+   "company": "Heights Telecom",
+   "title": "Software Engineer",
+   "location": "Rehovot, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4491389503/"
   }
  ],
  "subs": [],
