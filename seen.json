@@ -388,6 +388,7 @@
   "LinkedIn:4481735495",
   "LinkedIn:4482152132",
   "LinkedIn:4482473319",
+  "LinkedIn:4482541294",
   "LinkedIn:4482703094",
   "LinkedIn:4482908489",
   "LinkedIn:4483136503",
@@ -824,6 +825,7 @@
   "LinkedIn:4492138777",
   "LinkedIn:4492142381",
   "LinkedIn:4492148236",
+  "LinkedIn:4492196031",
   "LinkedIn:4492220179",
   "LinkedIn:4492225080",
   "LinkedIn:4492235145",
@@ -836,6 +838,7 @@
   "LinkedIn:4492431372",
   "LinkedIn:4492435878",
   "LinkedIn:4492441568",
+  "LinkedIn:4492469065",
   "Mobileye:0029e8b1-bdf1-4d0a-9895-7b5ee22c4837",
   "Mobileye:01a16cde-2ce4-4c80-a6df-fe56bc223816",
   "Mobileye:02a48a84-5044-42c0-b179-cda1399dbdd2",
@@ -1454,7 +1457,9 @@
   "Yael Group:26069",
   "Yael Group:26072"
  ],
- "fails": {},
+ "fails": {
+  "Yael Group": 1
+ },
  "matches": [
   {
    "company": "Mobileye",
@@ -2643,6 +2648,12 @@
    "title": "Software Developer",
    "location": "Israel, Tel Aviv; Israel, Raanana; Israel, Yokneam",
    "url": "https://jobs.nvidia.com/careers/job/893398256962"
+  },
+  {
+   "company": "Motorola Solutions",
+   "title": "Android App Developer",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4492469065/"
   }
  ],
  "subs": [],
