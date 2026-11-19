@@ -73,6 +73,7 @@
   "DOU:360247",
   "DOU:376737",
   "DOU:378917",
+  "DOU:380428",
   "Infinidat:17.476",
   "Infinidat:17.D69",
   "Infinidat:32.D60",
@@ -248,6 +249,7 @@
   "LinkedIn:4455916068",
   "LinkedIn:4455918437",
   "LinkedIn:4455920703",
+  "LinkedIn:4458190670",
   "LinkedIn:4458244264",
   "LinkedIn:4458550620",
   "LinkedIn:4458700044",
@@ -396,6 +398,7 @@
   "LinkedIn:4483809932",
   "LinkedIn:4483833120",
   "LinkedIn:4483868031",
+  "LinkedIn:4483869585",
   "LinkedIn:4484369993",
   "LinkedIn:4484377698",
   "LinkedIn:4484377721",
@@ -1431,9 +1434,7 @@
   "Yael Group:26069",
   "Yael Group:26072"
  ],
- "fails": {
-  "DOU": 17
- },
+ "fails": {},
  "matches": [
   {
    "company": "Mobileye",
@@ -2604,6 +2605,12 @@
    "title": "(HQA) Design Quality Engineer",
    "location": "Haifa District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4412577031/"
+  },
+  {
+   "company": "Quantor Device",
+   "title": "Embedded C/C++ Engineer (STM32)",
+   "location": "\u041a\u0438\u0457\u0432",
+   "url": "https://jobs.dou.ua/companies/quantor-device/vacancies/380428/"
   }
  ],
  "subs": [],
