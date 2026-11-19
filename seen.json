@@ -1104,6 +1104,7 @@
   "NICE:5036200101",
   "NICE:5036201101",
   "NICE:5036239101",
+  "NICE:5036267101",
   "NICE:5036271101",
   "NICE:5036387101",
   "NICE:5036472101",
@@ -1403,11 +1404,12 @@
   "Yael Group:26050",
   "Yael Group:26051",
   "Yael Group:26059",
-  "Yael Group:26060"
+  "Yael Group:26060",
+  "Yael Group:26069",
+  "Yael Group:26072"
  ],
  "fails": {
-  "DOU": 10,
-  "PTC": 1
+  "DOU": 11
  },
  "matches": [
   {
