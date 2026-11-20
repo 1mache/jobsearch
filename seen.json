@@ -799,6 +799,7 @@
   "LinkedIn:4491588258",
   "LinkedIn:4491599531",
   "LinkedIn:4491602910",
+  "LinkedIn:4491616367",
   "LinkedIn:4491617307",
   "LinkedIn:4491656214",
   "LinkedIn:4491718566",
@@ -1473,14 +1474,10 @@
   "Yael Group:26074",
   "Yael Group:26078"
  ],
- "fails": {},
+ "fails": {
+  "Yael Group": 1
+ },
  "matches": [
-  {
-   "company": "Mobileye",
-   "title": "Algorithm Developer for Objects Modeling",
-   "location": "Jerusalem, Israel",
-   "url": "https://jobs.eu.lever.co/mobileye/2a8920e0-6dc6-48a8-b8b7-2f42f432e637"
-  },
   {
    "company": "Mobileye",
    "title": "Algorithm Developer for Radar/Lidar Group",
@@ -2674,6 +2671,12 @@
    "title": "Advanced Software Development Engineer",
    "location": "Yokneam Ilit, North District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4475705895/"
+  },
+  {
+   "company": "Confidental",
+   "title": "Junior Java Developer",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4491616367/"
   }
  ],
  "subs": [],
