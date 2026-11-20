@@ -350,6 +350,7 @@
   "LinkedIn:4474792133",
   "LinkedIn:4475139324",
   "LinkedIn:4475427912",
+  "LinkedIn:4475450035",
   "LinkedIn:4475527124",
   "LinkedIn:4475664249",
   "LinkedIn:4475705895",
@@ -1504,10 +1505,7 @@
   "Yael Group:26074",
   "Yael Group:26078"
  ],
- "fails": {
-  "Yael Group": 1,
-  "LinkedIn": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "Intel",
