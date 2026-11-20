@@ -364,6 +364,7 @@
   "LinkedIn:4475479183",
   "LinkedIn:4475527124",
   "LinkedIn:4475664249",
+  "LinkedIn:4475702983",
   "LinkedIn:4475705895",
   "LinkedIn:4475831010",
   "LinkedIn:4476238301",
@@ -1216,6 +1217,7 @@
   "NICE:5037150101",
   "NICE:5040742101",
   "NICE:5043735101",
+  "NICE:5043854101",
   "Next Insurance:41330317312",
   "Next Insurance:41890451264",
   "Next Insurance:41890451712",
@@ -1529,15 +1531,9 @@
   "Yael Group:26078"
  ],
  "fails": {
-  "LinkedIn": 1
+  "Yael Group": 1
  },
  "matches": [
-  {
-   "company": "Yael Group",
-   "title": "(15986) \u05de\u05d4\u05e0\u05d3\u05e1/\u05ea \u05e4\u05d9\u05ea\u05d5\u05d7 \u05d0\u05d5\u05d8\u05d5\u05de\u05e6\u05d9\u05d4",
-   "location": "Israel",
-   "url": "https://yaelgroup.com/jobs/korn_order/16806/"
-  },
   {
    "company": "Yael Group",
    "title": "(16638) \u05de\u05ea\u05db\u05e0\u05ea/\u05ea ++c",
@@ -2731,6 +2727,12 @@
    "title": "System Chip Validation Intern",
    "location": "Petah Tikva, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4466247393/"
+  },
+  {
+   "company": "NVIDIA",
+   "title": "Advanced Software Development Engineer",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4475702983/"
   }
  ],
  "subs": [],
