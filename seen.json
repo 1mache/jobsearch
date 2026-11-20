@@ -145,6 +145,7 @@
   "LinkedIn:4377757429",
   "LinkedIn:4388067942",
   "LinkedIn:4388473159",
+  "LinkedIn:4395475358",
   "LinkedIn:4395477258",
   "LinkedIn:4395479256",
   "LinkedIn:4395481203",
@@ -193,6 +194,7 @@
   "LinkedIn:4436937664",
   "LinkedIn:4437062220",
   "LinkedIn:4437257941",
+  "LinkedIn:4437286584",
   "LinkedIn:4437325452",
   "LinkedIn:4437383686",
   "LinkedIn:4437872735",
@@ -310,9 +312,11 @@
   "LinkedIn:4466046438",
   "LinkedIn:4466102607",
   "LinkedIn:4466169218",
+  "LinkedIn:4466193851",
   "LinkedIn:4466539338",
   "LinkedIn:4468260752",
   "LinkedIn:4468604541",
+  "LinkedIn:4468632473",
   "LinkedIn:4469677242",
   "LinkedIn:4470464828",
   "LinkedIn:4470983510",
@@ -401,6 +405,7 @@
   "LinkedIn:4482703094",
   "LinkedIn:4482908489",
   "LinkedIn:4483010948",
+  "LinkedIn:4483032207",
   "LinkedIn:4483060895",
   "LinkedIn:4483136503",
   "LinkedIn:4483140291",
@@ -434,6 +439,7 @@
   "LinkedIn:4484441528",
   "LinkedIn:4484445966",
   "LinkedIn:4484465239",
+  "LinkedIn:4484487228",
   "LinkedIn:4484490183",
   "LinkedIn:4484507764",
   "LinkedIn:4484511023",
@@ -501,6 +507,7 @@
   "LinkedIn:4487689127",
   "LinkedIn:4487695953",
   "LinkedIn:4487738352",
+  "LinkedIn:4487781405",
   "LinkedIn:4487800023",
   "LinkedIn:4487801223",
   "LinkedIn:4487806082",
@@ -850,10 +857,12 @@
   "LinkedIn:4492138777",
   "LinkedIn:4492142381",
   "LinkedIn:4492148236",
+  "LinkedIn:4492187197",
   "LinkedIn:4492196031",
   "LinkedIn:4492220179",
   "LinkedIn:4492225080",
   "LinkedIn:4492235145",
+  "LinkedIn:4492286597",
   "LinkedIn:4492290980",
   "LinkedIn:4492294528",
   "LinkedIn:4492400718",
@@ -866,6 +875,7 @@
   "LinkedIn:4492448501",
   "LinkedIn:4492469065",
   "LinkedIn:4492478687",
+  "LinkedIn:4492490786",
   "LinkedIn:4492492584",
   "LinkedIn:4492553439",
   "LinkedIn:4492557915",
@@ -1494,28 +1504,8 @@
   "Yael Group:26074",
   "Yael Group:26078"
  ],
- "fails": {
-  "LinkedIn": 1
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "Nvidia",
-   "title": "Firmware Engineer",
-   "location": "Israel, Tel Aviv; Israel, Beer Sheva",
-   "url": "https://jobs.nvidia.com/careers/job/893397953674"
-  },
-  {
-   "company": "Infinidat",
-   "title": "Hardware Integration Engineer",
-   "location": "Herzliya",
-   "url": "https://www.comeet.com/jobs/infinidat/D6.003/hardware-integration-engineer/90.375"
-  },
-  {
-   "company": "Infinidat",
-   "title": "C++ Software Engineer for AI",
-   "location": "Herzliya",
-   "url": "https://www.comeet.com/jobs/infinidat/D6.003/c-software-engineer-for-ai/5C.D61"
-  },
   {
    "company": "Intel",
    "title": "Module Equipment / Operation Technician",
@@ -2697,6 +2687,24 @@
    "title": "Service & Delivery Quality Process Engineer",
    "location": "Raanana, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4484511023/"
+  },
+  {
+   "company": "Vishay Intertechnology, Inc.",
+   "title": "Test Technician",
+   "location": "Migdal HaEmek, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4483032207/"
+  },
+  {
+   "company": "GE HealthCare",
+   "title": "Advanced Manufacturing Engineer",
+   "location": "Haifa, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4468632473/"
+  },
+  {
+   "company": "Yael Korentec Technologies",
+   "title": "Software Integration Engineer",
+   "location": "Ashdod, South District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4492286597/"
   }
  ],
  "subs": [],
