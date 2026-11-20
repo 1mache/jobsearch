@@ -181,6 +181,7 @@
   "LinkedIn:4428732095",
   "LinkedIn:4428733112",
   "LinkedIn:4428770671",
+  "LinkedIn:4428917980",
   "LinkedIn:4429311891",
   "LinkedIn:4429362033",
   "LinkedIn:4432284289",
@@ -433,6 +434,7 @@
   "LinkedIn:4484445966",
   "LinkedIn:4484465239",
   "LinkedIn:4484490183",
+  "LinkedIn:4484511023",
   "LinkedIn:4484795709",
   "LinkedIn:4484796576",
   "LinkedIn:4484969290",
@@ -1488,14 +1490,10 @@
   "Yael Group:26074",
   "Yael Group:26078"
  ],
- "fails": {},
+ "fails": {
+  "Infinidat": 1
+ },
  "matches": [
-  {
-   "company": "Nvidia",
-   "title": "Hardware Validation Engineer",
-   "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893398147472"
-  },
   {
    "company": "Nvidia",
    "title": "Firmware Engineer",
@@ -2689,6 +2687,12 @@
    "title": "Quality Engineer",
    "location": "Israel",
    "url": "https://www.linkedin.com/jobs/view/4466102607/"
+  },
+  {
+   "company": "Philips",
+   "title": "Service & Delivery Quality Process Engineer",
+   "location": "Raanana, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4484511023/"
   }
  ],
  "subs": [],
