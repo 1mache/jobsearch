@@ -159,7 +159,9 @@
   "LinkedIn:4395487172",
   "LinkedIn:4395489214",
   "LinkedIn:4399721956",
+  "LinkedIn:4401122570",
   "LinkedIn:4401260054",
+  "LinkedIn:4404073933",
   "LinkedIn:4405966585",
   "LinkedIn:4406255122",
   "LinkedIn:4406764072",
@@ -317,6 +319,8 @@
   "LinkedIn:4466102607",
   "LinkedIn:4466169218",
   "LinkedIn:4466193851",
+  "LinkedIn:4466203271",
+  "LinkedIn:4466247393",
   "LinkedIn:4466539338",
   "LinkedIn:4466841629",
   "LinkedIn:4468260752",
@@ -361,6 +365,7 @@
   "LinkedIn:4475664249",
   "LinkedIn:4475705895",
   "LinkedIn:4475831010",
+  "LinkedIn:4476238301",
   "LinkedIn:4476290117",
   "LinkedIn:4477127202",
   "LinkedIn:4477133548",
@@ -459,6 +464,7 @@
   "LinkedIn:4484969290",
   "LinkedIn:4484983643",
   "LinkedIn:4484991366",
+  "LinkedIn:4484995879",
   "LinkedIn:4485208666",
   "LinkedIn:4485281107",
   "LinkedIn:4486139574",
@@ -854,6 +860,7 @@
   "LinkedIn:4491869383",
   "LinkedIn:4491878235",
   "LinkedIn:4491894150",
+  "LinkedIn:4491926879",
   "LinkedIn:4492011100",
   "LinkedIn:4492012701",
   "LinkedIn:4492016783",
@@ -1521,24 +1528,6 @@
  ],
  "fails": {},
  "matches": [
-  {
-   "company": "Next Insurance",
-   "title": "Graduate Frontend / Full Stack Software Engineer \u2013 UpNEXT Program",
-   "location": "Kfar Saba, Israel",
-   "url": "https://careers.munichre.com/en/job/kfar-saba/graduate-frontend-full-stack-software-engineer-upnext-program/3609/43610139968"
-  },
-  {
-   "company": "Yael Group",
-   "title": "ai agent \u05de\u05e4\u05ea\u05d7/\u05ea",
-   "location": "Israel",
-   "url": "https://yaelgroup.com/jobs/order/25922/"
-  },
-  {
-   "company": "Yael Group",
-   "title": "(17048) \u05de\u05d4\u05e0\u05d3\u05e1/\u05ea \u05d1\u05d3\u05d9\u05e7\u05d5\u05ea \u05d0\u05d5\u05d8\u05d5\u05de\u05d8\u05d9\u05d5\u05ea",
-   "location": "Israel",
-   "url": "https://yaelgroup.com/jobs/korn_order/17048/"
-  },
   {
    "company": "Yael Group",
    "title": "(15986) \u05de\u05d4\u05e0\u05d3\u05e1/\u05ea \u05e4\u05d9\u05ea\u05d5\u05d7 \u05d0\u05d5\u05d8\u05d5\u05de\u05e6\u05d9\u05d4",
@@ -2720,6 +2709,24 @@
    "title": "NPI Test Engineer",
    "location": "Raanana, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4477180774/"
+  },
+  {
+   "company": "Workday",
+   "title": "AI Data Quality Analyst",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4491926879/"
+  },
+  {
+   "company": "Earnix",
+   "title": "Automation Engineer - Student Position",
+   "location": "Ramat Gan, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4484995879/"
+  },
+  {
+   "company": "Marvell Technology",
+   "title": "System Chip Validation Intern",
+   "location": "Petah Tikva, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4466247393/"
   }
  ],
  "subs": [],
