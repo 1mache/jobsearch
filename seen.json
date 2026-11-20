@@ -168,6 +168,7 @@
   "LinkedIn:4417053910",
   "LinkedIn:4417591982",
   "LinkedIn:4417965433",
+  "LinkedIn:4418732495",
   "LinkedIn:4418815019",
   "LinkedIn:4420292899",
   "LinkedIn:4422066404",
@@ -305,6 +306,7 @@
   "LinkedIn:4465782237",
   "LinkedIn:4465786397",
   "LinkedIn:4466046438",
+  "LinkedIn:4466102607",
   "LinkedIn:4466169218",
   "LinkedIn:4466539338",
   "LinkedIn:4468260752",
@@ -787,8 +789,10 @@
   "LinkedIn:4491352723",
   "LinkedIn:4491375738",
   "LinkedIn:4491381746",
+  "LinkedIn:4491385948",
   "LinkedIn:4491387625",
   "LinkedIn:4491389503",
+  "LinkedIn:4491395527",
   "LinkedIn:4491425819",
   "LinkedIn:4491502166",
   "LinkedIn:4491507304",
@@ -1484,12 +1488,6 @@
  ],
  "fails": {},
  "matches": [
-  {
-   "company": "Mobileye",
-   "title": "Embedded Software Application Engineer",
-   "location": "Jerusalem, Israel",
-   "url": "https://jobs.eu.lever.co/mobileye/fddc1e14-fb29-4181-9228-2a0e12d299bc"
-  },
   {
    "company": "Nvidia",
    "title": "Hardware Validation Engineer",
@@ -2683,6 +2681,12 @@
    "title": "Software Developer",
    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4492564197/"
+  },
+  {
+   "company": "Flex",
+   "title": "Quality Engineer",
+   "location": "Israel",
+   "url": "https://www.linkedin.com/jobs/view/4466102607/"
   }
  ],
  "subs": [],
