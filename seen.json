@@ -235,12 +235,14 @@
   "LinkedIn:4446042666",
   "LinkedIn:4446854679",
   "LinkedIn:4447375709",
+  "LinkedIn:4447399257",
   "LinkedIn:4447647823",
   "LinkedIn:4448232548",
   "LinkedIn:4448836606",
   "LinkedIn:4448902528",
   "LinkedIn:4448975787",
   "LinkedIn:4449466584",
+  "LinkedIn:4450231846",
   "LinkedIn:4450452647",
   "LinkedIn:4450820092",
   "LinkedIn:4451177462",
@@ -328,6 +330,7 @@
   "LinkedIn:4466102607",
   "LinkedIn:4466169218",
   "LinkedIn:4466193851",
+  "LinkedIn:4466202317",
   "LinkedIn:4466203271",
   "LinkedIn:4466247393",
   "LinkedIn:4466273468",
@@ -1550,16 +1553,8 @@
   "Yael Group:26074",
   "Yael Group:26078"
  ],
- "fails": {
-  "Yael Group": 1
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "AppsFlyer",
-   "title": "Backend Software Engineer- 2938",
-   "location": "Herzliya, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4479697308/"
-  },
   {
    "company": "MDA Space",
    "title": "Embedded Software Engineer",
@@ -2753,6 +2748,12 @@
    "title": "Design Verification Engineer\u00a0 - Haifa",
    "location": "Haifa, Haifa District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4475961416/"
+  },
+  {
+   "company": "KLA",
+   "title": "Incoming Inspection",
+   "location": "Migdal HaEmeq, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4466202317/"
   }
  ],
  "subs": [],
