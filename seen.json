@@ -127,6 +127,7 @@
   "LinkedIn:4204803730",
   "LinkedIn:4288912418",
   "LinkedIn:4326740765",
+  "LinkedIn:4331477009",
   "LinkedIn:4361708308",
   "LinkedIn:4363077371",
   "LinkedIn:4369678841",
@@ -334,6 +335,7 @@
   "LinkedIn:4466203271",
   "LinkedIn:4466247393",
   "LinkedIn:4466273468",
+  "LinkedIn:4466280471",
   "LinkedIn:4466539338",
   "LinkedIn:4466841629",
   "LinkedIn:4468260752",
@@ -393,6 +395,7 @@
   "LinkedIn:4477411356",
   "LinkedIn:4477418013",
   "LinkedIn:4477797988",
+  "LinkedIn:4478039114",
   "LinkedIn:4478172747",
   "LinkedIn:4478240278",
   "LinkedIn:4478265438",
@@ -1553,9 +1556,7 @@
   "Yael Group:26074",
   "Yael Group:26078"
  ],
- "fails": {
-  "LinkedIn": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "MDA Space",
