@@ -1564,7 +1564,9 @@
   "Yael Group:26074",
   "Yael Group:26078"
  ],
- "fails": {},
+ "fails": {
+  "LinkedIn": 1
+ },
  "matches": [
   {
    "company": "EngRadar",
