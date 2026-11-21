@@ -161,6 +161,7 @@
   "LinkedIn:4399721956",
   "LinkedIn:4401122570",
   "LinkedIn:4401260054",
+  "LinkedIn:4403952974",
   "LinkedIn:4404073933",
   "LinkedIn:4405966585",
   "LinkedIn:4406255122",
@@ -192,6 +193,7 @@
   "LinkedIn:4429311891",
   "LinkedIn:4429362033",
   "LinkedIn:4432284289",
+  "LinkedIn:4432526254",
   "LinkedIn:4434565973",
   "LinkedIn:4434594178",
   "LinkedIn:4435116425",
@@ -237,6 +239,8 @@
   "LinkedIn:4448232548",
   "LinkedIn:4448836606",
   "LinkedIn:4448902528",
+  "LinkedIn:4448975787",
+  "LinkedIn:4449466584",
   "LinkedIn:4450452647",
   "LinkedIn:4450820092",
   "LinkedIn:4451177462",
@@ -326,6 +330,7 @@
   "LinkedIn:4466193851",
   "LinkedIn:4466203271",
   "LinkedIn:4466247393",
+  "LinkedIn:4466273468",
   "LinkedIn:4466539338",
   "LinkedIn:4466841629",
   "LinkedIn:4468260752",
@@ -372,6 +377,9 @@
   "LinkedIn:4475702983",
   "LinkedIn:4475705895",
   "LinkedIn:4475831010",
+  "LinkedIn:4475956273",
+  "LinkedIn:4475960874",
+  "LinkedIn:4475961416",
   "LinkedIn:4476238301",
   "LinkedIn:4476290117",
   "LinkedIn:4477127202",
@@ -1542,29 +1550,8 @@
   "Yael Group:26074",
   "Yael Group:26078"
  ],
- "fails": {
-  "LinkedIn": 7,
-  "Yael Group": 1
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "ERGO NEXT Insurance",
-   "title": "Backend Software Engineer",
-   "location": "Kfar Saba, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4487641697/"
-  },
-  {
-   "company": "Corgi",
-   "title": "Software Engineer (Operations Team)",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4486688627/"
-  },
-  {
-   "company": "ZEDGE",
-   "title": "Junior Full Stack Engineer",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4486694212/"
-  },
   {
    "company": "AppsFlyer",
    "title": "Backend Software Engineer- 2938",
@@ -2746,6 +2733,24 @@
    "title": "Flight Test Engineer",
    "location": "Modiin-Maccabim-Reut, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4412562592/"
+  },
+  {
+   "company": "KLA",
+   "title": "Customer Acceptance Engineer",
+   "location": "Migdal HaEmeq, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4466273468/"
+  },
+  {
+   "company": "Altera",
+   "title": "Post Silicon and System Validation Engineer Student",
+   "location": "Jerusalem District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4432526254/"
+  },
+  {
+   "company": "Qualcomm",
+   "title": "Design Verification Engineer\u00a0 - Haifa",
+   "location": "Haifa, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4475961416/"
   }
  ],
  "subs": [],
