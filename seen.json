@@ -170,6 +170,7 @@
   "LinkedIn:4407784808",
   "LinkedIn:4409715936",
   "LinkedIn:4409942047",
+  "LinkedIn:4412562592",
   "LinkedIn:4412577031",
   "LinkedIn:4417053910",
   "LinkedIn:4417591982",
@@ -1541,18 +1542,8 @@
   "Yael Group:26074",
   "Yael Group:26078"
  ],
- "fails": {
-  "Red Hat": 14,
-  "PTC": 13,
-  "Intel": 13
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "GE HealthCare",
-   "title": "Software Engineer- C++",
-   "location": "Haifa, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4435116425/"
-  },
   {
    "company": "ERGO NEXT Insurance",
    "title": "Backend Software Engineer",
@@ -2746,6 +2737,12 @@
    "title": "2027 Software Dev Engineer Intern - Haifa, Israel",
    "location": "Haifa, Haifa District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4485222436/"
+  },
+  {
+   "company": "Elbit Systems Israel",
+   "title": "Flight Test Engineer",
+   "location": "Modiin-Maccabim-Reut, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4412562592/"
   }
  ],
  "subs": [],
