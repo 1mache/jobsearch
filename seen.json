@@ -196,6 +196,7 @@
   "LinkedIn:4429362033",
   "LinkedIn:4432284289",
   "LinkedIn:4432526254",
+  "LinkedIn:4432854139",
   "LinkedIn:4434565973",
   "LinkedIn:4434594178",
   "LinkedIn:4435116425",
@@ -250,6 +251,7 @@
   "LinkedIn:4449749779",
   "LinkedIn:4450231846",
   "LinkedIn:4450452647",
+  "LinkedIn:4450504285",
   "LinkedIn:4450820092",
   "LinkedIn:4451177462",
   "LinkedIn:4452260085",
@@ -1569,10 +1571,7 @@
   "Yael Group:26074",
   "Yael Group:26078"
  ],
- "fails": {
-  "LinkedIn": 2,
-  "Yael Group": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "EngRadar",
