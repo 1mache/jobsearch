@@ -164,6 +164,7 @@
   "LinkedIn:4404073933",
   "LinkedIn:4405966585",
   "LinkedIn:4406255122",
+  "LinkedIn:4406552476",
   "LinkedIn:4406764072",
   "LinkedIn:4406926160",
   "LinkedIn:4407784808",
@@ -273,6 +274,7 @@
   "LinkedIn:4458700044",
   "LinkedIn:4458744067",
   "LinkedIn:4458748974",
+  "LinkedIn:4460672969",
   "LinkedIn:4460764424",
   "LinkedIn:4460995698",
   "LinkedIn:4460996006",
@@ -470,6 +472,7 @@
   "LinkedIn:4484991366",
   "LinkedIn:4484995879",
   "LinkedIn:4485208666",
+  "LinkedIn:4485222436",
   "LinkedIn:4485281107",
   "LinkedIn:4486139574",
   "LinkedIn:4486141351",
@@ -1539,18 +1542,11 @@
   "Yael Group:26078"
  ],
  "fails": {
-  "Red Hat": 12,
-  "PTC": 11,
-  "Intel": 11,
-  "LinkedIn": 2
+  "Red Hat": 13,
+  "PTC": 12,
+  "Intel": 12
  },
  "matches": [
-  {
-   "company": "Yael Group",
-   "title": "(16274) \u05de\u05d4\u05e0\u05d3\u05e1/\u05ea \u05e4\u05d9\u05ea\u05d5\u05d7 \u05d0\u05d5\u05d8\u05d5\u05de\u05e6\u05d9\u05d4",
-   "location": "Israel",
-   "url": "https://yaelgroup.com/jobs/korn_order/16274/"
-  },
   {
    "company": "GE HealthCare",
    "title": "Software Engineer- C++",
@@ -2744,6 +2740,12 @@
    "title": "24298 - System Tester",
    "location": "Karmiel, North District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4487790143/"
+  },
+  {
+   "company": "Amazon",
+   "title": "2027 Software Dev Engineer Intern - Haifa, Israel",
+   "location": "Haifa, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4485222436/"
   }
  ],
  "subs": [],
