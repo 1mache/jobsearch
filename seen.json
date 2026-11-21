@@ -1539,9 +1539,9 @@
   "Yael Group:26078"
  ],
  "fails": {
-  "Red Hat": 4,
-  "PTC": 3,
-  "Intel": 3
+  "Red Hat": 5,
+  "PTC": 4,
+  "Intel": 4
  },
  "matches": [
   {
