@@ -163,6 +163,7 @@
   "LinkedIn:4399721956",
   "LinkedIn:4401122570",
   "LinkedIn:4401260054",
+  "LinkedIn:4403681435",
   "LinkedIn:4403952974",
   "LinkedIn:4404073933",
   "LinkedIn:4405966585",
@@ -347,7 +348,9 @@
   "LinkedIn:4466280471",
   "LinkedIn:4466539338",
   "LinkedIn:4466841629",
+  "LinkedIn:4466919007",
   "LinkedIn:4467842313",
+  "LinkedIn:4468020862",
   "LinkedIn:4468260752",
   "LinkedIn:4468604541",
   "LinkedIn:4468632473",
@@ -1574,9 +1577,7 @@
   "Yael Group:26074",
   "Yael Group:26078"
  ],
- "fails": {
-  "Infinidat": 2
- },
+ "fails": {},
  "matches": [
   {
    "company": "EngRadar",
