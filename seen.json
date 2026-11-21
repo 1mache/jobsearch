@@ -531,6 +531,7 @@
   "LinkedIn:4487695953",
   "LinkedIn:4487738352",
   "LinkedIn:4487781405",
+  "LinkedIn:4487790143",
   "LinkedIn:4487800023",
   "LinkedIn:4487801223",
   "LinkedIn:4487806082",
@@ -1370,6 +1371,7 @@
   "Nvidia:893398811383",
   "Nvidia:893398811435",
   "Nvidia:893398847899",
+  "Nvidia:893398847910",
   "PTC:JR110649",
   "PTC:JR111744",
   "PTC:JR112145",
@@ -1536,16 +1538,8 @@
   "Yael Group:26074",
   "Yael Group:26078"
  ],
- "fails": {
-  "LinkedIn": 3
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "Yael Group",
-   "title": "(16638) \u05de\u05ea\u05db\u05e0\u05ea/\u05ea ++c",
-   "location": "Israel",
-   "url": "https://yaelgroup.com/jobs/korn_order/16638/"
-  },
   {
    "company": "Yael Group",
    "title": "(16274) \u05de\u05d4\u05e0\u05d3\u05e1/\u05ea \u05e4\u05d9\u05ea\u05d5\u05d7 \u05d0\u05d5\u05d8\u05d5\u05de\u05e6\u05d9\u05d4",
@@ -2739,6 +2733,12 @@
    "title": "Advanced Software Development Engineer",
    "location": "Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4475702983/"
+  },
+  {
+   "company": "QualityAI",
+   "title": "24298 - System Tester",
+   "location": "Karmiel, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4487790143/"
   }
  ],
  "subs": [],
