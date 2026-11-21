@@ -244,6 +244,7 @@
   "LinkedIn:4448836606",
   "LinkedIn:4448902528",
   "LinkedIn:4448975787",
+  "LinkedIn:4449107701",
   "LinkedIn:4449466584",
   "LinkedIn:4450231846",
   "LinkedIn:4450452647",
@@ -387,6 +388,8 @@
   "LinkedIn:4475956273",
   "LinkedIn:4475960874",
   "LinkedIn:4475961416",
+  "LinkedIn:4476236358",
+  "LinkedIn:4476237284",
   "LinkedIn:4476238301",
   "LinkedIn:4476290117",
   "LinkedIn:4477127202",
@@ -485,6 +488,7 @@
   "LinkedIn:4484511023",
   "LinkedIn:4484795709",
   "LinkedIn:4484796576",
+  "LinkedIn:4484861038",
   "LinkedIn:4484969290",
   "LinkedIn:4484983643",
   "LinkedIn:4484991366",
@@ -1562,12 +1566,6 @@
  ],
  "fails": {},
  "matches": [
-  {
-   "company": "MDA Space",
-   "title": "Embedded Software Engineer",
-   "location": "Rehovot, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4422723139/"
-  },
   {
    "company": "EngRadar",
    "title": "Software Engineer, Cloud Platforms",
@@ -2761,6 +2759,12 @@
    "title": "Incoming Inspection",
    "location": "Migdal HaEmeq, North District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4466202317/"
+  },
+  {
+   "company": "Google",
+   "title": "Software Engineer II, Search AI Answers Quality",
+   "location": "Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4484861038/"
   }
  ],
  "subs": [],
