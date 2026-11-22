@@ -181,6 +181,7 @@
   "LinkedIn:4417591982",
   "LinkedIn:4417965433",
   "LinkedIn:4418732495",
+  "LinkedIn:4418776535",
   "LinkedIn:4418815019",
   "LinkedIn:4420292899",
   "LinkedIn:4422066404",
@@ -944,6 +945,8 @@
   "LinkedIn:4492350472",
   "LinkedIn:4492351291",
   "LinkedIn:4492352310",
+  "LinkedIn:4492353309",
+  "LinkedIn:4492354305",
   "LinkedIn:4492356037",
   "LinkedIn:4492356140",
   "LinkedIn:4492359103",
@@ -1607,9 +1610,7 @@
   "Yael Group:26088",
   "Yael Group:26090"
  ],
- "fails": {
-  "Infinidat": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "JFrog",
