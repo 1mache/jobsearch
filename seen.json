@@ -241,6 +241,7 @@
   "LinkedIn:4445349313",
   "LinkedIn:4445619017",
   "LinkedIn:4445675230",
+  "LinkedIn:4445734184",
   "LinkedIn:4445736569",
   "LinkedIn:4445742111",
   "LinkedIn:4445837706",
@@ -891,6 +892,7 @@
   "LinkedIn:4491576990",
   "LinkedIn:4491588258",
   "LinkedIn:4491599531",
+  "LinkedIn:4491602113",
   "LinkedIn:4491602910",
   "LinkedIn:4491616367",
   "LinkedIn:4491617307",
@@ -947,12 +949,14 @@
   "LinkedIn:4492339983",
   "LinkedIn:4492341567",
   "LinkedIn:4492342666",
+  "LinkedIn:4492344804",
   "LinkedIn:4492348389",
   "LinkedIn:4492350472",
   "LinkedIn:4492351291",
   "LinkedIn:4492352310",
   "LinkedIn:4492353309",
   "LinkedIn:4492354305",
+  "LinkedIn:4492355376",
   "LinkedIn:4492356037",
   "LinkedIn:4492356140",
   "LinkedIn:4492359103",
@@ -987,6 +991,7 @@
   "LinkedIn:4493332400",
   "LinkedIn:4493338246",
   "LinkedIn:4493358735",
+  "LinkedIn:4493501156",
   "Mobileye:0029e8b1-bdf1-4d0a-9895-7b5ee22c4837",
   "Mobileye:01a16cde-2ce4-4c80-a6df-fe56bc223816",
   "Mobileye:02a48a84-5044-42c0-b179-cda1399dbdd2",
@@ -1622,12 +1627,6 @@
  ],
  "fails": {},
  "matches": [
-  {
-   "company": "Moveo Source",
-   "title": "Manual QA Engineer",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4487645403/"
-  },
   {
    "company": "Yael Korentec Technologies",
    "title": "QA Automation Engineer",
@@ -2821,6 +2820,12 @@
    "title": "Embedded Software Engineer, EFA Team",
    "location": "IL, Haifa",
    "url": "https://www.amazon.jobs/en/jobs/10611003/embedded-software-engineer-efa-team"
+  },
+  {
+   "company": "Cato Networks",
+   "title": "Automation Engineer - Networking",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4492344804/"
   }
  ],
  "subs": [],
