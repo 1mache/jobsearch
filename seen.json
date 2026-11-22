@@ -1008,6 +1008,7 @@
   "LinkedIn:4493332400",
   "LinkedIn:4493338246",
   "LinkedIn:4493358735",
+  "LinkedIn:4493368928",
   "LinkedIn:4493369166",
   "LinkedIn:4493375267",
   "LinkedIn:4493377367",
@@ -1650,9 +1651,7 @@
   "Yael Group:26088",
   "Yael Group:26090"
  ],
- "fails": {
-  "Yael Group": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "ZEDGE",
