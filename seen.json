@@ -286,6 +286,7 @@
   "LinkedIn:4455918437",
   "LinkedIn:4455920703",
   "LinkedIn:4457645660",
+  "LinkedIn:4457760547",
   "LinkedIn:4457953386",
   "LinkedIn:4458190670",
   "LinkedIn:4458244264",
@@ -1581,15 +1582,9 @@
   "Yael Group:26078"
  ],
  "fails": {
-  "LinkedIn": 3
+  "Yael Group": 1
  },
  "matches": [
-  {
-   "company": "EngRadar",
-   "title": "Software Engineer, Cloud Platforms",
-   "location": "Yokneam Ilit, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4488800238/"
-  },
   {
    "company": "Lev Hai Genetics",
    "title": "Genomic AI Engineer",
@@ -2783,6 +2778,12 @@
    "title": "Software Engineer II, Search AI Answers Quality",
    "location": "Haifa District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4484861038/"
+  },
+  {
+   "company": "Elbit Systems Israel",
+   "title": "\u05d4\u05e0\u05d3\u05e1\u05d0\u05d9.\u05ea \u05dc\u05ea\u05d7\u05d6\u05d5\u05e7\u05ea \u05de\u05ea\u05e7\u05e0\u05d9 \u05d1\u05d3\u05d9\u05e7\u05d4",
+   "location": "Yavne, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4457760547/"
   }
  ],
  "subs": [],
