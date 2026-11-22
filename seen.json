@@ -65,6 +65,7 @@
   "Amazon:10605546",
   "Amazon:10607861",
   "Amazon:10607880",
+  "Amazon:10611003",
   "Amazon:3038930",
   "Amazon:3138774",
   "Amazon:3147697",
@@ -90,6 +91,8 @@
   "Infinidat:AE.C62",
   "Infinidat:BD.B6D",
   "Infinidat:C0.E63",
+  "Infinidat:C5.57B",
+  "Infinidat:C5.57D",
   "Infinidat:C6.D60",
   "Infinidat:C6.D61",
   "Infinidat:FD.F6B",
@@ -981,6 +984,7 @@
   "LinkedIn:4493282959",
   "LinkedIn:4493317692",
   "LinkedIn:4493324564",
+  "LinkedIn:4493332400",
   "LinkedIn:4493338246",
   "LinkedIn:4493358735",
   "Mobileye:0029e8b1-bdf1-4d0a-9895-7b5ee22c4837",
@@ -1616,12 +1620,6 @@
  ],
  "fails": {},
  "matches": [
-  {
-   "company": "JFrog",
-   "title": "QA Engineer, Salesforce",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4487651176/"
-  },
   {
    "company": "Moveo Source",
    "title": "Manual QA Engineer",
@@ -2815,6 +2813,12 @@
    "title": "QA Automation Engineer",
    "location": "Rosh HaAyin, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4493324564/"
+  },
+  {
+   "company": "Amazon",
+   "title": "Embedded Software Engineer, EFA Team",
+   "location": "IL, Haifa",
+   "url": "https://www.amazon.jobs/en/jobs/10611003/embedded-software-engineer-efa-team"
   }
  ],
  "subs": [],
