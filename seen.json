@@ -1012,6 +1012,7 @@
   "LinkedIn:4493358735",
   "LinkedIn:4493368928",
   "LinkedIn:4493369166",
+  "LinkedIn:4493370875",
   "LinkedIn:4493375267",
   "LinkedIn:4493377367",
   "LinkedIn:4493381275",
@@ -1656,12 +1657,6 @@
  ],
  "fails": {},
  "matches": [
-  {
-   "company": "ZEDGE",
-   "title": "Junior Full Stack Developer (QA Automation)",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4486683593/"
-  },
   {
    "company": "Elbit Systems Israel",
    "title": "\u05de\u05d4\u05e0\u05d3\u05e1.\u05ea \u05d0\u05d9\u05db\u05d5\u05ea",
@@ -2855,6 +2850,12 @@
    "title": "23329 - System QA tester",
    "location": "Yokneam Ilit, North District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4493377367/"
+  },
+  {
+   "company": "Annapurna Labs",
+   "title": "Embedded Software Engineer, EFA Team",
+   "location": "Haifa, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4493370875/"
   }
  ],
  "subs": [],
