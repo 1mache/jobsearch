@@ -1017,6 +1017,7 @@
   "LinkedIn:4493377367",
   "LinkedIn:4493381275",
   "LinkedIn:4493387308",
+  "LinkedIn:4493397122",
   "LinkedIn:4493501156",
   "LinkedIn:4493501421",
   "LinkedIn:4493509127",
@@ -1655,9 +1656,7 @@
   "Yael Group:26088",
   "Yael Group:26090"
  ],
- "fails": {
-  "LinkedIn": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "Elbit Systems Israel",
