@@ -954,9 +954,11 @@
   "LinkedIn:4492853864",
   "LinkedIn:4492906039",
   "LinkedIn:4492913012",
+  "LinkedIn:4493161878",
   "LinkedIn:4493207238",
   "LinkedIn:4493273992",
   "LinkedIn:4493282959",
+  "LinkedIn:4493317692",
   "Mobileye:0029e8b1-bdf1-4d0a-9895-7b5ee22c4837",
   "Mobileye:01a16cde-2ce4-4c80-a6df-fe56bc223816",
   "Mobileye:02a48a84-5044-42c0-b179-cda1399dbdd2",
@@ -1582,22 +1584,8 @@
   "Yael Group:26074",
   "Yael Group:26078"
  ],
- "fails": {
-  "Yael Group": 2
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "Lev Hai Genetics",
-   "title": "Genomic AI Engineer",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4486697599/"
-  },
-  {
-   "company": "NVIDIA",
-   "title": "Software Design Engineer - SONiC Group",
-   "location": "Raanana, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4395482230/"
-  },
   {
    "company": "Lev Hai Genetics",
    "title": "React Native Developer | Innovative Biotech Company",
@@ -2785,6 +2773,18 @@
    "title": "\u05d4\u05e0\u05d3\u05e1\u05d0\u05d9.\u05ea \u05dc\u05ea\u05d7\u05d6\u05d5\u05e7\u05ea \u05de\u05ea\u05e7\u05e0\u05d9 \u05d1\u05d3\u05d9\u05e7\u05d4",
    "location": "Yavne, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4457760547/"
+  },
+  {
+   "company": "INGIMA",
+   "title": "QA Engineer \u2013 Web & Mobile (5516)",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4493317692/"
+  },
+  {
+   "company": "Altshuler Shaham",
+   "title": "QA Engineer & Production Support 198801",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4493161878/"
   }
  ],
  "subs": [],
