@@ -265,6 +265,7 @@
   "LinkedIn:4450231846",
   "LinkedIn:4450452647",
   "LinkedIn:4450504285",
+  "LinkedIn:4450508019",
   "LinkedIn:4450820092",
   "LinkedIn:4451177462",
   "LinkedIn:4452260085",
@@ -1006,6 +1007,7 @@
   "LinkedIn:4493369166",
   "LinkedIn:4493375267",
   "LinkedIn:4493501156",
+  "LinkedIn:4493501421",
   "Mobileye:0029e8b1-bdf1-4d0a-9895-7b5ee22c4837",
   "Mobileye:01a16cde-2ce4-4c80-a6df-fe56bc223816",
   "Mobileye:02a48a84-5044-42c0-b179-cda1399dbdd2",
@@ -1640,9 +1642,7 @@
   "Yael Group:26088",
   "Yael Group:26090"
  ],
- "fails": {
-  "Yael Group": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "INGIMA",
