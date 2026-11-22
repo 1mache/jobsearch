@@ -963,6 +963,7 @@
   "LinkedIn:4492356037",
   "LinkedIn:4492356140",
   "LinkedIn:4492359103",
+  "LinkedIn:4492362213",
   "LinkedIn:4492400718",
   "LinkedIn:4492402704",
   "LinkedIn:4492409534",
@@ -1324,6 +1325,7 @@
   "Nvidia:893378852867",
   "Nvidia:893382576389",
   "Nvidia:893383731678",
+  "Nvidia:893391945660",
   "Nvidia:893392491432",
   "Nvidia:893392884086",
   "Nvidia:893392914910",
@@ -1632,12 +1634,6 @@
  ],
  "fails": {},
  "matches": [
-  {
-   "company": "Yael Korentec Technologies",
-   "title": "QA Automation Engineer",
-   "location": "North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4483383155/"
-  },
   {
    "company": "INGIMA",
    "title": "QA Engineer \u2013 Web & Mobile (5516)",
@@ -2831,6 +2827,12 @@
    "title": "Automation Engineer - Networking",
    "location": "Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4492344804/"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Laser Development PhD Student",
+   "location": "Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893391945660"
   }
  ],
  "subs": [],
