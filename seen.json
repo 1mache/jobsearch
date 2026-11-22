@@ -1581,7 +1581,9 @@
   "Yael Group:26074",
   "Yael Group:26078"
  ],
- "fails": {},
+ "fails": {
+  "Yael Group": 1
+ },
  "matches": [
   {
    "company": "Lev Hai Genetics",
