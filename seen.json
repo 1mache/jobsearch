@@ -556,6 +556,7 @@
   "LinkedIn:4486139399",
   "LinkedIn:4486139574",
   "LinkedIn:4486141351",
+  "LinkedIn:4486181069",
   "LinkedIn:4486189435",
   "LinkedIn:4486193515",
   "LinkedIn:4486195348",
@@ -1068,6 +1069,8 @@
   "LinkedIn:4493641086",
   "LinkedIn:4493654988",
   "LinkedIn:4493655736",
+  "LinkedIn:4493668736",
+  "LinkedIn:4493686821",
   "LinkedIn:4493735445",
   "LinkedIn:4493744741",
   "LinkedIn:4493789016",
@@ -1727,18 +1730,6 @@
  ],
  "fails": {},
  "matches": [
-  {
-   "company": "ISCAR ISRAEL",
-   "title": "Software Engineer",
-   "location": "Migdal Tefen, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4445675230/"
-  },
-  {
-   "company": "NVIDIA",
-   "title": "Software Verification Engineer",
-   "location": "Yokneam Ilit, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4461923595/"
-  },
   {
    "company": "QualityAI",
    "title": "24297 - Test Automation Developer",
@@ -2926,6 +2917,18 @@
    "title": "Backend Software Engineer \u2013 Inference Pipelines",
    "location": "Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4492601948/"
+  },
+  {
+   "company": "Ping Identity",
+   "title": "Software Quality Engineer",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4486181069/"
+  },
+  {
+   "company": "Cisco",
+   "title": "Junior System QA Engineer- ETR- Israel",
+   "location": "Caesarea, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4493668736/"
   }
  ],
  "subs": [],
