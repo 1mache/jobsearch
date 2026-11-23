@@ -306,6 +306,7 @@
   "LinkedIn:4458190670",
   "LinkedIn:4458203432",
   "LinkedIn:4458244264",
+  "LinkedIn:4458301880",
   "LinkedIn:4458550620",
   "LinkedIn:4458700044",
   "LinkedIn:4458744067",
@@ -1667,7 +1668,9 @@
   "Yael Group:26088",
   "Yael Group:26090"
  ],
- "fails": {},
+ "fails": {
+  "Yael Group": 1
+ },
  "matches": [
   {
    "company": "Flex",
