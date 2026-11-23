@@ -454,6 +454,7 @@
   "LinkedIn:4479645444",
   "LinkedIn:4479697308",
   "LinkedIn:4479772260",
+  "LinkedIn:4479812963",
   "LinkedIn:4479920675",
   "LinkedIn:4479923740",
   "LinkedIn:4479964657",
@@ -534,6 +535,8 @@
   "LinkedIn:4484991366",
   "LinkedIn:4484995879",
   "LinkedIn:4485110375",
+  "LinkedIn:4485190589",
+  "LinkedIn:4485199962",
   "LinkedIn:4485208666",
   "LinkedIn:4485222436",
   "LinkedIn:4485281107",
@@ -1037,6 +1040,7 @@
   "LinkedIn:4493603553",
   "LinkedIn:4493617339",
   "LinkedIn:4493625376",
+  "LinkedIn:4493637383",
   "LinkedIn:4493641086",
   "LinkedIn:4493735445",
   "Mobileye:0029e8b1-bdf1-4d0a-9895-7b5ee22c4837",
@@ -1685,9 +1689,7 @@
   "Yael Group:26088",
   "Yael Group:26090"
  ],
- "fails": {
-  "LinkedIn": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "Yael Korentec Technologies",
