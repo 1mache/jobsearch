@@ -130,6 +130,7 @@
   "Intel:JR0289237",
   "Intel:JR0289256-1",
   "Intel:JR0289260",
+  "Intel:JR0289366-1",
   "Intel:JR0289541",
   "LinkedIn:3951420920",
   "LinkedIn:4204803730",
@@ -433,11 +434,13 @@
   "LinkedIn:4477137290",
   "LinkedIn:4477164539",
   "LinkedIn:4477180774",
+  "LinkedIn:4477255634",
   "LinkedIn:4477411356",
   "LinkedIn:4477418013",
   "LinkedIn:4477797988",
   "LinkedIn:4478039114",
   "LinkedIn:4478094694",
+  "LinkedIn:4478097851",
   "LinkedIn:4478172747",
   "LinkedIn:4478240278",
   "LinkedIn:4478265438",
@@ -543,6 +546,7 @@
   "LinkedIn:4485208666",
   "LinkedIn:4485222436",
   "LinkedIn:4485281107",
+  "LinkedIn:4486139399",
   "LinkedIn:4486139574",
   "LinkedIn:4486141351",
   "LinkedIn:4486189435",
@@ -989,6 +993,7 @@
   "LinkedIn:4492361269",
   "LinkedIn:4492362213",
   "LinkedIn:4492366956",
+  "LinkedIn:4492380432",
   "LinkedIn:4492385437",
   "LinkedIn:4492386823",
   "LinkedIn:4492389290",
@@ -1044,9 +1049,11 @@
   "LinkedIn:4493603553",
   "LinkedIn:4493617339",
   "LinkedIn:4493625376",
+  "LinkedIn:4493635519",
   "LinkedIn:4493637383",
   "LinkedIn:4493641086",
   "LinkedIn:4493735445",
+  "LinkedIn:4493744741",
   "LinkedIn:4493789016",
   "Mobileye:0029e8b1-bdf1-4d0a-9895-7b5ee22c4837",
   "Mobileye:01a16cde-2ce4-4c80-a6df-fe56bc223816",
@@ -1698,24 +1705,6 @@
  ],
  "fails": {},
  "matches": [
-  {
-   "company": "VEXARA",
-   "title": "Creative DSP Engineer",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4487119196/"
-  },
-  {
-   "company": "Wayve",
-   "title": "Software Engineer, Embedded Automotive Platform",
-   "location": "Herzliya, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4487120875/"
-  },
-  {
-   "company": "Mobileye",
-   "title": "Experience Python Developer",
-   "location": "Jerusalem, Israel",
-   "url": "https://jobs.eu.lever.co/mobileye/a262af21-b179-42a9-b8e4-1b1a32eb66f4"
-  },
   {
    "company": "ERGO NEXT Insurance",
    "title": "Backend Software Engineer",
@@ -2897,6 +2886,24 @@
    "title": "Cloud Software Engineer, Annapurna Labs",
    "location": "IL, Haifa",
    "url": "https://www.amazon.jobs/en/jobs/10611239/cloud-software-engineer-annapurna-labs"
+  },
+  {
+   "company": "Intel",
+   "title": "Industrial Engineering and Management Student",
+   "location": "Israel, Kiryat-Gat / Israel",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Industrial-Engineering-and-Management-Student_JR0289366-1"
+  },
+  {
+   "company": "Gotfriends",
+   "title": ".NET Developer",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4492380432/"
+  },
+  {
+   "company": "Mobileye",
+   "title": "Image Quality Verification and Validation Engineer",
+   "location": "Jerusalem District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4493744741/"
   }
  ],
  "subs": [],
