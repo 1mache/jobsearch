@@ -1333,6 +1333,7 @@
   "NICE:5036476101",
   "NICE:5037150101",
   "NICE:5040742101",
+  "NICE:5042073101",
   "NICE:5043735101",
   "NICE:5043854101",
   "Next Insurance:41330317312",
@@ -1657,9 +1658,7 @@
   "Yael Group:26088",
   "Yael Group:26090"
  ],
- "fails": {
-  "Yael Group": 2
- },
+ "fails": {},
  "matches": [
   {
    "company": "Elbit Systems Israel",
