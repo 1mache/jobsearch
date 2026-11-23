@@ -1078,6 +1078,7 @@
   "Mobileye:4cd24395-1569-45f1-ae0b-ea11fe97c199",
   "Mobileye:4d129447-0cad-4b11-9825-e86b8fe09e47",
   "Mobileye:4defafe4-48ba-444b-8037-a56119c0956d",
+  "Mobileye:4e512957-1993-4606-bd4e-4f271c38943b",
   "Mobileye:570619b3-b8ec-478c-916a-04c588feb434",
   "Mobileye:58a5fc1c-dc5c-4ac3-958e-f814eb8a5271",
   "Mobileye:5a7ec5bf-3d6c-4460-9320-61583c09a76d",
@@ -1661,16 +1662,8 @@
   "Yael Group:26088",
   "Yael Group:26090"
  ],
- "fails": {
-  "LinkedIn": 1
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "Elbit Systems Israel",
-   "title": "\u05de\u05d4\u05e0\u05d3\u05e1.\u05ea \u05d0\u05d9\u05db\u05d5\u05ea",
-   "location": "Yavne, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4477797988/"
-  },
   {
    "company": "Flex",
    "title": "Quality Engineer",
@@ -2864,6 +2857,12 @@
    "title": "Embedded Software Engineer, EFA Team",
    "location": "Haifa, Haifa District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4493370875/"
+  },
+  {
+   "company": "Mobileye",
+   "title": "Image Quality Verification and Validation Engineer",
+   "location": "Jerusalem, Israel",
+   "url": "https://jobs.eu.lever.co/mobileye/4e512957-1993-4606-bd4e-4f271c38943b"
   }
  ],
  "subs": [],
