@@ -1485,6 +1485,7 @@
   "Nvidia:893398811435",
   "Nvidia:893398847899",
   "Nvidia:893398847910",
+  "Nvidia:893398874156",
   "PTC:JR110649",
   "PTC:JR111744",
   "PTC:JR112145",
@@ -1656,7 +1657,9 @@
   "Yael Group:26088",
   "Yael Group:26090"
  ],
- "fails": {},
+ "fails": {
+  "LinkedIn": 1
+ },
  "matches": [
   {
    "company": "Elbit Systems Israel",
