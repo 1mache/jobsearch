@@ -1071,7 +1071,9 @@
   "LinkedIn:4493654988",
   "LinkedIn:4493655736",
   "LinkedIn:4493668736",
+  "LinkedIn:4493681789",
   "LinkedIn:4493686821",
+  "LinkedIn:4493687145",
   "LinkedIn:4493735445",
   "LinkedIn:4493744741",
   "LinkedIn:4493789016",
@@ -1729,7 +1731,9 @@
   "Yael Group:26088",
   "Yael Group:26090"
  ],
- "fails": {},
+ "fails": {
+  "Yael Group": 1
+ },
  "matches": [
   {
    "company": "QualityAI",
