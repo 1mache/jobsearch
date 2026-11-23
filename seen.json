@@ -66,6 +66,7 @@
   "Amazon:10607861",
   "Amazon:10607880",
   "Amazon:10611003",
+  "Amazon:10611215",
   "Amazon:3038930",
   "Amazon:3138774",
   "Amazon:3147697",
@@ -1350,6 +1351,7 @@
   "NICE:5037150101",
   "NICE:5040742101",
   "NICE:5040770101",
+  "NICE:5041250101",
   "NICE:5042073101",
   "NICE:5042149101",
   "NICE:5043735101",
@@ -1384,6 +1386,7 @@
   "Nvidia:893395478487",
   "Nvidia:893395525951",
   "Nvidia:893395620205",
+  "Nvidia:893395668119",
   "Nvidia:893395672300",
   "Nvidia:893396024552",
   "Nvidia:893396228481",
@@ -1682,12 +1685,6 @@
  ],
  "fails": {},
  "matches": [
-  {
-   "company": "Cyera",
-   "title": "Automation Infrastructure Engineer",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4483539100/"
-  },
   {
    "company": "Yael Korentec Technologies",
    "title": "Quality Control Inspector",
@@ -2881,6 +2878,12 @@
    "title": "V&V Engineer",
    "location": "Caesarea, Haifa District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4492393370/"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Engineer Student, Virtual Platforms, Annapurna Labs",
+   "location": "IL, Tel Aviv",
+   "url": "https://www.amazon.jobs/en/jobs/10611215/software-engineer-student-virtual-platforms-annapurna-labs"
   }
  ],
  "subs": [],
