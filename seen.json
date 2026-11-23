@@ -1572,6 +1572,7 @@
   "PTC:JR113046",
   "PTC:JR113047",
   "PTC:JR113048",
+  "PTC:JR113049",
   "PTC:JR113050",
   "PTC:JR113051",
   "PTC:JR113052",
@@ -1694,7 +1695,9 @@
   "Yael Group:26088",
   "Yael Group:26090"
  ],
- "fails": {},
+ "fails": {
+  "LinkedIn": 1
+ },
  "matches": [
   {
    "company": "Alstom",
