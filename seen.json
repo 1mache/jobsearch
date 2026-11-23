@@ -115,6 +115,7 @@
   "Intel:JR0288531",
   "Intel:JR0288605",
   "Intel:JR0288649-1",
+  "Intel:JR0288787",
   "Intel:JR0288920",
   "Intel:JR0288921",
   "Intel:JR0289021",
@@ -1343,8 +1344,10 @@
   "NICE:5040742101",
   "NICE:5040770101",
   "NICE:5042073101",
+  "NICE:5042149101",
   "NICE:5043735101",
   "NICE:5043854101",
+  "NICE:5044175101",
   "Next Insurance:41330317312",
   "Next Insurance:41890451264",
   "Next Insurance:41890451712",
@@ -1669,7 +1672,9 @@
   "Yael Group:26088",
   "Yael Group:26090"
  ],
- "fails": {},
+ "fails": {
+  "LinkedIn": 1
+ },
  "matches": [
   {
    "company": "Flex",
