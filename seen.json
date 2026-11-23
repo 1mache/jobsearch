@@ -506,6 +506,7 @@
   "LinkedIn:4483869585",
   "LinkedIn:4483898372",
   "LinkedIn:4483990163",
+  "LinkedIn:4483996037",
   "LinkedIn:4484145814",
   "LinkedIn:4484161283",
   "LinkedIn:4484163187",
@@ -983,6 +984,7 @@
   "LinkedIn:4492366956",
   "LinkedIn:4492385437",
   "LinkedIn:4492389290",
+  "LinkedIn:4492389348",
   "LinkedIn:4492400718",
   "LinkedIn:4492402704",
   "LinkedIn:4492409534",
@@ -1029,6 +1031,8 @@
   "LinkedIn:4493510077",
   "LinkedIn:4493603553",
   "LinkedIn:4493617339",
+  "LinkedIn:4493625376",
+  "LinkedIn:4493735445",
   "Mobileye:0029e8b1-bdf1-4d0a-9895-7b5ee22c4837",
   "Mobileye:01a16cde-2ce4-4c80-a6df-fe56bc223816",
   "Mobileye:02a48a84-5044-42c0-b179-cda1399dbdd2",
@@ -1672,10 +1676,7 @@
   "Yael Group:26088",
   "Yael Group:26090"
  ],
- "fails": {
-  "LinkedIn": 2,
-  "Yael Group": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "Flex",
