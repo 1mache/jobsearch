@@ -68,6 +68,7 @@
   "Amazon:10611003",
   "Amazon:10611215",
   "Amazon:10611239",
+  "Amazon:10612156",
   "Amazon:3038930",
   "Amazon:3138774",
   "Amazon:3147697",
@@ -1731,7 +1732,9 @@
   "Yael Group:26088",
   "Yael Group:26090"
  ],
- "fails": {},
+ "fails": {
+  "Yael Group": 1
+ },
  "matches": [
   {
    "company": "QualityAI",
