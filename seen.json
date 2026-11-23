@@ -1018,6 +1018,7 @@
   "LinkedIn:4492581466",
   "LinkedIn:4492599750",
   "LinkedIn:4492600137",
+  "LinkedIn:4492601948",
   "LinkedIn:4492604172",
   "LinkedIn:4492800760",
   "LinkedIn:4492853864",
@@ -1376,6 +1377,7 @@
   "NICE:5043735101",
   "NICE:5043854101",
   "NICE:5044175101",
+  "NICE:5044564101",
   "Next Insurance:41330317312",
   "Next Insurance:41890451264",
   "Next Insurance:41890451712",
@@ -1705,12 +1707,6 @@
  ],
  "fails": {},
  "matches": [
-  {
-   "company": "ERGO NEXT Insurance",
-   "title": "Backend Software Engineer",
-   "location": "Kfar Saba, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4487689127/"
-  },
   {
    "company": "ISCAR ISRAEL",
    "title": "Software Engineer",
@@ -2904,6 +2900,12 @@
    "title": "Image Quality Verification and Validation Engineer",
    "location": "Jerusalem District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4493744741/"
+  },
+  {
+   "company": "MotionAnalytics",
+   "title": "Backend Software Engineer \u2013 Inference Pipelines",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4492601948/"
   }
  ],
  "subs": [],
