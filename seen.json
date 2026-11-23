@@ -512,6 +512,7 @@
   "LinkedIn:4484145814",
   "LinkedIn:4484161283",
   "LinkedIn:4484163187",
+  "LinkedIn:4484314482",
   "LinkedIn:4484369993",
   "LinkedIn:4484377698",
   "LinkedIn:4484377721",
@@ -536,6 +537,7 @@
   "LinkedIn:4484995879",
   "LinkedIn:4485110375",
   "LinkedIn:4485190589",
+  "LinkedIn:4485199768",
   "LinkedIn:4485199962",
   "LinkedIn:4485208666",
   "LinkedIn:4485222436",
@@ -1037,12 +1039,14 @@
   "LinkedIn:4493501421",
   "LinkedIn:4493509127",
   "LinkedIn:4493510077",
+  "LinkedIn:4493510119",
   "LinkedIn:4493603553",
   "LinkedIn:4493617339",
   "LinkedIn:4493625376",
   "LinkedIn:4493637383",
   "LinkedIn:4493641086",
   "LinkedIn:4493735445",
+  "LinkedIn:4493789016",
   "Mobileye:0029e8b1-bdf1-4d0a-9895-7b5ee22c4837",
   "Mobileye:01a16cde-2ce4-4c80-a6df-fe56bc223816",
   "Mobileye:02a48a84-5044-42c0-b179-cda1399dbdd2",
@@ -1358,6 +1362,7 @@
   "NICE:5040742101",
   "NICE:5040770101",
   "NICE:5041250101",
+  "NICE:5041403101",
   "NICE:5042073101",
   "NICE:5042149101",
   "NICE:5043735101",
@@ -1691,12 +1696,6 @@
  ],
  "fails": {},
  "matches": [
-  {
-   "company": "Yael Korentec Technologies",
-   "title": "Quality Control Inspector",
-   "location": "Yehud Monosson, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4484439409/"
-  },
   {
    "company": "Alstom",
    "title": "System Test Engineer",
@@ -2890,6 +2889,12 @@
    "title": "Software Engineer Student, Virtual Platforms, Annapurna Labs",
    "location": "IL, Tel Aviv",
    "url": "https://www.amazon.jobs/en/jobs/10611215/software-engineer-student-virtual-platforms-annapurna-labs"
+  },
+  {
+   "company": "Mobileye",
+   "title": "Machine Learning Software Engineer",
+   "location": "Jerusalem District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4485199768/"
   }
  ],
  "subs": [],
