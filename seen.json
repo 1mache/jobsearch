@@ -67,6 +67,7 @@
   "Amazon:10607880",
   "Amazon:10611003",
   "Amazon:10611215",
+  "Amazon:10611239",
   "Amazon:3038930",
   "Amazon:3138774",
   "Amazon:3147697",
@@ -1695,16 +1696,8 @@
   "Yael Group:26088",
   "Yael Group:26090"
  ],
- "fails": {
-  "LinkedIn": 1
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "Alstom",
-   "title": "System Test Engineer",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4486691502/"
-  },
   {
    "company": "VEXARA",
    "title": "Creative DSP Engineer",
@@ -2898,6 +2891,12 @@
    "title": "Machine Learning Software Engineer",
    "location": "Jerusalem District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4485199768/"
+  },
+  {
+   "company": "Amazon",
+   "title": "Cloud Software Engineer, Annapurna Labs",
+   "location": "IL, Haifa",
+   "url": "https://www.amazon.jobs/en/jobs/10611239/cloud-software-engineer-annapurna-labs"
   }
  ],
  "subs": [],
