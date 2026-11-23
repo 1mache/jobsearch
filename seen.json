@@ -983,8 +983,10 @@
   "LinkedIn:4492362213",
   "LinkedIn:4492366956",
   "LinkedIn:4492385437",
+  "LinkedIn:4492386823",
   "LinkedIn:4492389290",
   "LinkedIn:4492389348",
+  "LinkedIn:4492393370",
   "LinkedIn:4492400718",
   "LinkedIn:4492402704",
   "LinkedIn:4492409534",
@@ -1003,6 +1005,7 @@
   "LinkedIn:4492564197",
   "LinkedIn:4492581466",
   "LinkedIn:4492599750",
+  "LinkedIn:4492600137",
   "LinkedIn:4492800760",
   "LinkedIn:4492853864",
   "LinkedIn:4492906039",
@@ -1679,18 +1682,6 @@
  ],
  "fails": {},
  "matches": [
-  {
-   "company": "Flex",
-   "title": "Quality Engineer",
-   "location": "Migdal HaEmek, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4443860816/"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "PHY/Radio Validation Engineer - Kfar-Netter - Israel",
-   "location": "Kfar Netter, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4460996006/"
-  },
   {
    "company": "Cyera",
    "title": "Automation Infrastructure Engineer",
@@ -2878,6 +2869,18 @@
    "title": "Image Quality Verification and Validation Engineer",
    "location": "Jerusalem, Israel",
    "url": "https://jobs.eu.lever.co/mobileye/4e512957-1993-4606-bd4e-4f271c38943b"
+  },
+  {
+   "company": "Global App Testing",
+   "title": "QA Tester (Remote): Test Real Apps, Flexible Hours",
+   "location": "Jerusalem District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4492386823/"
+  },
+  {
+   "company": "Arineta",
+   "title": "V&V Engineer",
+   "location": "Caesarea, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4492393370/"
   }
  ],
  "subs": [],
