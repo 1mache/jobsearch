@@ -1098,6 +1098,7 @@
   "LinkedIn:4494108059",
   "LinkedIn:4494109162",
   "LinkedIn:4494110193",
+  "LinkedIn:4494122621",
   "LinkedIn:4494307783",
   "LinkedIn:4494310743",
   "LinkedIn:4494335068",
@@ -1771,9 +1772,7 @@
   "Yael Group:26114",
   "Yael Group:26116"
  ],
- "fails": {
-  "Infinidat": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "ServiceNow",
