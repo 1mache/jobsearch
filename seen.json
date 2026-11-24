@@ -443,6 +443,7 @@
   "LinkedIn:4477164539",
   "LinkedIn:4477180774",
   "LinkedIn:4477255634",
+  "LinkedIn:4477258510",
   "LinkedIn:4477274512",
   "LinkedIn:4477411356",
   "LinkedIn:4477418013",
@@ -557,6 +558,7 @@
   "LinkedIn:4484795709",
   "LinkedIn:4484796576",
   "LinkedIn:4484861038",
+  "LinkedIn:4484931774",
   "LinkedIn:4484969290",
   "LinkedIn:4484983643",
   "LinkedIn:4484988155",
@@ -593,6 +595,7 @@
   "LinkedIn:4486698553",
   "LinkedIn:4486699128",
   "LinkedIn:4486839421",
+  "LinkedIn:4486839471",
   "LinkedIn:4486843421",
   "LinkedIn:4487100245",
   "LinkedIn:4487114001",
@@ -1108,6 +1111,7 @@
   "LinkedIn:4494307783",
   "LinkedIn:4494310743",
   "LinkedIn:4494335068",
+  "LinkedIn:4494376278",
   "Mobileye:0029e8b1-bdf1-4d0a-9895-7b5ee22c4837",
   "Mobileye:01a16cde-2ce4-4c80-a6df-fe56bc223816",
   "Mobileye:02a48a84-5044-42c0-b179-cda1399dbdd2",
@@ -1779,7 +1783,7 @@
   "Yael Group:26116"
  ],
  "fails": {
-  "Intel": 4
+  "Intel": 5
  },
  "matches": [
   {
