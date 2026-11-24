@@ -1806,16 +1806,16 @@
   "Yael Group:26107",
   "Yael Group:26113",
   "Yael Group:26114",
-  "Yael Group:26116"
+  "Yael Group:26116",
+  "Yael Group:26119",
+  "Yael Group:26121",
+  "Yael Group:26123",
+  "Yael Group:26124"
  ],
- "fails": {},
+ "fails": {
+  "LinkedIn": 1
+ },
  "matches": [
-  {
-   "company": "StarHunter",
-   "title": "iOS Developer",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4487132813/"
-  },
   {
    "company": "Elad Software Systems",
    "title": "Manual QA Engineer (1008201)",
@@ -3009,6 +3009,12 @@
    "title": "Customer Quality Engineering Specialist, HW Quality and Relibility",
    "location": "Haifa, Haifa District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4493697458/"
+  },
+  {
+   "company": "Yael Group",
+   "title": "\u05de\u05e4\u05ea\u05d7/\u05ea magic xpi",
+   "location": "Israel",
+   "url": "https://yaelgroup.com/jobs/order/26119/"
   }
  ],
  "subs": [],
