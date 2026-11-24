@@ -1109,6 +1109,7 @@
   "LinkedIn:4493744741",
   "LinkedIn:4493789016",
   "LinkedIn:4493796799",
+  "LinkedIn:4493987988",
   "LinkedIn:4493992803",
   "LinkedIn:4494067063",
   "LinkedIn:4494102899",
@@ -1800,9 +1801,7 @@
   "Yael Group:26114",
   "Yael Group:26116"
  ],
- "fails": {
-  "LinkedIn": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "StarHunter",
