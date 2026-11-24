@@ -1082,8 +1082,10 @@
   "LinkedIn:4493744741",
   "LinkedIn:4493789016",
   "LinkedIn:4493796799",
+  "LinkedIn:4493992803",
   "LinkedIn:4494067063",
   "LinkedIn:4494307783",
+  "LinkedIn:4494310743",
   "Mobileye:0029e8b1-bdf1-4d0a-9895-7b5ee22c4837",
   "Mobileye:01a16cde-2ce4-4c80-a6df-fe56bc223816",
   "Mobileye:02a48a84-5044-42c0-b179-cda1399dbdd2",
@@ -1746,16 +1748,8 @@
   "Yael Group:26106",
   "Yael Group:26107"
  ],
- "fails": {
-  "LinkedIn": 2
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "BlueBird Aero Systems Ltd.",
-   "title": "Quality Control Inspector",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4486694687/"
-  },
   {
    "company": "SENSICA",
    "title": "RA/QA Associate",
@@ -2949,6 +2943,12 @@
    "title": "Industrial Waste Systems Practical Engineering Student Working in Shifts - Kiryat Gat",
    "location": "Israel, Kiryat-Gat / Israel",
    "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Industrial-Waste-Systems-Practical-Engineering-Student-Working-in-Shifts---Kiryat-Gat_JR0289427"
+  },
+  {
+   "company": "INGIMA",
+   "title": "QA Engineer \u2013 Web & Mobile (5516)",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4493992803/"
   }
  ],
  "subs": [],
