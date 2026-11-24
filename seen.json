@@ -576,6 +576,7 @@
   "LinkedIn:4485281107",
   "LinkedIn:4485977422",
   "LinkedIn:4486030153",
+  "LinkedIn:4486032143",
   "LinkedIn:4486038324",
   "LinkedIn:4486139399",
   "LinkedIn:4486139574",
@@ -1100,6 +1101,7 @@
   "LinkedIn:4493681789",
   "LinkedIn:4493686821",
   "LinkedIn:4493687145",
+  "LinkedIn:4493697458",
   "LinkedIn:4493735445",
   "LinkedIn:4493744741",
   "LinkedIn:4493789016",
@@ -1119,6 +1121,7 @@
   "LinkedIn:4494335068",
   "LinkedIn:4494376278",
   "LinkedIn:4494384231",
+  "LinkedIn:4494384781",
   "LinkedIn:4494390118",
   "LinkedIn:4494395031",
   "LinkedIn:4494395228",
@@ -1478,6 +1481,7 @@
   "Nvidia:893393561562",
   "Nvidia:893393816103",
   "Nvidia:893394742934",
+  "Nvidia:893395092939",
   "Nvidia:893395170451",
   "Nvidia:893395478487",
   "Nvidia:893395525951",
@@ -1795,18 +1799,6 @@
  ],
  "fails": {},
  "matches": [
-  {
-   "company": "Intel",
-   "title": "Manufacturing Technician for Intel Kiryat Gat",
-   "location": "Israel, Kiryat-Gat / Israel",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Manufacturing-Technician-for-Intel-Kiryat-Gat_JR0288605"
-  },
-  {
-   "company": "Mobileye",
-   "title": "Experience Python Developer",
-   "location": "Jerusalem District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4487683696/"
-  },
   {
    "company": "StarHunter",
    "title": "iOS Developer",
@@ -2994,6 +2986,18 @@
    "title": "Junior Full-Stack Developer",
    "location": "Petah Tikva, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4494384231/"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Software Verification Engineer",
+   "location": "Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893395092939"
+  },
+  {
+   "company": "Annapurna Labs",
+   "title": "Customer Quality Engineering Specialist, HW Quality and Relibility",
+   "location": "Haifa, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4493697458/"
   }
  ],
  "subs": [],
