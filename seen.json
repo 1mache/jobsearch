@@ -1453,6 +1453,7 @@
   "Nvidia:893397067286",
   "Nvidia:893397075751",
   "Nvidia:893397165033",
+  "Nvidia:893397346690",
   "Nvidia:893397346885",
   "Nvidia:893397524029",
   "Nvidia:893397606437",
@@ -1742,7 +1743,9 @@
   "Yael Group:26106",
   "Yael Group:26107"
  ],
- "fails": {},
+ "fails": {
+  "LinkedIn": 1
+ },
  "matches": [
   {
    "company": "Fayrix",
