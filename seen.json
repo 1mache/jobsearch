@@ -133,6 +133,7 @@
   "Intel:JR0289260",
   "Intel:JR0289366-1",
   "Intel:JR0289426",
+  "Intel:JR0289427",
   "Intel:JR0289541",
   "LinkedIn:3951420920",
   "LinkedIn:4204803730",
@@ -1743,16 +1744,8 @@
   "Yael Group:26106",
   "Yael Group:26107"
  ],
- "fails": {
-  "LinkedIn": 1
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "Fayrix",
-   "title": "System Integration Engineer - IL",
-   "location": "Netanya, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4487148020/"
-  },
   {
    "company": "BlueBird Aero Systems Ltd.",
    "title": "Quality Control Inspector",
@@ -2946,6 +2939,12 @@
    "title": "Practical Engineering Student Working in Shifts - Kiryat Gat",
    "location": "Israel, Kiryat-Gat / Israel",
    "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Practical-Engineering-Student-Working-in-Shifts---Kiryat-Gat_JR0289426"
+  },
+  {
+   "company": "Intel",
+   "title": "Industrial Waste Systems Practical Engineering Student Working in Shifts - Kiryat Gat",
+   "location": "Israel, Kiryat-Gat / Israel",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Industrial-Waste-Systems-Practical-Engineering-Student-Working-in-Shifts---Kiryat-Gat_JR0289427"
   }
  ],
  "subs": [],
