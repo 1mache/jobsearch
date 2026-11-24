@@ -1803,7 +1803,9 @@
   "Yael Group:26114",
   "Yael Group:26116"
  ],
- "fails": {},
+ "fails": {
+  "Infinidat": 1
+ },
  "matches": [
   {
    "company": "StarHunter",
