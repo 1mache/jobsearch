@@ -1084,6 +1084,7 @@
   "LinkedIn:4493796799",
   "LinkedIn:4493992803",
   "LinkedIn:4494067063",
+  "LinkedIn:4494110193",
   "LinkedIn:4494307783",
   "LinkedIn:4494310743",
   "Mobileye:0029e8b1-bdf1-4d0a-9895-7b5ee22c4837",
@@ -1566,6 +1567,7 @@
   "Nvidia:893398811296",
   "Nvidia:893398811383",
   "Nvidia:893398811435",
+  "Nvidia:893398817917",
   "Nvidia:893398847899",
   "Nvidia:893398847910",
   "Nvidia:893398874156",
@@ -1641,6 +1643,7 @@
   "PTC:JR113094",
   "PTC:JR113097",
   "PTC:JR113099-1",
+  "PTC:JR113115",
   "PTC:JR113119",
   "Red Hat:R-053694-1",
   "Red Hat:R-055739-1",
@@ -1748,10 +1751,7 @@
   "Yael Group:26106",
   "Yael Group:26107"
  ],
- "fails": {
-  "LinkedIn": 2,
-  "PTC": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "SENSICA",
