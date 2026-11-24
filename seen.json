@@ -132,6 +132,7 @@
   "Intel:JR0289256-1",
   "Intel:JR0289260",
   "Intel:JR0289366-1",
+  "Intel:JR0289426",
   "Intel:JR0289541",
   "LinkedIn:3951420920",
   "LinkedIn:4204803730",
@@ -1080,6 +1081,7 @@
   "LinkedIn:4493789016",
   "LinkedIn:4493796799",
   "LinkedIn:4494067063",
+  "LinkedIn:4494307783",
   "Mobileye:0029e8b1-bdf1-4d0a-9895-7b5ee22c4837",
   "Mobileye:01a16cde-2ce4-4c80-a6df-fe56bc223816",
   "Mobileye:02a48a84-5044-42c0-b179-cda1399dbdd2",
@@ -1405,6 +1407,8 @@
   "NICE:5044175101",
   "NICE:5044564101",
   "NICE:5045112101",
+  "NICE:5046976101",
+  "NICE:5046996101",
   "Next Insurance:41330317312",
   "Next Insurance:41890451264",
   "Next Insurance:41890451712",
@@ -1738,16 +1742,8 @@
   "Yael Group:26106",
   "Yael Group:26107"
  ],
- "fails": {
-  "LinkedIn": 1
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "QualityAI",
-   "title": "24297 - Test Automation Developer",
-   "location": "Karmiel, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4488798215/"
-  },
   {
    "company": "Fayrix",
    "title": "System Integration Engineer - IL",
@@ -2941,6 +2937,12 @@
    "title": "Junior System QA Engineer- ETR- Israel",
    "location": "Caesarea, Haifa District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4493668736/"
+  },
+  {
+   "company": "Intel",
+   "title": "Practical Engineering Student Working in Shifts - Kiryat Gat",
+   "location": "Israel, Kiryat-Gat / Israel",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Practical-Engineering-Student-Working-in-Shifts---Kiryat-Gat_JR0289426"
   }
  ],
  "subs": [],
