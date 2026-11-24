@@ -1113,6 +1113,7 @@
   "LinkedIn:4494310743",
   "LinkedIn:4494335068",
   "LinkedIn:4494376278",
+  "LinkedIn:4494384231",
   "LinkedIn:4494390118",
   "Mobileye:0029e8b1-bdf1-4d0a-9895-7b5ee22c4837",
   "Mobileye:01a16cde-2ce4-4c80-a6df-fe56bc223816",
@@ -1784,14 +1785,10 @@
   "Yael Group:26114",
   "Yael Group:26116"
  ],
- "fails": {},
+ "fails": {
+  "Yael Group": 1
+ },
  "matches": [
-  {
-   "company": "ServiceNow",
-   "title": "Associate Software Engineer",
-   "location": "Petah Tikva, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4488832827/"
-  },
   {
    "company": "Intel",
    "title": "Manufacturing Technician for Intel Kiryat Gat",
@@ -2985,6 +2982,12 @@
    "title": "(17276) \u05d4\u05e0\u05d3\u05e1\u05d0\u05d9 \u05d0\u05dc\u05e7\u05d8\u05e8\u05d5\u05e0\u05d9\u05e7\u05d4 - \u05d1\u05d3\u05d9\u05e7\u05d5\u05ea \u05d7\u05e9\u05de\u05dc\u05d9\u05d5\u05ea",
    "location": "Israel",
    "url": "https://yaelgroup.com/jobs/korn_order/17276/"
+  },
+  {
+   "company": "Cover",
+   "title": "Junior Full-Stack Developer",
+   "location": "Petah Tikva, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4494384231/"
   }
  ],
  "subs": [],
