@@ -1132,7 +1132,9 @@
   "LinkedIn:4494390118",
   "LinkedIn:4494395031",
   "LinkedIn:4494395228",
+  "LinkedIn:4494428468",
   "LinkedIn:4494429124",
+  "LinkedIn:4494448097",
   "LinkedIn:4494737200",
   "Mobileye:0029e8b1-bdf1-4d0a-9895-7b5ee22c4837",
   "Mobileye:01a16cde-2ce4-4c80-a6df-fe56bc223816",
@@ -1812,16 +1814,8 @@
   "Yael Group:26123",
   "Yael Group:26124"
  ],
- "fails": {
-  "LinkedIn": 1
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "Elad Software Systems",
-   "title": "Manual QA Engineer (1008201)",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4488785404/"
-  },
   {
    "company": "Experis Israel",
    "title": "QA Tester (Manual QA)",
@@ -3015,6 +3009,12 @@
    "title": "\u05de\u05e4\u05ea\u05d7/\u05ea magic xpi",
    "location": "Israel",
    "url": "https://yaelgroup.com/jobs/order/26119/"
+  },
+  {
+   "company": "Cisco",
+   "title": "Junior Software Engineer - ETR- Israel",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4494448097/"
   }
  ],
  "subs": [],
