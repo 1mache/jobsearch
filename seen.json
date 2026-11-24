@@ -493,6 +493,7 @@
   "LinkedIn:4482152132",
   "LinkedIn:4482473319",
   "LinkedIn:4482541294",
+  "LinkedIn:4482686589",
   "LinkedIn:4482703094",
   "LinkedIn:4482908489",
   "LinkedIn:4483010948",
@@ -529,8 +530,10 @@
   "LinkedIn:4484314482",
   "LinkedIn:4484351690",
   "LinkedIn:4484369993",
+  "LinkedIn:4484372720",
   "LinkedIn:4484377698",
   "LinkedIn:4484377721",
+  "LinkedIn:4484382156",
   "LinkedIn:4484384409",
   "LinkedIn:4484387327",
   "LinkedIn:4484388313",
@@ -1085,9 +1088,11 @@
   "LinkedIn:4493796799",
   "LinkedIn:4493992803",
   "LinkedIn:4494067063",
+  "LinkedIn:4494109162",
   "LinkedIn:4494110193",
   "LinkedIn:4494307783",
   "LinkedIn:4494310743",
+  "LinkedIn:4494335068",
   "Mobileye:0029e8b1-bdf1-4d0a-9895-7b5ee22c4837",
   "Mobileye:01a16cde-2ce4-4c80-a6df-fe56bc223816",
   "Mobileye:02a48a84-5044-42c0-b179-cda1399dbdd2",
@@ -1754,16 +1759,8 @@
   "Yael Group:26106",
   "Yael Group:26107"
  ],
- "fails": {
-  "LinkedIn": 1
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "Intel",
-   "title": "Practical Engineering Student -  Kiryat Gat",
-   "location": "Israel, Kiryat-Gat / Israel",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Practical-Engineering-Student----Kiryat-Gat_JR0281401"
-  },
   {
    "company": "Real Time Group - Software Solutions",
    "title": "Real Time Embedded Engineer",
@@ -2957,6 +2954,12 @@
    "title": "Software Applications Engineering Student",
    "location": "Israel, Kiryat-Gat / Israel",
    "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Software-Applications-Engineering-Student_JR0288169"
+  },
+  {
+   "company": "Nova Ltd.",
+   "title": "Algorithm Developer - Computer Vision & Image Processing",
+   "location": "Rehovot, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4482686589/"
   }
  ],
  "subs": [],
