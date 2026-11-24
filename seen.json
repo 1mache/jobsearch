@@ -1689,6 +1689,7 @@
   "PTC:JR113094",
   "PTC:JR113097",
   "PTC:JR113099-1",
+  "PTC:JR113107",
   "PTC:JR113115",
   "PTC:JR113119",
   "Red Hat:R-053694-1",
@@ -1801,9 +1802,7 @@
   "Yael Group:26114",
   "Yael Group:26116"
  ],
- "fails": {
-  "Yael Group": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "StarHunter",
