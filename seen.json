@@ -1748,7 +1748,9 @@
   "Yael Group:26106",
   "Yael Group:26107"
  ],
- "fails": {},
+ "fails": {
+  "LinkedIn": 1
+ },
  "matches": [
   {
    "company": "SENSICA",
