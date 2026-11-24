@@ -1782,9 +1782,7 @@
   "Yael Group:26114",
   "Yael Group:26116"
  ],
- "fails": {
-  "Intel": 5
- },
+ "fails": {},
  "matches": [
   {
    "company": "ServiceNow",
