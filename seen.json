@@ -138,6 +138,7 @@
   "Intel:JR0289541",
   "LinkedIn:3951420920",
   "LinkedIn:4204803730",
+  "LinkedIn:4214607399",
   "LinkedIn:4288912418",
   "LinkedIn:4326740765",
   "LinkedIn:4331477009",
@@ -1797,9 +1798,7 @@
   "Yael Group:26114",
   "Yael Group:26116"
  ],
- "fails": {
-  "LinkedIn": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "StarHunter",
