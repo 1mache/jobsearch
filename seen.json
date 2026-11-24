@@ -269,6 +269,7 @@
   "LinkedIn:4448836606",
   "LinkedIn:4448902528",
   "LinkedIn:4448975787",
+  "LinkedIn:4448998538",
   "LinkedIn:4449107701",
   "LinkedIn:4449466584",
   "LinkedIn:4449749779",
@@ -530,6 +531,8 @@
   "LinkedIn:4484163187",
   "LinkedIn:4484314482",
   "LinkedIn:4484351690",
+  "LinkedIn:4484353531",
+  "LinkedIn:4484362019",
   "LinkedIn:4484369993",
   "LinkedIn:4484372720",
   "LinkedIn:4484377698",
@@ -1091,6 +1094,7 @@
   "LinkedIn:4493796799",
   "LinkedIn:4493992803",
   "LinkedIn:4494067063",
+  "LinkedIn:4494106886",
   "LinkedIn:4494108059",
   "LinkedIn:4494109162",
   "LinkedIn:4494110193",
@@ -1767,7 +1771,9 @@
   "Yael Group:26114",
   "Yael Group:26116"
  ],
- "fails": {},
+ "fails": {
+  "Infinidat": 1
+ },
  "matches": [
   {
    "company": "ServiceNow",
