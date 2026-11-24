@@ -113,6 +113,7 @@
   "Intel:JR0287498",
   "Intel:JR0287568",
   "Intel:JR0287702",
+  "Intel:JR0288169",
   "Intel:JR0288341-1",
   "Intel:JR0288343",
   "Intel:JR0288531",
@@ -1751,14 +1752,10 @@
   "Yael Group:26106",
   "Yael Group:26107"
  ],
- "fails": {},
+ "fails": {
+  "LinkedIn": 1
+ },
  "matches": [
-  {
-   "company": "SENSICA",
-   "title": "RA/QA Associate",
-   "location": "Netanya, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4487100245/"
-  },
   {
    "company": "Intel",
    "title": "Practical Engineering Student -  Kiryat Gat",
@@ -2952,6 +2949,12 @@
    "title": "QA Engineer \u2013 Web & Mobile (5516)",
    "location": "Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4493992803/"
+  },
+  {
+   "company": "Intel",
+   "title": "Software Applications Engineering Student",
+   "location": "Israel, Kiryat-Gat / Israel",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Software-Applications-Engineering-Student_JR0288169"
   }
  ],
  "subs": [],
