@@ -1413,6 +1413,7 @@
   "NICE:5043854101",
   "NICE:5044175101",
   "NICE:5044564101",
+  "NICE:5044848101",
   "NICE:5045112101",
   "NICE:5046976101",
   "NICE:5046996101",
@@ -1752,9 +1753,7 @@
   "Yael Group:26106",
   "Yael Group:26107"
  ],
- "fails": {
-  "LinkedIn": 2
- },
+ "fails": {},
  "matches": [
   {
    "company": "Intel",
