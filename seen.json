@@ -1819,7 +1819,9 @@
   "Yael Group:26123",
   "Yael Group:26124"
  ],
- "fails": {},
+ "fails": {
+  "LinkedIn": 1
+ },
  "matches": [
   {
    "company": "Elbit Systems Israel",
