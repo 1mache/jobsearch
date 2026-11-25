@@ -193,7 +193,8 @@ def fetch_matrix_html(site, seen):
     """Scrape a Matrix careers listing page (all jobs + descriptions on one page). Location is always Israel."""
     for c in http(site["url"]).split('class="job-item"')[1:]:
         a = re.search(r'job-title"><a href="([^"]+)">([^<]+)</a>', c)
-        yield job(site, re.search(r'id="job-item-(\d+)"', c)[1], html.unescape(a[2]), "Israel", a[1],
+        # id from the URL slug: the page's job-item-N number changes between loads
+        yield job(site, a[1].rstrip("/").rsplit("/", 1)[-1], html.unescape(a[2]), "Israel", a[1],
                   text(re.sub(r"(?s)<!--.*?-->", "", c)))
 
 
