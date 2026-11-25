@@ -1815,7 +1815,10 @@
   "Yael Group:26123",
   "Yael Group:26124"
  ],
- "fails": {},
+ "fails": {
+  "Yael Group": 1,
+  "LinkedIn": 1
+ },
  "matches": [
   {
    "company": "Experis Israel",
