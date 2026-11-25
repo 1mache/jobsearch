@@ -414,6 +414,7 @@
   "LinkedIn:4422723139",
   "LinkedIn:4423145834",
   "LinkedIn:4424528133",
+  "LinkedIn:4425183053",
   "LinkedIn:4425729579",
   "LinkedIn:4427787014",
   "LinkedIn:4428613419",
@@ -428,6 +429,7 @@
   "LinkedIn:4432284289",
   "LinkedIn:4432526254",
   "LinkedIn:4432854139",
+  "LinkedIn:4432904831",
   "LinkedIn:4434565973",
   "LinkedIn:4434594178",
   "LinkedIn:4435116425",
@@ -2450,7 +2452,9 @@
   "Yael Group:26131",
   "Yael Group:26133"
  ],
- "fails": {},
+ "fails": {
+  "PTC": 1
+ },
  "matches": [
   {
    "company": "Amazon",
