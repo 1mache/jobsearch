@@ -69,6 +69,7 @@
   "Amazon:10611215",
   "Amazon:10611239",
   "Amazon:10612156",
+  "Amazon:10614027",
   "Amazon:3038930",
   "Amazon:3138774",
   "Amazon:3147697",
@@ -2287,6 +2288,13 @@
   "Red Hat:R-053694-1",
   "Red Hat:R-055739-1",
   "Red Hat:R-059570-1",
+  "SAP:744000159075894",
+  "SAP:744000159325252",
+  "SAP:744000163198539",
+  "SAP:744000163435080",
+  "SAP:744000163438119",
+  "SAP:744000163619040",
+  "SAP:744000163672719",
   "Yael Group:16122",
   "Yael Group:16123",
   "Yael Group:16274",
@@ -2402,28 +2410,8 @@
   "Yael Group:26131",
   "Yael Group:26133"
  ],
- "fails": {
-  "LinkedIn": 3
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "Amazon",
-   "title": "Chip Design Student, Graviton Server",
-   "location": "IL, Tel Aviv",
-   "url": "https://www.amazon.jobs/en/jobs/10599709/chip-design-student-graviton-server"
-  },
-  {
-   "company": "Amazon",
-   "title": "Software Development Engineer - 2027",
-   "location": "IL, Haifa",
-   "url": "https://www.amazon.jobs/en/jobs/10595319/software-development-engineer-2027"
-  },
-  {
-   "company": "Amazon",
-   "title": "Software Development Engineer - 2027",
-   "location": "IL, Tel Aviv",
-   "url": "https://www.amazon.jobs/en/jobs/10595320/software-development-engineer-2027"
-  },
   {
    "company": "Amazon",
    "title": "Chip Validation Software Student",
@@ -3605,6 +3593,24 @@
    "title": "\u05dc\u05d0\u05e8\u05d2\u05d5\u05df \u05de\u05d5\u05d1\u05d9\u05dc \u05d3\u05e8\u05d5\u05e9/\u05d4 AI Agent Maker/ AI Engineer",
    "location": "Israel",
    "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-ai-agent-maker-ai-engineer/"
+  },
+  {
+   "company": "Amazon",
+   "title": "Cloud Software Engineer, Annapurna Labs",
+   "location": "IL, Haifa",
+   "url": "https://www.amazon.jobs/en/jobs/10614027/cloud-software-engineer-annapurna-labs"
+  },
+  {
+   "company": "SAP",
+   "title": "Junior Developer and Data Analyst \u2013 SAP HANA Cloud Control Plane \u2013 Cost Optimization & TCO",
+   "location": "Ra'anana, Israel",
+   "url": "https://jobs.sap.com/en/jobs/744000163672719/junior-developer-and-data-analyst-sap-hana-cloud-control-plane-cost-optimization-tco/"
+  },
+  {
+   "company": "SAP",
+   "title": "HR Service Consultant (fixed-term contract)",
+   "location": "Ra'anana, Israel",
+   "url": "https://jobs.sap.com/en/jobs/744000159325252/hr-service-consultant-fixed-term-contract/"
   }
  ],
  "subs": [],
