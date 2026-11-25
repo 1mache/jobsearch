@@ -2080,6 +2080,7 @@
   "Nvidia:893398949700",
   "Nvidia:893398949980",
   "Nvidia:893398955700",
+  "Nvidia:893398956631",
   "PTC:JR110649",
   "PTC:JR111744",
   "PTC:JR112145",
@@ -2451,12 +2452,6 @@
  ],
  "fails": {},
  "matches": [
-  {
-   "company": "Amazon",
-   "title": "SW Automation Student, Annapurna Labs",
-   "location": "IL, Tel Aviv",
-   "url": "https://www.amazon.jobs/en/jobs/10503596/sw-automation-student-annapurna-labs"
-  },
   {
    "company": "Amazon",
    "title": "Embedded Software Engineer, EFA Team",
@@ -3650,6 +3645,12 @@
    "title": "Software Development Engineer - 2027",
    "location": "Haifa, Haifa District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4487026656/"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Software Networking Engineer",
+   "location": "Israel, Yokneam; Israel, Tel Hai; Israel, Tel Aviv",
+   "url": "https://jobs.nvidia.com/careers/job/893398956631"
   }
  ],
  "subs": [],
