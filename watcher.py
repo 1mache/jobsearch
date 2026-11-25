@@ -208,6 +208,25 @@ def fetch_elbit(site, seen):
                       (p.get("openDate") or "")[:10])
 
 
+def fetch_sap(site, seen):
+    """SAP careers search page: job objects are embedded (JSON-escaped) in the Next.js payload. Descriptions come
+    from the job page's JSON-LD, fetched only for new jobs.
+    ponytail: first results page only; fine for small filtered searches, add paging if totalJobs exceeds it."""
+    page, ids = http(site["url"]).replace('\\"', '"').replace("\\\\", "\\"), set()
+    for o in re.findall(r'\{"id":"\d+","title":.*?\}', page):
+        p = json.loads(o)
+        if p["id"] in ids:  # each job appears more than once in the payload
+            continue
+        ids.add(p["id"])
+        j = job(site, p["id"], p["title"], p.get("locations", ""), "https://jobs.sap.com" + p["url"],
+                posted=(p.get("displayDate") or "")[:10])
+        if j["key"] not in seen:
+            ld = re.search(r'(?s)"@type":\s*"JobPosting".*?"description":\s*("(?:[^"\\]|\\.)*")', http(j["url"]))
+            # JSON-LD, not page text; drop the "For over 50 years, organizations..." company blurb that YEARS would catch
+            j["desc"] = re.sub(r"For over \d+ years", "", text(json.loads(ld[1]))) if ld else ""
+        yield j
+
+
 def fetch_linkedin(site, seen):
     """Public guest search (no login), plus the guest job page for each new job's description."""
     card = re.compile(r'(?s)jobPosting:(\d+)".*?base-search-card__title">(.*?)</h3>.*?'
@@ -280,7 +299,7 @@ def fetch_greenhouse(site, seen):
 
 # sites.toml `type` -> fetcher. Types not listed here (e.g. "manual") are shown in /sites but never fetched.
 FETCHERS = {"lever": fetch_lever, "greenhouse": fetch_greenhouse, "workday": fetch_workday, "eightfold": fetch_eightfold,
-            "infinidat_html": fetch_infinidat_html, "radancy": fetch_radancy, "talentbrew": fetch_talentbrew, "yael_html": fetch_yael_html, "matrix_html": fetch_matrix_html, "elbit": fetch_elbit,
+            "infinidat_html": fetch_infinidat_html, "radancy": fetch_radancy, "talentbrew": fetch_talentbrew, "yael_html": fetch_yael_html, "matrix_html": fetch_matrix_html, "elbit": fetch_elbit, "sap": fetch_sap,
             "linkedin": fetch_linkedin, "dou": fetch_dou, "amazon": fetch_amazon}
 
 # --- filters ---

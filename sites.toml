@@ -148,3 +148,9 @@ tenant = "marvell"
 board = "MarvellCareers"
 facets = { Country = ["084562884af243748dad7c84c304d89a"] }   # Country = Israel
 page = "https://marvell.wd1.myworkdayjobs.com/MarvellCareers?Country=084562884af243748dad7c84c304d89a"
+
+[[site]]
+name = "SAP"
+type = "sap"              # jobs embedded in the search page's Next.js payload
+url = "https://jobs.sap.com/en/jobs/?country=Israel"   # all of Israel (~7 jobs): "Entry Level" is often empty (= failure alert) and misses junior jobs tagged otherwise
+page = "https://jobs.sap.com/en/jobs/?country=Israel&experience=Entry+Level"
