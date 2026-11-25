@@ -151,6 +151,7 @@
   "LinkedIn:4364576271",
   "LinkedIn:4369678841",
   "LinkedIn:4372533717",
+  "LinkedIn:4373808142",
   "LinkedIn:4374289767",
   "LinkedIn:4374997542",
   "LinkedIn:4375541152",
@@ -612,6 +613,7 @@
   "LinkedIn:4486839421",
   "LinkedIn:4486839471",
   "LinkedIn:4486843421",
+  "LinkedIn:4487008752",
   "LinkedIn:4487100245",
   "LinkedIn:4487114001",
   "LinkedIn:4487119196",
@@ -1151,7 +1153,9 @@
   "LinkedIn:4494493283",
   "LinkedIn:4494493832",
   "LinkedIn:4494499594",
+  "LinkedIn:4494601481",
   "LinkedIn:4494625313",
+  "LinkedIn:4494626481",
   "LinkedIn:4494723746",
   "LinkedIn:4494737200",
   "LinkedIn:4494774761",
@@ -1612,6 +1616,7 @@
   "Nvidia:893398660955",
   "Nvidia:893398674911",
   "Nvidia:893398674922",
+  "Nvidia:893398674985",
   "Nvidia:893398674993",
   "Nvidia:893398675007",
   "Nvidia:893398675012",
@@ -1852,12 +1857,6 @@
  ],
  "fails": {},
  "matches": [
-  {
-   "company": "Sela",
-   "title": "Manual QA Engineer",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4486692788/"
-  },
   {
    "company": "Neuray Labs",
    "title": "QA / Validation Engineer",
@@ -3051,6 +3050,12 @@
    "title": "QA junior",
    "location": "Lod, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4493414163/"
+  },
+  {
+   "company": "Extreme",
+   "title": "Quality Control Inspector",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4494601481/"
   }
  ],
  "subs": [],
