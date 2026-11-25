@@ -10,6 +10,7 @@
 [filter]
 # Job titles containing any of these words are skipped.
 title_exclude = ["senior", "sr.", "lead", "staff", "principal", "manager", "director", "architect", "head of", "expert",
+                 "mid-level", "mid level", "mid-senior", "intermediate", "student", "סטודנט",
                  "בכיר", "ראש צוות", "מנהל", "ארכיטקט", "מומחה"]   # Hebrew: senior, team lead, manager, architect, expert
 # Skip jobs whose description asks for at least this many years of experience.
 max_years = 2
@@ -89,9 +90,9 @@ page = "https://yaelgroup.com/jobs/"
 name = "LinkedIn"
 type = "linkedin"         # public guest search, no login; may get rate-limited (429)
 keywords = ["software engineer", "developer", "QA"]
-max_pages = 2             # 10 jobs per page, per keyword
-params = { location = "Israel", f_TPR = "r86400", f_E = "1,2" }   # last 24h; internship + entry level
-page = "https://www.linkedin.com/jobs/search/?keywords=software%20engineer&location=Israel&f_TPR=r86400&f_E=1%2C2"
+max_pages = 5             # 10 jobs per page, per keyword
+params = { location = "Israel", f_TPR = "r86400" }   # last 24h; no f_E seniority filter: recruiters mislabel junior jobs, title/years filter decides
+page = "https://www.linkedin.com/jobs/search/?keywords=software%20engineer&location=Israel&f_TPR=r86400"
 
 [[site]]
 name = "DOU"

@@ -257,7 +257,7 @@ ISRAEL = re.compile(r"israel|\bIL\b|tel aviv|herzliya|haifa|jerusalem|yokne|peta
 # "3 years", "3+ years", "1-2 years", "0 to 3 years". Captures (low, high); high is empty for a single number.
 YEARS = re.compile(r"(\d{1,2})\s*\+?\s*(?:[-–]|to)?\s*(\d{1,2})?\s*\+?\s*(?:years?|שנ)", re.I)  # שנים/שנות = years
 # Title words that mark a job as open to beginners, even if the description asks for some years.
-JUNIOR = re.compile(r"\b(junior|jr\.?|graduate|grad|student|intern(?:s|ship)?\b|entry|ג'וניור|סטודנט)", re.I)
+JUNIOR = re.compile(r"\b(junior|jr\.?|graduate|grad|intern(?:s|ship)?\b|entry|ג'וניור)", re.I)
 QA = re.compile(r"\b(qa|qc|tests?|testing|tester|validation|verification|quality)\b|בודק|בדיקות", re.I)
 
 
@@ -489,7 +489,7 @@ def selftest():
     assert not matches(j("Senior Software Engineer"), f)
     assert not matches(j("Team Lead"), f)
     assert matches(j("Junior Developer", "2+ years nice to have"), f)
-    assert matches(j("Algorithm Student"), f)
+    assert not matches(j("Algorithm Student"), {**f, "title_exclude": f["title_exclude"] + ["student"]})
     assert not matches(j("Software Engineer", loc="Pune, India"), f)
     assert matches(j("Engineer", loc="Israel, Yokneam"), f)
     assert matches({**j("Engineer", loc="Київ"), "anywhere": True}, f)
