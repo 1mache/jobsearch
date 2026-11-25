@@ -843,6 +843,7 @@
   "LinkedIn:4486843421",
   "LinkedIn:4486856333",
   "LinkedIn:4487008752",
+  "LinkedIn:4487027836",
   "LinkedIn:4487100245",
   "LinkedIn:4487114001",
   "LinkedIn:4487119196",
@@ -1352,6 +1353,7 @@
   "LinkedIn:4493414342",
   "LinkedIn:4493416616",
   "LinkedIn:4493417791",
+  "LinkedIn:4493425775",
   "LinkedIn:4493427194",
   "LinkedIn:4493427217",
   "LinkedIn:4493427256",
@@ -1435,6 +1437,7 @@
   "LinkedIn:4494633815",
   "LinkedIn:4494643334",
   "LinkedIn:4494650155",
+  "LinkedIn:4494653486",
   "LinkedIn:4494723746",
   "LinkedIn:4494737200",
   "LinkedIn:4494774761",
@@ -1449,6 +1452,7 @@
   "LinkedIn:4494902338",
   "LinkedIn:4494907113",
   "LinkedIn:4494926129",
+  "LinkedIn:4494933145",
   "Marvell:2603477",
   "Marvell:2604479",
   "Marvell:2604486",
@@ -2417,24 +2421,6 @@
  ],
  "fails": {},
  "matches": [
-  {
-   "company": "Amazon",
-   "title": "Chip Validation Software Student",
-   "location": "IL, Haifa",
-   "url": "https://www.amazon.jobs/en/jobs/10594018/chip-validation-software-student"
-  },
-  {
-   "company": "Amazon",
-   "title": "2027 Software Dev Engineer Intern - Haifa, Israel",
-   "location": "IL, Haifa",
-   "url": "https://www.amazon.jobs/en/jobs/10592105/2027-software-dev-engineer-intern-haifa-israel"
-  },
-  {
-   "company": "Amazon",
-   "title": "2027 Software Dev Engineer Intern - Tel-Aviv, Israel",
-   "location": "IL, Tel Aviv",
-   "url": "https://www.amazon.jobs/en/jobs/10592104/2027-software-dev-engineer-intern-tel-aviv-israel"
-  },
   {
    "company": "Amazon",
    "title": "Junior SW Engineer - Virtual Platforms",
@@ -3616,6 +3602,24 @@
    "title": "HR Service Consultant (fixed-term contract)",
    "location": "Ra'anana, Israel",
    "url": "https://jobs.sap.com/en/jobs/744000159325252/hr-service-consultant-fixed-term-contract/"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer - 2027",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4487027836/"
+  },
+  {
+   "company": "GE HealthCare",
+   "title": "Algorithm Verification Engineer",
+   "location": "Haifa, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4494653486/"
+  },
+  {
+   "company": "Babysense",
+   "title": "Junior QA Tester \u2013 Mobile App & Devices (6-Month Contract)",
+   "location": "Shoham, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4493425775/"
   }
  ],
  "subs": [],
