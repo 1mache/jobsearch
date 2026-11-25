@@ -402,6 +402,7 @@
   "LinkedIn:4409942047",
   "LinkedIn:4412562592",
   "LinkedIn:4412577031",
+  "LinkedIn:4414943776",
   "LinkedIn:4417053910",
   "LinkedIn:4417591982",
   "LinkedIn:4417965433",
@@ -450,6 +451,7 @@
   "LinkedIn:4440845950",
   "LinkedIn:4441123589",
   "LinkedIn:4441266677",
+  "LinkedIn:4441362838",
   "LinkedIn:4441769609",
   "LinkedIn:4442111096",
   "LinkedIn:4442811862",
@@ -493,6 +495,7 @@
   "LinkedIn:4450508019",
   "LinkedIn:4450820092",
   "LinkedIn:4450947581",
+  "LinkedIn:4450981840",
   "LinkedIn:4451177462",
   "LinkedIn:4452260085",
   "LinkedIn:4452433778",
@@ -672,6 +675,7 @@
   "LinkedIn:4477274512",
   "LinkedIn:4477411356",
   "LinkedIn:4477418013",
+  "LinkedIn:4477571463",
   "LinkedIn:4477598836",
   "LinkedIn:4477797988",
   "LinkedIn:4477901736",
@@ -693,6 +697,8 @@
   "LinkedIn:4478463145",
   "LinkedIn:4478465968",
   "LinkedIn:4478484025",
+  "LinkedIn:4478532405",
+  "LinkedIn:4478540064",
   "LinkedIn:4478568501",
   "LinkedIn:4478696542",
   "LinkedIn:4478763967",
@@ -846,6 +852,7 @@
   "LinkedIn:4486843421",
   "LinkedIn:4486856333",
   "LinkedIn:4487008752",
+  "LinkedIn:4487026656",
   "LinkedIn:4487027836",
   "LinkedIn:4487100245",
   "LinkedIn:4487114001",
@@ -1447,6 +1454,7 @@
   "LinkedIn:4494646871",
   "LinkedIn:4494650155",
   "LinkedIn:4494653486",
+  "LinkedIn:4494684468",
   "LinkedIn:4494723746",
   "LinkedIn:4494737200",
   "LinkedIn:4494774761",
@@ -2067,6 +2075,7 @@
   "Nvidia:893398881522",
   "Nvidia:893398949700",
   "Nvidia:893398949980",
+  "Nvidia:893398955700",
   "PTC:JR110649",
   "PTC:JR111744",
   "PTC:JR112145",
@@ -2239,6 +2248,7 @@
   "Palo Alto Networks:97561097248",
   "Palo Alto Networks:98213328048",
   "Palo Alto Networks:98370256928",
+  "Palo Alto Networks:98380444816",
   "Palo Alto Networks:98452109920",
   "Palo Alto Networks:98656006064",
   "Palo Alto Networks:98656006176",
@@ -2437,18 +2447,6 @@
  ],
  "fails": {},
  "matches": [
-  {
-   "company": "Amazon",
-   "title": "Software Engineer in Test , Graviton Team",
-   "location": "IL, Tel Aviv",
-   "url": "https://www.amazon.jobs/en/jobs/10533899/software-engineer-in-test-graviton-team"
-  },
-  {
-   "company": "Amazon",
-   "title": "Software Engineer- Annapurna Labs (Tel Aviv / Haifa, Annapurna Labs",
-   "location": "IL, Tel Aviv",
-   "url": "https://www.amazon.jobs/en/jobs/10568678/software-engineer-annapurna-labs-tel-aviv-haifa-annapurna-labs"
-  },
   {
    "company": "Amazon",
    "title": "SW Automation Student, Annapurna Labs",
@@ -3636,6 +3634,18 @@
    "title": "Electronics Lab Operator",
    "location": "North District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4493426496/"
+  },
+  {
+   "company": "NVIDIA",
+   "title": "Advanced Software Development Engineer",
+   "location": "Yokneam Ilit, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4441362838/"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer - 2027",
+   "location": "Haifa, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4487026656/"
   }
  ],
  "subs": [],
