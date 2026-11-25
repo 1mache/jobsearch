@@ -133,6 +133,7 @@
   "Intel:JR0289256-1",
   "Intel:JR0289260",
   "Intel:JR0289366-1",
+  "Intel:JR0289401",
   "Intel:JR0289426",
   "Intel:JR0289427",
   "Intel:JR0289541",
@@ -1090,6 +1091,7 @@
   "LinkedIn:4493381275",
   "LinkedIn:4493387308",
   "LinkedIn:4493397122",
+  "LinkedIn:4493402195",
   "LinkedIn:4493501156",
   "LinkedIn:4493501421",
   "LinkedIn:4493509127",
@@ -1472,6 +1474,7 @@
   "NICE:5045112101",
   "NICE:5046976101",
   "NICE:5046996101",
+  "NICE:5047891101",
   "Next Insurance:41330317312",
   "Next Insurance:41890451264",
   "Next Insurance:41890451712",
@@ -1678,6 +1681,7 @@
   "PTC:JR113026",
   "PTC:JR113030-1",
   "PTC:JR113044-1",
+  "PTC:JR113045",
   "PTC:JR113046",
   "PTC:JR113047",
   "PTC:JR113048",
@@ -1819,22 +1823,8 @@
   "Yael Group:26123",
   "Yael Group:26124"
  ],
- "fails": {
-  "LinkedIn": 1
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "Elbit Systems Israel",
-   "title": "Junior QA Engineer",
-   "location": "Ramat HaSharon, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4417053910/"
-  },
-  {
-   "company": "abra",
-   "title": "Manual QA Engineer \u2013 Web & Mobile",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4487652211/"
-  },
   {
    "company": "Amanet Management and Systems LTD",
    "title": "We are Hiring: Manual QA Engineer (On-Site in Tel Aviv) #9088 \ud83d\ude80",
@@ -3022,6 +3012,18 @@
    "title": "Software Verification Engineer",
    "location": "Yokneam Ilit, North District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4494774761/"
+  },
+  {
+   "company": "Intel",
+   "title": "Software student for low-level code development",
+   "location": "Israel, Haifa / Israel",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Haifa/Software-student-for-low-level-code-development_JR0289401"
+  },
+  {
+   "company": "Ziv Av Technologies",
+   "title": "Quality Inspector",
+   "location": "Beerot Yizhaq, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4493402195/"
   }
  ],
  "subs": [],
