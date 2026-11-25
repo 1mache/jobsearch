@@ -1622,6 +1622,87 @@
   "Matrix:9382124",
   "Matrix:9382127",
   "Matrix:9382128",
+  "Matrix:9382161",
+  "Matrix:9382162",
+  "Matrix:9382171",
+  "Matrix:9382172",
+  "Matrix:9382186",
+  "Matrix:9382187",
+  "Matrix:9382190",
+  "Matrix:9382192",
+  "Matrix:9382196",
+  "Matrix:9382208",
+  "Matrix:9382243",
+  "Matrix:9382246",
+  "Matrix:9382253",
+  "Matrix:9382261",
+  "Matrix:9382263",
+  "Matrix:9382269",
+  "Matrix:9382272",
+  "Matrix:9382276",
+  "Matrix:9382277",
+  "Matrix:9382279",
+  "Matrix:9382285",
+  "Matrix:9382287",
+  "Matrix:9382299",
+  "Matrix:9382300",
+  "Matrix:9382313",
+  "Matrix:9382315",
+  "Matrix:9382319",
+  "Matrix:9382323",
+  "Matrix:9382339",
+  "Matrix:9382343",
+  "Matrix:9382361",
+  "Matrix:9382365",
+  "Matrix:9382374",
+  "Matrix:9382375",
+  "Matrix:9382379",
+  "Matrix:9382382",
+  "Matrix:9382398",
+  "Matrix:9382405",
+  "Matrix:9382415",
+  "Matrix:9382420",
+  "Matrix:9382422",
+  "Matrix:9382426",
+  "Matrix:9382431",
+  "Matrix:9382437",
+  "Matrix:9382439",
+  "Matrix:9382449",
+  "Matrix:9382452",
+  "Matrix:9382453",
+  "Matrix:9382459",
+  "Matrix:9382466",
+  "Matrix:9382467",
+  "Matrix:9382472",
+  "Matrix:9382488",
+  "Matrix:9382490",
+  "Matrix:9382499",
+  "Matrix:9382500",
+  "Matrix:9382504",
+  "Matrix:9382513",
+  "Matrix:9382525",
+  "Matrix:9382527",
+  "Matrix:9382529",
+  "Matrix:9382536",
+  "Matrix:9382541",
+  "Matrix:9382546",
+  "Matrix:9382554",
+  "Matrix:9382555",
+  "Matrix:9382556",
+  "Matrix:9382562",
+  "Matrix:9382563",
+  "Matrix:9382571",
+  "Matrix:9382575",
+  "Matrix:9382577",
+  "Matrix:9382582",
+  "Matrix:9382592",
+  "Matrix:9382594",
+  "Matrix:9382597",
+  "Matrix:9382599",
+  "Matrix:9382602",
+  "Matrix:9382611",
+  "Matrix:9382614",
+  "Matrix:9382615",
   "Mobileye:0029e8b1-bdf1-4d0a-9895-7b5ee22c4837",
   "Mobileye:01a16cde-2ce4-4c80-a6df-fe56bc223816",
   "Mobileye:02a48a84-5044-42c0-b179-cda1399dbdd2",
@@ -2487,75 +2568,9 @@
   "Yael Group:26133"
  ],
  "fails": {
-  "LinkedIn": 1
+  "LinkedIn": 2
  },
  "matches": [
-  {
-   "company": "PTC",
-   "title": "R&D CREO Intern",
-   "location": "Herzliya, Israel / Israel",
-   "url": "https://ptc.wd1.myworkdayjobs.com/PTC/job/Herzliya-Israel/R-D-CREO-Intern_JR112570"
-  },
-  {
-   "company": "Intel",
-   "title": "Practical Engineering Student for Intel Kiryat Gat",
-   "location": "Israel, Kiryat-Gat / Israel",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Practical-Engineering-Student-for-Intel-Kiryat-Gat_JR0289115-1"
-  },
-  {
-   "company": "Intel",
-   "title": "Production ME Student for Intel Kiryat Gat",
-   "location": "Israel, Kiryat-Gat / Israel",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Production-ME-Student-for-Intel-Kiryat-Gat_JR0289122"
-  },
-  {
-   "company": "INGIMA",
-   "title": "QA Engineer \u2013 Web & Mobile (5516)",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4490634877/"
-  },
-  {
-   "company": "Experis Israel",
-   "title": "Automation Test Engineer - 245506",
-   "location": "Karmiel, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4489757961/"
-  },
-  {
-   "company": "Nvidia",
-   "title": "Verification Chip Design Engineer",
-   "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893398756775"
-  },
-  {
-   "company": "Nvidia",
-   "title": "Verification Chip Design Engineer",
-   "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893398756775"
-  },
-  {
-   "company": "NVIDIA",
-   "title": "Software Engineer - Python, C++, Video Algorithms",
-   "location": "Yokneam Ilit, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4490968585/"
-  },
-  {
-   "company": "NVIDIA",
-   "title": "Software Engineer - Python, C++, Video Algorithms",
-   "location": "Yokneam Ilit, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4490978162/"
-  },
-  {
-   "company": "Amazon",
-   "title": "Chip Validation Software Engineer",
-   "location": "IL, Tel Aviv",
-   "url": "https://www.amazon.jobs/en/jobs/10605546/chip-validation-software-engineer"
-  },
-  {
-   "company": "Amazon",
-   "title": "Embedded Software Engineer",
-   "location": "IL, Haifa",
-   "url": "https://www.amazon.jobs/en/jobs/10600951/embedded-software-engineer"
-  },
   {
    "company": "Amazon",
    "title": "Chip Design Student, Graviton Server",
@@ -3677,6 +3692,72 @@
    "title": "\u05dc\u05d0\u05e8\u05d2\u05d5\u05df \u05de\u05d5\u05d1\u05d9\u05dc \u05d3\u05e8\u05d5\u05e9/\u05d4 Operational Excellence",
    "location": "Israel",
    "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-operational-excellence/"
+  },
+  {
+   "company": "Matrix",
+   "title": "\u05de\u05e4\u05ea\u05d7/\u05ea Backend \u05de\u05e0\u05d5\u05e1\u05d4 \u05dc\u05e1\u05d1\u05d9\u05d1\u05ea SAP S/4HANA",
+   "location": "Israel",
+   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%9e%d7%a4%d7%aa%d7%97%d7%aa-backend-%d7%9e%d7%a0%d7%95%d7%a1%d7%94-%d7%9c%d7%a1%d7%91%d7%99%d7%91%d7%aa-sap-s4hana/"
+  },
+  {
+   "company": "Matrix",
+   "title": "\u05dc\u05d0\u05e8\u05d2\u05d5\u05df \u05de\u05d5\u05d1\u05d9\u05dc \u05d3\u05e8\u05d5\u05e9/\u05d4 AI Agent Maker/ AI Engineer",
+   "location": "Israel",
+   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-ai-agent-maker-ai-engineer/"
+  },
+  {
+   "company": "Matrix",
+   "title": "\u05de\u05d9\u05d9\u05e9\u05de\u05d9/\u05d5\u05ea SAP",
+   "location": "Israel",
+   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%9e%d7%99%d7%99%d7%a9%d7%9e%d7%99%d7%95%d7%aa-sap/"
+  },
+  {
+   "company": "Matrix",
+   "title": "\u05e8\u05db\u05d6/\u05ea \u05d2\u05d9\u05d5\u05e1 \u05d8\u05db\u05e0\u05d5\u05dc\u05d5\u05d2\u05d9 \u05dc\u05d7\u05d8\u05d9\u05d1\u05ea \u05d4 R&D \u05d1\u05de\u05d8\u05e8\u05d9\u05e7\u05e1",
+   "location": "Israel",
+   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%a8%d7%9b%d7%96%d7%aa-%d7%92%d7%99%d7%95%d7%a1-%d7%98%d7%9b%d7%a0%d7%95%d7%9c%d7%95%d7%92%d7%99-%d7%9c%d7%97%d7%98%d7%99%d7%91%d7%aa-%d7%94-rd-%d7%91%d7%9e%d7%98%d7%a8%d7%99%d7%a7%d7%a1/"
+  },
+  {
+   "company": "Matrix",
+   "title": "\u05dc\u05d7\u05d1\u05e8\u05ea \u05d4\u05d1\u05ea AVIV- \u05de\u05d4\u05e0\u05d3\u05e1 \u05ea\u05e2\u05e9\u05d9\u05d4 \u05d5\u05e0\u05d9\u05d4\u05d5\u05dc \u05e2\u05dd \u05d4\u05ea\u05de\u05d7\u05d5\u05ea \u05d1\u05d0\u05d5\u201d\u05e9",
+   "location": "Israel",
+   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%9c%d7%97%d7%91%d7%a8%d7%aa-%d7%94%d7%91%d7%aa-aviv-%d7%9e%d7%94%d7%a0%d7%93%d7%a1-%d7%aa%d7%a2%d7%a9%d7%99%d7%94-%d7%95%d7%a0%d7%99%d7%94%d7%95%d7%9c-%d7%a2%d7%9d-%d7%94%d7%aa%d7%9e%d7%97%d7/"
+  },
+  {
+   "company": "Matrix",
+   "title": "FP&A",
+   "location": "Israel",
+   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/fpa/"
+  },
+  {
+   "company": "Matrix",
+   "title": "HD \u05e2\u05d9\u05e8\u05d9\u05d9\u05ea \u05d9\u05d4\u05d5\u05d3",
+   "location": "Israel",
+   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/hd-%d7%a2%d7%99%d7%a8%d7%99%d7%99%d7%aa-%d7%99%d7%94%d7%95%d7%93/"
+  },
+  {
+   "company": "Matrix",
+   "title": "\u05de\u05e4\u05ea\u05d7 \u05e4\u05d9\u05ea\u05d5\u05d7 PBI \u05d1\u05d7\u05d9\u05e4\u05d4",
+   "location": "Israel",
+   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%9e%d7%a4%d7%aa%d7%97-%d7%a4%d7%99%d7%aa%d7%95%d7%97-pbi-%d7%91%d7%97%d7%99%d7%a4%d7%94/"
+  },
+  {
+   "company": "Matrix",
+   "title": "\u05d1\u05d5\u05d3\u05e7/\u05ea  Web & Mobile, \u05de\u05e9\u05e8\u05d4 \u05d6\u05de\u05e0\u05d9\u05ea",
+   "location": "Israel",
+   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%91%d7%95%d7%93%d7%a7%d7%aa-web-mobile-%d7%9e%d7%a9%d7%a8%d7%94-%d7%96%d7%9e%d7%a0%d7%99%d7%aa/"
+  },
+  {
+   "company": "Matrix",
+   "title": "\u05dc\u05d0\u05e8\u05d2\u05d5\u05df \u05de\u05d5\u05d1\u05d9\u05dc \u05d3\u05e8\u05d5\u05e9/\u05d4 Operational Excellence",
+   "location": "Israel",
+   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-operational-excellence/"
+  },
+  {
+   "company": "Matrix",
+   "title": "\u05d3\u05e8\u05d5\u05e9/\u05d4 \u05e8\u05db\u05d6/\u05ea \u05d1\u05e7\u05e8\u05d5\u05ea \u05d5\u05ea\u05e9\u05dc\u05d5\u05de\u05d9\u05dd",
+   "location": "Israel",
+   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%a8%d7%9b%d7%96%d7%aa-%d7%91%d7%a7%d7%a8%d7%95%d7%aa-%d7%95%d7%aa%d7%a9%d7%9c%d7%95%d7%9e%d7%99%d7%9d/"
   },
   {
    "company": "Matrix",
