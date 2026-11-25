@@ -1137,6 +1137,8 @@
   "LinkedIn:4494448097",
   "LinkedIn:4494493283",
   "LinkedIn:4494737200",
+  "LinkedIn:4494774761",
+  "LinkedIn:4494784432",
   "Mobileye:0029e8b1-bdf1-4d0a-9895-7b5ee22c4837",
   "Mobileye:01a16cde-2ce4-4c80-a6df-fe56bc223816",
   "Mobileye:02a48a84-5044-42c0-b179-cda1399dbdd2",
@@ -1819,12 +1821,6 @@
  ],
  "fails": {},
  "matches": [
-  {
-   "company": "Experis Israel",
-   "title": "QA Tester (Manual QA)",
-   "location": "Holon, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4487138527/"
-  },
   {
    "company": "Elbit Systems Israel",
    "title": "Junior QA Engineer",
@@ -3018,6 +3014,12 @@
    "title": "Junior Software Engineer - ETR- Israel",
    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4494448097/"
+  },
+  {
+   "company": "NVIDIA",
+   "title": "Software Verification Engineer",
+   "location": "Yokneam Ilit, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4494774761/"
   }
  ],
  "subs": [],
