@@ -1352,9 +1352,11 @@
   "LinkedIn:4493412435",
   "LinkedIn:4493414163",
   "LinkedIn:4493414342",
+  "LinkedIn:4493415972",
   "LinkedIn:4493416616",
   "LinkedIn:4493417791",
   "LinkedIn:4493425775",
+  "LinkedIn:4493426496",
   "LinkedIn:4493427194",
   "LinkedIn:4493427217",
   "LinkedIn:4493427256",
@@ -1454,11 +1456,13 @@
   "LinkedIn:4494792521",
   "LinkedIn:4494902338",
   "LinkedIn:4494907113",
+  "LinkedIn:4494908088",
   "LinkedIn:4494921974",
   "LinkedIn:4494923833",
   "LinkedIn:4494926129",
   "LinkedIn:4494933145",
   "LinkedIn:4494939138",
+  "LinkedIn:4494946243",
   "Marvell:2603477",
   "Marvell:2604479",
   "Marvell:2604486",
@@ -2427,18 +2431,6 @@
  ],
  "fails": {},
  "matches": [
-  {
-   "company": "Amazon",
-   "title": "Software Automation Student , Annapurna Labs",
-   "location": "IL, Haifa",
-   "url": "https://www.amazon.jobs/en/jobs/10582178/software-automation-student-annapurna-labs"
-  },
-  {
-   "company": "Amazon",
-   "title": "Software Development Student",
-   "location": "IL, Haifa",
-   "url": "https://www.amazon.jobs/en/jobs/10558894/software-development-student"
-  },
   {
    "company": "Amazon",
    "title": "Software Engineer in Test , Graviton Team",
@@ -3626,6 +3618,18 @@
    "title": "Junior UI Engineer",
    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4493439412/"
+  },
+  {
+   "company": "IAI - Israel Aerospace Industries",
+   "title": "\u05de\u05d4\u05e0\u05d3\u05e1/\u05ea \u05e9\u05d9\u05dc\u05d5\u05d1\u05d9\u05dd",
+   "location": "Ashdod, South District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4494946243/"
+  },
+  {
+   "company": "SQLink Group",
+   "title": "Electronics Lab Operator",
+   "location": "North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4493426496/"
   }
  ],
  "subs": [],
