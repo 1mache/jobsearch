@@ -219,6 +219,7 @@
   "LinkedIn:4429311891",
   "LinkedIn:4429362033",
   "LinkedIn:4429873356",
+  "LinkedIn:4430225732",
   "LinkedIn:4432284289",
   "LinkedIn:4432526254",
   "LinkedIn:4432854139",
@@ -582,6 +583,7 @@
   "LinkedIn:4485208666",
   "LinkedIn:4485222436",
   "LinkedIn:4485281107",
+  "LinkedIn:4485469362",
   "LinkedIn:4485977422",
   "LinkedIn:4486030153",
   "LinkedIn:4486032143",
@@ -1098,6 +1100,7 @@
   "LinkedIn:4493387308",
   "LinkedIn:4493397122",
   "LinkedIn:4493402195",
+  "LinkedIn:4493414163",
   "LinkedIn:4493501156",
   "LinkedIn:4493501421",
   "LinkedIn:4493509127",
@@ -1131,6 +1134,7 @@
   "LinkedIn:4494116601",
   "LinkedIn:4494122621",
   "LinkedIn:4494138520",
+  "LinkedIn:4494150835",
   "LinkedIn:4494307783",
   "LinkedIn:4494310743",
   "LinkedIn:4494335068",
@@ -1145,9 +1149,12 @@
   "LinkedIn:4494448097",
   "LinkedIn:4494493283",
   "LinkedIn:4494493832",
+  "LinkedIn:4494499594",
+  "LinkedIn:4494723746",
   "LinkedIn:4494737200",
   "LinkedIn:4494774761",
   "LinkedIn:4494784432",
+  "LinkedIn:4494789833",
   "LinkedIn:4494792521",
   "Mobileye:0029e8b1-bdf1-4d0a-9895-7b5ee22c4837",
   "Mobileye:01a16cde-2ce4-4c80-a6df-fe56bc223816",
@@ -1486,6 +1493,8 @@
   "NICE:5046976101",
   "NICE:5046996101",
   "NICE:5047891101",
+  "NICE:5047921101",
+  "NICE:5047930101",
   "NICE:5047936101",
   "Next Insurance:41330317312",
   "Next Insurance:41890451264",
@@ -1839,16 +1848,8 @@
   "Yael Group:26131",
   "Yael Group:26133"
  ],
- "fails": {
-  "LinkedIn": 3
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "Amanet Management and Systems LTD",
-   "title": "We are Hiring: Manual QA Engineer (On-Site in Tel Aviv) #9088 \ud83d\ude80",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4487738352/"
-  },
   {
    "company": "Sela",
    "title": "Manual QA Engineer",
@@ -3042,6 +3043,12 @@
    "title": "Quality Inspector",
    "location": "Beerot Yizhaq, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4493402195/"
+  },
+  {
+   "company": "Ness Technologies | \u05e0\u05e1 \u05d8\u05db\u05e0\u05d5\u05dc\u05d5\u05d2\u05d9\u05d5\u05ea",
+   "title": "QA junior",
+   "location": "Lod, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4493414163/"
   }
  ],
  "subs": [],
