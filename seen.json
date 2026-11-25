@@ -134,6 +134,7 @@
   "Intel:JR0289260",
   "Intel:JR0289366-1",
   "Intel:JR0289401",
+  "Intel:JR0289412",
   "Intel:JR0289426",
   "Intel:JR0289427",
   "Intel:JR0289541",
@@ -1470,6 +1471,8 @@
   "NICE:5043955101",
   "NICE:5044175101",
   "NICE:5044564101",
+  "NICE:5044592101",
+  "NICE:5044602101",
   "NICE:5044848101",
   "NICE:5045112101",
   "NICE:5046976101",
@@ -1823,7 +1826,10 @@
   "Yael Group:26123",
   "Yael Group:26124"
  ],
- "fails": {},
+ "fails": {
+  "Yael Group": 1,
+  "LinkedIn": 1
+ },
  "matches": [
   {
    "company": "Amanet Management and Systems LTD",
