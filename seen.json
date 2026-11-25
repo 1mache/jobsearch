@@ -637,6 +637,7 @@
   "LinkedIn:4474642615",
   "LinkedIn:4474792133",
   "LinkedIn:4474864016",
+  "LinkedIn:4474960458",
   "LinkedIn:4475139324",
   "LinkedIn:4475427912",
   "LinkedIn:4475450035",
@@ -670,8 +671,11 @@
   "LinkedIn:4477598836",
   "LinkedIn:4477797988",
   "LinkedIn:4477901736",
+  "LinkedIn:4477981204",
+  "LinkedIn:4477981866",
   "LinkedIn:4477985706",
   "LinkedIn:4477987662",
+  "LinkedIn:4477989643",
   "LinkedIn:4477994463",
   "LinkedIn:4477998233",
   "LinkedIn:4478039114",
@@ -815,6 +819,7 @@
   "LinkedIn:4486189435",
   "LinkedIn:4486193515",
   "LinkedIn:4486195348",
+  "LinkedIn:4486355684",
   "LinkedIn:4486430282",
   "LinkedIn:4486683593",
   "LinkedIn:4486684593",
@@ -1343,9 +1348,11 @@
   "LinkedIn:4493414163",
   "LinkedIn:4493414342",
   "LinkedIn:4493416616",
+  "LinkedIn:4493417791",
   "LinkedIn:4493427194",
   "LinkedIn:4493427217",
   "LinkedIn:4493427256",
+  "LinkedIn:4493430058",
   "LinkedIn:4493501156",
   "LinkedIn:4493501421",
   "LinkedIn:4493509127",
@@ -1401,6 +1408,7 @@
   "LinkedIn:4494428468",
   "LinkedIn:4494429124",
   "LinkedIn:4494448097",
+  "LinkedIn:4494470711",
   "LinkedIn:4494478313",
   "LinkedIn:4494488939",
   "LinkedIn:4494493283",
@@ -1419,7 +1427,9 @@
   "LinkedIn:4494624534",
   "LinkedIn:4494625313",
   "LinkedIn:4494626481",
+  "LinkedIn:4494633815",
   "LinkedIn:4494643334",
+  "LinkedIn:4494650155",
   "LinkedIn:4494723746",
   "LinkedIn:4494737200",
   "LinkedIn:4494774761",
@@ -1433,6 +1443,7 @@
   "LinkedIn:4494792521",
   "LinkedIn:4494902338",
   "LinkedIn:4494907113",
+  "LinkedIn:4494926129",
   "Marvell:2603477",
   "Marvell:2604479",
   "Marvell:2604486",
@@ -2390,23 +2401,8 @@
   "Yael Group:26131",
   "Yael Group:26133"
  ],
- "fails": {
-  "Red Hat": 4,
-  "LinkedIn": 1
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "PTC",
-   "title": "R&D Geometry Creo Intern",
-   "location": "Herzliya, Israel / Israel",
-   "url": "https://ptc.wd1.myworkdayjobs.com/PTC/job/Herzliya-Israel/R-D-Geometry-CREO_JR112731"
-  },
-  {
-   "company": "Gotfriends",
-   "title": "Automation Engineer",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4489378976/"
-  },
   {
    "company": "Intel",
    "title": "Haifa Lab support student",
@@ -3594,6 +3590,18 @@
    "title": "Design Verification- Intern",
    "location": "Petah-Tikva / Israel",
    "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Petah-Tikva/Design-Verification--Intern_2604479"
+  },
+  {
+   "company": "Intent",
+   "title": "Founding Software Engineer \u2014 Robot Operations Platform",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4493430058/"
+  },
+  {
+   "company": "Alignerr",
+   "title": "Software Engineer (AI Training)",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4494470711/"
   }
  ],
  "subs": [],
