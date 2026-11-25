@@ -111,3 +111,40 @@ name = "NICE"
 type = "greenhouse"       # Greenhouse public board API; all departments, ISRAEL regex in watcher.py drops non-Israel
 board = "nice"
 page = "https://www.nice.com/careers/apply"
+
+[[site]]
+name = "Parallel Wireless"
+type = "lever"            # Lever public API; all departments, ISRAEL regex in watcher.py drops non-Israel (Kfar Saba, Kinneret)
+company = "parallelwireless"
+page = "https://jobs.lever.co/parallelwireless"
+
+[[site]]
+name = "Palo Alto Networks"
+type = "talentbrew"       # TalentBrew search-results AJAX endpoint, Israel location facet
+base = "https://jobs.paloaltonetworks.com"
+facet_id = "294640"       # Israel (from /en/location/israel-jobs/47263/294640/2)
+facet_type = "2"
+module = "Section 29 - Search Results"
+page = "https://jobs.paloaltonetworks.com/en/location/israel-jobs/47263/294640/2"
+
+[[site]]
+name = "Matrix"
+type = "matrix_html"      # one-off HTML scrape, all "hot jobs" tag jobs on one Hebrew page
+url = "https://www.matrix.co.il/jobs/tag/%D7%94%D7%9E%D7%A9%D7%A8%D7%95%D7%AA-%D7%94%D7%97%D7%9E%D7%95%D7%AA/"
+page = "https://www.matrix.co.il/jobs/tag/המשרות-החמות/"
+
+[[site]]
+name = "Elbit Systems"
+type = "elbit"            # site's own jobs.json feed (all jobs), filtered by category
+url = "https://elbitsystemscareer.com/cron/jobs.json"
+category = 1              # הנדסה ופיתוח (Engineering and Development)
+page = "https://elbitsystemscareer.com/jobs/?category=%D7%94%D7%A0%D7%93%D7%A1%D7%94%20%D7%95%D7%A4%D7%99%D7%AA%D7%95%D7%97"
+
+[[site]]
+name = "Marvell"
+type = "workday"
+host = "marvell.wd1.myworkdayjobs.com"
+tenant = "marvell"
+board = "MarvellCareers"
+facets = { Country = ["084562884af243748dad7c84c304d89a"] }   # Country = Israel
+page = "https://marvell.wd1.myworkdayjobs.com/MarvellCareers?Country=084562884af243748dad7c84c304d89a"

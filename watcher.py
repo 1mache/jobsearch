@@ -162,6 +162,21 @@ def fetch_radancy(site, seen):
         p += 1
 
 
+def fetch_talentbrew(site, seen):
+    """TalentBrew (Radancy) search-results AJAX endpoint filtered by one facet (e.g. a location), all jobs in one request.
+    Descriptions come from the job's HTML page, fetched only for new jobs."""
+    base = site["base"]
+    q = urllib.parse.urlencode({"CurrentPage": 1, "RecordsPerPage": 500, "SearchType": 3,
+                                "FacetFilters[0].ID": site["facet_id"], "FacetFilters[0].FacetType": site["facet_type"],
+                                "FacetFilters[0].IsApplied": "true", "SearchResultsModuleName": site["module"]})
+    row = re.compile(r'href="(/en/job/[^"]+)" data-job-id="(\d+)">.*?job-title">([^<]+)<.*?result-location[^>]*>([^<]*)<', re.S)
+    for href, id, title, loc in row.findall(json.loads(http(f"{base}/en/search-jobs/results?{q}"))["results"]):
+        j = job(site, id, html.unescape(title), html.unescape(loc).strip(), base + href)
+        if j["key"] not in seen:
+            j["desc"] = text(re.sub(r"(?s)<(script|style).*?</>", "", http(j["url"])))
+        yield j
+
+
 def fetch_yael_html(site, seen):
     """Scrape Yael's careers page, keeping jobs tagged with one of site["domains"]. Location is always Israel."""
     for c in http(site["url"]).split('class="job_item"')[1:]:  # every job + description is on one page
@@ -172,6 +187,24 @@ def fetch_yael_html(site, seen):
         desc = re.search(r'(?s)job_description">(.*?)</div>', c)
         yield job(site, url[1].rstrip("/").rsplit("/", 1)[-1], html.unescape(re.search(r'data-title="([^"]*)"', c)[1]),
                   "Israel", url[1], text(desc[1]) if desc else "")
+
+
+def fetch_matrix_html(site, seen):
+    """Scrape a Matrix careers listing page (all jobs + descriptions on one page). Location is always Israel."""
+    for c in http(site["url"]).split('class="job-item"')[1:]:
+        a = re.search(r'job-title"><a href="([^"]+)">([^<]+)</a>', c)
+        yield job(site, re.search(r'id="job-item-(\d+)"', c)[1], html.unescape(a[2]), "Israel", a[1],
+                  text(re.sub(r"(?s)<!--.*?-->", "", c)))
+
+
+def fetch_elbit(site, seen):
+    """Elbit's careers site JSON feed (every job), keeping jobs in category site["category"]. Location is always Israel."""
+    for p in json.loads(http(site["url"])):
+        if site["category"] in (p.get("categoryIds") or []):
+            yield job(site, p["jobId"], p["jobTitle"], f"{p.get('area') or ''}, Israel".lstrip(", "),
+                      f"https://elbitsystemscareer.com/jobs/?keyword={p['jobCode']}",  # no per-job page; keyword search finds it
+                      text(text(" ".join(p.get(k) or "" for k in ("description", "requirements", "skills")))),  # HTML is entity-escaped
+                      (p.get("openDate") or "")[:10])
 
 
 def fetch_linkedin(site, seen):
@@ -246,13 +279,13 @@ def fetch_greenhouse(site, seen):
 
 # sites.toml `type` -> fetcher. Types not listed here (e.g. "manual") are shown in /sites but never fetched.
 FETCHERS = {"lever": fetch_lever, "greenhouse": fetch_greenhouse, "workday": fetch_workday, "eightfold": fetch_eightfold,
-            "infinidat_html": fetch_infinidat_html, "radancy": fetch_radancy, "yael_html": fetch_yael_html,
+            "infinidat_html": fetch_infinidat_html, "radancy": fetch_radancy, "talentbrew": fetch_talentbrew, "yael_html": fetch_yael_html, "matrix_html": fetch_matrix_html, "elbit": fetch_elbit,
             "linkedin": fetch_linkedin, "dou": fetch_dou, "amazon": fetch_amazon}
 
 # --- filters ---
 # Job sites spell locations many ways ("IL", "Tel Aviv-Yafo", just a city), so match country or any known city.
 ISRAEL = re.compile(r"israel|\bIL\b|tel aviv|herzliya|haifa|jerusalem|yokne|petah|ra'?anana|"
-                    r"netanya|beer sheva|be'er sheva|rehovot|hod hasharon|kfar saba|caesarea|ramat gan|airport city",
+                    r"netanya|beer sheva|be'er sheva|rehovot|hod hasharon|kfar saba|caesarea|ramat gan|airport city|kinneret",
                     re.I)
 # "3 years", "3+ years", "1-2 years", "0 to 3 years". Captures (low, high); high is empty for a single number.
 YEARS = re.compile(r"(\d{1,2})\s*\+?\s*(?:[-–]|to)?\s*(\d{1,2})?\s*\+?\s*(?:years?|שנ)", re.I)  # שנים/שנות = years
