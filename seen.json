@@ -1101,6 +1101,7 @@
   "LinkedIn:4493397122",
   "LinkedIn:4493402195",
   "LinkedIn:4493414163",
+  "LinkedIn:4493414342",
   "LinkedIn:4493501156",
   "LinkedIn:4493501421",
   "LinkedIn:4493509127",
@@ -1150,6 +1151,7 @@
   "LinkedIn:4494493283",
   "LinkedIn:4494493832",
   "LinkedIn:4494499594",
+  "LinkedIn:4494625313",
   "LinkedIn:4494723746",
   "LinkedIn:4494737200",
   "LinkedIn:4494774761",
@@ -1848,9 +1850,7 @@
   "Yael Group:26131",
   "Yael Group:26133"
  ],
- "fails": {
-  "LinkedIn": 2
- },
+ "fails": {},
  "matches": [
   {
    "company": "Sela",
