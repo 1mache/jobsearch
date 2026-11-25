@@ -666,6 +666,7 @@
   "LinkedIn:4476418627",
   "LinkedIn:4476460325",
   "LinkedIn:4476461344",
+  "LinkedIn:4476639534",
   "LinkedIn:4476642724",
   "LinkedIn:4476836438",
   "LinkedIn:4477127202",
@@ -1444,6 +1445,7 @@
   "LinkedIn:4494604395",
   "LinkedIn:4494608997",
   "LinkedIn:4494611723",
+  "LinkedIn:4494612065",
   "LinkedIn:4494613913",
   "LinkedIn:4494616327",
   "LinkedIn:4494622658",
@@ -2083,6 +2085,7 @@
   "Nvidia:893398949980",
   "Nvidia:893398955700",
   "Nvidia:893398956631",
+  "Nvidia:893398957421",
   "PTC:JR110649",
   "PTC:JR111744",
   "PTC:JR112145",
@@ -2452,16 +2455,8 @@
   "Yael Group:26131",
   "Yael Group:26133"
  ],
- "fails": {
-  "PTC": 1
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "Amazon",
-   "title": "Embedded Software Engineer, EFA Team",
-   "location": "IL, Haifa",
-   "url": "https://www.amazon.jobs/en/jobs/10496770/embedded-software-engineer-efa-team"
-  },
   {
    "company": "Amazon",
    "title": "Chip Validation Software Engineer",
@@ -3655,6 +3650,12 @@
    "title": "Software Networking Engineer",
    "location": "Israel, Yokneam; Israel, Tel Hai; Israel, Tel Aviv",
    "url": "https://jobs.nvidia.com/careers/job/893398956631"
+  },
+  {
+   "company": "MKS Inc.",
+   "title": "Production Tech / \u05d8\u05db\u05e0\u05d0\u05d9/\u05ea \u05d1\u05d3\"\u05e1",
+   "location": "Karmiel, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4476639534/"
   }
  ],
  "subs": [],
