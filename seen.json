@@ -1542,6 +1542,7 @@
   "Nvidia:893396513197",
   "Nvidia:893396516915",
   "Nvidia:893396754730",
+  "Nvidia:893396778493",
   "Nvidia:893396856232",
   "Nvidia:893396961728",
   "Nvidia:893397067286",
@@ -1856,15 +1857,9 @@
   "Yael Group:26133"
  ],
  "fails": {
-  "LinkedIn": 2
+  "LinkedIn": 3
  },
  "matches": [
-  {
-   "company": "Neuray Labs",
-   "title": "QA / Validation Engineer",
-   "location": "Herzliya, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4487145285/"
-  },
   {
    "company": "Altshuler Shaham",
    "title": "QA Engineer & Production Support 198801",
@@ -3058,6 +3053,12 @@
    "title": "Quality Control Inspector",
    "location": "Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4494601481/"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Chip Design Engineer",
+   "location": "Israel, Tel Aviv",
+   "url": "https://jobs.nvidia.com/careers/job/893396778493"
   }
  ],
  "subs": [],
