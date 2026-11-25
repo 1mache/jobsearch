@@ -1075,6 +1075,7 @@
   "LinkedIn:4493020544",
   "LinkedIn:4493038570",
   "LinkedIn:4493045375",
+  "LinkedIn:4493081927",
   "LinkedIn:4493084865",
   "LinkedIn:4493090694",
   "LinkedIn:4493161878",
@@ -1142,6 +1143,7 @@
   "LinkedIn:4494429124",
   "LinkedIn:4494448097",
   "LinkedIn:4494493283",
+  "LinkedIn:4494493832",
   "LinkedIn:4494737200",
   "LinkedIn:4494774761",
   "LinkedIn:4494784432",
@@ -1827,11 +1829,13 @@
   "Yael Group:26119",
   "Yael Group:26121",
   "Yael Group:26123",
-  "Yael Group:26124"
+  "Yael Group:26124",
+  "Yael Group:26128",
+  "Yael Group:26129",
+  "Yael Group:26131",
+  "Yael Group:26133"
  ],
- "fails": {
-  "LinkedIn": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "Amanet Management and Systems LTD",
