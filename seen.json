@@ -1135,6 +1135,7 @@
   "LinkedIn:4494428468",
   "LinkedIn:4494429124",
   "LinkedIn:4494448097",
+  "LinkedIn:4494493283",
   "LinkedIn:4494737200",
   "Mobileye:0029e8b1-bdf1-4d0a-9895-7b5ee22c4837",
   "Mobileye:01a16cde-2ce4-4c80-a6df-fe56bc223816",
@@ -1669,6 +1670,7 @@
   "PTC:JR112892",
   "PTC:JR112909",
   "PTC:JR113007",
+  "PTC:JR113012",
   "PTC:JR113013-1",
   "PTC:JR113019",
   "PTC:JR113026",
@@ -1815,9 +1817,7 @@
   "Yael Group:26123",
   "Yael Group:26124"
  ],
- "fails": {
-  "LinkedIn": 2
- },
+ "fails": {},
  "matches": [
   {
    "company": "Experis Israel",
