@@ -1428,8 +1428,10 @@
   "LinkedIn:4493796799",
   "LinkedIn:4493801630",
   "LinkedIn:4493803146",
+  "LinkedIn:4493804544",
   "LinkedIn:4493808416",
   "LinkedIn:4493820229",
+  "LinkedIn:4493821030",
   "LinkedIn:4493987988",
   "LinkedIn:4493988976",
   "LinkedIn:4493992803",
@@ -1537,6 +1539,7 @@
   "LinkedIn:4495277092",
   "LinkedIn:4495279053",
   "LinkedIn:4495288180",
+  "LinkedIn:4495299023",
   "Marvell:2603477",
   "Marvell:2604479",
   "Marvell:2604486",
@@ -2513,12 +2516,6 @@
  ],
  "fails": {},
  "matches": [
-  {
-   "company": "IAI - Israel Aerospace Industries",
-   "title": "\u05de\u05d4\u05e0\u05d3\u05e1/\u05ea \u05d0\u05d9\u05db\u05d5\u05ea \u05d7\u05d8\u05d9\u05d1\u05ea\u05d9",
-   "location": "Lod, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4491153452/"
-  },
   {
    "company": "Siemens",
    "title": "Quality Professional",
@@ -3712,6 +3709,12 @@
    "title": "AI software Graduate Developer",
    "location": "Raanana, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4493820229/"
+  },
+  {
+   "company": "TheMarker",
+   "title": "AI Engineer (Junior- Mid-Level) | Python, LLMs, RAG & AI Agents | Production Experience Required",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4493804544/"
   }
  ],
  "subs": [],
