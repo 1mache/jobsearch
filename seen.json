@@ -282,6 +282,7 @@
   "Elbit Systems:21253",
   "Elbit Systems:21254",
   "Elbit Systems:21255",
+  "Elbit Systems:21265",
   "Infinidat:17.476",
   "Infinidat:17.D69",
   "Infinidat:32.D60",
@@ -2486,7 +2487,9 @@
   "Yael Group:26133",
   "Yael Group:26137"
  ],
- "fails": {},
+ "fails": {
+  "LinkedIn": 1
+ },
  "matches": [
   {
    "company": "MONTICELLOAM, LLC",
