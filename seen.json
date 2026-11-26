@@ -2498,7 +2498,10 @@
   "Yael Group:26133",
   "Yael Group:26137"
  ],
- "fails": {},
+ "fails": {
+  "Intel": 1,
+  "Yael Group": 1
+ },
  "matches": [
   {
    "company": "DriveNets",
