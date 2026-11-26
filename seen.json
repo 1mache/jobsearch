@@ -1465,6 +1465,7 @@
   "LinkedIn:4493822606",
   "LinkedIn:4493830453",
   "LinkedIn:4493836309",
+  "LinkedIn:4493838212",
   "LinkedIn:4493987988",
   "LinkedIn:4493988976",
   "LinkedIn:4493992803",
@@ -2575,12 +2576,6 @@
  ],
  "fails": {},
  "matches": [
-  {
-   "company": "Nvidia",
-   "title": "Physical Design Backend Engineer",
-   "location": "Israel, Tel Aviv; Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893398795649"
-  },
   {
    "company": "Nvidia",
    "title": "DFT Insertion Engineer",
@@ -3774,6 +3769,12 @@
    "title": "Financial Analyst",
    "location": "Israel - Raanana",
    "url": "https://boards.eu.greenhouse.io/nice/jobs/5044893101?gh_jid=5044893101"
+  },
+  {
+   "company": "Riverside",
+   "title": "Junior Software Engineer",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4493838212/"
   }
  ],
  "subs": [],
