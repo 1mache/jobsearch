@@ -431,6 +431,7 @@
   "LinkedIn:4432526254",
   "LinkedIn:4432854139",
   "LinkedIn:4432904831",
+  "LinkedIn:4434267778",
   "LinkedIn:4434565973",
   "LinkedIn:4434594178",
   "LinkedIn:4435116425",
@@ -1501,8 +1502,12 @@
   "LinkedIn:4494963886",
   "LinkedIn:4494989773",
   "LinkedIn:4494999117",
+  "LinkedIn:4495004521",
   "LinkedIn:4495012115",
   "LinkedIn:4495214538",
+  "LinkedIn:4495257943",
+  "LinkedIn:4495259927",
+  "LinkedIn:4495267631",
   "LinkedIn:4495269629",
   "LinkedIn:4495277092",
   "Marvell:2603477",
@@ -2479,12 +2484,6 @@
  ],
  "fails": {},
  "matches": [
-  {
-   "company": "Mobileye",
-   "title": "Machine Learning Software Engineer",
-   "location": "Ramat Gan, Israel",
-   "url": "https://jobs.eu.lever.co/mobileye/72e986e2-94b4-49f6-be5f-74a48de8a71d"
-  },
   {
    "company": "MONTICELLOAM, LLC",
    "title": "Software Engineer, Data",
@@ -3678,6 +3677,12 @@
    "title": "Embedded Rust Engineer (Bare-Metal Firmware)",
    "location": "Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4494600656/"
+  },
+  {
+   "company": "Gefen Recruitment (\u05d2\u05e4\u05df \u05d4\u05e9\u05de\u05d5\u05ea)",
+   "title": "Junior Food Technologist \u2013 R&D & Quality (4027)",
+   "location": "Ashkelon, South District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4495004521/"
   }
  ],
  "subs": [],
