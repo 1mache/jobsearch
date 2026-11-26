@@ -513,6 +513,7 @@
   "LinkedIn:4450504285",
   "LinkedIn:4450508019",
   "LinkedIn:4450820092",
+  "LinkedIn:4450942733",
   "LinkedIn:4450947581",
   "LinkedIn:4450981840",
   "LinkedIn:4451177462",
@@ -607,6 +608,7 @@
   "LinkedIn:4465096641",
   "LinkedIn:4465167793",
   "LinkedIn:4465533754",
+  "LinkedIn:4465576253",
   "LinkedIn:4465635334",
   "LinkedIn:4465638608",
   "LinkedIn:4465644082",
@@ -638,6 +640,7 @@
   "LinkedIn:4468632473",
   "LinkedIn:4468771528",
   "LinkedIn:4469348658",
+  "LinkedIn:4469613997",
   "LinkedIn:4469677242",
   "LinkedIn:4470464828",
   "LinkedIn:4470485589",
@@ -1558,6 +1561,7 @@
   "LinkedIn:4494939138",
   "LinkedIn:4494946243",
   "LinkedIn:4494963886",
+  "LinkedIn:4494988776",
   "LinkedIn:4494989773",
   "LinkedIn:4494999117",
   "LinkedIn:4494999758",
@@ -1569,7 +1573,14 @@
   "LinkedIn:4495018815",
   "LinkedIn:4495024256",
   "LinkedIn:4495026220",
+  "LinkedIn:4495029909",
+  "LinkedIn:4495037424",
+  "LinkedIn:4495039353",
+  "LinkedIn:4495039389",
   "LinkedIn:4495041132",
+  "LinkedIn:4495044162",
+  "LinkedIn:4495045524",
+  "LinkedIn:4495046153",
   "LinkedIn:4495214538",
   "LinkedIn:4495257943",
   "LinkedIn:4495259927",
@@ -1591,11 +1602,14 @@
   "LinkedIn:4495294651",
   "LinkedIn:4495299023",
   "LinkedIn:4495506845",
+  "LinkedIn:4495509370",
   "LinkedIn:4495510123",
   "LinkedIn:4495510250",
   "LinkedIn:4495511196",
   "LinkedIn:4495513199",
+  "LinkedIn:4495517667",
   "LinkedIn:4495521021",
+  "LinkedIn:4495522010",
   "LinkedIn:4495523122",
   "LinkedIn:4495525055",
   "Marvell:2603477",
@@ -2041,6 +2055,7 @@
   "NICE:5047921101",
   "NICE:5047930101",
   "NICE:5047936101",
+  "NICE:5049699101",
   "Next Insurance:41330317312",
   "Next Insurance:41890451264",
   "Next Insurance:41890451712",
@@ -2366,6 +2381,7 @@
   "Palo Alto Networks:103687032416",
   "Palo Alto Networks:103739350032",
   "Palo Alto Networks:103773944544",
+  "Palo Alto Networks:103828686592",
   "Palo Alto Networks:96174867392",
   "Palo Alto Networks:96174868064",
   "Palo Alto Networks:96174876144",
@@ -2581,46 +2597,8 @@
   "Yael Group:26133",
   "Yael Group:26137"
  ],
- "fails": {
-  "LinkedIn": 1
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "Heights Telecom",
-   "title": "Software Engineer",
-   "location": "Rehovot, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4491389503/"
-  },
-  {
-   "company": "HR Hadarly",
-   "title": "Hardware Quality Assurance",
-   "location": "Petah Tikva, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4492400718/"
-  },
-  {
-   "company": "Apple",
-   "title": "Bluetooth SW Developer Engineer in Test",
-   "location": "Herzliya, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4492142381/"
-  },
-  {
-   "company": "Elbit Systems Israel",
-   "title": "(HQA) Design Quality Engineer",
-   "location": "Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4412577031/"
-  },
-  {
-   "company": "Quantor Device",
-   "title": "Embedded C/C++ Engineer (STM32)",
-   "location": "\u041a\u0438\u0457\u0432",
-   "url": "https://jobs.dou.ua/companies/quantor-device/vacancies/380428/"
-  },
-  {
-   "company": "Mobileye",
-   "title": "Algorithm Data Analyst - Objects Modeling",
-   "location": "Jerusalem, Israel",
-   "url": "https://jobs.eu.lever.co/mobileye/a9dc5853-1894-40c8-ae40-0297a99f352e"
-  },
   {
    "company": "Nvidia",
    "title": "Software Developer",
@@ -3784,6 +3762,42 @@
    "title": "Junior QA Tester \u2013 Mobile App & Devices (6-Month Contract)",
    "location": "Shoham, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4493827702/"
+  },
+  {
+   "company": "UR Tech Jobs",
+   "title": "Junior Software Tester (Manual QA) | Jerusalem",
+   "location": "Jerusalem District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4495037424/"
+  },
+  {
+   "company": "Lycored",
+   "title": "Lycored-QA Specialist",
+   "location": "Be'er Sheva, South District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4495517667/"
+  },
+  {
+   "company": "NVIDIA",
+   "title": "Software Networking Engineer",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4494988776/"
+  },
+  {
+   "company": "Texas Instruments Europe",
+   "title": "DevOps SW Engineer for WiFi & MCU System-on-Chip Hardware Development Group Intern",
+   "location": "Raanana, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4495046153/"
+  },
+  {
+   "company": "MESH Executive Solutions",
+   "title": "Manufacturing Process Engineer",
+   "location": "Herzliya, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4495509370/"
+  },
+  {
+   "company": "KLA",
+   "title": "Application Engineer",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4465576253/"
   }
  ],
  "subs": [],
