@@ -1515,6 +1515,7 @@
   "LinkedIn:4494633815",
   "LinkedIn:4494643334",
   "LinkedIn:4494646871",
+  "LinkedIn:4494649814",
   "LinkedIn:4494650155",
   "LinkedIn:4494650508",
   "LinkedIn:4494653486",
@@ -2559,14 +2560,10 @@
   "Yael Group:26133",
   "Yael Group:26137"
  ],
- "fails": {},
+ "fails": {
+  "Yael Group": 1
+ },
  "matches": [
-  {
-   "company": "Cust2Mate - A2Z (NASDAQ: AZ)",
-   "title": "Junior QA Engineer- Manual",
-   "location": "Givatayim, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4491828968/"
-  },
   {
    "company": "Cust2Mate - A2Z (NASDAQ: AZ)",
    "title": "Intern QA Tester- Manual",
@@ -3760,6 +3757,12 @@
    "title": "Diagnostic Technician",
    "location": "Haifa, Haifa District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4493810821/"
+  },
+  {
+   "company": "Wind Turbine Corp",
+   "title": "Full Stack Engineer",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4494649814/"
   }
  ],
  "subs": [],
