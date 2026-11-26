@@ -637,6 +637,7 @@
   "LinkedIn:4468604541",
   "LinkedIn:4468632473",
   "LinkedIn:4468771528",
+  "LinkedIn:4469348658",
   "LinkedIn:4469677242",
   "LinkedIn:4470464828",
   "LinkedIn:4470485589",
@@ -1567,6 +1568,7 @@
   "LinkedIn:4495018815",
   "LinkedIn:4495024256",
   "LinkedIn:4495026220",
+  "LinkedIn:4495041132",
   "LinkedIn:4495214538",
   "LinkedIn:4495257943",
   "LinkedIn:4495259927",
@@ -1591,6 +1593,7 @@
   "LinkedIn:4495510123",
   "LinkedIn:4495510250",
   "LinkedIn:4495511196",
+  "LinkedIn:4495513199",
   "LinkedIn:4495521021",
   "LinkedIn:4495523122",
   "Marvell:2603477",
@@ -2574,16 +2577,8 @@
   "Yael Group:26133",
   "Yael Group:26137"
  ],
- "fails": {
-  "LinkedIn": 1
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "Nvidia",
-   "title": "DFT Insertion Engineer",
-   "location": "Israel, Tel Aviv; Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893398795715"
-  },
   {
    "company": "Intel",
    "title": "Module Engineering Technician for Intel Kiryat Gat",
@@ -3777,6 +3772,12 @@
    "title": "Junior Software Engineer",
    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4493838212/"
+  },
+  {
+   "company": "Sharpies PRO",
+   "title": "Research And Development Engineer",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4495041132/"
   }
  ],
  "subs": [],
