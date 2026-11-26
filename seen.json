@@ -512,6 +512,7 @@
   "LinkedIn:4450947581",
   "LinkedIn:4450981840",
   "LinkedIn:4451177462",
+  "LinkedIn:4451182693",
   "LinkedIn:4452260085",
   "LinkedIn:4452433778",
   "LinkedIn:4453278549",
@@ -563,6 +564,7 @@
   "LinkedIn:4460995698",
   "LinkedIn:4460996006",
   "LinkedIn:4461099499",
+  "LinkedIn:4461234869",
   "LinkedIn:4461253569",
   "LinkedIn:4461812860",
   "LinkedIn:4461831416",
@@ -618,6 +620,7 @@
   "LinkedIn:4466603963",
   "LinkedIn:4466841629",
   "LinkedIn:4466919007",
+  "LinkedIn:4467493415",
   "LinkedIn:4467801130",
   "LinkedIn:4467842313",
   "LinkedIn:4468020862",
@@ -701,6 +704,7 @@
   "LinkedIn:4477981204",
   "LinkedIn:4477981866",
   "LinkedIn:4477985706",
+  "LinkedIn:4477986641",
   "LinkedIn:4477987662",
   "LinkedIn:4477989643",
   "LinkedIn:4477994463",
@@ -856,6 +860,7 @@
   "LinkedIn:4486332500",
   "LinkedIn:4486355684",
   "LinkedIn:4486430282",
+  "LinkedIn:4486515027",
   "LinkedIn:4486683593",
   "LinkedIn:4486684593",
   "LinkedIn:4486688512",
@@ -1431,6 +1436,7 @@
   "LinkedIn:4493801630",
   "LinkedIn:4493803146",
   "LinkedIn:4493804544",
+  "LinkedIn:4493805812",
   "LinkedIn:4493808416",
   "LinkedIn:4493809965",
   "LinkedIn:4493817760",
@@ -1530,6 +1536,7 @@
   "LinkedIn:4494999758",
   "LinkedIn:4495001766",
   "LinkedIn:4495004521",
+  "LinkedIn:4495007886",
   "LinkedIn:4495012115",
   "LinkedIn:4495026220",
   "LinkedIn:4495214538",
@@ -1544,7 +1551,9 @@
   "LinkedIn:4495279053",
   "LinkedIn:4495283800",
   "LinkedIn:4495288180",
+  "LinkedIn:4495290412",
   "LinkedIn:4495293618",
+  "LinkedIn:4495294651",
   "LinkedIn:4495299023",
   "Marvell:2603477",
   "Marvell:2604479",
@@ -1569,6 +1578,7 @@
   "Matrix:%d7%91%d7%95%d7%93%d7%a7%d7%aa-web-mobile-%d7%9e%d7%a9%d7%a8%d7%94-%d7%96%d7%9e%d7%a0%d7%99%d7%aa",
   "Matrix:%d7%93%d7%90%d7%98%d7%94-%d7%90%d7%a0%d7%9c%d7%99%d7%a1%d7%98-%d7%91%d7%a7%d7%a8%d7%95%d7%aa-%d7%93%d7%90%d7%98%d7%94-",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%90%d7%99%d7%a9%d7%aa-%d7%a1%d7%99%d7%a1%d7%98%d7%9d",
+  "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%90%d7%a8%d7%9b%d7%99%d7%98%d7%a7%d7%98%d7%99%d7%aa-%d7%99%d7%99%d7%a9%d7%95%d7%9e%d7%99%d7%9d-%d7%91%d7%9b%d7%99%d7%a8%d7%94-%e2%80%93-%d7%a4%d7%95%d7%a8%d7%98%d7",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%90%d7%a8%d7%9b%d7%99%d7%98%d7%a7%d7%98%d7%99%d7%aa-%d7%a4%d7%aa%d7%a8%d7%95%d7%a0%d7%95%d7%aa-%d7%a2%d7%a0%d7%9f",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%90%d7%a8%d7%9b%d7%99%d7%98%d7%a7%d7%98-%d7%a1%d7%99%d7%99%d7%91%d7%a8-%d7%95%d7%aa%d7%a9%d7%aa%d7%99%d7%95%d7%aa-%d7%a2%d7%a0%d7%9f-aws",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%91%d7%95%d7%93%d7%a7%d7%aa-%d7%aa%d7%95%d7%9b%d7%a0%d7%94-%d7%9e%d7%a0%d7%95%d7%a1%d7%94-%d7%9c%d7%a4%d7%a8%d7%95%d7%99%d7%a7%d7%98-%d7%9e%d7%a9%d7%9e%d7%a2%d7%95",
@@ -2522,35 +2532,8 @@
   "Yael Group:26133",
   "Yael Group:26137"
  ],
- "fails": {
-  "Yael Group": 2,
-  "LinkedIn": 1
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "Jobgether",
-   "title": "Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu",
-   "location": "Israel",
-   "url": "https://www.linkedin.com/jobs/view/4490411490/"
-  },
-  {
-   "company": "Yael Group",
-   "title": "\u05d1\u05d5\u05d3\u05e7/\u05ea crm",
-   "location": "Israel",
-   "url": "https://yaelgroup.com/jobs/order/26059/"
-  },
-  {
-   "company": "Yael Korentec Technologies",
-   "title": "QA Engineer",
-   "location": "Holon, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4491801955/"
-  },
-  {
-   "company": "Earnix",
-   "title": "Automation Engineer - Student Position",
-   "location": "Ramat Gan, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4491599531/"
-  },
   {
    "company": "Pacaya HR Experts",
    "title": "\ud83d\ude80 Full Stack Developer | Cybersecurity SaaS",
@@ -3726,6 +3709,30 @@
    "title": "AI software Graduate Developer",
    "location": "Raanana, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4495293618/"
+  },
+  {
+   "company": "comblack",
+   "title": "AI Full Stack Developer",
+   "location": "Modiin-Maccabim-Reut, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4495294651/"
+  },
+  {
+   "company": "Mobileye",
+   "title": "Experienced Deep Learning Optimization Engineer- Compilers Team",
+   "location": "Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4451182693/"
+  },
+  {
+   "company": "Annapurna Labs",
+   "title": "Q&R Lab Engineer, Annapurna Labs IC Q&R",
+   "location": "Haifa, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4461234869/"
+  },
+  {
+   "company": "Weebit Nano Ltd",
+   "title": "Test & Characterization Engineer",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4495007886/"
   }
  ],
  "subs": [],
