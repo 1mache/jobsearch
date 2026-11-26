@@ -722,6 +722,7 @@
   "LinkedIn:4478039114",
   "LinkedIn:4478094694",
   "LinkedIn:4478097851",
+  "LinkedIn:4478170996",
   "LinkedIn:4478172747",
   "LinkedIn:4478179505",
   "LinkedIn:4478184398",
@@ -740,6 +741,7 @@
   "LinkedIn:4478994867",
   "LinkedIn:4479016945",
   "LinkedIn:4479037803",
+  "LinkedIn:4479065592",
   "LinkedIn:4479135601",
   "LinkedIn:4479444630",
   "LinkedIn:4479529031",
@@ -846,6 +848,7 @@
   "LinkedIn:4484995879",
   "LinkedIn:4485006433",
   "LinkedIn:4485080020",
+  "LinkedIn:4485099821",
   "LinkedIn:4485110375",
   "LinkedIn:4485190589",
   "LinkedIn:4485199768",
@@ -887,6 +890,7 @@
   "LinkedIn:4486697599",
   "LinkedIn:4486698553",
   "LinkedIn:4486699128",
+  "LinkedIn:4486755355",
   "LinkedIn:4486839421",
   "LinkedIn:4486839471",
   "LinkedIn:4486843421",
@@ -1459,6 +1463,7 @@
   "LinkedIn:4493820229",
   "LinkedIn:4493821030",
   "LinkedIn:4493822606",
+  "LinkedIn:4493830453",
   "LinkedIn:4493836309",
   "LinkedIn:4493987988",
   "LinkedIn:4493988976",
@@ -1581,10 +1586,12 @@
   "LinkedIn:4495293618",
   "LinkedIn:4495294651",
   "LinkedIn:4495299023",
+  "LinkedIn:4495506845",
   "LinkedIn:4495510123",
   "LinkedIn:4495510250",
   "LinkedIn:4495511196",
   "LinkedIn:4495521021",
+  "LinkedIn:4495523122",
   "Marvell:2603477",
   "Marvell:2604479",
   "Marvell:2604486",
@@ -2020,6 +2027,7 @@
   "NICE:5044592101",
   "NICE:5044602101",
   "NICE:5044848101",
+  "NICE:5044893101",
   "NICE:5045112101",
   "NICE:5046976101",
   "NICE:5046996101",
@@ -2567,18 +2575,6 @@
  ],
  "fails": {},
  "matches": [
-  {
-   "company": "Cust2Mate - A2Z (NASDAQ: AZ)",
-   "title": "Intern QA Tester- Manual",
-   "location": "Givatayim, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4491837810/"
-  },
-  {
-   "company": "ORNA RAZ NORKIN",
-   "title": "\u05e1\u05de\u05e0\u05db\u05f4\u05dc/\u05d9\u05ea \u05d0\u05d9\u05db\u05d5\u05ea \u05d2\u05dc\u05d5\u05d1\u05dc\u05d9/\u05ea.",
-   "location": "North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4491860125/"
-  },
   {
    "company": "Nvidia",
    "title": "Physical Design Backend Engineer",
@@ -3766,6 +3762,18 @@
    "title": "Full Stack Engineer",
    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4494649814/"
+  },
+  {
+   "company": "Motorola Solutions",
+   "title": "SW Developer",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4493830453/"
+  },
+  {
+   "company": "NICE",
+   "title": "Financial Analyst",
+   "location": "Israel - Raanana",
+   "url": "https://boards.eu.greenhouse.io/nice/jobs/5044893101?gh_jid=5044893101"
   }
  ],
  "subs": [],
