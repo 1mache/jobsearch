@@ -515,6 +515,7 @@
   "LinkedIn:4451182693",
   "LinkedIn:4452260085",
   "LinkedIn:4452433778",
+  "LinkedIn:4452468397",
   "LinkedIn:4453278549",
   "LinkedIn:4453419569",
   "LinkedIn:4453422464",
@@ -615,6 +616,7 @@
   "LinkedIn:4466247393",
   "LinkedIn:4466273468",
   "LinkedIn:4466280471",
+  "LinkedIn:4466533015",
   "LinkedIn:4466539338",
   "LinkedIn:4466598420",
   "LinkedIn:4466603963",
@@ -1555,6 +1557,7 @@
   "LinkedIn:4495293618",
   "LinkedIn:4495294651",
   "LinkedIn:4495299023",
+  "LinkedIn:4495510123",
   "Marvell:2603477",
   "Marvell:2604479",
   "Marvell:2604486",
@@ -2534,12 +2537,6 @@
  ],
  "fails": {},
  "matches": [
-  {
-   "company": "Pacaya HR Experts",
-   "title": "\ud83d\ude80 Full Stack Developer | Cybersecurity SaaS",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4491152911/"
-  },
   {
    "company": "Elbit Systems Israel",
    "title": "\u05de\u05d4\u05e0\u05d3\u05e1.\u05ea \u05d0\u05d9\u05db\u05d5\u05ea",
@@ -3733,6 +3730,12 @@
    "title": "Test & Characterization Engineer",
    "location": "Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4495007886/"
+  },
+  {
+   "company": "Mobileye",
+   "title": "Algorithm Developer for Radar/Lidar Group",
+   "location": "Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4466533015/"
   }
  ],
  "subs": [],
