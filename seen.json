@@ -1932,6 +1932,7 @@
   "NICE:5011031101",
   "NICE:5011751101",
   "NICE:5013067101",
+  "NICE:5013253101",
   "NICE:5014877101",
   "NICE:5015282101",
   "NICE:5016443101",
@@ -2535,7 +2536,9 @@
   "Yael Group:26133",
   "Yael Group:26137"
  ],
- "fails": {},
+ "fails": {
+  "LinkedIn": 1
+ },
  "matches": [
   {
    "company": "Elbit Systems Israel",
