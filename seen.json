@@ -2463,10 +2463,7 @@
   "Yael Group:26133",
   "Yael Group:26137"
  ],
- "fails": {
-  "Yael Group": 1,
-  "LinkedIn": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "Amazon",
