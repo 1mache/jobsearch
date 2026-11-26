@@ -344,6 +344,7 @@
   "Intel:JR0289427",
   "Intel:JR0289541",
   "Intel:JR0289545",
+  "Intel:JR0289601",
   "LinkedIn:3951420920",
   "LinkedIn:4204803730",
   "LinkedIn:4214607399",
@@ -2487,9 +2488,7 @@
   "Yael Group:26133",
   "Yael Group:26137"
  ],
- "fails": {
-  "LinkedIn": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "MONTICELLOAM, LLC",
