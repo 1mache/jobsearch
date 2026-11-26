@@ -853,6 +853,7 @@
   "LinkedIn:4486189435",
   "LinkedIn:4486193515",
   "LinkedIn:4486195348",
+  "LinkedIn:4486332500",
   "LinkedIn:4486355684",
   "LinkedIn:4486430282",
   "LinkedIn:4486683593",
@@ -1236,6 +1237,7 @@
   "LinkedIn:4491616367",
   "LinkedIn:4491617307",
   "LinkedIn:4491617398",
+  "LinkedIn:4491617899",
   "LinkedIn:4491618696",
   "LinkedIn:4491656214",
   "LinkedIn:4491718566",
@@ -1430,6 +1432,8 @@
   "LinkedIn:4493803146",
   "LinkedIn:4493804544",
   "LinkedIn:4493808416",
+  "LinkedIn:4493809965",
+  "LinkedIn:4493817760",
   "LinkedIn:4493820229",
   "LinkedIn:4493821030",
   "LinkedIn:4493987988",
@@ -1538,7 +1542,9 @@
   "LinkedIn:4495276262",
   "LinkedIn:4495277092",
   "LinkedIn:4495279053",
+  "LinkedIn:4495283800",
   "LinkedIn:4495288180",
+  "LinkedIn:4495293618",
   "LinkedIn:4495299023",
   "Marvell:2603477",
   "Marvell:2604479",
@@ -2515,21 +2521,9 @@
   "Yael Group:26137"
  ],
  "fails": {
-  "LinkedIn": 1
+  "Yael Group": 1
  },
  "matches": [
-  {
-   "company": "Siemens",
-   "title": "Quality Professional",
-   "location": "Ashkelon, South District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4483230612/"
-  },
-  {
-   "company": "DriveNets",
-   "title": "QA Engineer \u2013 Firmware Team",
-   "location": "Raanana, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4491198684/"
-  },
   {
    "company": "Jobgether",
    "title": "Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu",
@@ -3717,6 +3711,18 @@
    "title": "AI Engineer (Junior- Mid-Level) | Python, LLMs, RAG & AI Agents | Production Experience Required",
    "location": "Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4493804544/"
+  },
+  {
+   "company": "Infinidat",
+   "title": "Junior Software Engineer",
+   "location": "Herzliya, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4493817760/"
+  },
+  {
+   "company": "Ceva, Inc.",
+   "title": "AI software Graduate Developer",
+   "location": "Raanana, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4495293618/"
   }
  ],
  "subs": [],
