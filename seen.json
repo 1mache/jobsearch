@@ -639,6 +639,7 @@
   "LinkedIn:4468604541",
   "LinkedIn:4468632473",
   "LinkedIn:4468771528",
+  "LinkedIn:4469089115",
   "LinkedIn:4469348658",
   "LinkedIn:4469613997",
   "LinkedIn:4469677242",
@@ -1612,6 +1613,7 @@
   "LinkedIn:4495522010",
   "LinkedIn:4495523122",
   "LinkedIn:4495525055",
+  "LinkedIn:4495548012",
   "Marvell:2603477",
   "Marvell:2604479",
   "Marvell:2604486",
@@ -2598,8 +2600,7 @@
   "Yael Group:26137"
  ],
  "fails": {
-  "LinkedIn": 3,
-  "Yael Group": 1
+  "Yael Group": 2
  },
  "matches": [
   {
