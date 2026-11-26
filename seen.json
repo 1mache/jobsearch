@@ -1375,6 +1375,7 @@
   "LinkedIn:4493415972",
   "LinkedIn:4493416616",
   "LinkedIn:4493417791",
+  "LinkedIn:4493422190",
   "LinkedIn:4493425775",
   "LinkedIn:4493426496",
   "LinkedIn:4493427194",
@@ -1408,6 +1409,7 @@
   "LinkedIn:4493744741",
   "LinkedIn:4493789016",
   "LinkedIn:4493796799",
+  "LinkedIn:4493803146",
   "LinkedIn:4493987988",
   "LinkedIn:4493988976",
   "LinkedIn:4493992803",
@@ -1550,6 +1552,7 @@
   "Matrix:%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%a4%d7%99%d7%a0%d7%a0%d7%a1%d7%99-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%a0%d7%94%d7%9c%d7%aa-%d7%aa%d7%97%d7%95%d7%9d-%d7",
   "Matrix:%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%a4%d7%99%d7%a0%d7%a0%d7%a1%d7%99-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%a4%d7%a2%d7%99%d7%9c%d7%aa-noc-%d7%a2%d7%a1%d7%a7",
   "Matrix:%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%a4%d7%99%d7%a0%d7%a0%d7%a1%d7%99-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%a8%d7%90%d7%a9%d7%aa-%d7%a6%d7%95%d7%95%d7%aa-ai-%d7%95",
+  "Matrix:%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%a4%d7%99%d7%a0%d7%a0%d7%a1%d7%99-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-dba",
   "Matrix:%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%a4%d7%99%d7%a0%d7%a0%d7%a1%d7%99-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-infrastructure-engineer",
   "Matrix:%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%a4%d7%99%d7%a0%d7%a0%d7%a1%d7%99-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-mf-developer",
   "Matrix:%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%a4%d7%99%d7%a0%d7%a0%d7%a1%d7%99-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-mf-system-programmer",
@@ -2468,16 +2471,8 @@
   "Yael Group:26133",
   "Yael Group:26137"
  ],
- "fails": {
-  "LinkedIn": 1
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "Amazon",
-   "title": "Chip Validation Software Engineer",
-   "location": "IL, Haifa",
-   "url": "https://www.amazon.jobs/en/jobs/10481131/chip-validation-software-engineer"
-  },
   {
    "company": "Amazon",
    "title": "Embedded Software Engineer",
@@ -3671,6 +3666,12 @@
    "title": "Production Tech / \u05d8\u05db\u05e0\u05d0\u05d9/\u05ea \u05d1\u05d3\"\u05e1",
    "location": "Karmiel, North District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4476639534/"
+  },
+  {
+   "company": "Matrix",
+   "title": "\u05dc\u05d0\u05e8\u05d2\u05d5\u05df \u05e4\u05d9\u05e0\u05e0\u05e1\u05d9 \u05de\u05d5\u05d1\u05d9\u05dc \u05d3\u05e8\u05d5\u05e9/\u05d4 DBA",
+   "location": "Israel",
+   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%a4%d7%99%d7%a0%d7%a0%d7%a1%d7%99-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-dba/"
   }
  ],
  "subs": [],
