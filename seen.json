@@ -1385,6 +1385,8 @@
   "LinkedIn:4493430058",
   "LinkedIn:4493439412",
   "LinkedIn:4493440030",
+  "LinkedIn:4493485877",
+  "LinkedIn:4493490927",
   "LinkedIn:4493494574",
   "LinkedIn:4493495507",
   "LinkedIn:4493501156",
@@ -1449,6 +1451,7 @@
   "LinkedIn:4494493283",
   "LinkedIn:4494493832",
   "LinkedIn:4494499594",
+  "LinkedIn:4494600656",
   "LinkedIn:4494601481",
   "LinkedIn:4494603960",
   "LinkedIn:4494604395",
@@ -1498,7 +1501,10 @@
   "LinkedIn:4494963886",
   "LinkedIn:4494989773",
   "LinkedIn:4494999117",
+  "LinkedIn:4495012115",
   "LinkedIn:4495214538",
+  "LinkedIn:4495269629",
+  "LinkedIn:4495277092",
   "Marvell:2603477",
   "Marvell:2604479",
   "Marvell:2604486",
@@ -2473,18 +2479,6 @@
  ],
  "fails": {},
  "matches": [
-  {
-   "company": "Amazon",
-   "title": "Embedded Software Engineer",
-   "location": "IL, Haifa",
-   "url": "https://www.amazon.jobs/en/jobs/10458621/embedded-software-engineer"
-  },
-  {
-   "company": "Mobileye",
-   "title": "Machine Learning Software Engineer",
-   "location": "Jerusalem, Israel",
-   "url": "https://jobs.eu.lever.co/mobileye/1b3f71b9-fe39-41d3-bd43-4ae7ad18f92e"
-  },
   {
    "company": "Mobileye",
    "title": "Machine Learning Software Engineer",
@@ -3672,6 +3666,18 @@
    "title": "\u05dc\u05d0\u05e8\u05d2\u05d5\u05df \u05e4\u05d9\u05e0\u05e0\u05e1\u05d9 \u05de\u05d5\u05d1\u05d9\u05dc \u05d3\u05e8\u05d5\u05e9/\u05d4 DBA",
    "location": "Israel",
    "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%a4%d7%99%d7%a0%d7%a0%d7%a1%d7%99-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-dba/"
+  },
+  {
+   "company": "Infinidat",
+   "title": "Junior Software Engineer",
+   "location": "Herzliya, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4493490927/"
+  },
+  {
+   "company": "abra",
+   "title": "Embedded Rust Engineer (Bare-Metal Firmware)",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4494600656/"
   }
  ],
  "subs": [],
