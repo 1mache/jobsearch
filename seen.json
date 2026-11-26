@@ -1464,6 +1464,7 @@
   "LinkedIn:4493820229",
   "LinkedIn:4493821030",
   "LinkedIn:4493822606",
+  "LinkedIn:4493827702",
   "LinkedIn:4493830453",
   "LinkedIn:4493836309",
   "LinkedIn:4493838212",
@@ -1596,6 +1597,7 @@
   "LinkedIn:4495513199",
   "LinkedIn:4495521021",
   "LinkedIn:4495523122",
+  "LinkedIn:4495525055",
   "Marvell:2603477",
   "Marvell:2604479",
   "Marvell:2604486",
@@ -2579,16 +2581,8 @@
   "Yael Group:26133",
   "Yael Group:26137"
  ],
- "fails": {
-  "LinkedIn": 3
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "Intel",
-   "title": "Module Engineering Technician for Intel Kiryat Gat",
-   "location": "Israel, Kiryat-Gat / Israel",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Module-Engineering-Technician-for-Intel-Kiryat-Gat_JR0287165"
-  },
   {
    "company": "Heights Telecom",
    "title": "Software Engineer",
@@ -3782,6 +3776,12 @@
    "title": "Research And Development Engineer",
    "location": "Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4495041132/"
+  },
+  {
+   "company": "Babysense",
+   "title": "Junior QA Tester \u2013 Mobile App & Devices (6-Month Contract)",
+   "location": "Shoham, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4493827702/"
   }
  ],
  "subs": [],
