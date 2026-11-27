@@ -437,6 +437,7 @@
   "LinkedIn:4429873356",
   "LinkedIn:4430213989",
   "LinkedIn:4430225732",
+  "LinkedIn:4431596962",
   "LinkedIn:4431915164",
   "LinkedIn:4432284289",
   "LinkedIn:4432526254",
@@ -577,6 +578,7 @@
   "LinkedIn:4460055084",
   "LinkedIn:4460604278",
   "LinkedIn:4460672969",
+  "LinkedIn:4460689369",
   "LinkedIn:4460762448",
   "LinkedIn:4460764424",
   "LinkedIn:4460868998",
@@ -777,6 +779,8 @@
   "LinkedIn:4479697308",
   "LinkedIn:4479772260",
   "LinkedIn:4479812963",
+  "LinkedIn:4479873742",
+  "LinkedIn:4479897149",
   "LinkedIn:4479920675",
   "LinkedIn:4479923740",
   "LinkedIn:4479964657",
@@ -1538,6 +1542,7 @@
   "LinkedIn:4494307783",
   "LinkedIn:4494310743",
   "LinkedIn:4494335068",
+  "LinkedIn:4494367920",
   "LinkedIn:4494376278",
   "LinkedIn:4494380809",
   "LinkedIn:4494384231",
@@ -1635,6 +1640,7 @@
   "LinkedIn:4495040189",
   "LinkedIn:4495041132",
   "LinkedIn:4495041201",
+  "LinkedIn:4495041387",
   "LinkedIn:4495044162",
   "LinkedIn:4495045524",
   "LinkedIn:4495046153",
@@ -2693,16 +2699,8 @@
   "Yael Group:26133",
   "Yael Group:26137"
  ],
- "fails": {
-  "LinkedIn": 1
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "QualityAI",
-   "title": "24298 - System Tester",
-   "location": "Karmiel, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4487790143/"
-  },
   {
    "company": "Amazon",
    "title": "2027 Software Dev Engineer Intern - Haifa, Israel",
@@ -3896,6 +3894,12 @@
    "title": "Software Engineer - Project Creation",
    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4494476348/"
+  },
+  {
+   "company": "NVIDIA",
+   "title": "CL QA Test Engineer and Lab Infrastructure Owner",
+   "location": "Yokneam Ilit, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4460689369/"
   }
  ],
  "subs": [],
