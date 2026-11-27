@@ -2086,7 +2086,9 @@
   "Nvidia:893378852867",
   "Nvidia:893382576389",
   "Nvidia:893383731678",
+  "Nvidia:893391708161",
   "Nvidia:893391945660",
+  "Nvidia:893392351888",
   "Nvidia:893392491432",
   "Nvidia:893392884086",
   "Nvidia:893392914910",
@@ -2615,16 +2617,8 @@
   "Yael Group:26133",
   "Yael Group:26137"
  ],
- "fails": {
-  "LinkedIn": 1
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "Motorola Solutions",
-   "title": "Android App Developer",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4492469065/"
-  },
   {
    "company": "NVIDIA",
    "title": "Advanced Software Development Engineer",
@@ -3818,6 +3812,12 @@
    "title": "Technical Project & Systems Analyst",
    "location": "Ramat Gan, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4495509393/"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Software Design Engineer - SONiC Group",
+   "location": "Israel, Raanana",
+   "url": "https://jobs.nvidia.com/careers/job/893391708161"
   }
  ],
  "subs": [],
