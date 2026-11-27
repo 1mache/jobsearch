@@ -531,6 +531,7 @@
   "LinkedIn:4451556831",
   "LinkedIn:4452260085",
   "LinkedIn:4452433778",
+  "LinkedIn:4452467262",
   "LinkedIn:4452468397",
   "LinkedIn:4452923691",
   "LinkedIn:4453278549",
@@ -663,6 +664,7 @@
   "LinkedIn:4469451393",
   "LinkedIn:4469613997",
   "LinkedIn:4469677242",
+  "LinkedIn:4469753691",
   "LinkedIn:4470464828",
   "LinkedIn:4470485589",
   "LinkedIn:4470926030",
@@ -716,6 +718,7 @@
   "LinkedIn:4476236358",
   "LinkedIn:4476237284",
   "LinkedIn:4476238301",
+  "LinkedIn:4476241164",
   "LinkedIn:4476290117",
   "LinkedIn:4476418627",
   "LinkedIn:4476460325",
@@ -723,6 +726,7 @@
   "LinkedIn:4476639534",
   "LinkedIn:4476642724",
   "LinkedIn:4476836438",
+  "LinkedIn:4477087068",
   "LinkedIn:4477127202",
   "LinkedIn:4477133548",
   "LinkedIn:4477137290",
@@ -936,6 +940,7 @@
   "LinkedIn:4486839471",
   "LinkedIn:4486843421",
   "LinkedIn:4486856333",
+  "LinkedIn:4486979153",
   "LinkedIn:4487008752",
   "LinkedIn:4487026656",
   "LinkedIn:4487027836",
@@ -983,7 +988,9 @@
   "LinkedIn:4487695953",
   "LinkedIn:4487738352",
   "LinkedIn:4487739862",
+  "LinkedIn:4487780664",
   "LinkedIn:4487781405",
+  "LinkedIn:4487782600",
   "LinkedIn:4487790143",
   "LinkedIn:4487800023",
   "LinkedIn:4487801223",
@@ -1476,6 +1483,7 @@
   "LinkedIn:4493485877",
   "LinkedIn:4493489947",
   "LinkedIn:4493490927",
+  "LinkedIn:4493492800",
   "LinkedIn:4493494574",
   "LinkedIn:4493495507",
   "LinkedIn:4493495671",
@@ -1522,6 +1530,7 @@
   "LinkedIn:4493838212",
   "LinkedIn:4493847607",
   "LinkedIn:4493863664",
+  "LinkedIn:4493871166",
   "LinkedIn:4493888043",
   "LinkedIn:4493896135",
   "LinkedIn:4493987988",
@@ -1672,6 +1681,7 @@
   "LinkedIn:4495294651",
   "LinkedIn:4495297738",
   "LinkedIn:4495299023",
+  "LinkedIn:4495322245",
   "LinkedIn:4495501047",
   "LinkedIn:4495503022",
   "LinkedIn:4495506281",
@@ -1698,6 +1708,7 @@
   "LinkedIn:4495548012",
   "LinkedIn:4495551828",
   "LinkedIn:4495554784",
+  "LinkedIn:4495565033",
   "LinkedIn:4495599859",
   "Marvell:2603477",
   "Marvell:2604479",
@@ -2703,21 +2714,9 @@
   "Yael Group:26137"
  ],
  "fails": {
-  "LinkedIn": 2
+  "PTC": 1
  },
  "matches": [
-  {
-   "company": "Amazon",
-   "title": "2027 Software Dev Engineer Intern - Haifa, Israel",
-   "location": "Haifa, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4485222436/"
-  },
-  {
-   "company": "Elbit Systems Israel",
-   "title": "Flight Test Engineer",
-   "location": "Modiin-Maccabim-Reut, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4412562592/"
-  },
   {
    "company": "KLA",
    "title": "Customer Acceptance Engineer",
@@ -3905,6 +3904,18 @@
    "title": "CL QA Test Engineer and Lab Infrastructure Owner",
    "location": "Yokneam Ilit, North District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4460689369/"
+  },
+  {
+   "company": "GE HealthCare",
+   "title": "Clinical AI Scientist",
+   "location": "Haifa, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4495565033/"
+  },
+  {
+   "company": "Aristocrat",
+   "title": "Game Delivery Specialist",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4486979153/"
   }
  ],
  "subs": [],
