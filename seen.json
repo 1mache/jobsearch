@@ -2066,6 +2066,7 @@
   "NICE:5043854101",
   "NICE:5043955101",
   "NICE:5044085101",
+  "NICE:5044171101",
   "NICE:5044175101",
   "NICE:5044564101",
   "NICE:5044592101",
@@ -2502,6 +2503,7 @@
   "Parallel Wireless:f9cee8fe-f93f-4969-bd15-925ce1a0a3a6",
   "Parallel Wireless:faf58364-2ad1-4374-b09e-d0db16caf2ca",
   "Red Hat:R-053694-1",
+  "Red Hat:R-055393-2",
   "Red Hat:R-055739-1",
   "Red Hat:R-059570-1",
   "SAP:744000159075894",
@@ -2629,12 +2631,6 @@
  ],
  "fails": {},
  "matches": [
-  {
-   "company": "NVIDIA",
-   "title": "Software Developer",
-   "location": "Raanana, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4492553439/"
-  },
   {
    "company": "NVIDIA",
    "title": "Software Developer",
@@ -3828,6 +3824,12 @@
    "title": "COBOL Developer | Mainframe & Core Systems",
    "location": "Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4493825052/"
+  },
+  {
+   "company": "Red Hat",
+   "title": "Cloud Consultant - Openshift",
+   "location": "Raanana, Remote Israel / Israel",
+   "url": "https://redhat.wd5.myworkdayjobs.com/jobs/job/Raanana/Cloud-Consultant---Openshift_R-055393-2"
   }
  ],
  "subs": [],
