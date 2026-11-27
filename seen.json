@@ -348,6 +348,7 @@
   "Intel:JR0289541",
   "Intel:JR0289545",
   "Intel:JR0289601",
+  "Intel:JR0289613",
   "LinkedIn:3951420920",
   "LinkedIn:4204803730",
   "LinkedIn:4214607399",
@@ -439,6 +440,7 @@
   "LinkedIn:4432854139",
   "LinkedIn:4432904831",
   "LinkedIn:4434267778",
+  "LinkedIn:4434281404",
   "LinkedIn:4434458797",
   "LinkedIn:4434565973",
   "LinkedIn:4434594178",
@@ -2610,7 +2612,7 @@
   "Yael Group:26137"
  ],
  "fails": {
-  "LinkedIn": 1
+  "Infinidat": 1
  },
  "matches": [
   {
