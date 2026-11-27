@@ -436,6 +436,7 @@
   "LinkedIn:4429873356",
   "LinkedIn:4430213989",
   "LinkedIn:4430225732",
+  "LinkedIn:4431915164",
   "LinkedIn:4432284289",
   "LinkedIn:4432526254",
   "LinkedIn:4432854139",
@@ -495,6 +496,7 @@
   "LinkedIn:4446029705",
   "LinkedIn:4446042666",
   "LinkedIn:4446199487",
+  "LinkedIn:4446739613",
   "LinkedIn:4446854679",
   "LinkedIn:4447375709",
   "LinkedIn:4447399257",
@@ -583,6 +585,7 @@
   "LinkedIn:4461838344",
   "LinkedIn:4461921674",
   "LinkedIn:4461923595",
+  "LinkedIn:4462149670",
   "LinkedIn:4462200918",
   "LinkedIn:4462821742",
   "LinkedIn:4462892716",
@@ -1489,6 +1492,8 @@
   "LinkedIn:4493838212",
   "LinkedIn:4493847607",
   "LinkedIn:4493863664",
+  "LinkedIn:4493888043",
+  "LinkedIn:4493896135",
   "LinkedIn:4493987988",
   "LinkedIn:4493988976",
   "LinkedIn:4493992803",
@@ -1590,6 +1595,7 @@
   "LinkedIn:4495012115",
   "LinkedIn:4495018815",
   "LinkedIn:4495019550",
+  "LinkedIn:4495022949",
   "LinkedIn:4495024256",
   "LinkedIn:4495026220",
   "LinkedIn:4495029909",
@@ -1646,6 +1652,7 @@
   "LinkedIn:4495525055",
   "LinkedIn:4495548012",
   "LinkedIn:4495551828",
+  "LinkedIn:4495599859",
   "Marvell:2603477",
   "Marvell:2604479",
   "Marvell:2604486",
@@ -2268,6 +2275,8 @@
   "Nvidia:893398976141",
   "Nvidia:893398991624",
   "Nvidia:893398991625",
+  "Nvidia:893398991684",
+  "Nvidia:893398991690",
   "PTC:JR110649",
   "PTC:JR111720",
   "PTC:JR111744",
@@ -2528,6 +2537,7 @@
   "SAP:744000163438119",
   "SAP:744000163619040",
   "SAP:744000163672719",
+  "SAP:744000164020899",
   "Yael Group:16122",
   "Yael Group:16123",
   "Yael Group:16274",
@@ -2644,22 +2654,8 @@
   "Yael Group:26133",
   "Yael Group:26137"
  ],
- "fails": {
-  "LinkedIn": 2
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "Vishay Intertechnology, Inc.",
-   "title": "Test Technician",
-   "location": "Migdal HaEmek, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4483032207/"
-  },
-  {
-   "company": "GE HealthCare",
-   "title": "Advanced Manufacturing Engineer",
-   "location": "Haifa, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4468632473/"
-  },
   {
    "company": "Yael Korentec Technologies",
    "title": "Software Integration Engineer",
@@ -3847,6 +3843,18 @@
    "title": "\u05de\u05d4\u05e0\u05d3\u05e1/\u05ea \u05de\u05e2\u05e8\u05db\u05ea \u05d7\u05d5\u05de\u05e8\u05d4",
    "location": "Ashdod, South District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4495046308/"
+  },
+  {
+   "company": "Pi-Cardia",
+   "title": "QC Technician",
+   "location": "Rehovot, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4446739613/"
+  },
+  {
+   "company": "SAP",
+   "title": "Junior Developer and Data Analyst \u2013 SAP HANA Cloud Control Plane \u2013 Cost Optimization & TCO",
+   "location": "Ra'anana, Israel",
+   "url": "https://jobs.sap.com/en/jobs/744000164020899/junior-developer-and-data-analyst-sap-hana-cloud-control-plane-cost-optimization-tco/"
   }
  ],
  "subs": [],
