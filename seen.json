@@ -350,6 +350,7 @@
   "Intel:JR0289601",
   "Intel:JR0289613",
   "LinkedIn:3951420920",
+  "LinkedIn:4020355994",
   "LinkedIn:4204803730",
   "LinkedIn:4214607399",
   "LinkedIn:4288912418",
@@ -1476,6 +1477,7 @@
   "LinkedIn:4493820229",
   "LinkedIn:4493821030",
   "LinkedIn:4493822606",
+  "LinkedIn:4493825052",
   "LinkedIn:4493827702",
   "LinkedIn:4493830453",
   "LinkedIn:4493836309",
@@ -1627,6 +1629,7 @@
   "LinkedIn:4495513199",
   "LinkedIn:4495517667",
   "LinkedIn:4495518081",
+  "LinkedIn:4495518605",
   "LinkedIn:4495521021",
   "LinkedIn:4495522010",
   "LinkedIn:4495523122",
@@ -2626,12 +2629,6 @@
  ],
  "fails": {},
  "matches": [
-  {
-   "company": "NVIDIA",
-   "title": "Software Developer",
-   "location": "Yokneam Ilit, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4492560309/"
-  },
   {
    "company": "NVIDIA",
    "title": "Software Developer",
@@ -3825,6 +3822,12 @@
    "title": "Junior Battery Data Analytics & Algorithm Engineer",
    "location": "Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4495503022/"
+  },
+  {
+   "company": "Confidental",
+   "title": "COBOL Developer | Mainframe & Core Systems",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4493825052/"
   }
  ],
  "subs": [],
