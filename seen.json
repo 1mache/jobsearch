@@ -442,6 +442,7 @@
   "LinkedIn:4432526254",
   "LinkedIn:4432854139",
   "LinkedIn:4432904831",
+  "LinkedIn:4434128079",
   "LinkedIn:4434267778",
   "LinkedIn:4434281404",
   "LinkedIn:4434458797",
@@ -921,6 +922,7 @@
   "LinkedIn:4486698553",
   "LinkedIn:4486699128",
   "LinkedIn:4486755355",
+  "LinkedIn:4486764202",
   "LinkedIn:4486766732",
   "LinkedIn:4486839421",
   "LinkedIn:4486839471",
@@ -1548,6 +1550,7 @@
   "LinkedIn:4494429124",
   "LinkedIn:4494448097",
   "LinkedIn:4494470711",
+  "LinkedIn:4494476348",
   "LinkedIn:4494478313",
   "LinkedIn:4494488939",
   "LinkedIn:4494493283",
@@ -1619,7 +1622,9 @@
   "LinkedIn:4495022949",
   "LinkedIn:4495024256",
   "LinkedIn:4495026220",
+  "LinkedIn:4495027947",
   "LinkedIn:4495029909",
+  "LinkedIn:4495030767",
   "LinkedIn:4495031277",
   "LinkedIn:4495031671",
   "LinkedIn:4495037198",
@@ -2687,16 +2692,8 @@
   "Yael Group:26133",
   "Yael Group:26137"
  ],
- "fails": {
-  "LinkedIn": 1
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "NVIDIA",
-   "title": "Advanced Software Development Engineer",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4475702983/"
-  },
   {
    "company": "QualityAI",
    "title": "24298 - System Tester",
@@ -3890,6 +3887,12 @@
    "title": "AI Solutions & Integration Specialist",
    "location": "Yehud Monosson, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4492425703/"
+  },
+  {
+   "company": "Alignerr",
+   "title": "Software Engineer - Project Creation",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4494476348/"
   }
  ],
  "subs": [],
