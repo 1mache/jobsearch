@@ -574,10 +574,12 @@
   "LinkedIn:4458748974",
   "LinkedIn:4458843358",
   "LinkedIn:4460055084",
+  "LinkedIn:4460604278",
   "LinkedIn:4460672969",
   "LinkedIn:4460762448",
   "LinkedIn:4460764424",
   "LinkedIn:4460868998",
+  "LinkedIn:4460966741",
   "LinkedIn:4460995698",
   "LinkedIn:4460996006",
   "LinkedIn:4461099499",
@@ -590,6 +592,7 @@
   "LinkedIn:4461923595",
   "LinkedIn:4462149670",
   "LinkedIn:4462200918",
+  "LinkedIn:4462409011",
   "LinkedIn:4462821742",
   "LinkedIn:4462892716",
   "LinkedIn:4462904122",
@@ -685,6 +688,7 @@
   "LinkedIn:4473769865",
   "LinkedIn:4473807573",
   "LinkedIn:4474069818",
+  "LinkedIn:4474256617",
   "LinkedIn:4474505261",
   "LinkedIn:4474642615",
   "LinkedIn:4474792133",
@@ -760,10 +764,13 @@
   "LinkedIn:4479037803",
   "LinkedIn:4479065592",
   "LinkedIn:4479135601",
+  "LinkedIn:4479219915",
   "LinkedIn:4479444630",
+  "LinkedIn:4479525759",
   "LinkedIn:4479529031",
   "LinkedIn:4479549216",
   "LinkedIn:4479558256",
+  "LinkedIn:4479565765",
   "LinkedIn:4479645444",
   "LinkedIn:4479697308",
   "LinkedIn:4479772260",
@@ -877,6 +884,7 @@
   "LinkedIn:4485222436",
   "LinkedIn:4485281107",
   "LinkedIn:4485469362",
+  "LinkedIn:4485506990",
   "LinkedIn:4485527038",
   "LinkedIn:4485726827",
   "LinkedIn:4485820550",
@@ -950,6 +958,7 @@
   "LinkedIn:4487459140",
   "LinkedIn:4487459887",
   "LinkedIn:4487470296",
+  "LinkedIn:4487508973",
   "LinkedIn:4487589846",
   "LinkedIn:4487635696",
   "LinkedIn:4487641697",
@@ -1369,6 +1378,7 @@
   "LinkedIn:4492409534",
   "LinkedIn:4492411560",
   "LinkedIn:4492425187",
+  "LinkedIn:4492425703",
   "LinkedIn:4492431372",
   "LinkedIn:4492435878",
   "LinkedIn:4492441568",
@@ -1494,6 +1504,7 @@
   "LinkedIn:4493820229",
   "LinkedIn:4493821030",
   "LinkedIn:4493822606",
+  "LinkedIn:4493824689",
   "LinkedIn:4493825052",
   "LinkedIn:4493827702",
   "LinkedIn:4493830453",
@@ -1611,10 +1622,13 @@
   "LinkedIn:4495029909",
   "LinkedIn:4495031277",
   "LinkedIn:4495031671",
+  "LinkedIn:4495037198",
   "LinkedIn:4495037424",
   "LinkedIn:4495039353",
   "LinkedIn:4495039389",
+  "LinkedIn:4495040189",
   "LinkedIn:4495041132",
+  "LinkedIn:4495041201",
   "LinkedIn:4495044162",
   "LinkedIn:4495045524",
   "LinkedIn:4495046153",
@@ -1641,6 +1655,7 @@
   "LinkedIn:4495291552",
   "LinkedIn:4495293618",
   "LinkedIn:4495294651",
+  "LinkedIn:4495297738",
   "LinkedIn:4495299023",
   "LinkedIn:4495501047",
   "LinkedIn:4495503022",
@@ -1659,10 +1674,12 @@
   "LinkedIn:4495518605",
   "LinkedIn:4495520506",
   "LinkedIn:4495521021",
+  "LinkedIn:4495521089",
   "LinkedIn:4495521181",
   "LinkedIn:4495522010",
   "LinkedIn:4495523122",
   "LinkedIn:4495525055",
+  "LinkedIn:4495525881",
   "LinkedIn:4495548012",
   "LinkedIn:4495551828",
   "LinkedIn:4495554784",
@@ -2124,6 +2141,7 @@
   "Next Insurance:46391712704",
   "Next Insurance:46721568704",
   "Next Insurance:46809153472",
+  "Next Insurance:47286465664",
   "Nvidia:893378852867",
   "Nvidia:893382576389",
   "Nvidia:893383731678",
@@ -2670,33 +2688,9 @@
   "Yael Group:26137"
  ],
  "fails": {
-  "LinkedIn": 4
+  "Yael Group": 1
  },
  "matches": [
-  {
-   "company": "Motorola Solutions",
-   "title": "NPI Test Engineer",
-   "location": "Raanana, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4477180774/"
-  },
-  {
-   "company": "Workday",
-   "title": "AI Data Quality Analyst",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4491926879/"
-  },
-  {
-   "company": "Earnix",
-   "title": "Automation Engineer - Student Position",
-   "location": "Ramat Gan, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4484995879/"
-  },
-  {
-   "company": "Marvell Technology",
-   "title": "System Chip Validation Intern",
-   "location": "Petah Tikva, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4466247393/"
-  },
   {
    "company": "NVIDIA",
    "title": "Advanced Software Development Engineer",
@@ -3872,6 +3866,30 @@
    "title": "Customer Acceptance Engineer",
    "location": "Migdal HaEmeq, North District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4460762448/"
+  },
+  {
+   "company": "Annapurna Labs",
+   "title": "Software Engineer, System Verification, Graviton Team",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4479565765/"
+  },
+  {
+   "company": "Prime Video & Amazon MGM Studios",
+   "title": "Applied Scientist, Prime Video Sports Personalization",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4479219915/"
+  },
+  {
+   "company": "Prime Video & Amazon MGM Studios",
+   "title": "Applied Scientist, Prime Video Sports",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4487508973/"
+  },
+  {
+   "company": "Yael Korentec Technologies",
+   "title": "AI Solutions & Integration Specialist",
+   "location": "Yehud Monosson, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4492425703/"
   }
  ],
  "subs": [],
