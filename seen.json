@@ -510,6 +510,7 @@
   "LinkedIn:4449466584",
   "LinkedIn:4449749779",
   "LinkedIn:4449770305",
+  "LinkedIn:4449873123",
   "LinkedIn:4450001907",
   "LinkedIn:4450231846",
   "LinkedIn:4450452647",
@@ -763,6 +764,7 @@
   "LinkedIn:4479964657",
   "LinkedIn:4479969781",
   "LinkedIn:4480077271",
+  "LinkedIn:4480109036",
   "LinkedIn:4480247899",
   "LinkedIn:4480746139",
   "LinkedIn:4480748150",
@@ -869,6 +871,7 @@
   "LinkedIn:4485527038",
   "LinkedIn:4485726827",
   "LinkedIn:4485820550",
+  "LinkedIn:4485848048",
   "LinkedIn:4485977422",
   "LinkedIn:4486030153",
   "LinkedIn:4486032143",
@@ -1178,6 +1181,7 @@
   "LinkedIn:4490598380",
   "LinkedIn:4490606266",
   "LinkedIn:4490634877",
+  "LinkedIn:4490647272",
   "LinkedIn:4490648641",
   "LinkedIn:4490655500",
   "LinkedIn:4490659108",
@@ -1374,6 +1378,7 @@
   "LinkedIn:4492627340",
   "LinkedIn:4492640043",
   "LinkedIn:4492644067",
+  "LinkedIn:4492684588",
   "LinkedIn:4492697895",
   "LinkedIn:4492699773",
   "LinkedIn:4492800760",
@@ -1584,6 +1589,7 @@
   "LinkedIn:4495008570",
   "LinkedIn:4495012115",
   "LinkedIn:4495018815",
+  "LinkedIn:4495019550",
   "LinkedIn:4495024256",
   "LinkedIn:4495026220",
   "LinkedIn:4495029909",
@@ -1597,6 +1603,7 @@
   "LinkedIn:4495046153",
   "LinkedIn:4495068627",
   "LinkedIn:4495074614",
+  "LinkedIn:4495077898",
   "LinkedIn:4495214538",
   "LinkedIn:4495257943",
   "LinkedIn:4495259927",
@@ -1630,7 +1637,9 @@
   "LinkedIn:4495517667",
   "LinkedIn:4495518081",
   "LinkedIn:4495518605",
+  "LinkedIn:4495520506",
   "LinkedIn:4495521021",
+  "LinkedIn:4495521181",
   "LinkedIn:4495522010",
   "LinkedIn:4495523122",
   "LinkedIn:4495525055",
@@ -2141,6 +2150,7 @@
   "Nvidia:893397627134",
   "Nvidia:893397643317",
   "Nvidia:893397644284",
+  "Nvidia:893397645286",
   "Nvidia:893397662276",
   "Nvidia:893397706664",
   "Nvidia:893397724662",
@@ -2631,22 +2641,8 @@
   "Yael Group:26133",
   "Yael Group:26137"
  ],
- "fails": {
-  "LinkedIn": 3
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "NVIDIA",
-   "title": "Software Developer",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4492564197/"
-  },
-  {
-   "company": "Flex",
-   "title": "Quality Engineer",
-   "location": "Israel",
-   "url": "https://www.linkedin.com/jobs/view/4466102607/"
-  },
   {
    "company": "Philips",
    "title": "Service & Delivery Quality Process Engineer",
@@ -3834,6 +3830,18 @@
    "title": "Cloud Consultant - Openshift",
    "location": "Raanana, Remote Israel / Israel",
    "url": "https://redhat.wd5.myworkdayjobs.com/jobs/job/Raanana/Cloud-Consultant---Openshift_R-055393-2"
+  },
+  {
+   "company": "Elbit Systems Israel",
+   "title": "\u05de\u05d4\u05e0\u05d3\u05e1.\u05ea \u05d0\u05d9\u05db\u05d5\u05ea- \u05d4\u05d7\u05dc\u05e4\u05d4 \u05dc\u05d7\u05dc\u05d3",
+   "location": "Ramla, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4449873123/"
+  },
+  {
+   "company": "Ness",
+   "title": "\u05de\u05d4\u05e0\u05d3\u05e1 \u05d1\u05d3\u05d9\u05e7\u05d5\u05ea \u05ea\u05e0\u05d0\u05d9 \u05e1\u05d1\u05d9\u05d1\u05d4 Environmental Test Engineer",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4492684588/"
   }
  ],
  "subs": [],
