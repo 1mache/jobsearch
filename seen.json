@@ -355,6 +355,7 @@
   "LinkedIn:4214607399",
   "LinkedIn:4288912418",
   "LinkedIn:4326740765",
+  "LinkedIn:4329759868",
   "LinkedIn:4331477009",
   "LinkedIn:4349812918",
   "LinkedIn:4361708308",
@@ -487,6 +488,7 @@
   "LinkedIn:4442824254",
   "LinkedIn:4442888404",
   "LinkedIn:4443175475",
+  "LinkedIn:4443342578",
   "LinkedIn:4443438593",
   "LinkedIn:4443860816",
   "LinkedIn:4444147286",
@@ -667,8 +669,10 @@
   "LinkedIn:4469078244",
   "LinkedIn:4469089115",
   "LinkedIn:4469315345",
+  "LinkedIn:4469323268",
   "LinkedIn:4469348658",
   "LinkedIn:4469451393",
+  "LinkedIn:4469458573",
   "LinkedIn:4469613997",
   "LinkedIn:4469677242",
   "LinkedIn:4469753691",
@@ -804,6 +808,7 @@
   "LinkedIn:4480077271",
   "LinkedIn:4480109036",
   "LinkedIn:4480247899",
+  "LinkedIn:4480500976",
   "LinkedIn:4480746139",
   "LinkedIn:4480748150",
   "LinkedIn:4480785807",
@@ -911,6 +916,7 @@
   "LinkedIn:4485726827",
   "LinkedIn:4485820550",
   "LinkedIn:4485837462",
+  "LinkedIn:4485838485",
   "LinkedIn:4485848048",
   "LinkedIn:4485977422",
   "LinkedIn:4486030153",
@@ -996,6 +1002,7 @@
   "LinkedIn:4487687803",
   "LinkedIn:4487689127",
   "LinkedIn:4487695953",
+  "LinkedIn:4487734954",
   "LinkedIn:4487738352",
   "LinkedIn:4487739862",
   "LinkedIn:4487780664",
@@ -1529,6 +1536,7 @@
   "LinkedIn:4493808416",
   "LinkedIn:4493809965",
   "LinkedIn:4493810821",
+  "LinkedIn:4493815996",
   "LinkedIn:4493817760",
   "LinkedIn:4493820229",
   "LinkedIn:4493821030",
@@ -1539,6 +1547,7 @@
   "LinkedIn:4493830453",
   "LinkedIn:4493836309",
   "LinkedIn:4493838212",
+  "LinkedIn:4493847250",
   "LinkedIn:4493847607",
   "LinkedIn:4493855229",
   "LinkedIn:4493863664",
@@ -1674,6 +1683,7 @@
   "LinkedIn:4495068627",
   "LinkedIn:4495074614",
   "LinkedIn:4495077898",
+  "LinkedIn:4495094340",
   "LinkedIn:4495214538",
   "LinkedIn:4495257943",
   "LinkedIn:4495259927",
@@ -2728,20 +2738,10 @@
   "Yael Group:26133",
   "Yael Group:26137"
  ],
- "fails": {},
+ "fails": {
+  "Infinidat": 1
+ },
  "matches": [
-  {
-   "company": "Altera",
-   "title": "Post Silicon and System Validation Engineer Student",
-   "location": "Jerusalem District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4432526254/"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "Design Verification Engineer\u00a0 - Haifa",
-   "location": "Haifa, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4475961416/"
-  },
   {
    "company": "KLA",
    "title": "Incoming Inspection",
@@ -3929,6 +3929,18 @@
    "title": "FY27 Intern - Camera Algorithm and Architecture Intern - Haifa",
    "location": "Haifa, Haifa District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4495058285/"
+  },
+  {
+   "company": "Red Hat",
+   "title": "Cloud Consultant - Openshift",
+   "location": "Raanana, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4495094340/"
+  },
+  {
+   "company": "luftlogistik",
+   "title": "System Engineer / CEO",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4493815996/"
   }
  ],
  "subs": [],
