@@ -435,6 +435,7 @@
   "LinkedIn:4429311891",
   "LinkedIn:4429362033",
   "LinkedIn:4429873356",
+  "LinkedIn:4429905299",
   "LinkedIn:4430213989",
   "LinkedIn:4430225732",
   "LinkedIn:4431596962",
@@ -992,6 +993,7 @@
   "LinkedIn:4487781405",
   "LinkedIn:4487782600",
   "LinkedIn:4487790143",
+  "LinkedIn:4487793214",
   "LinkedIn:4487800023",
   "LinkedIn:4487801223",
   "LinkedIn:4487806082",
@@ -1529,6 +1531,7 @@
   "LinkedIn:4493836309",
   "LinkedIn:4493838212",
   "LinkedIn:4493847607",
+  "LinkedIn:4493855229",
   "LinkedIn:4493863664",
   "LinkedIn:4493871166",
   "LinkedIn:4493888043",
@@ -1658,6 +1661,7 @@
   "LinkedIn:4495045524",
   "LinkedIn:4495046153",
   "LinkedIn:4495046308",
+  "LinkedIn:4495058285",
   "LinkedIn:4495068627",
   "LinkedIn:4495074614",
   "LinkedIn:4495077898",
@@ -2716,12 +2720,6 @@
  ],
  "fails": {},
  "matches": [
-  {
-   "company": "KLA",
-   "title": "Customer Acceptance Engineer",
-   "location": "Migdal HaEmeq, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4466273468/"
-  },
   {
    "company": "Altera",
    "title": "Post Silicon and System Validation Engineer Student",
@@ -3915,6 +3913,12 @@
    "title": "Game Delivery Specialist",
    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4486979153/"
+  },
+  {
+   "company": "Qualcomm",
+   "title": "FY27 Intern - Camera Algorithm and Architecture Intern - Haifa",
+   "location": "Haifa, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4495058285/"
   }
  ],
  "subs": [],
