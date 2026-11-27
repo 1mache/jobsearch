@@ -2232,6 +2232,7 @@
   "Nvidia:893398976125",
   "Nvidia:893398976141",
   "PTC:JR110649",
+  "PTC:JR111720",
   "PTC:JR111744",
   "PTC:JR112145",
   "PTC:JR112187-1",
@@ -2605,9 +2606,7 @@
   "Yael Group:26133",
   "Yael Group:26137"
  ],
- "fails": {
-  "Yael Group": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "Motorola Solutions",
