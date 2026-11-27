@@ -420,6 +420,7 @@
   "LinkedIn:4418776535",
   "LinkedIn:4418815019",
   "LinkedIn:4420292899",
+  "LinkedIn:4421575735",
   "LinkedIn:4421966705",
   "LinkedIn:4422066404",
   "LinkedIn:4422723139",
@@ -427,7 +428,9 @@
   "LinkedIn:4424528133",
   "LinkedIn:4425182069",
   "LinkedIn:4425183053",
+  "LinkedIn:4425533716",
   "LinkedIn:4425729579",
+  "LinkedIn:4426027016",
   "LinkedIn:4427787014",
   "LinkedIn:4428613419",
   "LinkedIn:4428732095",
@@ -440,6 +443,8 @@
   "LinkedIn:4429905299",
   "LinkedIn:4430213989",
   "LinkedIn:4430225732",
+  "LinkedIn:4431047073",
+  "LinkedIn:4431081382",
   "LinkedIn:4431522387",
   "LinkedIn:4431596962",
   "LinkedIn:4431915164",
@@ -487,6 +492,8 @@
   "LinkedIn:4442811862",
   "LinkedIn:4442824254",
   "LinkedIn:4442888404",
+  "LinkedIn:4442911658",
+  "LinkedIn:4442920306",
   "LinkedIn:4443175475",
   "LinkedIn:4443342578",
   "LinkedIn:4443438593",
@@ -522,6 +529,7 @@
   "LinkedIn:4449466584",
   "LinkedIn:4449749779",
   "LinkedIn:4449770305",
+  "LinkedIn:4449872131",
   "LinkedIn:4449873123",
   "LinkedIn:4450001907",
   "LinkedIn:4450231846",
@@ -535,6 +543,7 @@
   "LinkedIn:4451177462",
   "LinkedIn:4451182693",
   "LinkedIn:4451556831",
+  "LinkedIn:4451967526",
   "LinkedIn:4451974472",
   "LinkedIn:4452260085",
   "LinkedIn:4452433778",
@@ -800,6 +809,7 @@
   "LinkedIn:4479772260",
   "LinkedIn:4479812963",
   "LinkedIn:4479873742",
+  "LinkedIn:4479891006",
   "LinkedIn:4479897149",
   "LinkedIn:4479920675",
   "LinkedIn:4479923740",
@@ -915,6 +925,9 @@
   "LinkedIn:4485527038",
   "LinkedIn:4485726827",
   "LinkedIn:4485820550",
+  "LinkedIn:4485827972",
+  "LinkedIn:4485828873",
+  "LinkedIn:4485831899",
   "LinkedIn:4485837462",
   "LinkedIn:4485838485",
   "LinkedIn:4485848048",
@@ -1572,6 +1585,9 @@
   "LinkedIn:4494174239",
   "LinkedIn:4494174492",
   "LinkedIn:4494178720",
+  "LinkedIn:4494204777",
+  "LinkedIn:4494211668",
+  "LinkedIn:4494219313",
   "LinkedIn:4494307783",
   "LinkedIn:4494310743",
   "LinkedIn:4494335068",
@@ -2738,34 +2754,8 @@
   "Yael Group:26133",
   "Yael Group:26137"
  ],
- "fails": {
-  "LinkedIn": 8
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "KLA",
-   "title": "Incoming Inspection",
-   "location": "Migdal HaEmeq, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4466202317/"
-  },
-  {
-   "company": "Google",
-   "title": "Software Engineer II, Search AI Answers Quality",
-   "location": "Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4484861038/"
-  },
-  {
-   "company": "Elbit Systems Israel",
-   "title": "\u05d4\u05e0\u05d3\u05e1\u05d0\u05d9.\u05ea \u05dc\u05ea\u05d7\u05d6\u05d5\u05e7\u05ea \u05de\u05ea\u05e7\u05e0\u05d9 \u05d1\u05d3\u05d9\u05e7\u05d4",
-   "location": "Yavne, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4457760547/"
-  },
-  {
-   "company": "INGIMA",
-   "title": "QA Engineer \u2013 Web & Mobile (5516)",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4493317692/"
-  },
   {
    "company": "Altshuler Shaham",
    "title": "QA Engineer & Production Support 198801",
@@ -3941,6 +3931,30 @@
    "title": "System Engineer / CEO",
    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4493815996/"
+  },
+  {
+   "company": "Kritikal.AI Pre-Built AI Agentic Platform",
+   "title": "SAP Forward Deployed Engineer (FDE)",
+   "location": "Israel",
+   "url": "https://www.linkedin.com/jobs/view/4494211668/"
+  },
+  {
+   "company": "KLA",
+   "title": "Systems Integration Engineer",
+   "location": "Migdal HaEmeq, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4485831899/"
+  },
+  {
+   "company": "Alstom",
+   "title": "Installation Supervisor",
+   "location": "Be'er Sheva, South District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4485827972/"
+  },
+  {
+   "company": "Alstom",
+   "title": "Sig Installation Supervisor",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4485828873/"
   }
  ],
  "subs": [],
