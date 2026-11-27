@@ -927,6 +927,7 @@
   "LinkedIn:4485820550",
   "LinkedIn:4485827972",
   "LinkedIn:4485828873",
+  "LinkedIn:4485829514",
   "LinkedIn:4485831899",
   "LinkedIn:4485837462",
   "LinkedIn:4485838485",
@@ -2754,9 +2755,7 @@
   "Yael Group:26133",
   "Yael Group:26137"
  ],
- "fails": {
-  "LinkedIn": 2
- },
+ "fails": {},
  "matches": [
   {
    "company": "Altshuler Shaham",
