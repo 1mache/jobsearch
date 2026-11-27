@@ -775,6 +775,7 @@
   "LinkedIn:4481377341",
   "LinkedIn:4481386019",
   "LinkedIn:4481434562",
+  "LinkedIn:4481439270",
   "LinkedIn:4481451027",
   "LinkedIn:4481593106",
   "LinkedIn:4481633363",
@@ -1612,6 +1613,9 @@
   "LinkedIn:4495293618",
   "LinkedIn:4495294651",
   "LinkedIn:4495299023",
+  "LinkedIn:4495501047",
+  "LinkedIn:4495503022",
+  "LinkedIn:4495506281",
   "LinkedIn:4495506845",
   "LinkedIn:4495509370",
   "LinkedIn:4495509393",
@@ -2617,20 +2621,10 @@
   "Yael Group:26133",
   "Yael Group:26137"
  ],
- "fails": {},
+ "fails": {
+  "Yael Group": 1
+ },
  "matches": [
-  {
-   "company": "NVIDIA",
-   "title": "Advanced Software Development Engineer",
-   "location": "Yokneam Ilit, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4475705895/"
-  },
-  {
-   "company": "Confidental",
-   "title": "Junior Java Developer",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4491616367/"
-  },
   {
    "company": "NVIDIA",
    "title": "Software Developer",
@@ -3818,6 +3812,18 @@
    "title": "Software Design Engineer - SONiC Group",
    "location": "Israel, Raanana",
    "url": "https://jobs.nvidia.com/careers/job/893391708161"
+  },
+  {
+   "company": "Nextep direct regulation",
+   "title": "\u05d9\u05d5\u05e2\u05e5/\u05ea \u05d0\u05d9\u05db\u05d5\u05ea \u05e1\u05d1\u05d9\u05d1\u05d4 \u05d5\u05d1\u05d8\u05d9\u05d7\u05d5\u05ea - \u05dc\u05d9\u05e8\u05d5\u05e9\u05dc\u05d9\u05dd \u05d5\u05d4\u05e1\u05d1\u05d9\u05d1\u05d4",
+   "location": "Israel",
+   "url": "https://www.linkedin.com/jobs/view/4481439270/"
+  },
+  {
+   "company": "SolarEdge Technologies",
+   "title": "Junior Battery Data Analytics & Algorithm Engineer",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4495503022/"
   }
  ],
  "subs": [],
