@@ -1437,6 +1437,7 @@
   "LinkedIn:4493490927",
   "LinkedIn:4493494574",
   "LinkedIn:4493495507",
+  "LinkedIn:4493495671",
   "LinkedIn:4493501156",
   "LinkedIn:4493501421",
   "LinkedIn:4493509127",
@@ -1589,6 +1590,8 @@
   "LinkedIn:4495044162",
   "LinkedIn:4495045524",
   "LinkedIn:4495046153",
+  "LinkedIn:4495068627",
+  "LinkedIn:4495074614",
   "LinkedIn:4495214538",
   "LinkedIn:4495257943",
   "LinkedIn:4495259927",
@@ -2612,9 +2615,7 @@
   "Yael Group:26133",
   "Yael Group:26137"
  ],
- "fails": {
-  "LinkedIn": 8
- },
+ "fails": {},
  "matches": [
   {
    "company": "Motorola Solutions",
