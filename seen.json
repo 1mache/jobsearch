@@ -2058,6 +2058,7 @@
   "NICE:5044848101",
   "NICE:5044893101",
   "NICE:5045112101",
+  "NICE:5046964101",
   "NICE:5046976101",
   "NICE:5046996101",
   "NICE:5047891101",
@@ -2608,7 +2609,9 @@
   "Yael Group:26133",
   "Yael Group:26137"
  ],
- "fails": {},
+ "fails": {
+  "LinkedIn": 1
+ },
  "matches": [
   {
    "company": "Motorola Solutions",
