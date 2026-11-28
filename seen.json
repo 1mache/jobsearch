@@ -412,6 +412,7 @@
   "LinkedIn:4409942047",
   "LinkedIn:4412562592",
   "LinkedIn:4412577031",
+  "LinkedIn:4412914318",
   "LinkedIn:4414943776",
   "LinkedIn:4417053910",
   "LinkedIn:4417591982",
@@ -454,6 +455,7 @@
   "LinkedIn:4432904831",
   "LinkedIn:4433610608",
   "LinkedIn:4434128079",
+  "LinkedIn:4434193249",
   "LinkedIn:4434267778",
   "LinkedIn:4434281404",
   "LinkedIn:4434458797",
@@ -482,6 +484,7 @@
   "LinkedIn:4440192298",
   "LinkedIn:4440229270",
   "LinkedIn:4440428879",
+  "LinkedIn:4440445240",
   "LinkedIn:4440845950",
   "LinkedIn:4441123589",
   "LinkedIn:4441266677",
@@ -816,6 +819,7 @@
   "LinkedIn:4479964657",
   "LinkedIn:4479969781",
   "LinkedIn:4480077271",
+  "LinkedIn:4480107737",
   "LinkedIn:4480109036",
   "LinkedIn:4480247899",
   "LinkedIn:4480500976",
@@ -924,6 +928,7 @@
   "LinkedIn:4485506990",
   "LinkedIn:4485527038",
   "LinkedIn:4485726827",
+  "LinkedIn:4485817426",
   "LinkedIn:4485820550",
   "LinkedIn:4485827972",
   "LinkedIn:4485828873",
@@ -1701,6 +1706,7 @@
   "LinkedIn:4495074614",
   "LinkedIn:4495077898",
   "LinkedIn:4495094340",
+  "LinkedIn:4495095335",
   "LinkedIn:4495214538",
   "LinkedIn:4495257943",
   "LinkedIn:4495259927",
@@ -2755,34 +2761,8 @@
   "Yael Group:26133",
   "Yael Group:26137"
  ],
- "fails": {
-  "LinkedIn": 20
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "Altshuler Shaham",
-   "title": "QA Engineer & Production Support 198801",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4493161878/"
-  },
-  {
-   "company": "Nvidia",
-   "title": "CPU Logic Design and Verification Student",
-   "location": "Israel, Yokneam; Israel, Tel Aviv",
-   "url": "https://jobs.nvidia.com/careers/job/893398811251"
-  },
-  {
-   "company": "Coralogix",
-   "title": "Back End Developer",
-   "location": "Ramat Gan, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4493338246/"
-  },
-  {
-   "company": "Shavit Software",
-   "title": "QA Automation Engineer",
-   "location": "Rosh HaAyin, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4493324564/"
-  },
   {
    "company": "Amazon",
    "title": "Embedded Software Engineer, EFA Team",
@@ -3958,6 +3938,30 @@
    "title": "Sig Installation Supervisor",
    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4485828873/"
+  },
+  {
+   "company": "Cellebrite",
+   "title": "iOS Vulnerability Researcher",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4412914318/"
+  },
+  {
+   "company": "Red Hat",
+   "title": "Cloud Consultant - Openshift",
+   "location": "Israel",
+   "url": "https://www.linkedin.com/jobs/view/4495095335/"
+  },
+  {
+   "company": "Annapurna Labs",
+   "title": "Junior Formal Verification Engineer, Annapurna Labs",
+   "location": "Haifa, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4480107737/"
+  },
+  {
+   "company": "Elbit Systems Israel",
+   "title": "System Engineer",
+   "location": "Netanya, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4485817426/"
   }
  ],
  "subs": [],
