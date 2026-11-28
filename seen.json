@@ -380,6 +380,7 @@
   "LinkedIn:4377757429",
   "LinkedIn:4388067942",
   "LinkedIn:4388473159",
+  "LinkedIn:4389733116",
   "LinkedIn:4395475358",
   "LinkedIn:4395477258",
   "LinkedIn:4395479256",
@@ -1595,6 +1596,7 @@
   "LinkedIn:4494204777",
   "LinkedIn:4494211668",
   "LinkedIn:4494219313",
+  "LinkedIn:4494239462",
   "LinkedIn:4494307783",
   "LinkedIn:4494310743",
   "LinkedIn:4494335068",
@@ -2762,16 +2764,8 @@
   "Yael Group:26133",
   "Yael Group:26137"
  ],
- "fails": {
-  "LinkedIn": 2
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "Amazon",
-   "title": "Embedded Software Engineer, EFA Team",
-   "location": "IL, Haifa",
-   "url": "https://www.amazon.jobs/en/jobs/10611003/embedded-software-engineer-efa-team"
-  },
   {
    "company": "Cato Networks",
    "title": "Automation Engineer - Networking",
@@ -3965,6 +3959,12 @@
    "title": "System Engineer",
    "location": "Netanya, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4485817426/"
+  },
+  {
+   "company": "Thermo Fisher Scientific",
+   "title": "Operations Intern",
+   "location": "Rosh Pina, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4494239462/"
   }
  ],
  "subs": [],
