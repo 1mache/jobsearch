@@ -707,6 +707,7 @@
   "LinkedIn:4471962923",
   "LinkedIn:4472171070",
   "LinkedIn:4472422980",
+  "LinkedIn:4472449654",
   "LinkedIn:4472450411",
   "LinkedIn:4472450777",
   "LinkedIn:4472554872",
@@ -2761,9 +2762,7 @@
   "Yael Group:26133",
   "Yael Group:26137"
  ],
- "fails": {
-  "LinkedIn": 3
- },
+ "fails": {},
  "matches": [
   {
    "company": "Amazon",
