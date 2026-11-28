@@ -383,7 +383,9 @@
   "LinkedIn:4388067942",
   "LinkedIn:4388473159",
   "LinkedIn:4389733116",
+  "LinkedIn:4395474371",
   "LinkedIn:4395475358",
+  "LinkedIn:4395476436",
   "LinkedIn:4395477258",
   "LinkedIn:4395479256",
   "LinkedIn:4395481203",
@@ -392,8 +394,10 @@
   "LinkedIn:4395482535",
   "LinkedIn:4395484276",
   "LinkedIn:4395485118",
+  "LinkedIn:4395486241",
   "LinkedIn:4395487172",
   "LinkedIn:4395489214",
+  "LinkedIn:4395490122",
   "LinkedIn:4399721956",
   "LinkedIn:4400443731",
   "LinkedIn:4401122570",
@@ -420,6 +424,7 @@
   "LinkedIn:4414943776",
   "LinkedIn:4415735565",
   "LinkedIn:4416223252",
+  "LinkedIn:4416630977",
   "LinkedIn:4417053910",
   "LinkedIn:4417591982",
   "LinkedIn:4417965433",
@@ -442,6 +447,7 @@
   "LinkedIn:4425861282",
   "LinkedIn:4426027016",
   "LinkedIn:4426742526",
+  "LinkedIn:4426796089",
   "LinkedIn:4427787014",
   "LinkedIn:4428613419",
   "LinkedIn:4428732095",
@@ -466,6 +472,7 @@
   "LinkedIn:4432904831",
   "LinkedIn:4433610608",
   "LinkedIn:4434128079",
+  "LinkedIn:4434180855",
   "LinkedIn:4434193249",
   "LinkedIn:4434267778",
   "LinkedIn:4434281404",
@@ -516,6 +523,7 @@
   "LinkedIn:4443342578",
   "LinkedIn:4443438593",
   "LinkedIn:4443860816",
+  "LinkedIn:4443914457",
   "LinkedIn:4444147286",
   "LinkedIn:4444275360",
   "LinkedIn:4444483046",
@@ -619,6 +627,7 @@
   "LinkedIn:4460098310",
   "LinkedIn:4460488609",
   "LinkedIn:4460604278",
+  "LinkedIn:4460622637",
   "LinkedIn:4460672969",
   "LinkedIn:4460689369",
   "LinkedIn:4460750525",
@@ -1049,7 +1058,14 @@
   "LinkedIn:4487315523",
   "LinkedIn:4487324079",
   "LinkedIn:4487382935",
+  "LinkedIn:4487387805",
+  "LinkedIn:4487388853",
+  "LinkedIn:4487391808",
   "LinkedIn:4487391811",
+  "LinkedIn:4487391814",
+  "LinkedIn:4487397579",
+  "LinkedIn:4487397580",
+  "LinkedIn:4487398564",
   "LinkedIn:4487398572",
   "LinkedIn:4487408681",
   "LinkedIn:4487421998",
@@ -1087,6 +1103,8 @@
   "LinkedIn:4487914474",
   "LinkedIn:4487931131",
   "LinkedIn:4487986291",
+  "LinkedIn:4488187898",
+  "LinkedIn:4488188909",
   "LinkedIn:4488202570",
   "LinkedIn:4488208900",
   "LinkedIn:4488212360",
@@ -1644,6 +1662,8 @@
   "LinkedIn:4494211668",
   "LinkedIn:4494219313",
   "LinkedIn:4494239462",
+  "LinkedIn:4494264179",
+  "LinkedIn:4494266150",
   "LinkedIn:4494307783",
   "LinkedIn:4494310743",
   "LinkedIn:4494335068",
@@ -1815,6 +1835,7 @@
   "LinkedIn:4495565033",
   "LinkedIn:4495599859",
   "LinkedIn:4496017507",
+  "LinkedIn:4496048291",
   "Marvell:2603477",
   "Marvell:2604479",
   "Marvell:2604486",
@@ -2819,21 +2840,9 @@
   "Yael Group:26137"
  ],
  "fails": {
-  "LinkedIn": 11
+  "Infinidat": 1
  },
  "matches": [
-  {
-   "company": "Mobileye",
-   "title": "Machine Learning Software Engineer",
-   "location": "Jerusalem District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4485199768/"
-  },
-  {
-   "company": "Amazon",
-   "title": "Cloud Software Engineer, Annapurna Labs",
-   "location": "IL, Haifa",
-   "url": "https://www.amazon.jobs/en/jobs/10611239/cloud-software-engineer-annapurna-labs"
-  },
   {
    "company": "Intel",
    "title": "Industrial Engineering and Management Student",
@@ -4021,6 +4030,18 @@
    "title": "Application Engineer",
    "location": "Israel",
    "url": "https://www.linkedin.com/jobs/view/4487302999/"
+  },
+  {
+   "company": "TELUS Digital",
+   "title": "Online Data Analyst - Israel",
+   "location": "Israel",
+   "url": "https://www.linkedin.com/jobs/view/4416630977/"
+  },
+  {
+   "company": "Cisco",
+   "title": "Transfer to Production (T2P) \u2013 Cisco Silicon One",
+   "location": "Caesarea, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4488187898/"
   }
  ],
  "subs": [],
