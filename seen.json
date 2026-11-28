@@ -2769,13 +2769,7 @@
   "Yael Group:26137"
  ],
  "fails": {
-  "PTC": 5,
-  "Intel": 5,
-  "Red Hat": 5,
-  "Marvell": 5,
-  "LinkedIn": 2,
-  "Infinidat": 1,
-  "Yael Group": 1
+  "Red Hat": 6
  },
  "matches": [
   {
