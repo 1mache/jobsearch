@@ -2764,7 +2764,9 @@
   "Yael Group:26133",
   "Yael Group:26137"
  ],
- "fails": {},
+ "fails": {
+  "LinkedIn": 1
+ },
  "matches": [
   {
    "company": "Cato Networks",
