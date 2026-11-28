@@ -419,6 +419,7 @@
   "LinkedIn:4412914318",
   "LinkedIn:4414943776",
   "LinkedIn:4415735565",
+  "LinkedIn:4416223252",
   "LinkedIn:4417053910",
   "LinkedIn:4417591982",
   "LinkedIn:4417965433",
@@ -440,6 +441,7 @@
   "LinkedIn:4425729579",
   "LinkedIn:4425861282",
   "LinkedIn:4426027016",
+  "LinkedIn:4426742526",
   "LinkedIn:4427787014",
   "LinkedIn:4428613419",
   "LinkedIn:4428732095",
@@ -503,6 +505,7 @@
   "LinkedIn:4441769609",
   "LinkedIn:4442111096",
   "LinkedIn:4442256262",
+  "LinkedIn:4442258179",
   "LinkedIn:4442683673",
   "LinkedIn:4442811862",
   "LinkedIn:4442824254",
@@ -515,6 +518,7 @@
   "LinkedIn:4443860816",
   "LinkedIn:4444147286",
   "LinkedIn:4444275360",
+  "LinkedIn:4444483046",
   "LinkedIn:4445034409",
   "LinkedIn:4445175897",
   "LinkedIn:4445199739",
@@ -613,6 +617,7 @@
   "LinkedIn:4458843358",
   "LinkedIn:4460055084",
   "LinkedIn:4460098310",
+  "LinkedIn:4460488609",
   "LinkedIn:4460604278",
   "LinkedIn:4460672969",
   "LinkedIn:4460689369",
@@ -1039,8 +1044,12 @@
   "LinkedIn:4487265533",
   "LinkedIn:4487281942",
   "LinkedIn:4487295415",
+  "LinkedIn:4487302999",
   "LinkedIn:4487315523",
   "LinkedIn:4487324079",
+  "LinkedIn:4487382935",
+  "LinkedIn:4487391811",
+  "LinkedIn:4487398572",
   "LinkedIn:4487408681",
   "LinkedIn:4487421998",
   "LinkedIn:4487459140",
@@ -2806,29 +2815,8 @@
   "Yael Group:26133",
   "Yael Group:26137"
  ],
- "fails": {
-  "LinkedIn": 5,
-  "Infinidat": 2
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "Global App Testing",
-   "title": "QA Tester (Remote): Test Real Apps, Flexible Hours",
-   "location": "Jerusalem District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4492386823/"
-  },
-  {
-   "company": "Arineta",
-   "title": "V&V Engineer",
-   "location": "Caesarea, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4492393370/"
-  },
-  {
-   "company": "Amazon",
-   "title": "Software Engineer Student, Virtual Platforms, Annapurna Labs",
-   "location": "IL, Tel Aviv",
-   "url": "https://www.amazon.jobs/en/jobs/10611215/software-engineer-student-virtual-platforms-annapurna-labs"
-  },
   {
    "company": "Mobileye",
    "title": "Machine Learning Software Engineer",
@@ -4010,6 +3998,24 @@
    "title": "Process Engineer",
    "location": "Holon, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4421590651/"
+  },
+  {
+   "company": "Connecteam",
+   "title": "Gen AI Engineer",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4416223252/"
+  },
+  {
+   "company": "Veeva Systems",
+   "title": "QA Automation Engineer - CDH",
+   "location": "Kiryat Ono, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4460488609/"
+  },
+  {
+   "company": "Siemens EDA (Siemens Digital Industries Software)",
+   "title": "Application Engineer",
+   "location": "Israel",
+   "url": "https://www.linkedin.com/jobs/view/4487302999/"
   }
  ],
  "subs": [],
