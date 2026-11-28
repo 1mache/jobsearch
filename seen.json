@@ -693,6 +693,7 @@
   "LinkedIn:4470485589",
   "LinkedIn:4470495033",
   "LinkedIn:4470926030",
+  "LinkedIn:4470972108",
   "LinkedIn:4470983510",
   "LinkedIn:4471093163",
   "LinkedIn:4471168415",
@@ -814,6 +815,7 @@
   "LinkedIn:4479697308",
   "LinkedIn:4479772260",
   "LinkedIn:4479812963",
+  "LinkedIn:4479832664",
   "LinkedIn:4479873742",
   "LinkedIn:4479891006",
   "LinkedIn:4479897149",
@@ -2772,10 +2774,7 @@
   "Yael Group:26133",
   "Yael Group:26137"
  ],
- "fails": {
-  "Infinidat": 1,
-  "LinkedIn": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "Cato Networks",
