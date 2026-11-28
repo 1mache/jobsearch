@@ -354,6 +354,7 @@
   "LinkedIn:4204803730",
   "LinkedIn:4214607399",
   "LinkedIn:4288912418",
+  "LinkedIn:4319033603",
   "LinkedIn:4326740765",
   "LinkedIn:4329759868",
   "LinkedIn:4331477009",
@@ -378,6 +379,7 @@
   "LinkedIn:4377246659",
   "LinkedIn:4377360770",
   "LinkedIn:4377757429",
+  "LinkedIn:4383679990",
   "LinkedIn:4388067942",
   "LinkedIn:4388473159",
   "LinkedIn:4389733116",
@@ -407,6 +409,7 @@
   "LinkedIn:4406552476",
   "LinkedIn:4406764072",
   "LinkedIn:4406926160",
+  "LinkedIn:4407113489",
   "LinkedIn:4407722335",
   "LinkedIn:4407784808",
   "LinkedIn:4409715936",
@@ -423,6 +426,7 @@
   "LinkedIn:4418815019",
   "LinkedIn:4420292899",
   "LinkedIn:4421575735",
+  "LinkedIn:4421590651",
   "LinkedIn:4421966705",
   "LinkedIn:4422066404",
   "LinkedIn:4422723139",
@@ -432,6 +436,7 @@
   "LinkedIn:4425183053",
   "LinkedIn:4425533716",
   "LinkedIn:4425729579",
+  "LinkedIn:4425861282",
   "LinkedIn:4426027016",
   "LinkedIn:4427787014",
   "LinkedIn:4428613419",
@@ -452,6 +457,7 @@
   "LinkedIn:4431915164",
   "LinkedIn:4432284289",
   "LinkedIn:4432526254",
+  "LinkedIn:4432703229",
   "LinkedIn:4432854139",
   "LinkedIn:4432904831",
   "LinkedIn:4433610608",
@@ -485,6 +491,7 @@
   "LinkedIn:4440192298",
   "LinkedIn:4440229270",
   "LinkedIn:4440428879",
+  "LinkedIn:4440434689",
   "LinkedIn:4440445240",
   "LinkedIn:4440845950",
   "LinkedIn:4441123589",
@@ -503,6 +510,7 @@
   "LinkedIn:4443438593",
   "LinkedIn:4443860816",
   "LinkedIn:4444147286",
+  "LinkedIn:4444275360",
   "LinkedIn:4445034409",
   "LinkedIn:4445175897",
   "LinkedIn:4445199739",
@@ -602,6 +610,7 @@
   "LinkedIn:4460604278",
   "LinkedIn:4460672969",
   "LinkedIn:4460689369",
+  "LinkedIn:4460750525",
   "LinkedIn:4460762448",
   "LinkedIn:4460764424",
   "LinkedIn:4460868998",
@@ -620,6 +629,7 @@
   "LinkedIn:4462149670",
   "LinkedIn:4462200918",
   "LinkedIn:4462409011",
+  "LinkedIn:4462734425",
   "LinkedIn:4462821742",
   "LinkedIn:4462892716",
   "LinkedIn:4462904122",
@@ -690,6 +700,8 @@
   "LinkedIn:4469458573",
   "LinkedIn:4469613997",
   "LinkedIn:4469677242",
+  "LinkedIn:4469687293",
+  "LinkedIn:4469716514",
   "LinkedIn:4469753691",
   "LinkedIn:4470464828",
   "LinkedIn:4470485589",
@@ -706,6 +718,7 @@
   "LinkedIn:4471385571",
   "LinkedIn:4471392924",
   "LinkedIn:4471417260",
+  "LinkedIn:4471487124",
   "LinkedIn:4471748181",
   "LinkedIn:4471780247",
   "LinkedIn:4471962923",
@@ -804,6 +817,7 @@
   "LinkedIn:4479016945",
   "LinkedIn:4479037803",
   "LinkedIn:4479065592",
+  "LinkedIn:4479109640",
   "LinkedIn:4479135601",
   "LinkedIn:4479158393",
   "LinkedIn:4479219915",
@@ -828,6 +842,7 @@
   "LinkedIn:4480077271",
   "LinkedIn:4480107737",
   "LinkedIn:4480109036",
+  "LinkedIn:4480168028",
   "LinkedIn:4480247899",
   "LinkedIn:4480500976",
   "LinkedIn:4480746139",
@@ -936,6 +951,7 @@
   "LinkedIn:4485506990",
   "LinkedIn:4485527038",
   "LinkedIn:4485726827",
+  "LinkedIn:4485817317",
   "LinkedIn:4485817426",
   "LinkedIn:4485820550",
   "LinkedIn:4485827972",
@@ -945,6 +961,7 @@
   "LinkedIn:4485837462",
   "LinkedIn:4485838485",
   "LinkedIn:4485848048",
+  "LinkedIn:4485886078",
   "LinkedIn:4485977422",
   "LinkedIn:4486030153",
   "LinkedIn:4486032143",
@@ -979,6 +996,7 @@
   "LinkedIn:4486764202",
   "LinkedIn:4486766732",
   "LinkedIn:4486768141",
+  "LinkedIn:4486780898",
   "LinkedIn:4486799462",
   "LinkedIn:4486839421",
   "LinkedIn:4486839471",
@@ -1012,6 +1030,8 @@
   "LinkedIn:4487265533",
   "LinkedIn:4487281942",
   "LinkedIn:4487295415",
+  "LinkedIn:4487315523",
+  "LinkedIn:4487324079",
   "LinkedIn:4487408681",
   "LinkedIn:4487421998",
   "LinkedIn:4487459140",
@@ -1739,6 +1759,7 @@
   "LinkedIn:4495297738",
   "LinkedIn:4495299023",
   "LinkedIn:4495322245",
+  "LinkedIn:4495353098",
   "LinkedIn:4495354772",
   "LinkedIn:4495363443",
   "LinkedIn:4495367202",
@@ -2776,40 +2797,8 @@
   "Yael Group:26133",
   "Yael Group:26137"
  ],
- "fails": {
-  "LinkedIn": 11
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "Cato Networks",
-   "title": "Automation Engineer - Networking",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4492344804/"
-  },
-  {
-   "company": "Nvidia",
-   "title": "Laser Development PhD Student",
-   "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893391945660"
-  },
-  {
-   "company": "QualityAI",
-   "title": "23329 - System QA tester",
-   "location": "Yokneam Ilit, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4493377367/"
-  },
-  {
-   "company": "Annapurna Labs",
-   "title": "Embedded Software Engineer, EFA Team",
-   "location": "Haifa, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4493370875/"
-  },
-  {
-   "company": "Mobileye",
-   "title": "Image Quality Verification and Validation Engineer",
-   "location": "Jerusalem, Israel",
-   "url": "https://jobs.eu.lever.co/mobileye/4e512957-1993-4606-bd4e-4f271c38943b"
-  },
   {
    "company": "Global App Testing",
    "title": "QA Tester (Remote): Test Real Apps, Flexible Hours",
@@ -3979,6 +3968,36 @@
    "title": "Operations Intern",
    "location": "Rosh Pina, North District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4494239462/"
+  },
+  {
+   "company": "Menlo Security Inc.",
+   "title": "External Post",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4462734425/"
+  },
+  {
+   "company": "EY",
+   "title": "Finance Technology Consultant",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4432703229/"
+  },
+  {
+   "company": "Elbit Systems Israel",
+   "title": "\u05e8\u05d0\u05e9.\u05ea \u05e6\u05d5\u05d5\u05ea \u05de\u05d5\u05d1\u05d9\u05dc\u05d9 \u05d0\u05d9\u05db\u05d5\u05ea",
+   "location": "Yoqneam Illit, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4383679990/"
+  },
+  {
+   "company": "KLA",
+   "title": "Systems Integration Engineer",
+   "location": "Migdal HaEmeq, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4460750525/"
+  },
+  {
+   "company": "Elbit Systems Israel",
+   "title": "Process Engineer",
+   "location": "Holon, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4421590651/"
   }
  ],
  "subs": [],
