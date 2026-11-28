@@ -802,6 +802,7 @@
   "LinkedIn:4479037803",
   "LinkedIn:4479065592",
   "LinkedIn:4479135601",
+  "LinkedIn:4479158393",
   "LinkedIn:4479219915",
   "LinkedIn:4479444630",
   "LinkedIn:4479525759",
@@ -902,6 +903,7 @@
   "LinkedIn:4484445966",
   "LinkedIn:4484462857",
   "LinkedIn:4484465239",
+  "LinkedIn:4484471235",
   "LinkedIn:4484487228",
   "LinkedIn:4484490183",
   "LinkedIn:4484507764",
@@ -1765,6 +1767,7 @@
   "LinkedIn:4495554784",
   "LinkedIn:4495565033",
   "LinkedIn:4495599859",
+  "LinkedIn:4496017507",
   "Marvell:2603477",
   "Marvell:2604479",
   "Marvell:2604486",
@@ -2769,7 +2772,8 @@
   "Yael Group:26137"
  ],
  "fails": {
-  "Red Hat": 6
+  "Red Hat": 7,
+  "Yael Group": 1
  },
  "matches": [
   {
