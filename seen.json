@@ -304,7 +304,6 @@
   "Infinidat:C5.57B",
   "Infinidat:C5.57D",
   "Infinidat:C5.57E",
-  "Infinidat:C5.57E",
   "Infinidat:C6.D60",
   "Infinidat:C6.D61",
   "Infinidat:FD.F6B",
@@ -350,6 +349,7 @@
   "Intel:JR0289427",
   "Intel:JR0289541",
   "Intel:JR0289545",
+  "Intel:JR0289554",
   "Intel:JR0289601",
   "Intel:JR0289613",
   "LinkedIn:3951420920",
@@ -2921,9 +2921,7 @@
   "Yael Group:26153",
   "Yael Group:26154"
  ],
- "fails": {
-  "LinkedIn": 20
- },
+ "fails": {},
  "matches": [
   {
    "company": "Intel",
