@@ -303,6 +303,7 @@
   "Infinidat:C0.E63",
   "Infinidat:C5.57B",
   "Infinidat:C5.57D",
+  "Infinidat:C5.57E",
   "Infinidat:C6.D60",
   "Infinidat:C6.D61",
   "Infinidat:FD.F6B",
@@ -332,6 +333,7 @@
   "Intel:JR0289021",
   "Intel:JR0289024",
   "Intel:JR0289033",
+  "Intel:JR0289113",
   "Intel:JR0289115-1",
   "Intel:JR0289122",
   "Intel:JR0289159",
@@ -1858,6 +1860,7 @@
   "Matrix:%d7%90%d7%99%d7%a9-%d7%aa%d7%a7%d7%a9%d7%95%d7%a8%d7%aa",
   "Matrix:%d7%90%d7%a8%d7%9b%d7%99%d7%98%d7%a7%d7%98%d7%99%d7%aa-%d7%a4%d7%aa%d7%a8%d7%95%d7%a0%d7%95%d7%aa-%e2%80%93-%d7%93%d7%95%d7%9e%d7%99%d7%99%d7%9f-%d7%a4%d7%99%d7%a0%d7%a0%d7%a1%d7%99-%d7%9c%d7%90%d7",
   "Matrix:%d7%90%d7%a8%d7%9b%d7%99%d7%98%d7%a7%d7%98%d7%99%d7%aa-%d7%aa%d7%a9%d7%aa%d7%99%d7%95%d7%aa-%d7%aa%d7%a7%d7%a9%d7%95%d7%a8%d7%aa-%d7%95%d7%a4%d7%aa%d7%a8%d7%95%d7%a0%d7%95%d7%aa-%d7%a2%d7%a0%d7%9f",
+  "Matrix:%d7%91%d7%95%d7%93%d7%a7%d7%aa-%d7%aa%d7%95%d7%9b%d7%a0%d7%94-%d7%9e%d7%a0%d7%95%d7%a1%d7%94",
   "Matrix:%d7%91%d7%95%d7%93%d7%a7%d7%aa-%d7%aa%d7%95%d7%9b%d7%a0%d7%94-24-%d7%a8%d7%9e%d7%94-%d7%92",
   "Matrix:%d7%91%d7%95%d7%93%d7%a7%d7%aa-%d7%aa%d7%95%d7%9b%d7%a0%d7%94-qa-%d7%9c%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-%d7%9e%d7%95%d7%a8%d7%9b%d7%91%d7%95%d7%aa",
   "Matrix:%d7%91%d7%95%d7%93%d7%a7%d7%aa-web-mobile-%d7%9e%d7%a9%d7%a8%d7%94-%d7%96%d7%9e%d7%a0%d7%99%d7%aa",
@@ -2086,6 +2089,7 @@
   "Mobileye:cb66d92f-f4e9-4578-9d51-2ac0394aca20",
   "Mobileye:cbb56190-180f-4d21-8a21-95418a3eb8a5",
   "Mobileye:cc56a225-96a9-4f52-9b11-4303447e0a78",
+  "Mobileye:cca5c58c-d3ad-46dd-935e-096f3724acc8",
   "Mobileye:ce5f71c6-4533-4016-b245-4f98509bf150",
   "Mobileye:ce5fa008-35a8-479e-88c3-6b4ab9ab082e",
   "Mobileye:cf198663-8759-4f08-96c3-e564aca85d8d",
@@ -2841,18 +2845,16 @@
   "Yael Group:26129",
   "Yael Group:26131",
   "Yael Group:26133",
-  "Yael Group:26137"
+  "Yael Group:26137",
+  "Yael Group:26151",
+  "Yael Group:26152",
+  "Yael Group:26153",
+  "Yael Group:26154"
  ],
  "fails": {
-  "LinkedIn": 20
+  "LinkedIn": 21
  },
  "matches": [
-  {
-   "company": "Intel",
-   "title": "Industrial Engineering and Management Student",
-   "location": "Israel, Kiryat-Gat / Israel",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Industrial-Engineering-and-Management-Student_JR0289366-1"
-  },
   {
    "company": "Gotfriends",
    "title": ".NET Developer",
@@ -4046,8 +4048,14 @@
    "title": "Transfer to Production (T2P) \u2013 Cisco Silicon One",
    "location": "Caesarea, Haifa District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4488187898/"
+  },
+  {
+   "company": "Yael Group",
+   "title": "\u05de\u05e4\u05ea\u05d7/\u05ea \u05ea\u05d5\u05db\u05e0\u05d4 \u05d2\u05d5\u05e0\u05d9\u05d5\u05e8",
+   "location": "Israel",
+   "url": "https://yaelgroup.com/jobs/order/26154/"
   }
  ],
  "subs": [],
- "tg_offset": 188715557
+ "tg_offset": 188715558
 }
