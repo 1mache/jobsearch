@@ -1972,6 +1972,7 @@
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%a4%d7%aa%d7%97%d7%aa-sap-abap-%d7%9e%d7%a0%d7%95%d7%a1%d7%94-s4hana-%d7%9c%d7%a4%d7%a8%d7%95%d7%99%d7%a7%d7%98%d7%99%d7%9d-%d7%9e%d7%90%d7%aa%d7%92%d7%a8%d7",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%a8%d7%9b%d7%96%d7%aa-%d7%91%d7%a7%d7%a8%d7%95%d7%aa-%d7%95%d7%aa%d7%a9%d7%9c%d7%95%d7%9e%d7%99%d7%9d",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-ai-project-implementation-coordinator",
+  "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-devops-engineer-azure-kubernetes",
   "Matrix:%d7%97%d7%95%d7%a7%d7%a8%d7%aa-%d7%a1%d7%99%d7%99%d7%91%d7%a8-%d7%9c%d7%9e%d7%a9%d7%a8%d7%94-%d7%91%d7%99%d7%a8%d7%95%d7%a9%d7%9c%d7%99%d7%9d",
   "Matrix:%d7%98%d7%9b%d7%a0%d7%90%d7%99%d7%aa-pc",
   "Matrix:%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%91%d7%a8%d7%99%d7%90%d7%95%d7%aa-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%a0%d7%aa%d7%97%d7%aa-%d7%9e%d7%a2%d7%a8%d7%9b%d7%95",
@@ -2149,6 +2150,7 @@
   "Mobileye:a2369d4c-e0ef-41e7-bf8a-db12cc46c79e",
   "Mobileye:a24468db-ec96-48fc-bb2b-fcd576e39ba1",
   "Mobileye:a262af21-b179-42a9-b8e4-1b1a32eb66f4",
+  "Mobileye:a26d63ee-55ae-4e81-b7c7-a600e723e8d2",
   "Mobileye:a3c063b1-9d4e-436e-b0d8-c1619377be37",
   "Mobileye:a6add601-41b6-4ac0-96d7-6f733e2af85d",
   "Mobileye:a6cf562b-dca7-4708-9772-7539a13b9a37",
@@ -2947,7 +2949,7 @@
   "Yael Group:26154"
  ],
  "fails": {
-  "LinkedIn": 10
+  "LinkedIn": 11
  },
  "matches": [
   {
