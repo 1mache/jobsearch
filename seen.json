@@ -304,6 +304,7 @@
   "Infinidat:C5.57B",
   "Infinidat:C5.57D",
   "Infinidat:C5.57E",
+  "Infinidat:C5.57E",
   "Infinidat:C6.D60",
   "Infinidat:C6.D61",
   "Infinidat:FD.F6B",
@@ -333,6 +334,7 @@
   "Intel:JR0289021",
   "Intel:JR0289024",
   "Intel:JR0289033",
+  "Intel:JR0289113",
   "Intel:JR0289115-1",
   "Intel:JR0289122",
   "Intel:JR0289159",
@@ -2920,11 +2922,57 @@
   "Yael Group:26154"
  ],
  "fails": {
-  "Intel": 1,
-  "Red Hat": 1,
-  "Marvell": 1
+  "LinkedIn": 20
  },
  "matches": [
+  {
+   "company": "Intel",
+   "title": "Industrial Engineering and Management Student",
+   "location": "Israel, Kiryat-Gat / Israel",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Industrial-Engineering-and-Management-Student_JR0289366-1"
+  },
+  {
+   "company": "Gotfriends",
+   "title": ".NET Developer",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4492380432/"
+  },
+  {
+   "company": "Mobileye",
+   "title": "Image Quality Verification and Validation Engineer",
+   "location": "Jerusalem District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4493744741/"
+  },
+  {
+   "company": "MotionAnalytics",
+   "title": "Backend Software Engineer \u2013 Inference Pipelines",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4492601948/"
+  },
+  {
+   "company": "Ping Identity",
+   "title": "Software Quality Engineer",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4486181069/"
+  },
+  {
+   "company": "Cisco",
+   "title": "Junior System QA Engineer- ETR- Israel",
+   "location": "Caesarea, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4493668736/"
+  },
+  {
+   "company": "Intel",
+   "title": "Practical Engineering Student Working in Shifts - Kiryat Gat",
+   "location": "Israel, Kiryat-Gat / Israel",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Practical-Engineering-Student-Working-in-Shifts---Kiryat-Gat_JR0289426"
+  },
+  {
+   "company": "Intel",
+   "title": "Industrial Waste Systems Practical Engineering Student Working in Shifts - Kiryat Gat",
+   "location": "Israel, Kiryat-Gat / Israel",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Industrial-Waste-Systems-Practical-Engineering-Student-Working-in-Shifts---Kiryat-Gat_JR0289427"
+  },
   {
    "company": "INGIMA",
    "title": "QA Engineer \u2013 Web & Mobile (5516)",
@@ -4076,54 +4124,6 @@
    "title": "Transfer to Production (T2P) \u2013 Cisco Silicon One",
    "location": "Caesarea, Haifa District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4488187898/"
-  },
-  {
-   "company": "Yael Group",
-   "title": "\u05de\u05e4\u05ea\u05d7/\u05ea \u05ea\u05d5\u05db\u05e0\u05d4 \u05d2\u05d5\u05e0\u05d9\u05d5\u05e8",
-   "location": "Israel",
-   "url": "https://yaelgroup.com/jobs/order/26154/"
-  },
-  {
-   "company": "Upwind Security",
-   "title": "Junior Software Engineer, Platforms",
-   "location": "Ramat Gan, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4496066674/"
-  },
-  {
-   "company": "ISCAR ISRAEL",
-   "title": "Artificial Intelligence Engineer",
-   "location": "Migdal Tefen, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4479809766/"
-  },
-  {
-   "company": "OriginAI",
-   "title": "Applied NLP Researcher",
-   "location": "Ramat Gan, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4494280381/"
-  },
-  {
-   "company": "Imagry | Autonomous Driving",
-   "title": "Integration Engineer",
-   "location": "Haifa, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4494274664/"
-  },
-  {
-   "company": "KLA",
-   "title": "Systems Integration Engineer",
-   "location": "Migdal HaEmeq, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4460758474/"
-  },
-  {
-   "company": "Camtek",
-   "title": "Integrator",
-   "location": "Migdal HaEmek, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4473455968/"
-  },
-  {
-   "company": "Altera",
-   "title": "Junior Verification Engineer",
-   "location": "Jerusalem District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4463664522/"
   }
  ],
  "subs": [],
