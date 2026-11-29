@@ -357,6 +357,7 @@
   "LinkedIn:4204803730",
   "LinkedIn:4214607399",
   "LinkedIn:4288912418",
+  "LinkedIn:4294107905",
   "LinkedIn:4319033603",
   "LinkedIn:4326740765",
   "LinkedIn:4329759868",
@@ -512,6 +513,7 @@
   "LinkedIn:4440434689",
   "LinkedIn:4440445240",
   "LinkedIn:4440845950",
+  "LinkedIn:4440861458",
   "LinkedIn:4441123589",
   "LinkedIn:4441266677",
   "LinkedIn:4441362838",
@@ -529,6 +531,7 @@
   "LinkedIn:4443175475",
   "LinkedIn:4443342578",
   "LinkedIn:4443438593",
+  "LinkedIn:4443516367",
   "LinkedIn:4443860816",
   "LinkedIn:4443914457",
   "LinkedIn:4444147286",
@@ -587,6 +590,7 @@
   "LinkedIn:4452467262",
   "LinkedIn:4452468397",
   "LinkedIn:4452923691",
+  "LinkedIn:4453202256",
   "LinkedIn:4453278549",
   "LinkedIn:4453419569",
   "LinkedIn:4453422464",
@@ -661,6 +665,8 @@
   "LinkedIn:4462722022",
   "LinkedIn:4462734425",
   "LinkedIn:4462821742",
+  "LinkedIn:4462877990",
+  "LinkedIn:4462879520",
   "LinkedIn:4462892716",
   "LinkedIn:4462904122",
   "LinkedIn:4463418796",
@@ -755,6 +761,7 @@
   "LinkedIn:4471500600",
   "LinkedIn:4471748181",
   "LinkedIn:4471780247",
+  "LinkedIn:4471927071",
   "LinkedIn:4471962923",
   "LinkedIn:4472171070",
   "LinkedIn:4472422980",
@@ -874,6 +881,7 @@
   "LinkedIn:4479891006",
   "LinkedIn:4479897149",
   "LinkedIn:4479920675",
+  "LinkedIn:4479921562",
   "LinkedIn:4479923740",
   "LinkedIn:4479964657",
   "LinkedIn:4479969781",
@@ -1002,6 +1010,7 @@
   "LinkedIn:4485837462",
   "LinkedIn:4485838485",
   "LinkedIn:4485848048",
+  "LinkedIn:4485853062",
   "LinkedIn:4485886078",
   "LinkedIn:4485942720",
   "LinkedIn:4485977422",
@@ -1688,6 +1697,7 @@
   "LinkedIn:4494266150",
   "LinkedIn:4494267998",
   "LinkedIn:4494269661",
+  "LinkedIn:4494269847",
   "LinkedIn:4494271695",
   "LinkedIn:4494273611",
   "LinkedIn:4494274664",
@@ -1696,17 +1706,23 @@
   "LinkedIn:4494275457",
   "LinkedIn:4494276514",
   "LinkedIn:4494277461",
+  "LinkedIn:4494277785",
   "LinkedIn:4494279542",
   "LinkedIn:4494279629",
   "LinkedIn:4494280381",
   "LinkedIn:4494282306",
   "LinkedIn:4494282346",
   "LinkedIn:4494282482",
+  "LinkedIn:4494282561",
   "LinkedIn:4494283481",
+  "LinkedIn:4494283663",
   "LinkedIn:4494285338",
   "LinkedIn:4494286046",
+  "LinkedIn:4494286428",
   "LinkedIn:4494287460",
   "LinkedIn:4494289048",
+  "LinkedIn:4494294108",
+  "LinkedIn:4494296010",
   "LinkedIn:4494307783",
   "LinkedIn:4494310743",
   "LinkedIn:4494335068",
@@ -1881,9 +1897,13 @@
   "LinkedIn:4495554784",
   "LinkedIn:4495565033",
   "LinkedIn:4495599859",
+  "LinkedIn:4495600880",
   "LinkedIn:4495605637",
+  "LinkedIn:4495611508",
   "LinkedIn:4495614009",
   "LinkedIn:4495616111",
+  "LinkedIn:4495619200",
+  "LinkedIn:4495619254",
   "LinkedIn:4496017507",
   "LinkedIn:4496035930",
   "LinkedIn:4496047488",
@@ -1904,6 +1924,7 @@
   "LinkedIn:4496072404",
   "LinkedIn:4496072733",
   "LinkedIn:4496073532",
+  "LinkedIn:4496074759",
   "LinkedIn:4496075236",
   "LinkedIn:4496075390",
   "LinkedIn:4496076289",
@@ -1912,6 +1933,9 @@
   "LinkedIn:4496080361",
   "LinkedIn:4496081150",
   "LinkedIn:4496082241",
+  "LinkedIn:4496082482",
+  "LinkedIn:4496086250",
+  "LinkedIn:4496087129",
   "Marvell:2603477",
   "Marvell:2604479",
   "Marvell:2604486",
@@ -2922,39 +2946,9 @@
   "Yael Group:26154"
  ],
  "fails": {
-  "LinkedIn": 9
+  "Infinidat": 1
  },
  "matches": [
-  {
-   "company": "Intel",
-   "title": "Industrial Engineering and Management Student",
-   "location": "Israel, Kiryat-Gat / Israel",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Industrial-Engineering-and-Management-Student_JR0289366-1"
-  },
-  {
-   "company": "Gotfriends",
-   "title": ".NET Developer",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4492380432/"
-  },
-  {
-   "company": "Mobileye",
-   "title": "Image Quality Verification and Validation Engineer",
-   "location": "Jerusalem District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4493744741/"
-  },
-  {
-   "company": "MotionAnalytics",
-   "title": "Backend Software Engineer \u2013 Inference Pipelines",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4492601948/"
-  },
-  {
-   "company": "Ping Identity",
-   "title": "Software Quality Engineer",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4486181069/"
-  },
   {
    "company": "Cisco",
    "title": "Junior System QA Engineer- ETR- Israel",
@@ -4124,6 +4118,36 @@
    "title": "Transfer to Production (T2P) \u2013 Cisco Silicon One",
    "location": "Caesarea, Haifa District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4488187898/"
+  },
+  {
+   "company": "SkyGini",
+   "title": "AI-Native Junior Software Engineer",
+   "location": "Ramat Gan, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4494282561/"
+  },
+  {
+   "company": "abra",
+   "title": "Angular Developer",
+   "location": "West Jerusalem, Jerusalem District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4495611508/"
+  },
+  {
+   "company": "Mobileye",
+   "title": "System Integration Engineer",
+   "location": "Jerusalem District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4479921562/"
+  },
+  {
+   "company": "Compie Technologies",
+   "title": "Implementation Specialist",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496074759/"
+  },
+  {
+   "company": "SQLink Group",
+   "title": "DevSecOps Engineer",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4494277785/"
   }
  ],
  "subs": [],
