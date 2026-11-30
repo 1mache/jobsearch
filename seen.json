@@ -1766,6 +1766,8 @@
   "LinkedIn:4494493832",
   "LinkedIn:4494499594",
   "LinkedIn:4494501815",
+  "LinkedIn:4494509719",
+  "LinkedIn:4494510859",
   "LinkedIn:4494512391",
   "LinkedIn:4494512670",
   "LinkedIn:4494513580",
@@ -3019,12 +3021,6 @@
  "fails": {},
  "matches": [
   {
-   "company": "Extreme",
-   "title": "Quality Control Inspector",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4494601481/"
-  },
-  {
    "company": "Nvidia",
    "title": "Chip Design Engineer",
    "location": "Israel, Tel Aviv",
@@ -4217,6 +4213,12 @@
    "title": "Software Engineer - Solution",
    "location": "Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4495916646/"
+  },
+  {
+   "company": "EraBorn",
+   "title": "Back End Developer",
+   "location": "Israel",
+   "url": "https://www.linkedin.com/jobs/view/4494510859/"
   }
  ],
  "subs": [],
