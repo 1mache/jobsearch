@@ -286,6 +286,7 @@
   "Elbit Systems:21254",
   "Elbit Systems:21255",
   "Elbit Systems:21260",
+  "Elbit Systems:21262",
   "Elbit Systems:21265",
   "Infinidat:17.476",
   "Infinidat:17.D69",
@@ -2075,6 +2076,7 @@
   "Mobileye:01a16cde-2ce4-4c80-a6df-fe56bc223816",
   "Mobileye:02a48a84-5044-42c0-b179-cda1399dbdd2",
   "Mobileye:032848ce-2904-4aeb-9caf-3374ddbe8ac4",
+  "Mobileye:050c9118-b8bd-42c7-9a5d-bf0ef7e6a196",
   "Mobileye:0540e217-a692-4847-8c81-46d1c9c02c6e",
   "Mobileye:055a3a86-a6d4-42ae-a09c-8adb41c5b383",
   "Mobileye:0568658c-174c-43ff-86c8-7a42202cbd8f",
@@ -2994,7 +2996,8 @@
   "Yael Group:26154"
  ],
  "fails": {
-  "LinkedIn": 13
+  "LinkedIn": 14,
+  "Infinidat": 1
  },
  "matches": [
   {
