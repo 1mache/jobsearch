@@ -366,6 +366,7 @@
   "LinkedIn:4329759868",
   "LinkedIn:4331477009",
   "LinkedIn:4333895102",
+  "LinkedIn:4340340593",
   "LinkedIn:4349812918",
   "LinkedIn:4361708308",
   "LinkedIn:4363077371",
@@ -765,6 +766,7 @@
   "LinkedIn:4471318045",
   "LinkedIn:4471335495",
   "LinkedIn:4471385571",
+  "LinkedIn:4471386361",
   "LinkedIn:4471392924",
   "LinkedIn:4471417260",
   "LinkedIn:4471487124",
@@ -893,6 +895,7 @@
   "LinkedIn:4479897149",
   "LinkedIn:4479920675",
   "LinkedIn:4479921562",
+  "LinkedIn:4479922511",
   "LinkedIn:4479923740",
   "LinkedIn:4479964657",
   "LinkedIn:4479969781",
@@ -900,6 +903,7 @@
   "LinkedIn:4480107737",
   "LinkedIn:4480109036",
   "LinkedIn:4480168028",
+  "LinkedIn:4480207924",
   "LinkedIn:4480247899",
   "LinkedIn:4480500976",
   "LinkedIn:4480746139",
@@ -1036,8 +1040,10 @@
   "LinkedIn:4486141351",
   "LinkedIn:4486181069",
   "LinkedIn:4486189435",
+  "LinkedIn:4486192618",
   "LinkedIn:4486193515",
   "LinkedIn:4486195348",
+  "LinkedIn:4486195434",
   "LinkedIn:4486332500",
   "LinkedIn:4486355684",
   "LinkedIn:4486430282",
@@ -1197,7 +1203,9 @@
   "LinkedIn:4488798215",
   "LinkedIn:4488800238",
   "LinkedIn:4488803053",
+  "LinkedIn:4488819041",
   "LinkedIn:4488819060",
+  "LinkedIn:4488821661",
   "LinkedIn:4488830671",
   "LinkedIn:4488832827",
   "LinkedIn:4488835359",
@@ -1785,7 +1793,13 @@
   "LinkedIn:4494529523",
   "LinkedIn:4494530578",
   "LinkedIn:4494534132",
+  "LinkedIn:4494534852",
+  "LinkedIn:4494537583",
+  "LinkedIn:4494537953",
   "LinkedIn:4494538285",
+  "LinkedIn:4494538509",
+  "LinkedIn:4494539478",
+  "LinkedIn:4494572025",
   "LinkedIn:4494600656",
   "LinkedIn:4494601481",
   "LinkedIn:4494603960",
@@ -1963,6 +1977,9 @@
   "LinkedIn:4495927500",
   "LinkedIn:4495928625",
   "LinkedIn:4495934055",
+  "LinkedIn:4495961932",
+  "LinkedIn:4495982247",
+  "LinkedIn:4495996374",
   "LinkedIn:4496017507",
   "LinkedIn:4496035930",
   "LinkedIn:4496047488",
@@ -2001,6 +2018,7 @@
   "LinkedIn:4496086601",
   "LinkedIn:4496087129",
   "LinkedIn:4496089198",
+  "LinkedIn:4496092253",
   "LinkedIn:4496301987",
   "LinkedIn:4496314712",
   "LinkedIn:4496314824",
@@ -2009,9 +2027,22 @@
   "LinkedIn:4496328889",
   "LinkedIn:4496330235",
   "LinkedIn:4496333033",
+  "LinkedIn:4496333879",
   "LinkedIn:4496333943",
   "LinkedIn:4496336634",
+  "LinkedIn:4496340795",
+  "LinkedIn:4496341792",
   "LinkedIn:4496344028",
+  "LinkedIn:4496344489",
+  "LinkedIn:4496349335",
+  "LinkedIn:4496351325",
+  "LinkedIn:4496352820",
+  "LinkedIn:4496356248",
+  "LinkedIn:4496363912",
+  "LinkedIn:4496371423",
+  "LinkedIn:4496372189",
+  "LinkedIn:4496373617",
+  "LinkedIn:4496377289",
   "Marvell:2603477",
   "Marvell:2604479",
   "Marvell:2604486",
@@ -3052,46 +3083,8 @@
   "Yael Group:26160",
   "Yael Group:26161"
  ],
- "fails": {
-  "LinkedIn": 19
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "Nisha Pro",
-   "title": "Embedded Software Engineer",
-   "location": "Hod HaSharon, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4493427217/"
-  },
-  {
-   "company": "Matrix",
-   "title": "Computer Science graduate",
-   "location": "North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4494386080/"
-  },
-  {
-   "company": "Annapurna Labs",
-   "title": "Junior Verification Engineer",
-   "location": "Haifa, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4486430282/"
-  },
-  {
-   "company": "Marvell Technology",
-   "title": "Design Verification- Intern",
-   "location": "Petah Tikva, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4476461344/"
-  },
-  {
-   "company": "Alignerr",
-   "title": "Software Engineer (AI Training)",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4494478313/"
-  },
-  {
-   "company": "KLA",
-   "title": "Algorithm Engineer",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4493022927/"
-  },
   {
    "company": "Matrix",
    "title": "\u05de\u05d9\u05d9\u05e9\u05de\u05d9/\u05d5\u05ea SAP",
@@ -4255,6 +4248,42 @@
    "title": "\u05d3\u05e8\u05d5\u05e9/\u05d4 \u05e0\u05e6\u05d9\u05d2/\u05ea Help Desk (HD)",
    "location": "Israel",
    "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%a0%d7%a6%d7%99%d7%92%d7%aa-help-desk-hd/"
+  },
+  {
+   "company": "Recruitx",
+   "title": "Signal Processing Software Engineer JB-5556",
+   "location": "Binyamina - Givat Ada, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496377289/"
+  },
+  {
+   "company": "Alcon Systems Ltd.",
+   "title": "Embedded Software Engineer",
+   "location": "Shoham, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496092253/"
+  },
+  {
+   "company": "Applied Materials - Israel",
+   "title": "Electro Optics Supplier Engineer",
+   "location": "Rehovot, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4494572025/"
+  },
+  {
+   "company": "SQLink Group",
+   "title": "Electrical Test Technician",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4494539478/"
+  },
+  {
+   "company": "Flex",
+   "title": "Product Engineer",
+   "location": "Migdal HaEmek, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4471386361/"
+  },
+  {
+   "company": "Extreme",
+   "title": "Digital Systems Analyst",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496340795/"
   }
  ],
  "subs": [],
