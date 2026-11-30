@@ -73,6 +73,7 @@
   "Amazon:10612156",
   "Amazon:10612746",
   "Amazon:10614027",
+  "Amazon:10616247",
   "Amazon:3038930",
   "Amazon:3138774",
   "Amazon:3147697",
@@ -2993,15 +2994,9 @@
   "Yael Group:26154"
  ],
  "fails": {
-  "LinkedIn": 9
+  "LinkedIn": 10
  },
  "matches": [
-  {
-   "company": "Yael Group",
-   "title": "\u05de\u05e4\u05ea\u05d7/\u05ea magic xpi",
-   "location": "Israel",
-   "url": "https://yaelgroup.com/jobs/order/26119/"
-  },
   {
    "company": "Cisco",
    "title": "Junior Software Engineer - ETR- Israel",
@@ -4195,6 +4190,12 @@
    "title": "Junior Design Verification Engineer",
    "location": "Herzliya, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4495695167/"
+  },
+  {
+   "company": "Amazon",
+   "title": "Chip Validation Software Engineer",
+   "location": "IL, Haifa",
+   "url": "https://www.amazon.jobs/en/jobs/10616247/chip-validation-software-engineer"
   }
  ],
  "subs": [],
