@@ -1671,6 +1671,7 @@
   "LinkedIn:4493847607",
   "LinkedIn:4493855229",
   "LinkedIn:4493863664",
+  "LinkedIn:4493864625",
   "LinkedIn:4493871166",
   "LinkedIn:4493888043",
   "LinkedIn:4493896135",
@@ -1712,6 +1713,7 @@
   "LinkedIn:4494276514",
   "LinkedIn:4494277461",
   "LinkedIn:4494277785",
+  "LinkedIn:4494278837",
   "LinkedIn:4494278975",
   "LinkedIn:4494279542",
   "LinkedIn:4494279629",
@@ -1733,7 +1735,9 @@
   "LinkedIn:4494289519",
   "LinkedIn:4494292286",
   "LinkedIn:4494294108",
+  "LinkedIn:4494294477",
   "LinkedIn:4494296010",
+  "LinkedIn:4494298254",
   "LinkedIn:4494307783",
   "LinkedIn:4494310743",
   "LinkedIn:4494335068",
@@ -1921,6 +1925,8 @@
   "LinkedIn:4495619200",
   "LinkedIn:4495619254",
   "LinkedIn:4495624010",
+  "LinkedIn:4495634443",
+  "LinkedIn:4495646345",
   "LinkedIn:4496017507",
   "LinkedIn:4496035930",
   "LinkedIn:4496047488",
@@ -1958,6 +1964,7 @@
   "LinkedIn:4496086250",
   "LinkedIn:4496086601",
   "LinkedIn:4496087129",
+  "LinkedIn:4496089198",
   "Marvell:2603477",
   "Marvell:2604479",
   "Marvell:2604486",
@@ -2978,34 +2985,8 @@
   "Yael Group:26153",
   "Yael Group:26154"
  ],
- "fails": {
-  "LinkedIn": 25
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "Intel",
-   "title": "Software Applications Engineering Student",
-   "location": "Israel, Kiryat-Gat / Israel",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Software-Applications-Engineering-Student_JR0288169"
-  },
-  {
-   "company": "Nova Ltd.",
-   "title": "Algorithm Developer - Computer Vision & Image Processing",
-   "location": "Rehovot, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4482686589/"
-  },
-  {
-   "company": "Yael Group",
-   "title": "(17276) \u05d4\u05e0\u05d3\u05e1\u05d0\u05d9 \u05d0\u05dc\u05e7\u05d8\u05e8\u05d5\u05e0\u05d9\u05e7\u05d4 - \u05d1\u05d3\u05d9\u05e7\u05d5\u05ea \u05d7\u05e9\u05de\u05dc\u05d9\u05d5\u05ea",
-   "location": "Israel",
-   "url": "https://yaelgroup.com/jobs/korn_order/17276/"
-  },
-  {
-   "company": "Cover",
-   "title": "Junior Full-Stack Developer",
-   "location": "Petah Tikva, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4494384231/"
-  },
   {
    "company": "Nvidia",
    "title": "Software Verification Engineer",
@@ -4181,6 +4162,30 @@
    "title": "\u05de\u05e4\u05ea\u05d7/\u05ea DevOps",
    "location": "Israel",
    "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%9e%d7%a4%d7%aa%d7%97%d7%aa-devops2/"
+  },
+  {
+   "company": "Helfy",
+   "title": "Junior AI Full Stack Developer",
+   "location": "Herzliya, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496089198/"
+  },
+  {
+   "company": "Moveo Source",
+   "title": "RPA Developer (UiPath)",
+   "location": "Petah Tikva, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4495634443/"
+  },
+  {
+   "company": "NitraEdge",
+   "title": "Production Operator, PVD Coating",
+   "location": "Kiryat Bialik, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4493864625/"
+  },
+  {
+   "company": "TAIRC",
+   "title": "Technical Product Owner",
+   "location": "Or Akiva, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4494294477/"
   }
  ],
  "subs": [],
