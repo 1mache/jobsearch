@@ -2826,6 +2826,7 @@
   "Palo Alto Networks:103828686592",
   "Palo Alto Networks:103984555280",
   "Palo Alto Networks:103984556720",
+  "Palo Alto Networks:103993844880",
   "Palo Alto Networks:96174867392",
   "Palo Alto Networks:96174868064",
   "Palo Alto Networks:96174876144",
@@ -3051,8 +3052,7 @@
   "Yael Group:26161"
  ],
  "fails": {
-  "LinkedIn": 5,
-  "Yael Group": 1
+  "LinkedIn": 6
  },
  "matches": [
   {
