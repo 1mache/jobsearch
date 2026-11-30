@@ -1927,6 +1927,8 @@
   "LinkedIn:4495624010",
   "LinkedIn:4495634443",
   "LinkedIn:4495646345",
+  "LinkedIn:4495687421",
+  "LinkedIn:4495695167",
   "LinkedIn:4496017507",
   "LinkedIn:4496035930",
   "LinkedIn:4496047488",
@@ -2986,21 +2988,9 @@
   "Yael Group:26154"
  ],
  "fails": {
-  "Infinidat": 1
+  "Infinidat": 2
  },
  "matches": [
-  {
-   "company": "Nvidia",
-   "title": "Software Verification Engineer",
-   "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893395092939"
-  },
-  {
-   "company": "Annapurna Labs",
-   "title": "Customer Quality Engineering Specialist, HW Quality and Relibility",
-   "location": "Haifa, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4493697458/"
-  },
   {
    "company": "Yael Group",
    "title": "\u05de\u05e4\u05ea\u05d7/\u05ea magic xpi",
@@ -4188,6 +4178,18 @@
    "title": "Technical Product Owner",
    "location": "Or Akiva, Haifa District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4494294477/"
+  },
+  {
+   "company": "Apple",
+   "title": "Junior Design Verification Engineer",
+   "location": "Haifa, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4495687421/"
+  },
+  {
+   "company": "Apple",
+   "title": "Junior Design Verification Engineer",
+   "location": "Herzliya, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4495695167/"
   }
  ],
  "subs": [],
