@@ -1768,6 +1768,7 @@
   "LinkedIn:4494501815",
   "LinkedIn:4494512391",
   "LinkedIn:4494512670",
+  "LinkedIn:4494513580",
   "LinkedIn:4494600656",
   "LinkedIn:4494601481",
   "LinkedIn:4494603960",
@@ -1936,6 +1937,9 @@
   "LinkedIn:4495646345",
   "LinkedIn:4495687421",
   "LinkedIn:4495695167",
+  "LinkedIn:4495915742",
+  "LinkedIn:4495916646",
+  "LinkedIn:4495934055",
   "LinkedIn:4496017507",
   "LinkedIn:4496035930",
   "LinkedIn:4496047488",
@@ -1975,6 +1979,9 @@
   "LinkedIn:4496087129",
   "LinkedIn:4496089198",
   "LinkedIn:4496301987",
+  "LinkedIn:4496314712",
+  "LinkedIn:4496330235",
+  "LinkedIn:4496333033",
   "Marvell:2603477",
   "Marvell:2604479",
   "Marvell:2604486",
@@ -2783,6 +2790,8 @@
   "Palo Alto Networks:103739350032",
   "Palo Alto Networks:103773944544",
   "Palo Alto Networks:103828686592",
+  "Palo Alto Networks:103984555280",
+  "Palo Alto Networks:103984556720",
   "Palo Alto Networks:96174867392",
   "Palo Alto Networks:96174868064",
   "Palo Alto Networks:96174876144",
@@ -3003,24 +3012,12 @@
   "Yael Group:26151",
   "Yael Group:26152",
   "Yael Group:26153",
-  "Yael Group:26154"
+  "Yael Group:26154",
+  "Yael Group:26160",
+  "Yael Group:26161"
  ],
- "fails": {
-  "LinkedIn": 3
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "Ziv Av Technologies",
-   "title": "Quality Inspector",
-   "location": "Beerot Yizhaq, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4493402195/"
-  },
-  {
-   "company": "Ness Technologies | \u05e0\u05e1 \u05d8\u05db\u05e0\u05d5\u05dc\u05d5\u05d2\u05d9\u05d5\u05ea",
-   "title": "QA junior",
-   "location": "Lod, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4493414163/"
-  },
   {
    "company": "Extreme",
    "title": "Quality Control Inspector",
@@ -4208,6 +4205,18 @@
    "title": "Instrumentation Technician",
    "location": "North, Israel",
    "url": "https://elbitsystemscareer.com/jobs/?keyword=7624"
+  },
+  {
+   "company": "Medulla",
+   "title": "Back End Developer",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496333033/"
+  },
+  {
+   "company": "Twine Security",
+   "title": "Software Engineer - Solution",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4495916646/"
   }
  ],
  "subs": [],
