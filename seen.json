@@ -2025,6 +2025,7 @@
   "LinkedIn:4496087129",
   "LinkedIn:4496089198",
   "LinkedIn:4496092253",
+  "LinkedIn:4496221874",
   "LinkedIn:4496301987",
   "LinkedIn:4496314712",
   "LinkedIn:4496314824",
@@ -3098,17 +3099,8 @@
   "Yael Group:26162",
   "Yael Group:26163"
  ],
- "fails": {
-  "LinkedIn": 4,
-  "Yael Group": 1
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "Matrix",
-   "title": "HD \u05e2\u05d9\u05e8\u05d9\u05d9\u05ea \u05d9\u05d4\u05d5\u05d3",
-   "location": "Israel",
-   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/hd-%d7%a2%d7%99%d7%a8%d7%99%d7%99%d7%aa-%d7%99%d7%94%d7%95%d7%93/"
-  },
   {
    "company": "Matrix",
    "title": "\u05de\u05e4\u05ea\u05d7 \u05e4\u05d9\u05ea\u05d5\u05d7 PBI \u05d1\u05d7\u05d9\u05e4\u05d4",
@@ -4302,6 +4294,12 @@
    "title": "Electronics Testing & Integration Technician \u2013 Evening Shift",
    "location": "Kfar Saba, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4496507102/"
+  },
+  {
+   "company": "Credo",
+   "title": "Product Configuration Engineer",
+   "location": "Modiin-Maccabim-Reut, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496221874/"
   }
  ],
  "subs": [],
