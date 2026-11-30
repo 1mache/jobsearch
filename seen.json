@@ -398,6 +398,7 @@
   "LinkedIn:4395476436",
   "LinkedIn:4395477258",
   "LinkedIn:4395479256",
+  "LinkedIn:4395479334",
   "LinkedIn:4395481203",
   "LinkedIn:4395482230",
   "LinkedIn:4395482323",
@@ -664,6 +665,7 @@
   "LinkedIn:4461253569",
   "LinkedIn:4461608294",
   "LinkedIn:4461812860",
+  "LinkedIn:4461824789",
   "LinkedIn:4461831416",
   "LinkedIn:4461838344",
   "LinkedIn:4461921674",
@@ -854,6 +856,7 @@
   "LinkedIn:4478172747",
   "LinkedIn:4478179505",
   "LinkedIn:4478184398",
+  "LinkedIn:4478202837",
   "LinkedIn:4478224970",
   "LinkedIn:4478240278",
   "LinkedIn:4478265438",
@@ -913,6 +916,7 @@
   "LinkedIn:4480792458",
   "LinkedIn:4480794354",
   "LinkedIn:4480933649",
+  "LinkedIn:4480966739",
   "LinkedIn:4481188167",
   "LinkedIn:4481367290",
   "LinkedIn:4481377341",
@@ -1799,6 +1803,8 @@
   "LinkedIn:4494538285",
   "LinkedIn:4494538509",
   "LinkedIn:4494539478",
+  "LinkedIn:4494541553",
+  "LinkedIn:4494554739",
   "LinkedIn:4494572025",
   "LinkedIn:4494600656",
   "LinkedIn:4494601481",
@@ -2032,6 +2038,7 @@
   "LinkedIn:4496336634",
   "LinkedIn:4496340795",
   "LinkedIn:4496341792",
+  "LinkedIn:4496343744",
   "LinkedIn:4496344028",
   "LinkedIn:4496344489",
   "LinkedIn:4496349335",
@@ -2043,6 +2050,9 @@
   "LinkedIn:4496372189",
   "LinkedIn:4496373617",
   "LinkedIn:4496377289",
+  "LinkedIn:4496393742",
+  "LinkedIn:4496395651",
+  "LinkedIn:4496507102",
   "Marvell:2603477",
   "Marvell:2604479",
   "Marvell:2604486",
@@ -3088,34 +3098,8 @@
   "Yael Group:26162",
   "Yael Group:26163"
  ],
- "fails": {
-  "LinkedIn": 14
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "Matrix",
-   "title": "\u05de\u05d9\u05d9\u05e9\u05de\u05d9/\u05d5\u05ea SAP",
-   "location": "Israel",
-   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%9e%d7%99%d7%99%d7%a9%d7%9e%d7%99%d7%95%d7%aa-sap/"
-  },
-  {
-   "company": "Matrix",
-   "title": "\u05e8\u05db\u05d6/\u05ea \u05d2\u05d9\u05d5\u05e1 \u05d8\u05db\u05e0\u05d5\u05dc\u05d5\u05d2\u05d9 \u05dc\u05d7\u05d8\u05d9\u05d1\u05ea \u05d4 R&D \u05d1\u05de\u05d8\u05e8\u05d9\u05e7\u05e1",
-   "location": "Israel",
-   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%a8%d7%9b%d7%96%d7%aa-%d7%92%d7%99%d7%95%d7%a1-%d7%98%d7%9b%d7%a0%d7%95%d7%9c%d7%95%d7%92%d7%99-%d7%9c%d7%97%d7%98%d7%99%d7%91%d7%aa-%d7%94-rd-%d7%91%d7%9e%d7%98%d7%a8%d7%99%d7%a7%d7%a1/"
-  },
-  {
-   "company": "Matrix",
-   "title": "\u05dc\u05d7\u05d1\u05e8\u05ea \u05d4\u05d1\u05ea AVIV- \u05de\u05d4\u05e0\u05d3\u05e1 \u05ea\u05e2\u05e9\u05d9\u05d4 \u05d5\u05e0\u05d9\u05d4\u05d5\u05dc \u05e2\u05dd \u05d4\u05ea\u05de\u05d7\u05d5\u05ea \u05d1\u05d0\u05d5\u201d\u05e9",
-   "location": "Israel",
-   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%9c%d7%97%d7%91%d7%a8%d7%aa-%d7%94%d7%91%d7%aa-aviv-%d7%9e%d7%94%d7%a0%d7%93%d7%a1-%d7%aa%d7%a2%d7%a9%d7%99%d7%94-%d7%95%d7%a0%d7%99%d7%94%d7%95%d7%9c-%d7%a2%d7%9d-%d7%94%d7%aa%d7%9e%d7%97%d7/"
-  },
-  {
-   "company": "Matrix",
-   "title": "FP&A",
-   "location": "Israel",
-   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/fpa/"
-  },
   {
    "company": "Matrix",
    "title": "HD \u05e2\u05d9\u05e8\u05d9\u05d9\u05ea \u05d9\u05d4\u05d5\u05d3",
@@ -4291,6 +4275,30 @@
    "title": "Digital Systems Analyst",
    "location": "Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4496340795/"
+  },
+  {
+   "company": "Annapurna Labs",
+   "title": "Software Engineer- Annapurna Labs (Tel Aviv / Haifa, Annapurna Labs",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4480966739/"
+  },
+  {
+   "company": "Applied Materials - Israel",
+   "title": "Algorithm Developer",
+   "location": "Rehovot, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4494554739/"
+  },
+  {
+   "company": "Annapurna Labs",
+   "title": "Chip Validation Software Engineer",
+   "location": "Haifa, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496393742/"
+  },
+  {
+   "company": "Aitech Systems",
+   "title": "Electronics Testing & Integration Technician \u2013 Evening Shift",
+   "location": "Kfar Saba, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496507102/"
   }
  ],
  "subs": [],
