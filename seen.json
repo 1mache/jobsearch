@@ -2506,6 +2506,8 @@
   "NICE:5049432101",
   "NICE:5049437101",
   "NICE:5049699101",
+  "NICE:5055190101",
+  "NICE:5055205101",
   "Next Insurance:41330317312",
   "Next Insurance:41890451264",
   "Next Insurance:41890451712",
@@ -3087,7 +3089,7 @@
   "Yael Group:26163"
  ],
  "fails": {
-  "LinkedIn": 13
+  "LinkedIn": 14
  },
  "matches": [
   {
