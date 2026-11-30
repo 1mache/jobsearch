@@ -2985,7 +2985,9 @@
   "Yael Group:26153",
   "Yael Group:26154"
  ],
- "fails": {},
+ "fails": {
+  "LinkedIn": 1
+ },
  "matches": [
   {
    "company": "Nvidia",
