@@ -2589,6 +2589,8 @@
   "Nvidia:893398991625",
   "Nvidia:893398991684",
   "Nvidia:893398991690",
+  "Nvidia:893399011521",
+  "Nvidia:893399011523",
   "PTC:JR110649",
   "PTC:JR111720",
   "PTC:JR111744",
@@ -2972,7 +2974,7 @@
   "Yael Group:26154"
  ],
  "fails": {
-  "LinkedIn": 18
+  "LinkedIn": 19
  },
  "matches": [
   {
