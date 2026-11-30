@@ -287,6 +287,7 @@
   "Elbit Systems:21255",
   "Elbit Systems:21260",
   "Elbit Systems:21262",
+  "Elbit Systems:21263",
   "Elbit Systems:21265",
   "Infinidat:17.476",
   "Infinidat:17.D69",
@@ -1638,6 +1639,7 @@
   "LinkedIn:4493635519",
   "LinkedIn:4493637383",
   "LinkedIn:4493641086",
+  "LinkedIn:4493641169",
   "LinkedIn:4493654988",
   "LinkedIn:4493655736",
   "LinkedIn:4493668736",
@@ -1763,6 +1765,9 @@
   "LinkedIn:4494493283",
   "LinkedIn:4494493832",
   "LinkedIn:4494499594",
+  "LinkedIn:4494501815",
+  "LinkedIn:4494512391",
+  "LinkedIn:4494512670",
   "LinkedIn:4494600656",
   "LinkedIn:4494601481",
   "LinkedIn:4494603960",
@@ -1969,6 +1974,7 @@
   "LinkedIn:4496086601",
   "LinkedIn:4496087129",
   "LinkedIn:4496089198",
+  "LinkedIn:4496301987",
   "Marvell:2603477",
   "Marvell:2604479",
   "Marvell:2604486",
@@ -2995,29 +3001,8 @@
   "Yael Group:26153",
   "Yael Group:26154"
  ],
- "fails": {
-  "LinkedIn": 14,
-  "Infinidat": 1
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "Cisco",
-   "title": "Junior Software Engineer - ETR- Israel",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4494448097/"
-  },
-  {
-   "company": "NVIDIA",
-   "title": "Software Verification Engineer",
-   "location": "Yokneam Ilit, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4494774761/"
-  },
-  {
-   "company": "Intel",
-   "title": "Software student for low-level code development",
-   "location": "Israel, Haifa / Israel",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Haifa/Software-student-for-low-level-code-development_JR0289401"
-  },
   {
    "company": "Ziv Av Technologies",
    "title": "Quality Inspector",
@@ -4199,6 +4184,24 @@
    "title": "Chip Validation Software Engineer",
    "location": "IL, Haifa",
    "url": "https://www.amazon.jobs/en/jobs/10616247/chip-validation-software-engineer"
+  },
+  {
+   "company": "Experis",
+   "title": "Electronics Testing Technician: Flying Probe (FP) 245817",
+   "location": "Yehud Monosson, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4494512670/"
+  },
+  {
+   "company": "Yael Korentec Technologies",
+   "title": "System Engineer \u2013 Hardware Integration",
+   "location": "Beer Yaakov, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4493641169/"
+  },
+  {
+   "company": "Elbit Systems",
+   "title": "Instrumentation Technician",
+   "location": "North, Israel",
+   "url": "https://elbitsystemscareer.com/jobs/?keyword=7624"
   }
  ],
  "subs": [],
