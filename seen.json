@@ -2227,6 +2227,7 @@
   "Mobileye:cb66d92f-f4e9-4578-9d51-2ac0394aca20",
   "Mobileye:cbb56190-180f-4d21-8a21-95418a3eb8a5",
   "Mobileye:cc56a225-96a9-4f52-9b11-4303447e0a78",
+  "Mobileye:cc9a6ced-6cfb-4e88-9d1c-44a491fe4aa2",
   "Mobileye:cca5c58c-d3ad-46dd-935e-096f3724acc8",
   "Mobileye:ce5f71c6-4533-4016-b245-4f98509bf150",
   "Mobileye:ce5fa008-35a8-479e-88c3-6b4ab9ab082e",
@@ -2421,6 +2422,8 @@
   "NICE:5044893101",
   "NICE:5045112101",
   "NICE:5046964101",
+  "NICE:5046966101",
+  "NICE:5046970101",
   "NICE:5046976101",
   "NICE:5046996101",
   "NICE:5047891101",
@@ -3002,7 +3005,7 @@
   "Yael Group:26154"
  ],
  "fails": {
-  "LinkedIn": 1
+  "LinkedIn": 2
  },
  "matches": [
   {
