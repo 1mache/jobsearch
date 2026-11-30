@@ -2989,7 +2989,9 @@
   "Yael Group:26154"
  ],
  "fails": {
-  "LinkedIn": 1
+  "LinkedIn": 2,
+  "Infinidat": 1,
+  "Yael Group": 1
  },
  "matches": [
   {
