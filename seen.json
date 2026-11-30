@@ -3083,7 +3083,9 @@
   "Yael Group:26160",
   "Yael Group:26161"
  ],
- "fails": {},
+ "fails": {
+  "LinkedIn": 1
+ },
  "matches": [
   {
    "company": "Matrix",
