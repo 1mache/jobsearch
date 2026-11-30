@@ -2419,6 +2419,10 @@
   "NICE:5047930101",
   "NICE:5047936101",
   "NICE:5049381101",
+  "NICE:5049383101",
+  "NICE:5049396101",
+  "NICE:5049432101",
+  "NICE:5049437101",
   "NICE:5049699101",
   "Next Insurance:41330317312",
   "Next Insurance:41890451264",
@@ -2989,9 +2993,7 @@
   "Yael Group:26154"
  ],
  "fails": {
-  "LinkedIn": 2,
-  "Infinidat": 1,
-  "Yael Group": 1
+  "LinkedIn": 3
  },
  "matches": [
   {
