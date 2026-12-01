@@ -392,6 +392,7 @@
   "LinkedIn:4377360770",
   "LinkedIn:4377757429",
   "LinkedIn:4377852936",
+  "LinkedIn:4378001180",
   "LinkedIn:4383679990",
   "LinkedIn:4388067942",
   "LinkedIn:4388473159",
@@ -499,6 +500,7 @@
   "LinkedIn:4434565973",
   "LinkedIn:4434594178",
   "LinkedIn:4435116425",
+  "LinkedIn:4435220317",
   "LinkedIn:4435814285",
   "LinkedIn:4435865479",
   "LinkedIn:4436034431",
@@ -976,6 +978,7 @@
   "LinkedIn:4484314482",
   "LinkedIn:4484351690",
   "LinkedIn:4484353531",
+  "LinkedIn:4484361764",
   "LinkedIn:4484362019",
   "LinkedIn:4484369993",
   "LinkedIn:4484372720",
@@ -1220,6 +1223,7 @@
   "LinkedIn:4488837412",
   "LinkedIn:4488845137",
   "LinkedIn:4488845551",
+  "LinkedIn:4488848556",
   "LinkedIn:4488850460",
   "LinkedIn:4488853678",
   "LinkedIn:4488857462",
@@ -1230,6 +1234,7 @@
   "LinkedIn:4488869273",
   "LinkedIn:4488871300",
   "LinkedIn:4488874179",
+  "LinkedIn:4488876081",
   "LinkedIn:4488879289",
   "LinkedIn:4488882189",
   "LinkedIn:4488887635",
@@ -1850,6 +1855,11 @@
   "LinkedIn:4494790842",
   "LinkedIn:4494792466",
   "LinkedIn:4494792521",
+  "LinkedIn:4494816785",
+  "LinkedIn:4494818935",
+  "LinkedIn:4494827662",
+  "LinkedIn:4494827722",
+  "LinkedIn:4494829173",
   "LinkedIn:4494902338",
   "LinkedIn:4494907113",
   "LinkedIn:4494908088",
@@ -2034,6 +2044,10 @@
   "LinkedIn:4496092253",
   "LinkedIn:4496221874",
   "LinkedIn:4496235350",
+  "LinkedIn:4496261908",
+  "LinkedIn:4496267895",
+  "LinkedIn:4496283155",
+  "LinkedIn:4496285477",
   "LinkedIn:4496301987",
   "LinkedIn:4496314712",
   "LinkedIn:4496314824",
@@ -2064,6 +2078,13 @@
   "LinkedIn:4496507102",
   "LinkedIn:4496548823",
   "LinkedIn:4496589421",
+  "LinkedIn:4496592795",
+  "LinkedIn:4496595763",
+  "LinkedIn:4496596810",
+  "LinkedIn:4496702469",
+  "LinkedIn:4496702526",
+  "LinkedIn:4496704380",
+  "LinkedIn:4496716088",
   "Marvell:2603477",
   "Marvell:2604479",
   "Marvell:2604486",
@@ -3123,34 +3144,8 @@
   "Yael Group:26167",
   "Yael Group:26168"
  ],
- "fails": {
-  "LinkedIn": 15
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "Matrix",
-   "title": "\u05d3\u05e8\u05d5\u05e9/\u05d4 \u05e8\u05db\u05d6/\u05ea \u05d1\u05e7\u05e8\u05d5\u05ea \u05d5\u05ea\u05e9\u05dc\u05d5\u05de\u05d9\u05dd",
-   "location": "Israel",
-   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%a8%d7%9b%d7%96%d7%aa-%d7%91%d7%a7%d7%a8%d7%95%d7%aa-%d7%95%d7%aa%d7%a9%d7%9c%d7%95%d7%9e%d7%99%d7%9d/"
-  },
-  {
-   "company": "Matrix",
-   "title": "\u05dc\u05d0\u05e8\u05d2\u05d5\u05df \u05de\u05d5\u05d1\u05d9\u05dc \u05d3\u05e8\u05d5\u05e9/\u05d4 Operational Excellence",
-   "location": "Israel",
-   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-operational-excellence/"
-  },
-  {
-   "company": "Matrix",
-   "title": "\u05de\u05e4\u05ea\u05d7/\u05ea Backend \u05de\u05e0\u05d5\u05e1\u05d4 \u05dc\u05e1\u05d1\u05d9\u05d1\u05ea SAP S/4HANA",
-   "location": "Israel",
-   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%9e%d7%a4%d7%aa%d7%97%d7%aa-backend-%d7%9e%d7%a0%d7%95%d7%a1%d7%94-%d7%9c%d7%a1%d7%91%d7%99%d7%91%d7%aa-sap-s4hana/"
-  },
-  {
-   "company": "Matrix",
-   "title": "\u05dc\u05d0\u05e8\u05d2\u05d5\u05df \u05de\u05d5\u05d1\u05d9\u05dc \u05d3\u05e8\u05d5\u05e9/\u05d4 AI Agent Maker/ AI Engineer",
-   "location": "Israel",
-   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-ai-agent-maker-ai-engineer/"
-  },
   {
    "company": "Elbit Systems",
    "title": "(HQA) Design Quality Engineer",
@@ -4326,6 +4321,30 @@
    "title": "ERP Developer (Priority ERP)",
    "location": "Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4486088559/"
+  },
+  {
+   "company": "AllCloud",
+   "title": "GenAI Engineer",
+   "location": "Raanana, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496702469/"
+  },
+  {
+   "company": "Arad Technologies",
+   "title": "R&D Quality & Excellence Engineer",
+   "location": "Yokneam Ilit, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496702526/"
+  },
+  {
+   "company": "\u05de\u05e8\u05d8\u05e0\u05e1 | Mertens \u2013 \u05de\u05e7\u05d1\u05d5\u05e6\u05ea \u05de\u05dc\u05dd \u05ea\u05d9\u05dd",
+   "title": "Software QA Engineer (38216)",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496596810/"
+  },
+  {
+   "company": "Manpower Israel",
+   "title": "Environmental Monitoring Technician (Cleanroom & Sterile Manufacturing)",
+   "location": "Petah Tikva, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496716088/"
   }
  ],
  "subs": [],
