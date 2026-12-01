@@ -799,6 +799,7 @@
   "LinkedIn:4472766039",
   "LinkedIn:4472829781",
   "LinkedIn:4472833687",
+  "LinkedIn:4473205757",
   "LinkedIn:4473455968",
   "LinkedIn:4473478879",
   "LinkedIn:4473742358",
@@ -1152,6 +1153,7 @@
   "LinkedIn:4487687803",
   "LinkedIn:4487689127",
   "LinkedIn:4487695953",
+  "LinkedIn:4487706795",
   "LinkedIn:4487734954",
   "LinkedIn:4487738352",
   "LinkedIn:4487739862",
@@ -2123,6 +2125,7 @@
   "LinkedIn:4496737275",
   "LinkedIn:4496740520",
   "LinkedIn:4496748392",
+  "LinkedIn:4496754379",
   "Marvell:2603477",
   "Marvell:2604479",
   "Marvell:2604486",
@@ -3188,16 +3191,8 @@
   "Yael Group:26167",
   "Yael Group:26168"
  ],
- "fails": {
-  "LinkedIn": 1
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "Elbit Systems",
-   "title": "Vulnerability Researcher",
-   "location": "Center, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=6857"
-  },
   {
    "company": "Elbit Systems",
    "title": "Junior Control & Navigation Engineer",
@@ -4391,6 +4386,12 @@
    "title": "Quality Engineer",
    "location": "Migdal HaEmek, North District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4496297981/"
+  },
+  {
+   "company": "Rafael Advanced Defense Systems",
+   "title": "\u05de\u05d4\u05e0\u05d3\u05e1.\u05ea \u05d0\u05dc\u05d2\u05d5\u05e8\u05d9\u05ea\u05de\u05d9 \u05e8\u05d0\u05d9\u05d9\u05d4 \u05de\u05de\u05d5\u05d7\u05e9\u05d1\u05ea",
+   "location": "Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4487706795/"
   }
  ],
  "subs": [],
