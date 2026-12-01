@@ -3234,7 +3234,9 @@
   "Yael Group:26169",
   "Yael Group:26171"
  ],
- "fails": {},
+ "fails": {
+  "LinkedIn": 1
+ },
  "matches": [
   {
    "company": "Elbit Systems",
