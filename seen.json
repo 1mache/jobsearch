@@ -350,6 +350,7 @@
   "Intel:JR0289401",
   "Intel:JR0289412",
   "Intel:JR0289415",
+  "Intel:JR0289420",
   "Intel:JR0289426",
   "Intel:JR0289427",
   "Intel:JR0289541",
@@ -2594,6 +2595,7 @@
   "Nvidia:893395673557",
   "Nvidia:893395732970",
   "Nvidia:893395769245",
+  "Nvidia:893396004895",
   "Nvidia:893396024552",
   "Nvidia:893396024564",
   "Nvidia:893396228481",
@@ -3145,21 +3147,9 @@
   "Yael Group:26168"
  ],
  "fails": {
-  "LinkedIn": 3
+  "LinkedIn": 4
  },
  "matches": [
-  {
-   "company": "Elbit Systems",
-   "title": "(HQA) Design Quality Engineer",
-   "location": "North, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=5551"
-  },
-  {
-   "company": "Elbit Systems",
-   "title": "Computer Vision Engineer",
-   "location": "North, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=7408"
-  },
   {
    "company": "Elbit Systems",
    "title": "System Engineer - Naval Systems",
@@ -4347,6 +4337,18 @@
    "title": "Environmental Monitoring Technician (Cleanroom & Sterile Manufacturing)",
    "location": "Petah Tikva, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4496716088/"
+  },
+  {
+   "company": "Nvidia",
+   "title": "AI Engineering Platform Development Engineer",
+   "location": "Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893396004895"
+  },
+  {
+   "company": "Intel",
+   "title": "CPU Physical Design Engineer",
+   "location": "Israel, Haifa, Israel, Petah-Tikva / Israel",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Haifa/CPU-Physical-Design-Engineer_JR0289420"
   }
  ],
  "subs": [],
