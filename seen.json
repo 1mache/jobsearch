@@ -2126,6 +2126,8 @@
   "LinkedIn:4496740520",
   "LinkedIn:4496748392",
   "LinkedIn:4496754379",
+  "LinkedIn:4496757395",
+  "LinkedIn:4496760155",
   "Marvell:2603477",
   "Marvell:2604479",
   "Marvell:2604486",
@@ -3191,9 +3193,7 @@
   "Yael Group:26167",
   "Yael Group:26168"
  ],
- "fails": {
-  "LinkedIn": 2
- },
+ "fails": {},
  "matches": [
   {
    "company": "Elbit Systems",
