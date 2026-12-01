@@ -304,6 +304,7 @@
   "Infinidat:84.C65",
   "Infinidat:84.C67",
   "Infinidat:90.375",
+  "Infinidat:9F.573",
   "Infinidat:AE.C62",
   "Infinidat:BD.B6D",
   "Infinidat:C0.E63",
@@ -617,6 +618,7 @@
   "LinkedIn:4453422566",
   "LinkedIn:4454007424",
   "LinkedIn:4454238735",
+  "LinkedIn:4454254676",
   "LinkedIn:4454437443",
   "LinkedIn:4454456244",
   "LinkedIn:4454999709",
@@ -684,6 +686,7 @@
   "LinkedIn:4462149670",
   "LinkedIn:4462200918",
   "LinkedIn:4462409011",
+  "LinkedIn:4462601216",
   "LinkedIn:4462722022",
   "LinkedIn:4462734425",
   "LinkedIn:4462821742",
@@ -931,6 +934,7 @@
   "LinkedIn:4480794354",
   "LinkedIn:4480933649",
   "LinkedIn:4480966739",
+  "LinkedIn:4480967628",
   "LinkedIn:4481188167",
   "LinkedIn:4481367290",
   "LinkedIn:4481377341",
@@ -1250,6 +1254,7 @@
   "LinkedIn:4488874179",
   "LinkedIn:4488876081",
   "LinkedIn:4488879289",
+  "LinkedIn:4488881703",
   "LinkedIn:4488882189",
   "LinkedIn:4488887635",
   "LinkedIn:4488913470",
@@ -1265,6 +1270,7 @@
   "LinkedIn:4489092419",
   "LinkedIn:4489096637",
   "LinkedIn:4489098524",
+  "LinkedIn:4489132159",
   "LinkedIn:4489192992",
   "LinkedIn:4489198997",
   "LinkedIn:4489250241",
@@ -1872,13 +1878,16 @@
   "LinkedIn:4494792521",
   "LinkedIn:4494816785",
   "LinkedIn:4494818935",
+  "LinkedIn:4494820725",
   "LinkedIn:4494827662",
   "LinkedIn:4494827722",
   "LinkedIn:4494829173",
   "LinkedIn:4494838130",
   "LinkedIn:4494838466",
   "LinkedIn:4494851703",
+  "LinkedIn:4494852936",
   "LinkedIn:4494866097",
+  "LinkedIn:4494877445",
   "LinkedIn:4494902338",
   "LinkedIn:4494907113",
   "LinkedIn:4494908088",
@@ -2110,6 +2119,9 @@
   "LinkedIn:4496607584",
   "LinkedIn:4496609375",
   "LinkedIn:4496611310",
+  "LinkedIn:4496631380",
+  "LinkedIn:4496641198",
+  "LinkedIn:4496652091",
   "LinkedIn:4496702469",
   "LinkedIn:4496702526",
   "LinkedIn:4496704380",
@@ -2127,6 +2139,7 @@
   "LinkedIn:4496748392",
   "LinkedIn:4496754379",
   "LinkedIn:4496757395",
+  "LinkedIn:4496757873",
   "LinkedIn:4496760155",
   "Marvell:2603477",
   "Marvell:2604479",
@@ -3197,16 +3210,8 @@
   "Yael Group:26167",
   "Yael Group:26168"
  ],
- "fails": {
-  "LinkedIn": 8
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "Elbit Systems",
-   "title": "System Integrator",
-   "location": "North, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=7011"
-  },
   {
    "company": "Elbit Systems",
    "title": "Hardware and Software System Engineer",
@@ -4400,6 +4405,12 @@
    "title": "Software Verification Engineer, DOCA",
    "location": "Israel, Yokneam; Israel, Raanana",
    "url": "https://jobs.nvidia.com/careers/job/893398512777"
+  },
+  {
+   "company": "Annapurna Labs",
+   "title": "Junior SW Engineer - Virtual Platforms",
+   "location": "Haifa, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4480967628/"
   }
  ],
  "subs": [],
