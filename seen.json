@@ -3229,16 +3229,14 @@
   "Yael Group:26162",
   "Yael Group:26163",
   "Yael Group:26167",
-  "Yael Group:26168"
+  "Yael Group:26168",
+  "Yael Group:26169",
+  "Yael Group:26171"
  ],
- "fails": {},
+ "fails": {
+  "LinkedIn": 1
+ },
  "matches": [
-  {
-   "company": "Elbit Systems",
-   "title": "System Engineer",
-   "location": "Shfela, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=6962"
-  },
   {
    "company": "Elbit Systems",
    "title": "PMO JUNIOR",
@@ -4432,6 +4430,12 @@
    "title": "\u05d8\u05db\u05e0\u05d0\u05d9/\u05ea \u05d1\u05d3\u05d9\u05e7\u05d5\u05ea \u05dc\u05d7\u05d3\u05e8\u05d9\u05dd \u05e0\u05e7\u05d9\u05d9\u05dd",
    "location": "Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4494872700/"
+  },
+  {
+   "company": "Yael Group",
+   "title": "\u05de\u05e4\u05ea\u05d7/\u05ea cobol cics",
+   "location": "Israel",
+   "url": "https://yaelgroup.com/jobs/order/26169/"
   }
  ],
  "subs": [],
