@@ -541,6 +541,7 @@
   "LinkedIn:4442111096",
   "LinkedIn:4442256262",
   "LinkedIn:4442258179",
+  "LinkedIn:4442368700",
   "LinkedIn:4442683673",
   "LinkedIn:4442811862",
   "LinkedIn:4442824254",
@@ -917,6 +918,7 @@
   "LinkedIn:4480109036",
   "LinkedIn:4480168028",
   "LinkedIn:4480207924",
+  "LinkedIn:4480214176",
   "LinkedIn:4480228500",
   "LinkedIn:4480247899",
   "LinkedIn:4480500976",
@@ -1116,6 +1118,7 @@
   "LinkedIn:4487255113",
   "LinkedIn:4487261031",
   "LinkedIn:4487265533",
+  "LinkedIn:4487275639",
   "LinkedIn:4487281942",
   "LinkedIn:4487295415",
   "LinkedIn:4487302999",
@@ -1293,6 +1296,7 @@
   "LinkedIn:4489461593",
   "LinkedIn:4489469115",
   "LinkedIn:4489470619",
+  "LinkedIn:4489476140",
   "LinkedIn:4489480452",
   "LinkedIn:4489490069",
   "LinkedIn:4489491271",
@@ -1872,6 +1876,7 @@
   "LinkedIn:4494838130",
   "LinkedIn:4494838466",
   "LinkedIn:4494851703",
+  "LinkedIn:4494866097",
   "LinkedIn:4494902338",
   "LinkedIn:4494907113",
   "LinkedIn:4494908088",
@@ -2065,6 +2070,8 @@
   "LinkedIn:4496285477",
   "LinkedIn:4496285797",
   "LinkedIn:4496291613",
+  "LinkedIn:4496297981",
+  "LinkedIn:4496299786",
   "LinkedIn:4496301987",
   "LinkedIn:4496314712",
   "LinkedIn:4496314824",
@@ -2098,18 +2105,24 @@
   "LinkedIn:4496592795",
   "LinkedIn:4496595763",
   "LinkedIn:4496596810",
+  "LinkedIn:4496607584",
   "LinkedIn:4496609375",
+  "LinkedIn:4496611310",
   "LinkedIn:4496702469",
   "LinkedIn:4496702526",
   "LinkedIn:4496704380",
   "LinkedIn:4496707796",
+  "LinkedIn:4496709653",
   "LinkedIn:4496716088",
   "LinkedIn:4496728430",
+  "LinkedIn:4496731769",
   "LinkedIn:4496732137",
+  "LinkedIn:4496732467",
   "LinkedIn:4496735270",
   "LinkedIn:4496736455",
   "LinkedIn:4496737275",
   "LinkedIn:4496740520",
+  "LinkedIn:4496748392",
   "Marvell:2603477",
   "Marvell:2604479",
   "Marvell:2604486",
@@ -3175,21 +3188,9 @@
   "Yael Group:26168"
  ],
  "fails": {
-  "LinkedIn": 4
+  "Parallel Wireless": 1
  },
  "matches": [
-  {
-   "company": "Elbit Systems",
-   "title": "Hardware Engineer",
-   "location": "North, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=7136"
-  },
-  {
-   "company": "Elbit Systems",
-   "title": "Ground Hardware Systems Engineer",
-   "location": "North, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=7198"
-  },
   {
    "company": "Elbit Systems",
    "title": "Vulnerability Researcher",
@@ -4377,6 +4378,18 @@
    "title": "Control & Navigation Engineer",
    "location": "Shfela, Israel",
    "url": "https://elbitsystemscareer.com/jobs/?keyword=7795"
+  },
+  {
+   "company": "Cellebrite",
+   "title": "Associate Software Engineer",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496607584/"
+  },
+  {
+   "company": "Flex",
+   "title": "Quality Engineer",
+   "location": "Migdal HaEmek, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496297981/"
   }
  ],
  "subs": [],
