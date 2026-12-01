@@ -1300,6 +1300,7 @@
   "LinkedIn:4489420736",
   "LinkedIn:4489431623",
   "LinkedIn:4489432389",
+  "LinkedIn:4489434163",
   "LinkedIn:4489448579",
   "LinkedIn:4489461593",
   "LinkedIn:4489469115",
@@ -3216,16 +3217,8 @@
   "Yael Group:26167",
   "Yael Group:26168"
  ],
- "fails": {
-  "LinkedIn": 2
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "Elbit Systems",
-   "title": "Hardware and Software System Engineer",
-   "location": "North, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=6184"
-  },
   {
    "company": "Elbit Systems",
    "title": "Navigation Engineer",
@@ -4419,6 +4412,12 @@
    "title": "Junior SW Engineer - Virtual Platforms",
    "location": "Haifa, Haifa District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4480967628/"
+  },
+  {
+   "company": "NVIDIA",
+   "title": "VLSI Design Automation Software Engineer",
+   "location": "Yokneam Ilit, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4489434163/"
   }
  ],
  "subs": [],
