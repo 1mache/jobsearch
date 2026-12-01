@@ -1809,6 +1809,7 @@
   "LinkedIn:4494554739",
   "LinkedIn:4494556983",
   "LinkedIn:4494572025",
+  "LinkedIn:4494578173",
   "LinkedIn:4494600656",
   "LinkedIn:4494601481",
   "LinkedIn:4494603960",
@@ -3109,10 +3110,7 @@
   "Yael Group:26162",
   "Yael Group:26163"
  ],
- "fails": {
-  "Yael Group": 1,
-  "LinkedIn": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "Matrix",
