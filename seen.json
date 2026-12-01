@@ -932,6 +932,7 @@
   "LinkedIn:4480790517",
   "LinkedIn:4480792458",
   "LinkedIn:4480794354",
+  "LinkedIn:4480913404",
   "LinkedIn:4480933649",
   "LinkedIn:4480966739",
   "LinkedIn:4480967628",
@@ -1144,6 +1145,7 @@
   "LinkedIn:4487459140",
   "LinkedIn:4487459887",
   "LinkedIn:4487470296",
+  "LinkedIn:4487482063",
   "LinkedIn:4487508973",
   "LinkedIn:4487589846",
   "LinkedIn:4487635696",
@@ -1888,6 +1890,8 @@
   "LinkedIn:4494838466",
   "LinkedIn:4494851703",
   "LinkedIn:4494852936",
+  "LinkedIn:4494858786",
+  "LinkedIn:4494864390",
   "LinkedIn:4494866097",
   "LinkedIn:4494877445",
   "LinkedIn:4494890366",
@@ -2113,6 +2117,7 @@
   "LinkedIn:4496377289",
   "LinkedIn:4496393742",
   "LinkedIn:4496395651",
+  "LinkedIn:4496503892",
   "LinkedIn:4496507102",
   "LinkedIn:4496548823",
   "LinkedIn:4496589421",
@@ -2122,8 +2127,11 @@
   "LinkedIn:4496607584",
   "LinkedIn:4496609375",
   "LinkedIn:4496611310",
+  "LinkedIn:4496619183",
+  "LinkedIn:4496621290",
   "LinkedIn:4496631380",
   "LinkedIn:4496641198",
+  "LinkedIn:4496651675",
   "LinkedIn:4496652091",
   "LinkedIn:4496702469",
   "LinkedIn:4496702526",
@@ -2144,6 +2152,9 @@
   "LinkedIn:4496757395",
   "LinkedIn:4496757873",
   "LinkedIn:4496760155",
+  "LinkedIn:4496768365",
+  "LinkedIn:4496775301",
+  "LinkedIn:4496776758",
   "LinkedIn:4497023971",
   "Marvell:2603477",
   "Marvell:2604479",
@@ -3218,46 +3229,8 @@
   "Yael Group:26167",
   "Yael Group:26168"
  ],
- "fails": {
-  "LinkedIn": 2
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "Elbit Systems",
-   "title": "Navigation Engineer",
-   "location": "North, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=6910"
-  },
-  {
-   "company": "Elbit Systems",
-   "title": "HW Validation and Integration engineer",
-   "location": "Center, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=6430"
-  },
-  {
-   "company": "Elbit Systems",
-   "title": "Electro-Optical Integration Specialist",
-   "location": "Shfela, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=7342"
-  },
-  {
-   "company": "Elbit Systems",
-   "title": "System Engineer",
-   "location": "Sharon, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=7364"
-  },
-  {
-   "company": "Elbit Systems",
-   "title": "Computer Vision Developer",
-   "location": "North, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=7357"
-  },
-  {
-   "company": "Elbit Systems",
-   "title": "Systems Engineer",
-   "location": "Sharon, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=6707"
-  },
   {
    "company": "Elbit Systems",
    "title": "\u05d0\u05e0\u05dc\u05d9\u05d8\u05d9\u05e7\u05d0\u05d9.\u05ea \u05d1\u05de\u05e2\u05d1\u05d3\u05d4 \u05d4\u05db\u05d9\u05de\u05d9\u05ea",
@@ -4421,6 +4394,42 @@
    "title": "VLSI Design Automation Software Engineer",
    "location": "Yokneam Ilit, North District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4489434163/"
+  },
+  {
+   "company": "MKS Inc.",
+   "title": "Production Tech 2 \u05d8\u05db\u05e0\u05d0\u05d9/\u05ea \u05d1\u05d3\"\u05e1",
+   "location": "Karmiel, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4487482063/"
+  },
+  {
+   "company": "Rafael Advanced Defense Systems",
+   "title": "Reliability Systems Engineer",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496503892/"
+  },
+  {
+   "company": "Teva Pharmaceuticals",
+   "title": "\u05d0\u05e0\u05dc\u05d9\u05d8\u05d9\u05e7\u05d0\u05d9/\u05ea \u05de\u05e2\u05d1\u05d3\u05ea \u05d7\u05d5\u05de\u05e8\u05d9\u05dd",
+   "location": "Kfar Saba, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496768365/"
+  },
+  {
+   "company": "Implant Direct",
+   "title": "CNC Quality Control",
+   "location": "Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496776758/"
+  },
+  {
+   "company": "ABB",
+   "title": "Application Engineer",
+   "location": "Caesarea, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496775301/"
+  },
+  {
+   "company": "Neolithics",
+   "title": "Field Deployment Engineer & Lab Specialist",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4494864390/"
   }
  ],
  "subs": [],
