@@ -291,6 +291,7 @@
   "Elbit Systems:21262",
   "Elbit Systems:21263",
   "Elbit Systems:21265",
+  "Elbit Systems:21269",
   "Infinidat:17.476",
   "Infinidat:17.D69",
   "Infinidat:32.D60",
@@ -427,6 +428,7 @@
   "LinkedIn:4405646663",
   "LinkedIn:4405966585",
   "LinkedIn:4406255122",
+  "LinkedIn:4406445309",
   "LinkedIn:4406552476",
   "LinkedIn:4406764072",
   "LinkedIn:4406926160",
@@ -444,6 +446,7 @@
   "LinkedIn:4416223252",
   "LinkedIn:4416630977",
   "LinkedIn:4417053910",
+  "LinkedIn:4417141620",
   "LinkedIn:4417591982",
   "LinkedIn:4417965433",
   "LinkedIn:4418732495",
@@ -771,6 +774,7 @@
   "LinkedIn:4471168415",
   "LinkedIn:4471285407",
   "LinkedIn:4471286407",
+  "LinkedIn:4471300437",
   "LinkedIn:4471318045",
   "LinkedIn:4471335495",
   "LinkedIn:4471385571",
@@ -913,6 +917,7 @@
   "LinkedIn:4480109036",
   "LinkedIn:4480168028",
   "LinkedIn:4480207924",
+  "LinkedIn:4480228500",
   "LinkedIn:4480247899",
   "LinkedIn:4480500976",
   "LinkedIn:4480746139",
@@ -1105,6 +1110,7 @@
   "LinkedIn:4487153632",
   "LinkedIn:4487163319",
   "LinkedIn:4487164333",
+  "LinkedIn:4487186534",
   "LinkedIn:4487195309",
   "LinkedIn:4487219840",
   "LinkedIn:4487255113",
@@ -1159,7 +1165,9 @@
   "LinkedIn:4487907726",
   "LinkedIn:4487911457",
   "LinkedIn:4487914474",
+  "LinkedIn:4487919879",
   "LinkedIn:4487931131",
+  "LinkedIn:4487967542",
   "LinkedIn:4487986291",
   "LinkedIn:4488187898",
   "LinkedIn:4488188909",
@@ -1861,6 +1869,8 @@
   "LinkedIn:4494827662",
   "LinkedIn:4494827722",
   "LinkedIn:4494829173",
+  "LinkedIn:4494838466",
+  "LinkedIn:4494851703",
   "LinkedIn:4494902338",
   "LinkedIn:4494907113",
   "LinkedIn:4494908088",
@@ -2046,9 +2056,14 @@
   "LinkedIn:4496221874",
   "LinkedIn:4496235350",
   "LinkedIn:4496261908",
+  "LinkedIn:4496267780",
   "LinkedIn:4496267895",
+  "LinkedIn:4496275951",
+  "LinkedIn:4496281908",
   "LinkedIn:4496283155",
   "LinkedIn:4496285477",
+  "LinkedIn:4496285797",
+  "LinkedIn:4496291613",
   "LinkedIn:4496301987",
   "LinkedIn:4496314712",
   "LinkedIn:4496314824",
@@ -2085,7 +2100,11 @@
   "LinkedIn:4496702469",
   "LinkedIn:4496702526",
   "LinkedIn:4496704380",
+  "LinkedIn:4496707796",
   "LinkedIn:4496716088",
+  "LinkedIn:4496728430",
+  "LinkedIn:4496732137",
+  "LinkedIn:4496735270",
   "Marvell:2603477",
   "Marvell:2604479",
   "Marvell:2604486",
@@ -3146,28 +3165,8 @@
   "Yael Group:26167",
   "Yael Group:26168"
  ],
- "fails": {
-  "LinkedIn": 6
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "Elbit Systems",
-   "title": "System Engineer - Naval Systems",
-   "location": "North, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=6813"
-  },
-  {
-   "company": "Elbit Systems",
-   "title": "Internship Software Engineer",
-   "location": "Center, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=7382"
-  },
-  {
-   "company": "Elbit Systems",
-   "title": "Electro-mechanical components engineer",
-   "location": "North, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=6309"
-  },
   {
    "company": "Elbit Systems",
    "title": "Hardware Engineer",
@@ -4349,6 +4348,24 @@
    "title": "CPU Physical Design Engineer",
    "location": "Israel, Haifa, Israel, Petah-Tikva / Israel",
    "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Haifa/CPU-Physical-Design-Engineer_JR0289420"
+  },
+  {
+   "company": "Oktopost",
+   "title": "QA Automation Engineer",
+   "location": "Ramat Gan, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496728430/"
+  },
+  {
+   "company": "Netafim",
+   "title": "QC Support Technician",
+   "location": "Magal, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496275951/"
+  },
+  {
+   "company": "Elbit Systems",
+   "title": "Control & Navigation Engineer",
+   "location": "Shfela, Israel",
+   "url": "https://elbitsystemscareer.com/jobs/?keyword=7795"
   }
  ],
  "subs": [],
