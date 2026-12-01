@@ -1038,6 +1038,7 @@
   "LinkedIn:4486032143",
   "LinkedIn:4486038324",
   "LinkedIn:4486050902",
+  "LinkedIn:4486088559",
   "LinkedIn:4486127833",
   "LinkedIn:4486139399",
   "LinkedIn:4486139574",
@@ -1804,7 +1805,9 @@
   "LinkedIn:4494538509",
   "LinkedIn:4494539478",
   "LinkedIn:4494541553",
+  "LinkedIn:4494547239",
   "LinkedIn:4494554739",
+  "LinkedIn:4494556983",
   "LinkedIn:4494572025",
   "LinkedIn:4494600656",
   "LinkedIn:4494601481",
@@ -2026,6 +2029,7 @@
   "LinkedIn:4496089198",
   "LinkedIn:4496092253",
   "LinkedIn:4496221874",
+  "LinkedIn:4496235350",
   "LinkedIn:4496301987",
   "LinkedIn:4496314712",
   "LinkedIn:4496314824",
@@ -2054,6 +2058,7 @@
   "LinkedIn:4496393742",
   "LinkedIn:4496395651",
   "LinkedIn:4496507102",
+  "LinkedIn:4496548823",
   "Marvell:2603477",
   "Marvell:2604479",
   "Marvell:2604486",
@@ -3104,22 +3109,8 @@
   "Yael Group:26162",
   "Yael Group:26163"
  ],
- "fails": {
-  "LinkedIn": 9
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "Matrix",
-   "title": "\u05de\u05e4\u05ea\u05d7 \u05e4\u05d9\u05ea\u05d5\u05d7 PBI \u05d1\u05d7\u05d9\u05e4\u05d4",
-   "location": "Israel",
-   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%9e%d7%a4%d7%aa%d7%97-%d7%a4%d7%99%d7%aa%d7%95%d7%97-pbi-%d7%91%d7%97%d7%99%d7%a4%d7%94/"
-  },
-  {
-   "company": "Matrix",
-   "title": "\u05d1\u05d5\u05d3\u05e7/\u05ea  Web & Mobile, \u05de\u05e9\u05e8\u05d4 \u05d6\u05de\u05e0\u05d9\u05ea",
-   "location": "Israel",
-   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%91%d7%95%d7%93%d7%a7%d7%aa-web-mobile-%d7%9e%d7%a9%d7%a8%d7%94-%d7%96%d7%9e%d7%a0%d7%99%d7%aa/"
-  },
   {
    "company": "Matrix",
    "title": "\u05d3\u05e8\u05d5\u05e9/\u05d4 \u05e8\u05db\u05d6/\u05ea \u05d1\u05e7\u05e8\u05d5\u05ea \u05d5\u05ea\u05e9\u05dc\u05d5\u05de\u05d9\u05dd",
@@ -4307,6 +4298,18 @@
    "title": "Product Configuration Engineer",
    "location": "Modiin-Maccabim-Reut, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4496221874/"
+  },
+  {
+   "company": "intent",
+   "title": "Founding Software Engineer \u2014 Robotics Systems & Runtime",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4494556983/"
+  },
+  {
+   "company": "Confidential",
+   "title": "ERP Developer (Priority ERP)",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4486088559/"
   }
  ],
  "subs": [],
