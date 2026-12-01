@@ -1893,6 +1893,7 @@
   "LinkedIn:4494858786",
   "LinkedIn:4494864390",
   "LinkedIn:4494866097",
+  "LinkedIn:4494872700",
   "LinkedIn:4494877445",
   "LinkedIn:4494890366",
   "LinkedIn:4494902338",
@@ -2133,6 +2134,7 @@
   "LinkedIn:4496641198",
   "LinkedIn:4496651675",
   "LinkedIn:4496652091",
+  "LinkedIn:4496656519",
   "LinkedIn:4496702469",
   "LinkedIn:4496702526",
   "LinkedIn:4496704380",
@@ -3229,16 +3231,8 @@
   "Yael Group:26167",
   "Yael Group:26168"
  ],
- "fails": {
-  "LinkedIn": 3
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "Elbit Systems",
-   "title": "\u05d0\u05e0\u05dc\u05d9\u05d8\u05d9\u05e7\u05d0\u05d9.\u05ea \u05d1\u05de\u05e2\u05d1\u05d3\u05d4 \u05d4\u05db\u05d9\u05de\u05d9\u05ea",
-   "location": "South, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=7208"
-  },
   {
    "company": "Elbit Systems",
    "title": "System Engineer",
@@ -4432,6 +4426,12 @@
    "title": "Field Deployment Engineer & Lab Specialist",
    "location": "Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4494864390/"
+  },
+  {
+   "company": "ENDOR Systems 2009 Ltd",
+   "title": "\u05d8\u05db\u05e0\u05d0\u05d9/\u05ea \u05d1\u05d3\u05d9\u05e7\u05d5\u05ea \u05dc\u05d7\u05d3\u05e8\u05d9\u05dd \u05e0\u05e7\u05d9\u05d9\u05dd",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4494872700/"
   }
  ],
  "subs": [],
