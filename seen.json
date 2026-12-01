@@ -1869,6 +1869,7 @@
   "LinkedIn:4494827662",
   "LinkedIn:4494827722",
   "LinkedIn:4494829173",
+  "LinkedIn:4494838130",
   "LinkedIn:4494838466",
   "LinkedIn:4494851703",
   "LinkedIn:4494902338",
@@ -2097,6 +2098,7 @@
   "LinkedIn:4496592795",
   "LinkedIn:4496595763",
   "LinkedIn:4496596810",
+  "LinkedIn:4496609375",
   "LinkedIn:4496702469",
   "LinkedIn:4496702526",
   "LinkedIn:4496704380",
@@ -2105,6 +2107,9 @@
   "LinkedIn:4496728430",
   "LinkedIn:4496732137",
   "LinkedIn:4496735270",
+  "LinkedIn:4496736455",
+  "LinkedIn:4496737275",
+  "LinkedIn:4496740520",
   "Marvell:2603477",
   "Marvell:2604479",
   "Marvell:2604486",
@@ -2575,6 +2580,7 @@
   "NICE:5054584101",
   "NICE:5055190101",
   "NICE:5055205101",
+  "NICE:5056145101",
   "Next Insurance:41330317312",
   "Next Insurance:41890451264",
   "Next Insurance:41890451712",
@@ -3166,9 +3172,7 @@
   "Yael Group:26167",
   "Yael Group:26168"
  ],
- "fails": {
-  "LinkedIn": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "Elbit Systems",
