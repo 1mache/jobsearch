@@ -118,6 +118,7 @@
   "Elbit Systems:19704",
   "Elbit Systems:19739",
   "Elbit Systems:19740",
+  "Elbit Systems:19805",
   "Elbit Systems:19831",
   "Elbit Systems:19847",
   "Elbit Systems:19882",
@@ -3117,7 +3118,7 @@
   "Yael Group:26168"
  ],
  "fails": {
-  "LinkedIn": 6
+  "LinkedIn": 7
  },
  "matches": [
   {
