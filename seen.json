@@ -2801,6 +2801,7 @@
   "PTC:JR113115",
   "PTC:JR113119",
   "PTC:JR113160",
+  "PTC:JR113174",
   "Palo Alto Networks:100013077312",
   "Palo Alto Networks:100140866976",
   "Palo Alto Networks:100140867104",
@@ -3111,10 +3112,12 @@
   "Yael Group:26160",
   "Yael Group:26161",
   "Yael Group:26162",
-  "Yael Group:26163"
+  "Yael Group:26163",
+  "Yael Group:26167",
+  "Yael Group:26168"
  ],
  "fails": {
-  "LinkedIn": 5
+  "LinkedIn": 6
  },
  "matches": [
   {
