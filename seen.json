@@ -2647,6 +2647,7 @@
   "NICE:5055190101",
   "NICE:5055205101",
   "NICE:5056145101",
+  "NICE:5056262101",
   "NICE:5056280101",
   "NICE:5056473101",
   "NICE:5056507101",
@@ -2858,6 +2859,8 @@
   "Nvidia:893399060410",
   "Nvidia:893399060413",
   "Nvidia:893399060415",
+  "Nvidia:893399060502",
+  "Nvidia:893399060509",
   "PTC:JR110649",
   "PTC:JR111720",
   "PTC:JR111744",
@@ -2958,6 +2961,7 @@
   "Palo Alto Networks:100905887184",
   "Palo Alto Networks:100996197616",
   "Palo Alto Networks:100996197632",
+  "Palo Alto Networks:101022371888",
   "Palo Alto Networks:101035435104",
   "Palo Alto Networks:101035436304",
   "Palo Alto Networks:101043908000",
@@ -2984,6 +2988,7 @@
   "Palo Alto Networks:102254376704",
   "Palo Alto Networks:102261491408",
   "Palo Alto Networks:102422249888",
+  "Palo Alto Networks:102422250448",
   "Palo Alto Networks:102422250736",
   "Palo Alto Networks:102422250768",
   "Palo Alto Networks:102455346960",
@@ -3263,11 +3268,11 @@
   "Yael Group:26176"
  ],
  "fails": {
-  "LinkedIn": 27,
-  "Intel": 8,
-  "Marvell": 4,
-  "PTC": 3,
-  "Red Hat": 3
+  "LinkedIn": 28,
+  "Intel": 9,
+  "PTC": 4,
+  "Red Hat": 4,
+  "Yael Group": 1
  },
  "matches": [
   {
