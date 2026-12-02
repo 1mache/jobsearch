@@ -3239,10 +3239,7 @@
   "Yael Group:26169",
   "Yael Group:26171"
  ],
- "fails": {
-  "Intel": 9,
-  "Red Hat": 4
- },
+ "fails": {},
  "matches": [
   {
    "company": "Elbit Systems",
