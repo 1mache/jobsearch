@@ -395,6 +395,7 @@
   "LinkedIn:4376647879",
   "LinkedIn:4376650858",
   "LinkedIn:4377246659",
+  "LinkedIn:4377261104",
   "LinkedIn:4377360770",
   "LinkedIn:4377757429",
   "LinkedIn:4377852936",
@@ -451,6 +452,7 @@
   "LinkedIn:4416630977",
   "LinkedIn:4417053910",
   "LinkedIn:4417141620",
+  "LinkedIn:4417334302",
   "LinkedIn:4417591982",
   "LinkedIn:4417965433",
   "LinkedIn:4418732495",
@@ -807,6 +809,7 @@
   "LinkedIn:4472833687",
   "LinkedIn:4473205757",
   "LinkedIn:4473455968",
+  "LinkedIn:4473475885",
   "LinkedIn:4473478879",
   "LinkedIn:4473742358",
   "LinkedIn:4473769865",
@@ -1147,6 +1150,7 @@
   "LinkedIn:4487421998",
   "LinkedIn:4487459140",
   "LinkedIn:4487459887",
+  "LinkedIn:4487468759",
   "LinkedIn:4487470296",
   "LinkedIn:4487482063",
   "LinkedIn:4487508973",
@@ -1174,6 +1178,7 @@
   "LinkedIn:4487800023",
   "LinkedIn:4487801223",
   "LinkedIn:4487806082",
+  "LinkedIn:4487820107",
   "LinkedIn:4487837939",
   "LinkedIn:4487888951",
   "LinkedIn:4487907726",
@@ -1201,7 +1206,10 @@
   "LinkedIn:4488305314",
   "LinkedIn:4488306122",
   "LinkedIn:4488311119",
+  "LinkedIn:4488372521",
   "LinkedIn:4488378725",
+  "LinkedIn:4488381492",
+  "LinkedIn:4488385429",
   "LinkedIn:4488392238",
   "LinkedIn:4488503587",
   "LinkedIn:4488508173",
@@ -1221,6 +1229,7 @@
   "LinkedIn:4488663545",
   "LinkedIn:4488680378",
   "LinkedIn:4488687848",
+  "LinkedIn:4488688141",
   "LinkedIn:4488691141",
   "LinkedIn:4488728620",
   "LinkedIn:4488757935",
@@ -1305,6 +1314,7 @@
   "LinkedIn:4489420736",
   "LinkedIn:4489431623",
   "LinkedIn:4489432389",
+  "LinkedIn:4489432437",
   "LinkedIn:4489434163",
   "LinkedIn:4489448579",
   "LinkedIn:4489461593",
@@ -1786,6 +1796,7 @@
   "LinkedIn:4494282722",
   "LinkedIn:4494283481",
   "LinkedIn:4494283663",
+  "LinkedIn:4494285238",
   "LinkedIn:4494285338",
   "LinkedIn:4494286046",
   "LinkedIn:4494286428",
@@ -1953,6 +1964,27 @@
   "LinkedIn:4495077898",
   "LinkedIn:4495094340",
   "LinkedIn:4495095335",
+  "LinkedIn:4495145906",
+  "LinkedIn:4495158872",
+  "LinkedIn:4495159590",
+  "LinkedIn:4495163364",
+  "LinkedIn:4495164700",
+  "LinkedIn:4495165266",
+  "LinkedIn:4495168663",
+  "LinkedIn:4495169097",
+  "LinkedIn:4495173308",
+  "LinkedIn:4495173668",
+  "LinkedIn:4495175298",
+  "LinkedIn:4495177490",
+  "LinkedIn:4495180085",
+  "LinkedIn:4495182498",
+  "LinkedIn:4495186352",
+  "LinkedIn:4495186353",
+  "LinkedIn:4495190011",
+  "LinkedIn:4495190054",
+  "LinkedIn:4495190090",
+  "LinkedIn:4495192170",
+  "LinkedIn:4495193213",
   "LinkedIn:4495214538",
   "LinkedIn:4495257943",
   "LinkedIn:4495259927",
@@ -2166,6 +2198,21 @@
   "LinkedIn:4496776758",
   "LinkedIn:4497023971",
   "LinkedIn:4497258302",
+  "LinkedIn:4497282845",
+  "LinkedIn:4497288991",
+  "LinkedIn:4497291975",
+  "LinkedIn:4497294896",
+  "LinkedIn:4497601725",
+  "LinkedIn:4497602725",
+  "LinkedIn:4497605447",
+  "LinkedIn:4497609581",
+  "LinkedIn:4497610824",
+  "LinkedIn:4497615887",
+  "LinkedIn:4497617485",
+  "LinkedIn:4497618649",
+  "LinkedIn:4497621339",
+  "LinkedIn:4497626466",
+  "LinkedIn:4497630086",
   "Marvell:2603477",
   "Marvell:2604479",
   "Marvell:2604486",
@@ -2396,6 +2443,7 @@
   "Mobileye:a262af21-b179-42a9-b8e4-1b1a32eb66f4",
   "Mobileye:a26d63ee-55ae-4e81-b7c7-a600e723e8d2",
   "Mobileye:a3c063b1-9d4e-436e-b0d8-c1619377be37",
+  "Mobileye:a5f9e2a7-0642-4bfd-8d00-25730788a521",
   "Mobileye:a6add601-41b6-4ac0-96d7-6f733e2af85d",
   "Mobileye:a6cf562b-dca7-4708-9772-7539a13b9a37",
   "Mobileye:a7431f5c-1723-424f-b6a8-303d39418ecc",
@@ -2460,6 +2508,7 @@
   "Mobileye:eadec8b5-6b58-40f5-a024-5915cef79001",
   "Mobileye:eb0fa8ab-c69b-495b-87e2-67ce9bf6b61a",
   "Mobileye:eb3dfa0f-563f-4734-824f-39c3ae88685e",
+  "Mobileye:eb428a41-16a8-43b4-9ef9-6eea2153c974",
   "Mobileye:ee246ef1-c9ae-4a05-ad95-ad37a744db48",
   "Mobileye:f3de4dd1-fed7-4d16-825a-562746ccfe79",
   "Mobileye:f405d1be-1fde-4d92-8710-96d8ed0cc620",
@@ -2652,6 +2701,7 @@
   "NICE:5054584101",
   "NICE:5055190101",
   "NICE:5055205101",
+  "NICE:5056086101",
   "NICE:5056145101",
   "NICE:5056262101",
   "NICE:5056280101",
@@ -3278,85 +3328,11 @@
   "Yael Group:26176"
  ],
  "fails": {
-  "LinkedIn": 36,
-  "PTC": 12,
-  "Intel": 3,
-  "Marvell": 2,
-  "Red Hat": 1
+  "PTC": 13,
+  "Intel": 4,
+  "Red Hat": 2
  },
  "matches": [
-  {
-   "company": "Elbit Systems",
-   "title": "\u05de\u05d4\u05e0\u05d3\u05e1.\u05ea \u05d7\u05d5\u05de\u05e8\u05d4 \u05dc\u05e6\u05d1\u05d3\u05d9\u05dd",
-   "location": "North, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=6647"
-  },
-  {
-   "company": "Elbit Systems",
-   "title": "Communication System Engineer",
-   "location": "North, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=6418"
-  },
-  {
-   "company": "Elbit Systems",
-   "title": "Flight Test Engineer",
-   "location": "Jerusalem Area, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=6589"
-  },
-  {
-   "company": "Elbit Systems",
-   "title": "Experimental Engineer for the Environmental Engineering Laboratory",
-   "location": "North, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=6124"
-  },
-  {
-   "company": "Elbit Systems",
-   "title": "Naval ESM System Engineer",
-   "location": "North, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=3070"
-  },
-  {
-   "company": "Elbit Systems",
-   "title": "Electronics Avionics and Embedded Hardw",
-   "location": "North, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=7314"
-  },
-  {
-   "company": "Elbit Systems",
-   "title": "Integration Engineer",
-   "location": "Center, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=7254"
-  },
-  {
-   "company": "Elbit Systems",
-   "title": "System Engineer",
-   "location": "Center, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=5696"
-  },
-  {
-   "company": "Elbit Systems",
-   "title": "\u05d4\u05e0\u05d3\u05e1\u05d0\u05d9.\u05ea \u05d0\u05dc\u05e7\u05d8\u05e8\u05d5\u05e0\u05d9\u05e7\u05d4",
-   "location": "South, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=5232"
-  },
-  {
-   "company": "Elbit Systems",
-   "title": "\u05de\u05d4\u05e0\u05d3\u05e1.\u05ea \u05d0\u05dc\u05e7\u05d8\u05e8\u05d5\u05e0\u05d9\u05e7\u05d4 \u05dc\u05e4\u05d9\u05ea\u05d5\u05d7 \u05d5\u05d4\u05e0\u05d3\u05e1\u05ea \u05d4\u05de\u05e9\u05da",
-   "location": "North, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=6934"
-  },
-  {
-   "company": "Elbit Systems",
-   "title": "\u05de\u05d4\u05e0\u05d3\u05e1.\u05ea \u05d0\u05d9\u05db\u05d5\u05ea",
-   "location": "Shfela, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=7234"
-  },
-  {
-   "company": "Elbit Systems",
-   "title": "Quantum Sensing & Communications Physicist",
-   "location": "Center, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=7075"
-  },
   {
    "company": "Elbit Systems",
    "title": "Junior QA Engineer",
@@ -4484,6 +4460,78 @@
    "title": "System Engineer",
    "location": "North, Israel",
    "url": "https://elbitsystemscareer.com/jobs/?keyword=7801"
+  },
+  {
+   "company": "Mobileye",
+   "title": "Deep Learning Algorithm Engineer \u2013 Sensing Group (Temporary Position)",
+   "location": "Jerusalem, Israel",
+   "url": "https://jobs.eu.lever.co/mobileye/a5f9e2a7-0642-4bfd-8d00-25730788a521"
+  },
+  {
+   "company": "Mobileye",
+   "title": "Deep Learning Algorithm Engineer \u2013 Sensing Group (Temporary Position)",
+   "location": "Ramat Gan, Israel",
+   "url": "https://jobs.eu.lever.co/mobileye/eb428a41-16a8-43b4-9ef9-6eea2153c974"
+  },
+  {
+   "company": "NVIDIA",
+   "title": "AI Engineering Platform Development Engineer",
+   "location": "Yokneam Ilit, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4497288991/"
+  },
+  {
+   "company": "OpticSolution",
+   "title": "RT Embedded Software Engineer",
+   "location": "Kfar Saba, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4495190011/"
+  },
+  {
+   "company": "ARAN Software",
+   "title": "Embedded Software Engineer",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4497615887/"
+  },
+  {
+   "company": "Yael Korentec Technologies",
+   "title": "System Test Engineer - Complex Systems",
+   "location": "Holon, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4497602725/"
+  },
+  {
+   "company": "United Nations in Micronesia",
+   "title": "QA Analyst",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4495192170/"
+  },
+  {
+   "company": "IFF",
+   "title": "\u05e8\u05e4\u05e8\u05e0\u05d8/\u05d9\u05ea \u05d0\u05d9\u05db\u05d5\u05ea",
+   "location": "Israel",
+   "url": "https://www.linkedin.com/jobs/view/4495190054/"
+  },
+  {
+   "company": "JobsSeek",
+   "title": "Quality Inspector",
+   "location": "Yad Binyamin, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4497282845/"
+  },
+  {
+   "company": "KLA",
+   "title": "Customer Success",
+   "location": "Migdal HaEmeq, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4487468759/"
+  },
+  {
+   "company": "Elbit Systems Israel",
+   "title": "System Engineer",
+   "location": "Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4495186352/"
+  },
+  {
+   "company": "Recruitx",
+   "title": "Process Engineer for Production Lines",
+   "location": "Afula, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4497601725/"
   }
  ],
  "subs": [],
