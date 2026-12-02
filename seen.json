@@ -2248,6 +2248,7 @@
   "LinkedIn:4496945005",
   "LinkedIn:4496945136",
   "LinkedIn:4496952764",
+  "LinkedIn:4496980162",
   "LinkedIn:4497023971",
   "LinkedIn:4497258302",
   "LinkedIn:4497282845",
@@ -2274,6 +2275,7 @@
   "LinkedIn:4497678281",
   "LinkedIn:4497681351",
   "LinkedIn:4497684550",
+  "LinkedIn:4497836397",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -3393,20 +3395,13 @@
   "Yael Group:26174",
   "Yael Group:26176"
  ],
- "fails": {},
+ "fails": {
+  "PTC": 1,
+  "Intel": 1,
+  "Red Hat": 1,
+  "Marvell": 1
+ },
  "matches": [
-  {
-   "company": "Marvell",
-   "title": "Design Verification- Intern",
-   "location": "Petah-Tikva / Israel",
-   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Petah-Tikva/Design-Verification--Intern_2604479"
-  },
-  {
-   "company": "Intent",
-   "title": "Founding Software Engineer \u2014 Robot Operations Platform",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4493430058/"
-  },
   {
    "company": "Alignerr",
    "title": "Software Engineer (AI Training)",
@@ -4594,6 +4589,18 @@
    "title": "Electronics Production & Soldering",
    "location": "Yehud Monosson, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4496945136/"
+  },
+  {
+   "company": "Pearson",
+   "title": "Quality Assurance Engineer",
+   "location": "Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496980162/"
+  },
+  {
+   "company": "One Systems",
+   "title": "Cobol Programmer",
+   "location": "Petah Tikva, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4497836397/"
   }
  ],
  "subs": [],
