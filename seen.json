@@ -3243,22 +3243,18 @@
   "Yael Group:26167",
   "Yael Group:26168",
   "Yael Group:26169",
-  "Yael Group:26171"
+  "Yael Group:26171",
+  "Yael Group:26174",
+  "Yael Group:26176"
  ],
  "fails": {
-  "LinkedIn": 21,
-  "PTC": 2,
-  "Intel": 2,
-  "Red Hat": 2,
-  "Marvell": 1
+  "LinkedIn": 22,
+  "PTC": 3,
+  "Intel": 3,
+  "Red Hat": 3,
+  "Marvell": 2
  },
  "matches": [
-  {
-   "company": "Elbit Systems",
-   "title": "Radar algorithms Engineer",
-   "location": "North, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=7014"
-  },
   {
    "company": "Elbit Systems",
    "title": "EMI Engineer",
@@ -4452,6 +4448,12 @@
    "title": "Junior System Integration Engineer",
    "location": "Kfar Saba",
    "url": "https://jobs.lever.co/parallelwireless/56786ab6-bdb3-41f2-b749-b77b7c834ef2"
+  },
+  {
+   "company": "Yael Group",
+   "title": "\u05de\u05e4\u05ea\u05d7/\u05ea \u05d0\u05d5\u05d8\u05d5\u05de\u05e6\u05d9\u05d4",
+   "location": "Israel",
+   "url": "https://yaelgroup.com/jobs/order/26176/"
   }
  ],
  "subs": [],
