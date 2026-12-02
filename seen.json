@@ -2653,6 +2653,7 @@
   "NICE:5056507101",
   "NICE:5056728101",
   "NICE:5056730101",
+  "NICE:5056883101",
   "Next Insurance:41330317312",
   "Next Insurance:41890451264",
   "Next Insurance:41890451712",
@@ -2830,10 +2831,12 @@
   "Nvidia:893398847910",
   "Nvidia:893398874156",
   "Nvidia:893398881522",
+  "Nvidia:893398927060",
   "Nvidia:893398949700",
   "Nvidia:893398949980",
   "Nvidia:893398952654",
   "Nvidia:893398955700",
+  "Nvidia:893398955982",
   "Nvidia:893398956631",
   "Nvidia:893398957421",
   "Nvidia:893398976125",
@@ -3269,11 +3272,10 @@
   "Yael Group:26176"
  ],
  "fails": {
-  "LinkedIn": 30,
-  "Intel": 11,
-  "PTC": 6,
-  "Red Hat": 6,
-  "Marvell": 1
+  "LinkedIn": 31,
+  "PTC": 7,
+  "Red Hat": 7,
+  "Marvell": 2
  },
  "matches": [
   {
