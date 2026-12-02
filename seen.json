@@ -1910,6 +1910,7 @@
   "LinkedIn:4494858786",
   "LinkedIn:4494864390",
   "LinkedIn:4494866097",
+  "LinkedIn:4494866495",
   "LinkedIn:4494872700",
   "LinkedIn:4494877445",
   "LinkedIn:4494890366",
@@ -3331,19 +3332,10 @@
   "Yael Group:26176"
  ],
  "fails": {
-  "PTC": 15,
-  "Intel": 6,
-  "Red Hat": 4,
-  "Marvell": 2,
-  "Yael Group": 1
+  "PTC": 16,
+  "Intel": 7
  },
  "matches": [
-  {
-   "company": "Elbit Systems",
-   "title": "Junior QA Engineer",
-   "location": "Sharon, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=6596"
-  },
   {
    "company": "Elbit Systems",
    "title": "Control and Algorithmics Engineer",
@@ -4537,6 +4529,12 @@
    "title": "Process Engineer for Production Lines",
    "location": "Afula, North District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4497601725/"
+  },
+  {
+   "company": "Ubiqam",
+   "title": "Junior Software Engineer",
+   "location": "Petah Tikva, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4494866495/"
   }
  ],
  "subs": [],
