@@ -1316,6 +1316,7 @@
   "LinkedIn:4489495551",
   "LinkedIn:4489550828",
   "LinkedIn:4489575829",
+  "LinkedIn:4489603357",
   "LinkedIn:4489611119",
   "LinkedIn:4489635459",
   "LinkedIn:4489647081",
@@ -2135,6 +2136,7 @@
   "LinkedIn:4496651675",
   "LinkedIn:4496652091",
   "LinkedIn:4496656519",
+  "LinkedIn:4496661793",
   "LinkedIn:4496702469",
   "LinkedIn:4496702526",
   "LinkedIn:4496704380",
@@ -2151,6 +2153,8 @@
   "LinkedIn:4496740520",
   "LinkedIn:4496748392",
   "LinkedIn:4496754379",
+  "LinkedIn:4496755600",
+  "LinkedIn:4496756715",
   "LinkedIn:4496757395",
   "LinkedIn:4496757873",
   "LinkedIn:4496760155",
@@ -2158,6 +2162,7 @@
   "LinkedIn:4496775301",
   "LinkedIn:4496776758",
   "LinkedIn:4497023971",
+  "LinkedIn:4497258302",
   "Marvell:2603477",
   "Marvell:2604479",
   "Marvell:2604486",
@@ -3235,25 +3240,10 @@
   "Yael Group:26171"
  ],
  "fails": {
-  "LinkedIn": 8,
-  "PTC": 6,
-  "Marvell": 5,
-  "Intel": 4,
-  "Red Hat": 2
+  "PTC": 7,
+  "Intel": 5
  },
  "matches": [
-  {
-   "company": "Elbit Systems",
-   "title": "PMO JUNIOR",
-   "location": "Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=7373"
-  },
-  {
-   "company": "Elbit Systems",
-   "title": "Integration and Testing Engineer",
-   "location": "Sharon, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=4258"
-  },
   {
    "company": "Elbit Systems",
    "title": "System Engineer for development of advanced Helmet-Mounted Systems",
@@ -4441,6 +4431,18 @@
    "title": "\u05de\u05e4\u05ea\u05d7/\u05ea cobol cics",
    "location": "Israel",
    "url": "https://yaelgroup.com/jobs/order/26169/"
+  },
+  {
+   "company": "Confidential",
+   "title": "ERP Developer (Priority ERP)",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496661793/"
+  },
+  {
+   "company": "Elad Software Systems",
+   "title": "Digital Systems Analyst (1008518)",
+   "location": "Rishon LeZion, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496755600/"
   }
  ],
  "subs": [],
