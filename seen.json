@@ -3387,9 +3387,10 @@
   "Yael Group:26176"
  ],
  "fails": {
-  "PTC": 13,
-  "Marvell": 3,
-  "Intel": 1
+  "Marvell": 4,
+  "Red Hat": 1,
+  "Yael Group": 1,
+  "LinkedIn": 1
  },
  "matches": [
   {
