@@ -631,6 +631,7 @@
   "LinkedIn:4454456244",
   "LinkedIn:4454999709",
   "LinkedIn:4455178923",
+  "LinkedIn:4455281368",
   "LinkedIn:4455302163",
   "LinkedIn:4455771383",
   "LinkedIn:4455778878",
@@ -1238,6 +1239,7 @@
   "LinkedIn:4488657808",
   "LinkedIn:4488662607",
   "LinkedIn:4488663545",
+  "LinkedIn:4488676704",
   "LinkedIn:4488680378",
   "LinkedIn:4488687848",
   "LinkedIn:4488688141",
@@ -1998,6 +2000,7 @@
   "LinkedIn:4495190011",
   "LinkedIn:4495190054",
   "LinkedIn:4495190090",
+  "LinkedIn:4495190610",
   "LinkedIn:4495192170",
   "LinkedIn:4495193213",
   "LinkedIn:4495194379",
@@ -2713,6 +2716,7 @@
   "NICE:5047921101",
   "NICE:5047930101",
   "NICE:5047936101",
+  "NICE:5048660101",
   "NICE:5048686101",
   "NICE:5049381101",
   "NICE:5049383101",
@@ -2765,6 +2769,7 @@
   "Nvidia:893393945967",
   "Nvidia:893394618554",
   "Nvidia:893394742934",
+  "Nvidia:893395089636",
   "Nvidia:893395092939",
   "Nvidia:893395170451",
   "Nvidia:893395478487",
@@ -3352,19 +3357,12 @@
   "Yael Group:26176"
  ],
  "fails": {
-  "Red Hat": 5,
-  "Marvell": 3,
-  "PTC": 2,
-  "Intel": 2,
-  "Yael Group": 1
+  "Red Hat": 6,
+  "Marvell": 4,
+  "PTC": 3,
+  "Intel": 3
  },
  "matches": [
-  {
-   "company": "Elbit Systems",
-   "title": "\u05d4\u05e0\u05d3\u05e1\u05d0\u05d9.\u05ea \u05dc\u05ea\u05d7\u05d6\u05d5\u05e7\u05ea \u05de\u05ea\u05e7\u05e0\u05d9 \u05d1\u05d3\u05d9\u05e7\u05d4",
-   "location": "Shfela, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=6954"
-  },
   {
    "company": "Elbit Systems",
    "title": "\u05de\u05d4\u05e0\u05d3\u05e1.\u05ea \u05dc\u05e4\u05d9\u05ea\u05d5\u05d7 \u05de\u05ea\u05e7\u05e0\u05d9 \u05d1\u05d3\u05d9\u05e7\u05d4",
@@ -4558,6 +4556,12 @@
    "title": "Software Verification Engineer, DOCA",
    "location": "Yokneam Ilit, North District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4497601325/"
+  },
+  {
+   "company": "QSphera",
+   "title": "Quantum Algorithm Developer",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4495190610/"
   }
  ],
  "subs": [],
