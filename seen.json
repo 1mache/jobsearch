@@ -437,7 +437,9 @@
   "LinkedIn:4406255122",
   "LinkedIn:4406445309",
   "LinkedIn:4406552476",
+  "LinkedIn:4406741530",
   "LinkedIn:4406755476",
+  "LinkedIn:4406762510",
   "LinkedIn:4406764072",
   "LinkedIn:4406926160",
   "LinkedIn:4407113489",
@@ -632,6 +634,7 @@
   "LinkedIn:4454437443",
   "LinkedIn:4454456244",
   "LinkedIn:4454999709",
+  "LinkedIn:4455178820",
   "LinkedIn:4455178923",
   "LinkedIn:4455281368",
   "LinkedIn:4455302163",
@@ -843,6 +846,7 @@
   "LinkedIn:4475956273",
   "LinkedIn:4475960874",
   "LinkedIn:4475961416",
+  "LinkedIn:4476192181",
   "LinkedIn:4476223729",
   "LinkedIn:4476236358",
   "LinkedIn:4476237284",
@@ -1197,6 +1201,7 @@
   "LinkedIn:4487815335",
   "LinkedIn:4487820107",
   "LinkedIn:4487837939",
+  "LinkedIn:4487859733",
   "LinkedIn:4487888951",
   "LinkedIn:4487907726",
   "LinkedIn:4487911457",
@@ -1379,6 +1384,7 @@
   "LinkedIn:4489887925",
   "LinkedIn:4489891808",
   "LinkedIn:4489907717",
+  "LinkedIn:4489915993",
   "LinkedIn:4489916564",
   "LinkedIn:4489928066",
   "LinkedIn:4489940405",
@@ -2253,6 +2259,9 @@
   "LinkedIn:4497641520",
   "LinkedIn:4497643362",
   "LinkedIn:4497656150",
+  "LinkedIn:4497664802",
+  "LinkedIn:4497678281",
+  "LinkedIn:4497681351",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -3372,29 +3381,12 @@
   "Yael Group:26176"
  ],
  "fails": {
-  "PTC": 10,
-  "Intel": 10,
-  "LinkedIn": 1
+  "PTC": 11,
+  "Intel": 11,
+  "Red Hat": 1,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Marvell",
-   "title": "Design Verification - Intern",
-   "location": "Yokneam / Israel",
-   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Yokneam/Design-Verification---Intern_2604487"
-  },
-  {
-   "company": "Marvell",
-   "title": "AI research intern",
-   "location": "Petah-Tikva / Israel",
-   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Petah-Tikva/AI-research-intern_2605267"
-  },
-  {
-   "company": "Marvell",
-   "title": "Physical Design Intern",
-   "location": "Yokneam / Israel",
-   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Yokneam/Physical-Design-Intern_2604557"
-  },
   {
    "company": "Marvell",
    "title": "Legal Intern",
@@ -4576,6 +4568,24 @@
    "title": "Signal Integrity Intern",
    "location": "Yokneam / Israel",
    "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Yokneam/Signal-Integrity-Intern_2604465"
+  },
+  {
+   "company": "Teva Pharmaceuticals",
+   "title": "\u05e8\u05d5\u05e7\u05d7/\u05ea \u05d4\u05d1\u05d8\u05d7\u05ea \u05d0\u05d9\u05db\u05d5\u05ea",
+   "location": "Shoham, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4497664802/"
+  },
+  {
+   "company": "Vishay Intertechnology, Inc.",
+   "title": "System Analyst",
+   "location": "Dimona, South District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4489915993/"
+  },
+  {
+   "company": "Wiz (a Google Company)",
+   "title": "Technical Product Associate",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4406762510/"
   }
  ],
  "subs": [],
