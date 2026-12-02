@@ -696,6 +696,7 @@
   "LinkedIn:4461950164",
   "LinkedIn:4462149670",
   "LinkedIn:4462200918",
+  "LinkedIn:4462214715",
   "LinkedIn:4462409011",
   "LinkedIn:4462601216",
   "LinkedIn:4462722022",
@@ -800,6 +801,7 @@
   "LinkedIn:4471500600",
   "LinkedIn:4471748181",
   "LinkedIn:4471780247",
+  "LinkedIn:4471917135",
   "LinkedIn:4471927071",
   "LinkedIn:4471962923",
   "LinkedIn:4472171070",
@@ -1983,6 +1985,7 @@
   "LinkedIn:4495077898",
   "LinkedIn:4495094340",
   "LinkedIn:4495095335",
+  "LinkedIn:4495134897",
   "LinkedIn:4495145906",
   "LinkedIn:4495148965",
   "LinkedIn:4495158872",
@@ -2223,6 +2226,7 @@
   "LinkedIn:4496776758",
   "LinkedIn:4496906648",
   "LinkedIn:4496912543",
+  "LinkedIn:4496917541",
   "LinkedIn:4496924165",
   "LinkedIn:4497023971",
   "LinkedIn:4497258302",
@@ -2247,6 +2251,7 @@
   "LinkedIn:4497643362",
   "LinkedIn:4497656150",
   "Marvell:2603477",
+  "Marvell:2604465",
   "Marvell:2604479",
   "Marvell:2604486",
   "Marvell:2604487",
@@ -3364,18 +3369,10 @@
   "Yael Group:26176"
  ],
  "fails": {
-  "Red Hat": 8,
-  "Marvell": 6,
-  "PTC": 5,
-  "Intel": 5
+  "PTC": 6,
+  "Intel": 6
  },
  "matches": [
-  {
-   "company": "Elbit Systems",
-   "title": "\u05de\u05d4\u05e0\u05d3\u05e1.\u05ea \u05dc\u05e4\u05d9\u05ea\u05d5\u05d7 \u05de\u05ea\u05e7\u05e0\u05d9 \u05d1\u05d3\u05d9\u05e7\u05d4",
-   "location": "Shfela, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=6957"
-  },
   {
    "company": "Marvell",
    "title": "Design Verification - Intern",
@@ -4569,6 +4566,12 @@
    "title": "Quantum Algorithm Developer",
    "location": "Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4495190610/"
+  },
+  {
+   "company": "Marvell",
+   "title": "Signal Integrity Intern",
+   "location": "Yokneam / Israel",
+   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Yokneam/Signal-Integrity-Intern_2604465"
   }
  ],
  "subs": [],
