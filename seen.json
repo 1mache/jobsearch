@@ -1357,6 +1357,7 @@
   "LinkedIn:4489575829",
   "LinkedIn:4489603357",
   "LinkedIn:4489611119",
+  "LinkedIn:4489631432",
   "LinkedIn:4489633612",
   "LinkedIn:4489635459",
   "LinkedIn:4489647081",
@@ -2238,6 +2239,8 @@
   "LinkedIn:4496912543",
   "LinkedIn:4496917541",
   "LinkedIn:4496924165",
+  "LinkedIn:4496933509",
+  "LinkedIn:4496941154",
   "LinkedIn:4496945005",
   "LinkedIn:4497023971",
   "LinkedIn:4497258302",
@@ -2264,6 +2267,7 @@
   "LinkedIn:4497664802",
   "LinkedIn:4497678281",
   "LinkedIn:4497681351",
+  "LinkedIn:4497684550",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -3383,17 +3387,11 @@
   "Yael Group:26176"
  ],
  "fails": {
-  "PTC": 12,
-  "Red Hat": 2,
-  "Marvell": 2
+  "PTC": 13,
+  "Marvell": 3,
+  "Intel": 1
  },
  "matches": [
-  {
-   "company": "Marvell",
-   "title": "Legal Intern",
-   "location": "Yokneam / Israel",
-   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Yokneam/Legal-Intern_2605116"
-  },
   {
    "company": "Marvell",
    "title": "Design Verification- Intern",
@@ -4587,6 +4585,12 @@
    "title": "Technical Product Associate",
    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4406762510/"
+  },
+  {
+   "company": "Kobre & Kim",
+   "title": "AI Engineer",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496941154/"
   }
  ],
  "subs": [],
