@@ -3063,6 +3063,7 @@
   "Parallel Wireless:4aaccda6-54ea-4fc2-94a4-a7c20e6b0237",
   "Parallel Wireless:4b85a0b7-6f75-4957-a38f-349dc556df53",
   "Parallel Wireless:4c12fa4a-088d-4ecb-977b-67ff5728bd82",
+  "Parallel Wireless:56786ab6-bdb3-41f2-b749-b77b7c834ef2",
   "Parallel Wireless:56af52d1-74de-4510-b2ff-26f57d32c65c",
   "Parallel Wireless:5c55c6d5-6e4e-4c4a-9be6-f32fd2ab2100",
   "Parallel Wireless:5dc6fa5f-31f7-4366-8d47-01064c0e66ad",
@@ -3242,17 +3243,13 @@
   "Yael Group:26171"
  ],
  "fails": {
-  "LinkedIn": 16,
-  "Intel": 7,
-  "Red Hat": 4
+  "LinkedIn": 17,
+  "Intel": 8,
+  "Red Hat": 5,
+  "PTC": 1,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Elbit Systems",
-   "title": "System Engineer for development of advanced Helmet-Mounted Systems",
-   "location": "North, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=7040"
-  },
   {
    "company": "Elbit Systems",
    "title": "Radar algorithms Engineer",
@@ -4446,6 +4443,12 @@
    "title": "Digital Systems Analyst (1008518)",
    "location": "Rishon LeZion, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4496755600/"
+  },
+  {
+   "company": "Parallel Wireless",
+   "title": "Junior System Integration Engineer",
+   "location": "Kfar Saba",
+   "url": "https://jobs.lever.co/parallelwireless/56786ab6-bdb3-41f2-b749-b77b7c834ef2"
   }
  ],
  "subs": [],
