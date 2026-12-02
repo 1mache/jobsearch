@@ -399,6 +399,7 @@
   "LinkedIn:4377360770",
   "LinkedIn:4377757429",
   "LinkedIn:4377852936",
+  "LinkedIn:4377874010",
   "LinkedIn:4378001180",
   "LinkedIn:4383679990",
   "LinkedIn:4388067942",
@@ -616,6 +617,7 @@
   "LinkedIn:4452467262",
   "LinkedIn:4452468397",
   "LinkedIn:4452923691",
+  "LinkedIn:4453083556",
   "LinkedIn:4453202256",
   "LinkedIn:4453278549",
   "LinkedIn:4453419569",
@@ -933,6 +935,7 @@
   "LinkedIn:4480228500",
   "LinkedIn:4480247899",
   "LinkedIn:4480500976",
+  "LinkedIn:4480715258",
   "LinkedIn:4480746139",
   "LinkedIn:4480748150",
   "LinkedIn:4480785807",
@@ -955,6 +958,7 @@
   "LinkedIn:4481633363",
   "LinkedIn:4481635320",
   "LinkedIn:4481703110",
+  "LinkedIn:4481714226",
   "LinkedIn:4481735495",
   "LinkedIn:4482152132",
   "LinkedIn:4482443329",
@@ -1155,6 +1159,7 @@
   "LinkedIn:4487468759",
   "LinkedIn:4487470296",
   "LinkedIn:4487482063",
+  "LinkedIn:4487493045",
   "LinkedIn:4487508973",
   "LinkedIn:4487589846",
   "LinkedIn:4487635696",
@@ -1988,6 +1993,7 @@
   "LinkedIn:4495190090",
   "LinkedIn:4495192170",
   "LinkedIn:4495193213",
+  "LinkedIn:4495195364",
   "LinkedIn:4495214538",
   "LinkedIn:4495257943",
   "LinkedIn:4495259927",
@@ -2199,6 +2205,7 @@
   "LinkedIn:4496768365",
   "LinkedIn:4496775301",
   "LinkedIn:4496776758",
+  "LinkedIn:4496906648",
   "LinkedIn:4497023971",
   "LinkedIn:4497258302",
   "LinkedIn:4497282845",
@@ -2217,6 +2224,8 @@
   "LinkedIn:4497621339",
   "LinkedIn:4497626466",
   "LinkedIn:4497630086",
+  "LinkedIn:4497641520",
+  "LinkedIn:4497643362",
   "Marvell:2603477",
   "Marvell:2604479",
   "Marvell:2604486",
@@ -3332,16 +3341,12 @@
   "Yael Group:26176"
  ],
  "fails": {
-  "PTC": 16,
-  "Intel": 7
+  "PTC": 17,
+  "Intel": 8,
+  "Red Hat": 1,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Elbit Systems",
-   "title": "Control and Algorithmics Engineer",
-   "location": "North, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=6065"
-  },
   {
    "company": "Elbit Systems",
    "title": "Field Engineering and Integration",
@@ -4535,6 +4540,12 @@
    "title": "Junior Software Engineer",
    "location": "Petah Tikva, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4494866495/"
+  },
+  {
+   "company": "Elad Software Systems",
+   "title": "Databricks Developer (1008524)",
+   "location": "Yavne, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4497641520/"
   }
  ],
  "subs": [],
