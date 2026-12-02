@@ -293,6 +293,7 @@
   "Elbit Systems:21263",
   "Elbit Systems:21265",
   "Elbit Systems:21269",
+  "Elbit Systems:21273",
   "Infinidat:17.476",
   "Infinidat:17.D69",
   "Infinidat:32.D60",
@@ -2273,6 +2274,7 @@
   "Matrix:fpa",
   "Matrix:hd-%d7%a2%d7%99%d7%a8%d7%99%d7%99%d7%aa-%d7%99%d7%94%d7%95%d7%93",
   "Matrix:it-finance-project-manager",
+  "Matrix:it-support-specialist",
   "Matrix:mlops-%d7%91%d7%aa%d7%a2%d7%a9%d7%99%d7%99%d7%94-%d7%91%d7%99%d7%98%d7%97%d7%95%d7%a0%d7%99%d7%aa-%d7%9e%d7%95%d7%91%d7%99%d7%9c%d7%94",
   "Matrix:pmo-%d7%aa%d7%a7%d7%9f-%d7%96%d7%9e%d7%a0%d7%99",
   "Matrix:senior-cloud-devops-engineer-google-cloud-gcp",
@@ -3272,18 +3274,14 @@
   "Yael Group:26176"
  ],
  "fails": {
-  "LinkedIn": 31,
-  "PTC": 7,
-  "Red Hat": 7,
-  "Marvell": 2
+  "LinkedIn": 32,
+  "PTC": 8,
+  "Red Hat": 8,
+  "Marvell": 3,
+  "Intel": 1,
+  "Yael Group": 1
  },
  "matches": [
-  {
-   "company": "Elbit Systems",
-   "title": "Junior Electrical Design Engineer",
-   "location": "North, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=6923"
-  },
   {
    "company": "Elbit Systems",
    "title": "\u05de\u05d4\u05e0\u05d3\u05e1.\u05ea \u05d7\u05d5\u05de\u05e8\u05d4 \u05dc\u05e6\u05d1\u05d3\u05d9\u05dd",
@@ -4477,6 +4475,12 @@
    "title": "\u05d3\u05e8\u05d5\u05e9/\u05d4 \u05d0\u05d9\u05e9/\u05d0\u05e9\u05ea \u05ea\u05de\u05d9\u05db\u05d4 \u05d5\u05e1\u05d9\u05d5\u05e2 \u05d8\u05db\u05e0\u05d9 \u2013 \u05ea\u05dc \u05d0\u05d1\u05d9\u05d1",
    "location": "Israel",
    "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%90%d7%99%d7%a9%d7%90%d7%a9%d7%aa-%d7%aa%d7%9e%d7%99%d7%9b%d7%94-%d7%95%d7%a1%d7%99%d7%95%d7%a2-%d7%98%d7%9b%d7%a0%d7%99-%e2%80%93-%d7%aa%d7%9c-%d7%90%d7%91%d7%99/"
+  },
+  {
+   "company": "Elbit Systems",
+   "title": "System Engineer",
+   "location": "North, Israel",
+   "url": "https://elbitsystemscareer.com/jobs/?keyword=7801"
   }
  ],
  "subs": [],
