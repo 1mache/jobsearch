@@ -891,6 +891,7 @@
   "LinkedIn:4478532405",
   "LinkedIn:4478540064",
   "LinkedIn:4478568501",
+  "LinkedIn:4478603131",
   "LinkedIn:4478696542",
   "LinkedIn:4478763967",
   "LinkedIn:4478817543",
@@ -1185,6 +1186,7 @@
   "LinkedIn:4487800023",
   "LinkedIn:4487801223",
   "LinkedIn:4487806082",
+  "LinkedIn:4487815335",
   "LinkedIn:4487820107",
   "LinkedIn:4487837939",
   "LinkedIn:4487888951",
@@ -1213,6 +1215,7 @@
   "LinkedIn:4488305314",
   "LinkedIn:4488306122",
   "LinkedIn:4488311119",
+  "LinkedIn:4488361720",
   "LinkedIn:4488372521",
   "LinkedIn:4488378725",
   "LinkedIn:4488381492",
@@ -1237,6 +1240,7 @@
   "LinkedIn:4488680378",
   "LinkedIn:4488687848",
   "LinkedIn:4488688141",
+  "LinkedIn:4488690137",
   "LinkedIn:4488691141",
   "LinkedIn:4488728620",
   "LinkedIn:4488757935",
@@ -1338,6 +1342,7 @@
   "LinkedIn:4489575829",
   "LinkedIn:4489603357",
   "LinkedIn:4489611119",
+  "LinkedIn:4489633612",
   "LinkedIn:4489635459",
   "LinkedIn:4489647081",
   "LinkedIn:4489696992",
@@ -1973,6 +1978,7 @@
   "LinkedIn:4495094340",
   "LinkedIn:4495095335",
   "LinkedIn:4495145906",
+  "LinkedIn:4495148965",
   "LinkedIn:4495158872",
   "LinkedIn:4495159590",
   "LinkedIn:4495163364",
@@ -1993,6 +1999,7 @@
   "LinkedIn:4495190090",
   "LinkedIn:4495192170",
   "LinkedIn:4495193213",
+  "LinkedIn:4495194379",
   "LinkedIn:4495195364",
   "LinkedIn:4495214538",
   "LinkedIn:4495257943",
@@ -2206,12 +2213,14 @@
   "LinkedIn:4496775301",
   "LinkedIn:4496776758",
   "LinkedIn:4496906648",
+  "LinkedIn:4496912543",
   "LinkedIn:4497023971",
   "LinkedIn:4497258302",
   "LinkedIn:4497282845",
   "LinkedIn:4497288991",
   "LinkedIn:4497291975",
   "LinkedIn:4497294896",
+  "LinkedIn:4497601325",
   "LinkedIn:4497601725",
   "LinkedIn:4497602725",
   "LinkedIn:4497605447",
@@ -2348,6 +2357,7 @@
   "Mobileye:0540e217-a692-4847-8c81-46d1c9c02c6e",
   "Mobileye:055a3a86-a6d4-42ae-a09c-8adb41c5b383",
   "Mobileye:0568658c-174c-43ff-86c8-7a42202cbd8f",
+  "Mobileye:06289ebe-d521-4dcd-81a8-a1b388367ecd",
   "Mobileye:0786ba33-80e3-4c34-a25f-44b4c5d49723",
   "Mobileye:08dcd65b-5888-4972-98fb-a4759692a056",
   "Mobileye:0a1d7baf-bfbe-466a-b12b-05ca3936108c",
@@ -3341,24 +3351,9 @@
   "Yael Group:26176"
  ],
  "fails": {
-  "PTC": 17,
-  "Intel": 8,
-  "Red Hat": 1,
-  "Marvell": 1
+  "Red Hat": 2
  },
  "matches": [
-  {
-   "company": "Elbit Systems",
-   "title": "Field Engineering and Integration",
-   "location": "North, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=3502"
-  },
-  {
-   "company": "Elbit Systems",
-   "title": "Analysis Engineer",
-   "location": "Shfela, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=6950"
-  },
   {
    "company": "Elbit Systems",
    "title": "\u05d4\u05e0\u05d3\u05e1\u05d0\u05d9.\u05ea \u05dc\u05ea\u05d7\u05d6\u05d5\u05e7\u05ea \u05de\u05ea\u05e7\u05e0\u05d9 \u05d1\u05d3\u05d9\u05e7\u05d4",
@@ -4546,6 +4541,18 @@
    "title": "Databricks Developer (1008524)",
    "location": "Yavne, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4497641520/"
+  },
+  {
+   "company": "Mobileye",
+   "title": "Control Algorithms Engineer",
+   "location": "Ramat Gan, Israel",
+   "url": "https://jobs.eu.lever.co/mobileye/06289ebe-d521-4dcd-81a8-a1b388367ecd"
+  },
+  {
+   "company": "NVIDIA",
+   "title": "Software Verification Engineer, DOCA",
+   "location": "Yokneam Ilit, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4497601325/"
   }
  ],
  "subs": [],
