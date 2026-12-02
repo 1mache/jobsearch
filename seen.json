@@ -2246,6 +2246,8 @@
   "LinkedIn:4496939212",
   "LinkedIn:4496941154",
   "LinkedIn:4496945005",
+  "LinkedIn:4496945136",
+  "LinkedIn:4496952764",
   "LinkedIn:4497023971",
   "LinkedIn:4497258302",
   "LinkedIn:4497282845",
@@ -3391,18 +3393,11 @@
   "Yael Group:26176"
  ],
  "fails": {
-  "PTC": 13,
-  "Intel": 3,
-  "Red Hat": 3,
-  "LinkedIn": 3
+  "PTC": 14,
+  "Intel": 4,
+  "Red Hat": 4
  },
  "matches": [
-  {
-   "company": "Marvell",
-   "title": "Design Verification- Intern",
-   "location": "IL - Petah Tikva / Israel",
-   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/IL---Petah-Tikva/Design-Verification--Intern_2604486"
-  },
   {
    "company": "Marvell",
    "title": "Design Verification- Intern",
@@ -4596,6 +4591,12 @@
    "title": "AI Engineer",
    "location": "Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4496941154/"
+  },
+  {
+   "company": "Allpha Innovation",
+   "title": "Electronics Production & Soldering",
+   "location": "Yehud Monosson, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496945136/"
   }
  ],
  "subs": [],
