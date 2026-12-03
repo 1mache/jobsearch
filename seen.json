@@ -2027,6 +2027,7 @@
   "LinkedIn:4495191458",
   "LinkedIn:4495192170",
   "LinkedIn:4495193213",
+  "LinkedIn:4495194072",
   "LinkedIn:4495194379",
   "LinkedIn:4495195364",
   "LinkedIn:4495198663",
@@ -2064,8 +2065,11 @@
   "LinkedIn:4495399521",
   "LinkedIn:4495407168",
   "LinkedIn:4495427018",
+  "LinkedIn:4495453963",
   "LinkedIn:4495457771",
   "LinkedIn:4495463765",
+  "LinkedIn:4495465998",
+  "LinkedIn:4495470815",
   "LinkedIn:4495472427",
   "LinkedIn:4495473506",
   "LinkedIn:4495473584",
@@ -3439,16 +3443,12 @@
   "Yael Group:26190"
  ],
  "fails": {
-  "Red Hat": 3,
-  "LinkedIn": 2
+  "Red Hat": 4,
+  "PTC": 1,
+  "Intel": 1,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Matrix",
-   "title": "\u05de\u05e4\u05ea\u05d7/\u05ea Backend \u05de\u05e0\u05d5\u05e1\u05d4 \u05dc\u05e1\u05d1\u05d9\u05d1\u05ea SAP S/4HANA",
-   "location": "Israel",
-   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%9e%d7%a4%d7%aa%d7%97%d7%aa-backend-%d7%9e%d7%a0%d7%95%d7%a1%d7%94-%d7%9c%d7%a1%d7%91%d7%99%d7%91%d7%aa-sap-s4hana/"
-  },
   {
    "company": "Matrix",
    "title": "\u05dc\u05d0\u05e8\u05d2\u05d5\u05df \u05de\u05d5\u05d1\u05d9\u05dc \u05d3\u05e8\u05d5\u05e9/\u05d4 AI Agent Maker/ AI Engineer",
@@ -4642,6 +4642,12 @@
    "title": "\u05d3\u05e8\u05d5\u05e9/\u05d4 \u05de\u05e4\u05ea\u05d7/\u05ea SAP ABAP Backend (S/4HANA)",
    "location": "Israel",
    "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%a4%d7%aa%d7%97%d7%aa-sap-abap-backend-s4hana/"
+  },
+  {
+   "company": "SQLink Group",
+   "title": "Electronics Practical Engineer",
+   "location": "North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4495453963/"
   }
  ],
  "subs": [],
