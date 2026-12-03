@@ -3230,6 +3230,7 @@
   "Parallel Wireless:6c60e083-03aa-4aa4-b1c4-5c864bc2732e",
   "Parallel Wireless:6cff4d29-c565-4327-a1bf-5923a95da80a",
   "Parallel Wireless:73443969-f834-4d5f-bc2f-f85ac6af4dbe",
+  "Parallel Wireless:77a3d8f3-8349-447a-bcdc-00826f26b96e",
   "Parallel Wireless:7e92b706-6a78-4cd6-81ae-08876cbdd4cc",
   "Parallel Wireless:84baf403-8a9b-474f-b889-81c5397c6fe1",
   "Parallel Wireless:870976cd-2100-47c6-af9b-6fa347073189",
@@ -3403,9 +3404,10 @@
   "Yael Group:26183"
  ],
  "fails": {
-  "LinkedIn": 8,
-  "Intel": 1,
-  "Red Hat": 1
+  "LinkedIn": 9,
+  "Intel": 2,
+  "PTC": 1,
+  "Marvell": 1
  },
  "matches": [
   {
