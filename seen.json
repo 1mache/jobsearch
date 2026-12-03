@@ -328,6 +328,7 @@
   "Intel:JR0285891",
   "Intel:JR0286006",
   "Intel:JR0287165",
+  "Intel:JR0287282",
   "Intel:JR0287310",
   "Intel:JR0287497",
   "Intel:JR0287498",
@@ -2814,6 +2815,7 @@
   "Nvidia:893391708161",
   "Nvidia:893391945660",
   "Nvidia:893391949021",
+  "Nvidia:893392054624",
   "Nvidia:893392351888",
   "Nvidia:893392491432",
   "Nvidia:893392884086",
@@ -3421,9 +3423,8 @@
   "Yael Group:26184"
  ],
  "fails": {
-  "PTC": 8,
-  "Intel": 5,
-  "Marvell": 3
+  "PTC": 9,
+  "LinkedIn": 1
  },
  "matches": [
   {
