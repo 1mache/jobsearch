@@ -2058,6 +2058,7 @@
   "LinkedIn:4495399521",
   "LinkedIn:4495407168",
   "LinkedIn:4495427018",
+  "LinkedIn:4495457771",
   "LinkedIn:4495501047",
   "LinkedIn:4495503022",
   "LinkedIn:4495506281",
@@ -2251,6 +2252,8 @@
   "LinkedIn:4496980162",
   "LinkedIn:4496988172",
   "LinkedIn:4497023971",
+  "LinkedIn:4497115648",
+  "LinkedIn:4497119388",
   "LinkedIn:4497258302",
   "LinkedIn:4497282845",
   "LinkedIn:4497288991",
@@ -2279,6 +2282,11 @@
   "LinkedIn:4497836397",
   "LinkedIn:4497844433",
   "LinkedIn:4497855210",
+  "LinkedIn:4497884742",
+  "LinkedIn:4497895942",
+  "LinkedIn:4498111179",
+  "LinkedIn:4498112496",
+  "LinkedIn:4498130087",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -3404,25 +3412,11 @@
   "Yael Group:26183"
  ],
  "fails": {
-  "LinkedIn": 13,
-  "Intel": 6,
-  "PTC": 2,
-  "Marvell": 2,
-  "Red Hat": 1
+  "PTC": 3,
+  "Marvell": 3,
+  "Red Hat": 2
  },
  "matches": [
-  {
-   "company": "Alignerr",
-   "title": "Software Engineer (AI Training)",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4494470711/"
-  },
-  {
-   "company": "Matrix",
-   "title": "\u05de\u05d9\u05d9\u05e9\u05de\u05d9/\u05d5\u05ea SAP",
-   "location": "Israel",
-   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%9e%d7%99%d7%99%d7%a9%d7%9e%d7%99%d7%95%d7%aa-sap/"
-  },
   {
    "company": "Matrix",
    "title": "\u05e8\u05db\u05d6/\u05ea \u05d2\u05d9\u05d5\u05e1 \u05d8\u05db\u05e0\u05d5\u05dc\u05d5\u05d2\u05d9 \u05dc\u05d7\u05d8\u05d9\u05d1\u05ea \u05d4 R&D \u05d1\u05de\u05d8\u05e8\u05d9\u05e7\u05e1",
@@ -4610,6 +4604,18 @@
    "title": "Cobol Programmer",
    "location": "Petah Tikva, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4497836397/"
+  },
+  {
+   "company": "INGIMA",
+   "title": "QA Engineer \u2013 Web & Mobile (5516)",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4498130087/"
+  },
+  {
+   "company": "Alignerr",
+   "title": "Software Engineer (AI Training)",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4497884742/"
   }
  ],
  "subs": [],
