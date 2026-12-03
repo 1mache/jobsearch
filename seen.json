@@ -2406,6 +2406,7 @@
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-ai-project-implementation-coordinator",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-cloud-platform-engineer",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-devops-engineer-azure-kubernetes",
+  "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%99%d7%9d%d7%95%d7%aa-%d7%9e%d7%a4%d7%aa%d7%97%d7%99%d7%95%d7%aa-sap-abap",
   "Matrix:%d7%97%d7%95%d7%a7%d7%a8%d7%aa-%d7%a1%d7%99%d7%99%d7%91%d7%a8-%d7%9c%d7%9e%d7%a9%d7%a8%d7%94-%d7%91%d7%99%d7%a8%d7%95%d7%a9%d7%9c%d7%99%d7%9d",
   "Matrix:%d7%98%d7%9b%d7%a0%d7%90%d7%99%d7%aa-%d7%9e%d7%97%d7%a9%d7%91%d7%99%d7%9d",
   "Matrix:%d7%98%d7%9b%d7%a0%d7%90%d7%99%d7%aa-pc",
@@ -3494,19 +3495,14 @@
   "Yael Group:26190"
  ],
  "fails": {
-  "PTC": 13,
-  "Marvell": 3,
-  "LinkedIn": 2,
-  "Intel": 1,
-  "Yael Group": 1
+  "PTC": 14,
+  "Marvell": 4,
+  "LinkedIn": 3,
+  "Intel": 2,
+  "Yael Group": 2,
+  "Red Hat": 1
  },
  "matches": [
-  {
-   "company": "Matrix",
-   "title": "\u05d1\u05d5\u05d3\u05e7/\u05ea  Web & Mobile, \u05de\u05e9\u05e8\u05d4 \u05d6\u05de\u05e0\u05d9\u05ea",
-   "location": "Israel",
-   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%91%d7%95%d7%93%d7%a7%d7%aa-web-mobile-%d7%9e%d7%a9%d7%a8%d7%94-%d7%96%d7%9e%d7%a0%d7%99%d7%aa/"
-  },
   {
    "company": "Matrix",
    "title": "\u05dc\u05d0\u05e8\u05d2\u05d5\u05df \u05de\u05d5\u05d1\u05d9\u05dc \u05d3\u05e8\u05d5\u05e9/\u05d4 Operational Excellence",
@@ -4700,6 +4696,12 @@
    "title": "Process Engineer / Food Technologist",
    "location": "Netanya, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4498148109/"
+  },
+  {
+   "company": "Matrix",
+   "title": "\u05d3\u05e8\u05d5\u05e9\u05d9\u05dd/\u05d5\u05ea \u05de\u05e4\u05ea\u05d7\u05d9/\u05d5\u05ea SAP ABAP",
+   "location": "Israel",
+   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%93%d7%a8%d7%95%d7%a9%d7%99%d7%9d%d7%95%d7%aa-%d7%9e%d7%a4%d7%aa%d7%97%d7%99%d7%95%d7%aa-sap-abap/"
   }
  ],
  "subs": [],
