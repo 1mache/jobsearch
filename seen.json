@@ -2064,6 +2064,7 @@
   "LinkedIn:4495427018",
   "LinkedIn:4495457771",
   "LinkedIn:4495463765",
+  "LinkedIn:4495472427",
   "LinkedIn:4495476021",
   "LinkedIn:4495501047",
   "LinkedIn:4495503022",
@@ -2296,6 +2297,7 @@
   "LinkedIn:4498111179",
   "LinkedIn:4498112496",
   "LinkedIn:4498112656",
+  "LinkedIn:4498121816",
   "LinkedIn:4498124526",
   "LinkedIn:4498125498",
   "LinkedIn:4498128435",
@@ -3187,6 +3189,7 @@
   "Palo Alto Networks:103993844880",
   "Palo Alto Networks:104026698224",
   "Palo Alto Networks:104035752128",
+  "Palo Alto Networks:104116763792",
   "Palo Alto Networks:96174867392",
   "Palo Alto Networks:96174868064",
   "Palo Alto Networks:96174876144",
@@ -3425,19 +3428,15 @@
   "Yael Group:26176",
   "Yael Group:26183",
   "Yael Group:26184",
-  "Yael Group:26187"
+  "Yael Group:26187",
+  "Yael Group:26190"
  ],
  "fails": {
-  "PTC": 2,
-  "LinkedIn": 1
+  "PTC": 3,
+  "Intel": 1,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Matrix",
-   "title": "\u05de\u05e4\u05ea\u05d7 \u05e4\u05d9\u05ea\u05d5\u05d7 PBI \u05d1\u05d7\u05d9\u05e4\u05d4",
-   "location": "Israel",
-   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%9e%d7%a4%d7%aa%d7%97-%d7%a4%d7%99%d7%aa%d7%95%d7%97-pbi-%d7%91%d7%97%d7%99%d7%a4%d7%94/"
-  },
   {
    "company": "Matrix",
    "title": "\u05d1\u05d5\u05d3\u05e7/\u05ea  Web & Mobile, \u05de\u05e9\u05e8\u05d4 \u05d6\u05de\u05e0\u05d9\u05ea",
@@ -4631,6 +4630,12 @@
    "title": "Software Engineer (AI Training)",
    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4497893446/"
+  },
+  {
+   "company": "Confidental",
+   "title": "Mainframe Systems Analyst | COBOL & Core Systems",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4495472427/"
   }
  ],
  "subs": [],
