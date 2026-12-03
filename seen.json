@@ -777,6 +777,7 @@
   "LinkedIn:4468604541",
   "LinkedIn:4468632473",
   "LinkedIn:4468771528",
+  "LinkedIn:4468985922",
   "LinkedIn:4469066659",
   "LinkedIn:4469078244",
   "LinkedIn:4469089115",
@@ -2093,6 +2094,7 @@
   "LinkedIn:4495485534",
   "LinkedIn:4495486744",
   "LinkedIn:4495490784",
+  "LinkedIn:4495492295",
   "LinkedIn:4495492362",
   "LinkedIn:4495501047",
   "LinkedIn:4495503022",
@@ -2142,6 +2144,10 @@
   "LinkedIn:4495695167",
   "LinkedIn:4495700127",
   "LinkedIn:4495703069",
+  "LinkedIn:4495706008",
+  "LinkedIn:4495716218",
+  "LinkedIn:4495721011",
+  "LinkedIn:4495728167",
   "LinkedIn:4495915742",
   "LinkedIn:4495916646",
   "LinkedIn:4495920837",
@@ -2291,6 +2297,9 @@
   "LinkedIn:4496980162",
   "LinkedIn:4496988172",
   "LinkedIn:4497023971",
+  "LinkedIn:4497110788",
+  "LinkedIn:4497110789",
+  "LinkedIn:4497113779",
   "LinkedIn:4497115648",
   "LinkedIn:4497119388",
   "LinkedIn:4497122651",
@@ -2308,6 +2317,11 @@
   "LinkedIn:4497288991",
   "LinkedIn:4497291975",
   "LinkedIn:4497294896",
+  "LinkedIn:4497307500",
+  "LinkedIn:4497307972",
+  "LinkedIn:4497308978",
+  "LinkedIn:4497321339",
+  "LinkedIn:4497322331",
   "LinkedIn:4497601325",
   "LinkedIn:4497601725",
   "LinkedIn:4497602725",
@@ -2362,6 +2376,9 @@
   "LinkedIn:4498177297",
   "LinkedIn:4498181206",
   "LinkedIn:4498182079",
+  "LinkedIn:4498189252",
+  "LinkedIn:4498207170",
+  "LinkedIn:4498250485",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -3512,30 +3529,11 @@
   "Yael Group:26195"
  ],
  "fails": {
-  "LinkedIn": 20,
-  "PTC": 2,
-  "Intel": 2,
-  "Red Hat": 1
+  "PTC": 3,
+  "Red Hat": 2,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Matrix",
-   "title": "\u05d3\u05e8\u05d5\u05e9/\u05d4 \u05e8\u05db\u05d6/\u05ea \u05d1\u05e7\u05e8\u05d5\u05ea \u05d5\u05ea\u05e9\u05dc\u05d5\u05de\u05d9\u05dd",
-   "location": "Israel",
-   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%a8%d7%9b%d7%96%d7%aa-%d7%91%d7%a7%d7%a8%d7%95%d7%aa-%d7%95%d7%aa%d7%a9%d7%9c%d7%95%d7%9e%d7%99%d7%9d/"
-  },
-  {
-   "company": "Matrix",
-   "title": "\u05de\u05e4\u05ea\u05d7/\u05ea Backend \u05de\u05e0\u05d5\u05e1\u05d4 \u05dc\u05e1\u05d1\u05d9\u05d1\u05ea SAP S/4HANA",
-   "location": "Israel",
-   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%9e%d7%a4%d7%aa%d7%97%d7%aa-backend-%d7%9e%d7%a0%d7%95%d7%a1%d7%94-%d7%9c%d7%a1%d7%91%d7%99%d7%91%d7%aa-sap-s4hana/"
-  },
-  {
-   "company": "Matrix",
-   "title": "\u05dc\u05d0\u05e8\u05d2\u05d5\u05df \u05de\u05d5\u05d1\u05d9\u05dc \u05d3\u05e8\u05d5\u05e9/\u05d4 AI Agent Maker/ AI Engineer",
-   "location": "Israel",
-   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-ai-agent-maker-ai-engineer/"
-  },
   {
    "company": "Amazon",
    "title": "Cloud Software Engineer, Annapurna Labs",
@@ -4717,6 +4715,24 @@
    "title": "Security Researcher Intern (Idira Labs)",
    "location": "Petach Tikva, Israel",
    "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/security-researcher-intern-idira-labs/47263/104134564528"
+  },
+  {
+   "company": "Sandisk",
+   "title": "Software Test Technician",
+   "location": "Kfar Saba, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4498207170/"
+  },
+  {
+   "company": "Elbit Systems Israel",
+   "title": "\u05d1\u05d5\u05d7\u05e0.\u05ea \u05d0\u05d9\u05db\u05d5\u05ea",
+   "location": "Rehovot, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4495721011/"
+  },
+  {
+   "company": "Flexitech",
+   "title": "Process Engineer",
+   "location": "Haifa, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4495716218/"
   }
  ],
  "subs": [],
