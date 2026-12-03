@@ -296,6 +296,7 @@
   "Elbit Systems:21270",
   "Elbit Systems:21271",
   "Elbit Systems:21273",
+  "Elbit Systems:21279",
   "Infinidat:17.476",
   "Infinidat:17.D69",
   "Infinidat:32.D60",
@@ -961,6 +962,7 @@
   "LinkedIn:4480966739",
   "LinkedIn:4480967628",
   "LinkedIn:4481188167",
+  "LinkedIn:4481242349",
   "LinkedIn:4481367290",
   "LinkedIn:4481377341",
   "LinkedIn:4481386019",
@@ -1204,6 +1206,7 @@
   "LinkedIn:4487820107",
   "LinkedIn:4487837939",
   "LinkedIn:4487859733",
+  "LinkedIn:4487875153",
   "LinkedIn:4487888951",
   "LinkedIn:4487907726",
   "LinkedIn:4487911457",
@@ -2059,6 +2062,7 @@
   "LinkedIn:4495407168",
   "LinkedIn:4495427018",
   "LinkedIn:4495457771",
+  "LinkedIn:4495476021",
   "LinkedIn:4495501047",
   "LinkedIn:4495503022",
   "LinkedIn:4495506281",
@@ -2274,6 +2278,7 @@
   "LinkedIn:4497630086",
   "LinkedIn:4497641520",
   "LinkedIn:4497643362",
+  "LinkedIn:4497653670",
   "LinkedIn:4497656150",
   "LinkedIn:4497664802",
   "LinkedIn:4497678281",
@@ -2283,10 +2288,12 @@
   "LinkedIn:4497844433",
   "LinkedIn:4497855210",
   "LinkedIn:4497884742",
+  "LinkedIn:4497893446",
   "LinkedIn:4497895942",
   "LinkedIn:4498109937",
   "LinkedIn:4498111179",
   "LinkedIn:4498112496",
+  "LinkedIn:4498112656",
   "LinkedIn:4498130087",
   "Marvell:2603477",
   "Marvell:2604465",
@@ -3414,31 +3421,11 @@
   "Yael Group:26184"
  ],
  "fails": {
-  "PTC": 7,
-  "Intel": 4,
-  "Red Hat": 3,
-  "Marvell": 2,
-  "LinkedIn": 1
+  "PTC": 8,
+  "Intel": 5,
+  "Marvell": 3
  },
  "matches": [
-  {
-   "company": "Matrix",
-   "title": "\u05dc\u05d7\u05d1\u05e8\u05ea \u05d4\u05d1\u05ea AVIV- \u05de\u05d4\u05e0\u05d3\u05e1 \u05ea\u05e2\u05e9\u05d9\u05d4 \u05d5\u05e0\u05d9\u05d4\u05d5\u05dc \u05e2\u05dd \u05d4\u05ea\u05de\u05d7\u05d5\u05ea \u05d1\u05d0\u05d5\u201d\u05e9",
-   "location": "Israel",
-   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%9c%d7%97%d7%91%d7%a8%d7%aa-%d7%94%d7%91%d7%aa-aviv-%d7%9e%d7%94%d7%a0%d7%93%d7%a1-%d7%aa%d7%a2%d7%a9%d7%99%d7%94-%d7%95%d7%a0%d7%99%d7%94%d7%95%d7%9c-%d7%a2%d7%9d-%d7%94%d7%aa%d7%9e%d7%97%d7/"
-  },
-  {
-   "company": "Matrix",
-   "title": "FP&A",
-   "location": "Israel",
-   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/fpa/"
-  },
-  {
-   "company": "Matrix",
-   "title": "HD \u05e2\u05d9\u05e8\u05d9\u05d9\u05ea \u05d9\u05d4\u05d5\u05d3",
-   "location": "Israel",
-   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/hd-%d7%a2%d7%99%d7%a8%d7%99%d7%99%d7%aa-%d7%99%d7%94%d7%95%d7%93/"
-  },
   {
    "company": "Matrix",
    "title": "\u05de\u05e4\u05ea\u05d7 \u05e4\u05d9\u05ea\u05d5\u05d7 PBI \u05d1\u05d7\u05d9\u05e4\u05d4",
@@ -4620,6 +4607,24 @@
    "title": "\u05de\u05e4\u05ea\u05d7/\u05ea \u05d0\u05d5\u05d8\u05d5\u05de\u05e6\u05d9\u05d4",
    "location": "Israel",
    "url": "https://yaelgroup.com/jobs/order/26184/"
+  },
+  {
+   "company": "Yael Korentec Technologies",
+   "title": "ATE Automation Engineer",
+   "location": "Beer Yaakov, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4497653670/"
+  },
+  {
+   "company": "Yael Korentec Technologies",
+   "title": "Practical Electronics Engineer",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4498112656/"
+  },
+  {
+   "company": "Alignerr",
+   "title": "Software Engineer (AI Training)",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4497893446/"
   }
  ],
  "subs": [],
