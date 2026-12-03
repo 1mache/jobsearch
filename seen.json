@@ -642,6 +642,7 @@
   "LinkedIn:4455178820",
   "LinkedIn:4455178923",
   "LinkedIn:4455281368",
+  "LinkedIn:4455283382",
   "LinkedIn:4455302163",
   "LinkedIn:4455303144",
   "LinkedIn:4455771383",
@@ -718,6 +719,7 @@
   "LinkedIn:4462904122",
   "LinkedIn:4463418796",
   "LinkedIn:4463445063",
+  "LinkedIn:4463502274",
   "LinkedIn:4463502332",
   "LinkedIn:4463504000",
   "LinkedIn:4463506569",
@@ -2088,6 +2090,7 @@
   "LinkedIn:4495482387",
   "LinkedIn:4495485534",
   "LinkedIn:4495486744",
+  "LinkedIn:4495490784",
   "LinkedIn:4495492362",
   "LinkedIn:4495501047",
   "LinkedIn:4495503022",
@@ -2293,7 +2296,11 @@
   "LinkedIn:4497137794",
   "LinkedIn:4497150275",
   "LinkedIn:4497177439",
+  "LinkedIn:4497192152",
   "LinkedIn:4497195224",
+  "LinkedIn:4497198368",
+  "LinkedIn:4497198607",
+  "LinkedIn:4497199468",
   "LinkedIn:4497258302",
   "LinkedIn:4497282845",
   "LinkedIn:4497288991",
@@ -2341,12 +2348,15 @@
   "LinkedIn:4498143960",
   "LinkedIn:4498144893",
   "LinkedIn:4498146916",
+  "LinkedIn:4498148109",
   "LinkedIn:4498158436",
   "LinkedIn:4498159513",
   "LinkedIn:4498163484",
   "LinkedIn:4498164008",
   "LinkedIn:4498166080",
+  "LinkedIn:4498172706",
   "LinkedIn:4498177297",
+  "LinkedIn:4498181206",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -3484,24 +3494,11 @@
   "Yael Group:26190"
  ],
  "fails": {
-  "PTC": 10,
-  "Red Hat": 6,
-  "LinkedIn": 2,
-  "Intel": 1
+  "PTC": 11,
+  "Intel": 2,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Matrix",
-   "title": "HD \u05e2\u05d9\u05e8\u05d9\u05d9\u05ea \u05d9\u05d4\u05d5\u05d3",
-   "location": "Israel",
-   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/hd-%d7%a2%d7%99%d7%a8%d7%99%d7%99%d7%aa-%d7%99%d7%94%d7%95%d7%93/"
-  },
-  {
-   "company": "Matrix",
-   "title": "\u05de\u05e4\u05ea\u05d7 \u05e4\u05d9\u05ea\u05d5\u05d7 PBI \u05d1\u05d7\u05d9\u05e4\u05d4",
-   "location": "Israel",
-   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%9e%d7%a4%d7%aa%d7%97-%d7%a4%d7%99%d7%aa%d7%95%d7%97-pbi-%d7%91%d7%97%d7%99%d7%a4%d7%94/"
-  },
   {
    "company": "Matrix",
    "title": "\u05d1\u05d5\u05d3\u05e7/\u05ea  Web & Mobile, \u05de\u05e9\u05e8\u05d4 \u05d6\u05de\u05e0\u05d9\u05ea",
@@ -4689,6 +4686,18 @@
    "title": "QA Engineer",
    "location": "Modiin-Maccabim-Reut, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4498177297/"
+  },
+  {
+   "company": "ORNA RAZ NORKIN",
+   "title": "\u05e1\u05de\u05e0\u05db\u05f4\u05dc/\u05d9\u05ea \u05d0\u05d9\u05db\u05d5\u05ea \u05d2\u05dc\u05d5\u05d1\u05dc\u05d9/\u05ea.",
+   "location": "North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4497198607/"
+  },
+  {
+   "company": "Manpower Israel",
+   "title": "Process Engineer / Food Technologist",
+   "location": "Netanya, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4498148109/"
   }
  ],
  "subs": [],
