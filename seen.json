@@ -3445,11 +3445,11 @@
   "Yael Group:26190"
  ],
  "fails": {
-  "Intel": 9,
-  "LinkedIn": 8,
-  "Red Hat": 7,
-  "Marvell": 4,
-  "Yael Group": 1
+  "Intel": 10,
+  "LinkedIn": 9,
+  "Red Hat": 8,
+  "Marvell": 5,
+  "PTC": 1
  },
  "matches": [
   {
