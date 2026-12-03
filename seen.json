@@ -3070,6 +3070,7 @@
   "PTC:JR113107",
   "PTC:JR113115",
   "PTC:JR113119",
+  "PTC:JR113130",
   "PTC:JR113160",
   "PTC:JR113173",
   "PTC:JR113174",
@@ -3400,11 +3401,8 @@
   "Yael Group:26183"
  ],
  "fails": {
-  "PTC": 17,
-  "Intel": 5,
-  "Red Hat": 3,
-  "Yael Group": 1,
-  "Marvell": 1
+  "Marvell": 2,
+  "LinkedIn": 1
  },
  "matches": [
   {
