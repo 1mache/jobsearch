@@ -2136,6 +2136,7 @@
   "LinkedIn:4495687421",
   "LinkedIn:4495695167",
   "LinkedIn:4495700127",
+  "LinkedIn:4495703069",
   "LinkedIn:4495915742",
   "LinkedIn:4495916646",
   "LinkedIn:4495920837",
@@ -2345,6 +2346,7 @@
   "LinkedIn:4498163484",
   "LinkedIn:4498164008",
   "LinkedIn:4498166080",
+  "LinkedIn:4498177297",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -3482,18 +3484,12 @@
   "Yael Group:26190"
  ],
  "fails": {
-  "PTC": 7,
-  "Red Hat": 3,
-  "Marvell": 2,
-  "LinkedIn": 1
+  "PTC": 8,
+  "Red Hat": 4,
+  "Marvell": 3,
+  "Matrix": 1
  },
  "matches": [
-  {
-   "company": "Matrix",
-   "title": "FP&A",
-   "location": "Israel",
-   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/fpa/"
-  },
   {
    "company": "Matrix",
    "title": "HD \u05e2\u05d9\u05e8\u05d9\u05d9\u05ea \u05d9\u05d4\u05d5\u05d3",
@@ -4687,6 +4683,12 @@
    "title": "Electrical Engineer",
    "location": "Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4498159513/"
+  },
+  {
+   "company": "Compie Technologies",
+   "title": "QA Engineer",
+   "location": "Modiin-Maccabim-Reut, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4498177297/"
   }
  ],
  "subs": [],
