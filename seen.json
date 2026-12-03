@@ -3444,11 +3444,11 @@
   "Yael Group:26190"
  ],
  "fails": {
-  "Intel": 7,
-  "LinkedIn": 6,
-  "Red Hat": 5,
-  "Marvell": 2,
-  "PTC": 1
+  "Intel": 8,
+  "LinkedIn": 7,
+  "Red Hat": 6,
+  "Marvell": 3,
+  "PTC": 2
  },
  "matches": [
   {
