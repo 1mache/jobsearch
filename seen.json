@@ -3259,6 +3259,7 @@
   "Palo Alto Networks:104026698224",
   "Palo Alto Networks:104035752128",
   "Palo Alto Networks:104116763792",
+  "Palo Alto Networks:104134564528",
   "Palo Alto Networks:96174867392",
   "Palo Alto Networks:96174868064",
   "Palo Alto Networks:96174876144",
@@ -3501,17 +3502,12 @@
   "Yael Group:26190"
  ],
  "fails": {
-  "PTC": 21,
-  "LinkedIn": 5,
-  "Intel": 3
+  "PTC": 22,
+  "LinkedIn": 6,
+  "Intel": 4,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Matrix",
-   "title": "\u05dc\u05d0\u05e8\u05d2\u05d5\u05df \u05de\u05d5\u05d1\u05d9\u05dc \u05d3\u05e8\u05d5\u05e9/\u05d4 Operational Excellence",
-   "location": "Israel",
-   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-operational-excellence/"
-  },
   {
    "company": "Matrix",
    "title": "\u05d3\u05e8\u05d5\u05e9/\u05d4 \u05e8\u05db\u05d6/\u05ea \u05d1\u05e7\u05e8\u05d5\u05ea \u05d5\u05ea\u05e9\u05dc\u05d5\u05de\u05d9\u05dd",
@@ -4705,6 +4701,12 @@
    "title": "\u05d3\u05e8\u05d5\u05e9\u05d9\u05dd/\u05d5\u05ea \u05de\u05e4\u05ea\u05d7\u05d9/\u05d5\u05ea SAP ABAP",
    "location": "Israel",
    "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%93%d7%a8%d7%95%d7%a9%d7%99%d7%9d%d7%95%d7%aa-%d7%9e%d7%a4%d7%aa%d7%97%d7%99%d7%95%d7%aa-sap-abap/"
+  },
+  {
+   "company": "Palo Alto Networks",
+   "title": "Security Researcher Intern (Idira Labs)",
+   "location": "Petach Tikva, Israel",
+   "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/security-researcher-intern-idira-labs/47263/104134564528"
   }
  ],
  "subs": [],
