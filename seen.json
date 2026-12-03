@@ -3443,10 +3443,10 @@
   "Yael Group:26190"
  ],
  "fails": {
-  "Red Hat": 4,
-  "PTC": 1,
-  "Intel": 1,
-  "Marvell": 1
+  "PTC": 2,
+  "Intel": 2,
+  "Marvell": 2,
+  "LinkedIn": 1
  },
  "matches": [
   {
