@@ -3410,20 +3410,16 @@
   "Yael Group:26171",
   "Yael Group:26174",
   "Yael Group:26176",
-  "Yael Group:26183"
+  "Yael Group:26183",
+  "Yael Group:26184"
  ],
  "fails": {
-  "PTC": 5,
-  "Intel": 2,
-  "Red Hat": 1
+  "PTC": 6,
+  "Intel": 3,
+  "Red Hat": 2,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Matrix",
-   "title": "\u05e8\u05db\u05d6/\u05ea \u05d2\u05d9\u05d5\u05e1 \u05d8\u05db\u05e0\u05d5\u05dc\u05d5\u05d2\u05d9 \u05dc\u05d7\u05d8\u05d9\u05d1\u05ea \u05d4 R&D \u05d1\u05de\u05d8\u05e8\u05d9\u05e7\u05e1",
-   "location": "Israel",
-   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%a8%d7%9b%d7%96%d7%aa-%d7%92%d7%99%d7%95%d7%a1-%d7%98%d7%9b%d7%a0%d7%95%d7%9c%d7%95%d7%92%d7%99-%d7%9c%d7%97%d7%98%d7%99%d7%91%d7%aa-%d7%94-rd-%d7%91%d7%9e%d7%98%d7%a8%d7%99%d7%a7%d7%a1/"
-  },
   {
    "company": "Matrix",
    "title": "\u05dc\u05d7\u05d1\u05e8\u05ea \u05d4\u05d1\u05ea AVIV- \u05de\u05d4\u05e0\u05d3\u05e1 \u05ea\u05e2\u05e9\u05d9\u05d4 \u05d5\u05e0\u05d9\u05d4\u05d5\u05dc \u05e2\u05dd \u05d4\u05ea\u05de\u05d7\u05d5\u05ea \u05d1\u05d0\u05d5\u201d\u05e9",
@@ -4617,6 +4613,12 @@
    "title": "Software Engineer (AI Training)",
    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4497884742/"
+  },
+  {
+   "company": "Yael Group",
+   "title": "\u05de\u05e4\u05ea\u05d7/\u05ea \u05d0\u05d5\u05d8\u05d5\u05de\u05e6\u05d9\u05d4",
+   "location": "Israel",
+   "url": "https://yaelgroup.com/jobs/order/26184/"
   }
  ],
  "subs": [],
