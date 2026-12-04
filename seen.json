@@ -3569,7 +3569,11 @@
   "Yael Group:26190",
   "Yael Group:26195"
  ],
- "fails": {},
+ "fails": {
+  "Red Hat": 1,
+  "LinkedIn": 1,
+  "Marvell": 1
+ },
  "matches": [
   {
    "company": "NetApp",
