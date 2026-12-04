@@ -2894,6 +2894,7 @@
   "NICE:5056883101",
   "NICE:5057302101",
   "NICE:5057304101",
+  "NICE:5057680101",
   "NICE:5058120101",
   "NICE:5058654101",
   "Next Insurance:41330317312",
@@ -3533,9 +3534,10 @@
   "Yael Group:26195"
  ],
  "fails": {
-  "LinkedIn": 5,
-  "PTC": 1,
-  "Intel": 1
+  "LinkedIn": 6,
+  "Intel": 2,
+  "Red Hat": 1,
+  "Marvell": 1
  },
  "matches": [
   {
