@@ -82,6 +82,7 @@
   "Amazon:3155020",
   "Amazon:3167825",
   "Amazon:3195865",
+  "DOU:340489",
   "DOU:360247",
   "DOU:376737",
   "DOU:378917",
@@ -2916,6 +2917,7 @@
   "NICE:5057680101",
   "NICE:5057946101",
   "NICE:5058120101",
+  "NICE:5058245101",
   "NICE:5058654101",
   "Next Insurance:41330317312",
   "Next Insurance:41890451264",
@@ -3554,19 +3556,11 @@
   "Yael Group:26195"
  ],
  "fails": {
-  "Intel": 4,
-  "Red Hat": 2,
-  "Marvell": 2,
-  "PTC": 1,
-  "LinkedIn": 1
+  "Intel": 5,
+  "PTC": 2,
+  "LinkedIn": 2
  },
  "matches": [
-  {
-   "company": "SAP",
-   "title": "Junior Developer and Data Analyst \u2013 SAP HANA Cloud Control Plane \u2013 Cost Optimization & TCO",
-   "location": "Ra'anana, Israel",
-   "url": "https://jobs.sap.com/en/jobs/744000163672719/junior-developer-and-data-analyst-sap-hana-cloud-control-plane-cost-optimization-tco/"
-  },
   {
    "company": "SAP",
    "title": "HR Service Consultant (fixed-term contract)",
@@ -4760,6 +4754,12 @@
    "title": "Prototyping Engineer",
    "location": "Ahihud, North District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4472832577/"
+  },
+  {
+   "company": "Airlogix",
+   "title": "GNC Algorithms Engineer (math/\u0441\u0438\u043c\u0443\u043b\u044f\u0446\u0456\u0457)",
+   "location": "\u041a\u0438\u0457\u0432, \u0425\u0430\u0440\u043a\u0456\u0432, \u0414\u043d\u0456\u043f\u0440\u043e, \u0432\u0456\u0434\u0434\u0430\u043b\u0435\u043d\u043e",
+   "url": "https://jobs.dou.ua/companies/airlogix/vacancies/340489/"
   }
  ],
  "subs": [],
