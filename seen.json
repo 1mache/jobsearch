@@ -566,6 +566,7 @@
   "LinkedIn:4442920306",
   "LinkedIn:4443175475",
   "LinkedIn:4443232683",
+  "LinkedIn:4443256915",
   "LinkedIn:4443342578",
   "LinkedIn:4443438593",
   "LinkedIn:4443516367",
@@ -711,6 +712,7 @@
   "LinkedIn:4462149670",
   "LinkedIn:4462200918",
   "LinkedIn:4462214715",
+  "LinkedIn:4462290453",
   "LinkedIn:4462409011",
   "LinkedIn:4462601216",
   "LinkedIn:4462722022",
@@ -737,6 +739,7 @@
   "LinkedIn:4464140618",
   "LinkedIn:4464145614",
   "LinkedIn:4464154309",
+  "LinkedIn:4464185919",
   "LinkedIn:4464194034",
   "LinkedIn:4464523846",
   "LinkedIn:4464602105",
@@ -935,6 +938,7 @@
   "LinkedIn:4479135601",
   "LinkedIn:4479158393",
   "LinkedIn:4479219915",
+  "LinkedIn:4479441188",
   "LinkedIn:4479444630",
   "LinkedIn:4479525759",
   "LinkedIn:4479529031",
@@ -2104,8 +2108,10 @@
   "LinkedIn:4495485534",
   "LinkedIn:4495486744",
   "LinkedIn:4495490784",
+  "LinkedIn:4495491085",
   "LinkedIn:4495492295",
   "LinkedIn:4495492362",
+  "LinkedIn:4495496245",
   "LinkedIn:4495498635",
   "LinkedIn:4495501047",
   "LinkedIn:4495503022",
@@ -2158,7 +2164,9 @@
   "LinkedIn:4495706008",
   "LinkedIn:4495716218",
   "LinkedIn:4495721011",
+  "LinkedIn:4495728103",
   "LinkedIn:4495728167",
+  "LinkedIn:4495798432",
   "LinkedIn:4495915742",
   "LinkedIn:4495916646",
   "LinkedIn:4495920837",
@@ -2289,6 +2297,7 @@
   "LinkedIn:4496757395",
   "LinkedIn:4496757873",
   "LinkedIn:4496760155",
+  "LinkedIn:4496760997",
   "LinkedIn:4496768365",
   "LinkedIn:4496775301",
   "LinkedIn:4496776758",
@@ -2318,6 +2327,7 @@
   "LinkedIn:4497137794",
   "LinkedIn:4497150275",
   "LinkedIn:4497177439",
+  "LinkedIn:4497184892",
   "LinkedIn:4497192152",
   "LinkedIn:4497195224",
   "LinkedIn:4497198368",
@@ -2334,6 +2344,7 @@
   "LinkedIn:4497308978",
   "LinkedIn:4497321339",
   "LinkedIn:4497322331",
+  "LinkedIn:4497324018",
   "LinkedIn:4497500843",
   "LinkedIn:4497601325",
   "LinkedIn:4497601725",
@@ -2378,6 +2389,7 @@
   "LinkedIn:4498144893",
   "LinkedIn:4498146916",
   "LinkedIn:4498148109",
+  "LinkedIn:4498149799",
   "LinkedIn:4498158436",
   "LinkedIn:4498159513",
   "LinkedIn:4498163484",
@@ -2387,6 +2399,8 @@
   "LinkedIn:4498169670",
   "LinkedIn:4498169673",
   "LinkedIn:4498170283",
+  "LinkedIn:4498170621",
+  "LinkedIn:4498171434",
   "LinkedIn:4498172706",
   "LinkedIn:4498173210",
   "LinkedIn:4498177126",
@@ -3555,38 +3569,8 @@
   "Yael Group:26190",
   "Yael Group:26195"
  ],
- "fails": {
-  "Intel": 8,
-  "PTC": 5,
-  "LinkedIn": 5,
-  "Red Hat": 3,
-  "Marvell": 1
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "SAP",
-   "title": "HR Service Consultant (fixed-term contract)",
-   "location": "Ra'anana, Israel",
-   "url": "https://jobs.sap.com/en/jobs/744000159325252/hr-service-consultant-fixed-term-contract/"
-  },
-  {
-   "company": "Amazon",
-   "title": "Software Development Engineer - 2027",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4487027836/"
-  },
-  {
-   "company": "GE HealthCare",
-   "title": "Algorithm Verification Engineer",
-   "location": "Haifa, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4494653486/"
-  },
-  {
-   "company": "Babysense",
-   "title": "Junior QA Tester \u2013 Mobile App & Devices (6-Month Contract)",
-   "location": "Shoham, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4493425775/"
-  },
   {
    "company": "NetApp",
    "title": "Junior UI Engineer",
@@ -4762,6 +4746,30 @@
    "title": "GNC Algorithms Engineer (math/\u0441\u0438\u043c\u0443\u043b\u044f\u0446\u0456\u0457)",
    "location": "\u041a\u0438\u0457\u0432, \u0425\u0430\u0440\u043a\u0456\u0432, \u0414\u043d\u0456\u043f\u0440\u043e, \u0432\u0456\u0434\u0434\u0430\u043b\u0435\u043d\u043e",
    "url": "https://jobs.dou.ua/companies/airlogix/vacancies/340489/"
+  },
+  {
+   "company": "Challenge Group",
+   "title": "ERP developer",
+   "location": "Shoham, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4464185919/"
+  },
+  {
+   "company": "MedDev Soft",
+   "title": "\u05d2'\u05d5\u05e0\u05d9\u05d5\u05e8/\u05d9\u05ea \u05d0\u05d1\u05d8\u05d7\u05ea \u05d0\u05d9\u05db\u05d5\u05ea (QMS / ISMS)",
+   "location": "Ramot Menashe, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4495728103/"
+  },
+  {
+   "company": "TSG",
+   "title": "Java Developer - 2142",
+   "location": "Or Yehuda, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4498149799/"
+  },
+  {
+   "company": "Medtronic",
+   "title": "Assembler",
+   "location": "Yoqneam Illit, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496760997/"
   }
  ],
  "subs": [],
