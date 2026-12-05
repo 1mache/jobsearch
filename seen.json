@@ -748,6 +748,7 @@
   "LinkedIn:4464107235",
   "LinkedIn:4464140618",
   "LinkedIn:4464145614",
+  "LinkedIn:4464153369",
   "LinkedIn:4464154309",
   "LinkedIn:4464185919",
   "LinkedIn:4464194034",
@@ -2465,6 +2466,8 @@
   "LinkedIn:4498501144",
   "LinkedIn:4498562494",
   "LinkedIn:4498822814",
+  "LinkedIn:4498877067",
+  "LinkedIn:4498883017",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -3623,19 +3626,12 @@
   "Yael Group:26195"
  ],
  "fails": {
-  "LinkedIn": 8,
-  "PTC": 2,
-  "Intel": 2,
-  "Red Hat": 2,
-  "Marvell": 2
+  "PTC": 3,
+  "Intel": 3,
+  "Red Hat": 3,
+  "Marvell": 3
  },
  "matches": [
-  {
-   "company": "abra",
-   "title": "Embedded Rust Engineer (Bare-Metal Firmware)",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4494600656/"
-  },
   {
    "company": "Gefen Recruitment (\u05d2\u05e4\u05df \u05d4\u05e9\u05de\u05d5\u05ea)",
    "title": "Junior Food Technologist \u2013 R&D & Quality (4027)",
@@ -4829,6 +4825,12 @@
    "title": "New Product Mfg Engineer",
    "location": "Rehovot, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4484373890/"
+  },
+  {
+   "company": "JobsSeek",
+   "title": "Quality And Reliability Engineer",
+   "location": "Rishon LeZion, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4498877067/"
   }
  ],
  "subs": [],
