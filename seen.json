@@ -1257,6 +1257,7 @@
   "LinkedIn:4487800023",
   "LinkedIn:4487801223",
   "LinkedIn:4487806082",
+  "LinkedIn:4487814341",
   "LinkedIn:4487815335",
   "LinkedIn:4487820107",
   "LinkedIn:4487837939",
@@ -3626,17 +3627,12 @@
   "Yael Group:26195"
  ],
  "fails": {
-  "LinkedIn": 3,
-  "Marvell": 2,
-  "Intel": 1
+  "Marvell": 3,
+  "Intel": 2,
+  "PTC": 1,
+  "Red Hat": 1
  },
  "matches": [
-  {
-   "company": "Gefen Recruitment (\u05d2\u05e4\u05df \u05d4\u05e9\u05de\u05d5\u05ea)",
-   "title": "Junior Food Technologist \u2013 R&D & Quality (4027)",
-   "location": "Ashkelon, South District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4495004521/"
-  },
   {
    "company": "Tondo",
    "title": "Software Developer \u2013 Tools & Automation",
@@ -4830,6 +4826,12 @@
    "title": "Quality And Reliability Engineer",
    "location": "Rishon LeZion, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4498877067/"
+  },
+  {
+   "company": "Applied Materials - Israel",
+   "title": "System Integration Engineer",
+   "location": "Rehovot, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4487814341/"
   }
  ],
  "subs": [],
