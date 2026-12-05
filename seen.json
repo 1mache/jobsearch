@@ -2416,6 +2416,7 @@
   "LinkedIn:4497678281",
   "LinkedIn:4497681351",
   "LinkedIn:4497684550",
+  "LinkedIn:4497734248",
   "LinkedIn:4497836397",
   "LinkedIn:4497844433",
   "LinkedIn:4497855210",
@@ -3628,18 +3629,11 @@
   "Yael Group:26195"
  ],
  "fails": {
-  "LinkedIn": 5,
-  "Intel": 3,
-  "PTC": 1,
-  "Marvell": 1
+  "Intel": 4,
+  "PTC": 2,
+  "Marvell": 2
  },
  "matches": [
-  {
-   "company": "Tondo",
-   "title": "Software Developer \u2013 Tools & Automation",
-   "location": "Or Yehuda, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4493015619/"
-  },
   {
    "company": "Elbit Systems Israel",
    "title": "System Integrator",
@@ -4833,6 +4827,12 @@
    "title": "System Integration Engineer",
    "location": "Rehovot, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4487814341/"
+  },
+  {
+   "company": "Malta Innovation Forum",
+   "title": "QA Analyst",
+   "location": "South District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4497734248/"
   }
  ],
  "subs": [],
