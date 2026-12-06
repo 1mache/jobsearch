@@ -2287,6 +2287,9 @@
   "LinkedIn:4496127499",
   "LinkedIn:4496160975",
   "LinkedIn:4496172223",
+  "LinkedIn:4496185554",
+  "LinkedIn:4496188497",
+  "LinkedIn:4496191333",
   "LinkedIn:4496221874",
   "LinkedIn:4496235350",
   "LinkedIn:4496261908",
@@ -2448,9 +2451,11 @@
   "LinkedIn:4497684550",
   "LinkedIn:4497714739",
   "LinkedIn:4497717707",
+  "LinkedIn:4497730279",
   "LinkedIn:4497734248",
   "LinkedIn:4497737065",
   "LinkedIn:4497757365",
+  "LinkedIn:4497771845",
   "LinkedIn:4497836397",
   "LinkedIn:4497844433",
   "LinkedIn:4497855210",
@@ -2507,11 +2512,19 @@
   "LinkedIn:4498877067",
   "LinkedIn:4498883017",
   "LinkedIn:4498889446",
+  "LinkedIn:4498894042",
   "LinkedIn:4498903625",
   "LinkedIn:4498911529",
   "LinkedIn:4498927451",
   "LinkedIn:4498930420",
   "LinkedIn:4498936341",
+  "LinkedIn:4498940910",
+  "LinkedIn:4498942914",
+  "LinkedIn:4498945683",
+  "LinkedIn:4498954063",
+  "LinkedIn:4498957006",
+  "LinkedIn:4498958040",
+  "LinkedIn:4498962031",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -3672,28 +3685,11 @@
   "Yael Group:26195"
  ],
  "fails": {
-  "LinkedIn": 22,
-  "Intel": 3
+  "Intel": 4,
+  "PTC": 1,
+  "Red Hat": 1
  },
  "matches": [
-  {
-   "company": "Mobileye",
-   "title": "Algorithm Developer for Radar/Lidar Group",
-   "location": "Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4466533015/"
-  },
-  {
-   "company": "Confidental",
-   "title": "Mainframe Systems Analyst | COBOL & Core Systems",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4493803902/"
-  },
-  {
-   "company": "Imagry | Autonomous Driving",
-   "title": "Diagnostic Technician",
-   "location": "Haifa, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4493810821/"
-  },
   {
    "company": "Wind Turbine Corp",
    "title": "Full Stack Engineer",
@@ -4875,6 +4871,24 @@
    "title": "Captcha Solver Engineer",
    "location": "Israel",
    "url": "https://www.linkedin.com/jobs/view/4498936341/"
+  },
+  {
+   "company": "Zoho Israel",
+   "title": "Information Systems & ERP Specialist",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4497730279/"
+  },
+  {
+   "company": "Nashim Ba'Gaming (Women In Games Israel)",
+   "title": "Cloud Security Engineer (DevSecOps)",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4498894042/"
+  },
+  {
+   "company": "JobsSeek",
+   "title": "System Performance Engineer",
+   "location": "Beer Yaakov, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4498962031/"
   }
  ],
  "subs": [],
