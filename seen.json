@@ -3473,6 +3473,7 @@
   "Palo Alto Networks:96270267472",
   "Palo Alto Networks:96297220944",
   "Palo Alto Networks:96768478256",
+  "Palo Alto Networks:96857783376",
   "Palo Alto Networks:96857783744",
   "Palo Alto Networks:97435254368",
   "Palo Alto Networks:97460420976",
@@ -3708,11 +3709,8 @@
   "Yael Group:26197"
  ],
  "fails": {
-  "LinkedIn": 27,
-  "PTC": 2,
-  "Intel": 2,
-  "Red Hat": 2,
-  "Marvell": 2
+  "LinkedIn": 28,
+  "PTC": 3
  },
  "matches": [
   {
