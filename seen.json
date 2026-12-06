@@ -3201,6 +3201,7 @@
   "Nvidia:893398674993",
   "Nvidia:893398675007",
   "Nvidia:893398675012",
+  "Nvidia:893398675016",
   "Nvidia:893398675019",
   "Nvidia:893398675023",
   "Nvidia:893398688927",
@@ -3701,19 +3702,12 @@
   "Yael Group:26197"
  ],
  "fails": {
-  "LinkedIn": 8,
-  "PTC": 4,
-  "Intel": 4,
-  "Marvell": 3,
-  "Red Hat": 1
+  "LinkedIn": 9,
+  "Intel": 5,
+  "Marvell": 4,
+  "Red Hat": 2
  },
  "matches": [
-  {
-   "company": "Riverside",
-   "title": "Junior Software Engineer",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4493838212/"
-  },
   {
    "company": "Sharpies PRO",
    "title": "Research And Development Engineer",
@@ -4907,6 +4901,12 @@
    "title": "Software/Firmware Engineering Intern",
    "location": "Petah-Tikva / Israel",
    "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Petah-Tikva/Software-Firmware-Engineering_2604496"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Formal Verification Engineer",
+   "location": "Israel, Tel Aviv",
+   "url": "https://jobs.nvidia.com/careers/job/893398675016"
   }
  ],
  "subs": [],
