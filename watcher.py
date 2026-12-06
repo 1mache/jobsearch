@@ -462,12 +462,20 @@ def check_site(site, state, seen, f, dry):
             raise RuntimeError("0 jobs returned: blocked, page layout changed, or really no openings")
     except Exception as e:
         n = state["fails"][name] = state["fails"].get(name, 0) + 1
+        now = time.time()
+        since = state["fail_since"].setdefault(name, now)
         print(f"[{name}] FAILED ({n}x): {e!r}")
-        if (n == 3 or n % 144 == 0) and not dry:  # first alert after 3 runs (~45 min), then every 144 runs (~36 h)
-            telegram(f"⚠️ Job watcher: {name} failed {n} runs in a row.\nError: {e!r:.300}\nCheck {site['page']}")
+        last = state["fail_alerted"].get(name)
+        # by time, not run count: runs are irregular (GitHub delays, manual local runs)
+        if now - since >= 2 * 3600 and (last is None or now - last >= 36 * 3600) and not dry:
+            state["fail_alerted"][name] = now
+            telegram(f"⚠️ Job watcher: {name} failing for {(now - since) / 3600:.0f}h ({n} runs).\n"
+                     f"Error: {e!r:.300}\nCheck {site['page']}")
         return []
-    # only announce recovery if we earlier sent a failure alert (sent at 3 fails)
-    if state["fails"].pop(name, 0) >= 3 and not dry:
+    state["fails"].pop(name, None)
+    state["fail_since"].pop(name, None)
+    # only announce recovery if we earlier sent a failure alert
+    if state["fail_alerted"].pop(name, None) is not None and not dry:
         telegram(f"✅ Job watcher: {name} is working again.")
     new = [j for j in jobs if j["key"] not in seen]
     hits = [j for j in new if matches(j, f)]
@@ -499,8 +507,9 @@ def main():
     first_run = not STATE.exists()
     # seen: job keys already checked. fails: site name -> failed runs in a row. matches: recent hits for /seen.
     # subs: subscriber chat ids. tg_offset: next Telegram update id, so old messages aren't answered twice.
+    # fail_since / fail_alerted: site name -> unix time of first failure in the streak / last failure alert.
     # Defaults first, so a seen.json from before a key existed still loads.
-    state = {"seen": [], "fails": {}, "matches": [], "subs": [], "tg_offset": 0,
+    state = {"seen": [], "fails": {}, "matches": [], "subs": [], "tg_offset": 0, "fail_since": {}, "fail_alerted": {},
              **(json.loads(STATE.read_text()) if not first_run else {})}
     seen = set(state["seen"])
     quiet = first_run and "--notify-existing" not in args  # first run: every open job is "new"; don't spam them all
