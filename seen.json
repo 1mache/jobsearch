@@ -1037,6 +1037,7 @@
   "LinkedIn:4481703110",
   "LinkedIn:4481714226",
   "LinkedIn:4481735495",
+  "LinkedIn:4481983989",
   "LinkedIn:4482073651",
   "LinkedIn:4482137307",
   "LinkedIn:4482152132",
@@ -2508,6 +2509,9 @@
   "LinkedIn:4498889446",
   "LinkedIn:4498903625",
   "LinkedIn:4498911529",
+  "LinkedIn:4498927451",
+  "LinkedIn:4498930420",
+  "LinkedIn:4498936341",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -3668,36 +3672,9 @@
   "Yael Group:26195"
  ],
  "fails": {
-  "LinkedIn": 13,
-  "Red Hat": 3,
-  "PTC": 2,
-  "Intel": 2
+  "Red Hat": 4
  },
  "matches": [
-  {
-   "company": "comblack",
-   "title": "AI Full Stack Developer",
-   "location": "Modiin-Maccabim-Reut, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4495294651/"
-  },
-  {
-   "company": "Mobileye",
-   "title": "Experienced Deep Learning Optimization Engineer- Compilers Team",
-   "location": "Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4451182693/"
-  },
-  {
-   "company": "Annapurna Labs",
-   "title": "Q&R Lab Engineer, Annapurna Labs IC Q&R",
-   "location": "Haifa, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4461234869/"
-  },
-  {
-   "company": "Weebit Nano Ltd",
-   "title": "Test & Characterization Engineer",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4495007886/"
-  },
   {
    "company": "Mobileye",
    "title": "Algorithm Developer for Radar/Lidar Group",
@@ -4873,6 +4850,30 @@
    "title": "I&C and Cybersecurity Engineer \u2013 Control Systems Specialist",
    "location": "Ashalim, South District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4489808231/"
+  },
+  {
+   "company": "SearchApi",
+   "title": "AI Loop Engineer",
+   "location": "Israel",
+   "url": "https://www.linkedin.com/jobs/view/4498927451/"
+  },
+  {
+   "company": "SearchApi",
+   "title": "AI Search Engineer",
+   "location": "Israel",
+   "url": "https://www.linkedin.com/jobs/view/4498930420/"
+  },
+  {
+   "company": "NVIDIA",
+   "title": "Firmware Engineer",
+   "location": "Raanana, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4481983989/"
+  },
+  {
+   "company": "SearchApi",
+   "title": "Captcha Solver Engineer",
+   "location": "Israel",
+   "url": "https://www.linkedin.com/jobs/view/4498936341/"
   }
  ],
  "subs": [],
