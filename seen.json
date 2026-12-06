@@ -2541,6 +2541,7 @@
   "Marvell:2604479",
   "Marvell:2604486",
   "Marvell:2604487",
+  "Marvell:2604496",
   "Marvell:2604546",
   "Marvell:2604557",
   "Marvell:2604877",
@@ -3110,6 +3111,7 @@
   "Nvidia:893396414623",
   "Nvidia:893396497514",
   "Nvidia:893396513197",
+  "Nvidia:893396516907",
   "Nvidia:893396516915",
   "Nvidia:893396754730",
   "Nvidia:893396778493",
@@ -3699,18 +3701,11 @@
   "Yael Group:26197"
  ],
  "fails": {
-  "PTC": 2,
-  "Intel": 2,
-  "Marvell": 2,
-  "Red Hat": 1
+  "PTC": 3,
+  "Red Hat": 2,
+  "LinkedIn": 1
  },
  "matches": [
-  {
-   "company": "NICE",
-   "title": "Financial Analyst",
-   "location": "Israel - Raanana",
-   "url": "https://boards.eu.greenhouse.io/nice/jobs/5044893101?gh_jid=5044893101"
-  },
   {
    "company": "Riverside",
    "title": "Junior Software Engineer",
@@ -4904,6 +4899,12 @@
    "title": "Quality Control Engineer",
    "location": "Petah Tikva, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4496182956/"
+  },
+  {
+   "company": "Marvell",
+   "title": "Software/Firmware Engineering Intern",
+   "location": "Petah-Tikva / Israel",
+   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Petah-Tikva/Software-Firmware-Engineering_2604496"
   }
  ],
  "subs": [],
