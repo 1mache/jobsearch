@@ -908,6 +908,7 @@
   "LinkedIn:4476238301",
   "LinkedIn:4476241164",
   "LinkedIn:4476290117",
+  "LinkedIn:4476345064",
   "LinkedIn:4476418627",
   "LinkedIn:4476460325",
   "LinkedIn:4476461344",
@@ -1734,6 +1735,7 @@
   "LinkedIn:4492431372",
   "LinkedIn:4492435878",
   "LinkedIn:4492441568",
+  "LinkedIn:4492442558",
   "LinkedIn:4492447397",
   "LinkedIn:4492448501",
   "LinkedIn:4492469065",
@@ -2096,6 +2098,7 @@
   "LinkedIn:4495095335",
   "LinkedIn:4495134897",
   "LinkedIn:4495145906",
+  "LinkedIn:4495147565",
   "LinkedIn:4495148965",
   "LinkedIn:4495158872",
   "LinkedIn:4495159590",
@@ -2160,6 +2163,7 @@
   "LinkedIn:4495427018",
   "LinkedIn:4495453963",
   "LinkedIn:4495457771",
+  "LinkedIn:4495459849",
   "LinkedIn:4495463765",
   "LinkedIn:4495465998",
   "LinkedIn:4495470815",
@@ -2287,9 +2291,11 @@
   "LinkedIn:4496127499",
   "LinkedIn:4496160975",
   "LinkedIn:4496172223",
+  "LinkedIn:4496182956",
   "LinkedIn:4496185554",
   "LinkedIn:4496188497",
   "LinkedIn:4496191333",
+  "LinkedIn:4496193669",
   "LinkedIn:4496221874",
   "LinkedIn:4496235350",
   "LinkedIn:4496261908",
@@ -2456,6 +2462,9 @@
   "LinkedIn:4497737065",
   "LinkedIn:4497757365",
   "LinkedIn:4497771845",
+  "LinkedIn:4497781480",
+  "LinkedIn:4497782511",
+  "LinkedIn:4497787166",
   "LinkedIn:4497836397",
   "LinkedIn:4497844433",
   "LinkedIn:4497855210",
@@ -2522,9 +2531,11 @@
   "LinkedIn:4498942914",
   "LinkedIn:4498945683",
   "LinkedIn:4498954063",
+  "LinkedIn:4498955534",
   "LinkedIn:4498957006",
   "LinkedIn:4498958040",
   "LinkedIn:4498962031",
+  "LinkedIn:4498967276",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -3688,24 +3699,12 @@
   "Yael Group:26197"
  ],
  "fails": {
-  "LinkedIn": 3,
-  "PTC": 1,
-  "Intel": 1,
-  "Marvell": 1
+  "PTC": 2,
+  "Intel": 2,
+  "Marvell": 2,
+  "Red Hat": 1
  },
  "matches": [
-  {
-   "company": "Wind Turbine Corp",
-   "title": "Full Stack Engineer",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4494649814/"
-  },
-  {
-   "company": "Motorola Solutions",
-   "title": "SW Developer",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4493830453/"
-  },
   {
    "company": "NICE",
    "title": "Financial Analyst",
@@ -4893,6 +4892,18 @@
    "title": "System Performance Engineer",
    "location": "Beer Yaakov, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4498962031/"
+  },
+  {
+   "company": "LTS Device Technologies",
+   "title": "SAP BO Implementer",
+   "location": "Netanya, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4495147565/"
+  },
+  {
+   "company": "mPrest",
+   "title": "Quality Control Engineer",
+   "location": "Petah Tikva, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496182956/"
   }
  ],
  "subs": [],
