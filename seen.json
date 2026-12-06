@@ -3092,6 +3092,7 @@
   "Nvidia:893393945967",
   "Nvidia:893394618554",
   "Nvidia:893394742934",
+  "Nvidia:893394873789",
   "Nvidia:893395089636",
   "Nvidia:893395092939",
   "Nvidia:893395170451",
@@ -3703,17 +3704,12 @@
   "Yael Group:26197"
  ],
  "fails": {
-  "LinkedIn": 14,
-  "Marvell": 9,
-  "Intel": 3
+  "LinkedIn": 15,
+  "Marvell": 10,
+  "PTC": 1,
+  "Yael Group": 1
  },
  "matches": [
-  {
-   "company": "Sharpies PRO",
-   "title": "Research And Development Engineer",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4495041132/"
-  },
   {
    "company": "Babysense",
    "title": "Junior QA Tester \u2013 Mobile App & Devices (6-Month Contract)",
@@ -4907,6 +4903,12 @@
    "title": "Formal Verification Engineer",
    "location": "Israel, Tel Aviv",
    "url": "https://jobs.nvidia.com/careers/job/893398675016"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Formal Verification Engineer",
+   "location": "Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893394873789"
   }
  ],
  "subs": [],
