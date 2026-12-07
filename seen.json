@@ -3287,6 +3287,8 @@
   "Nvidia:893399060509",
   "Nvidia:893399076138",
   "Nvidia:893399094814",
+  "Nvidia:893399128209",
+  "Nvidia:893399128212",
   "PTC:JR110649",
   "PTC:JR111720",
   "PTC:JR111744",
@@ -3713,8 +3715,11 @@
   "Yael Group:26199"
  ],
  "fails": {
-  "LinkedIn": 70,
-  "Marvell": 3
+  "LinkedIn": 71,
+  "Marvell": 4,
+  "PTC": 1,
+  "Intel": 1,
+  "Red Hat": 1
  },
  "matches": [
   {
@@ -4922,7 +4927,10 @@
  "tg_offset": 188715558,
  "fail_since": {
   "LinkedIn": 1796572100.8466845,
-  "Marvell": 1796608278.6375954
+  "Marvell": 1796608278.6375954,
+  "PTC": 1796611571.1979895,
+  "Intel": 1796611636.0195937,
+  "Red Hat": 1796611666.9722645
  },
  "fail_alerted": {
   "LinkedIn": 1796580345.73354
