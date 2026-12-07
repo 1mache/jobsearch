@@ -3167,6 +3167,7 @@
   "Nvidia:893398286090",
   "Nvidia:893398286109",
   "Nvidia:893398291951",
+  "Nvidia:893398323088",
   "Nvidia:893398410730",
   "Nvidia:893398414626",
   "Nvidia:893398414640",
@@ -3717,18 +3718,13 @@
   "Yael Group:26199"
  ],
  "fails": {
-  "LinkedIn": 88,
-  "PTC": 10,
-  "Intel": 3,
-  "Red Hat": 3
+  "LinkedIn": 89,
+  "PTC": 11,
+  "Intel": 4,
+  "Red Hat": 4,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "UR Tech Jobs",
-   "title": "Junior Software Tester (Manual QA) | Jerusalem",
-   "location": "Jerusalem District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4495037424/"
-  },
   {
    "company": "Lycored",
    "title": "Lycored-QA Specialist",
@@ -4922,6 +4918,12 @@
    "title": "Airborne Operational Requirements Specialist",
    "location": "North, Israel",
    "url": "https://elbitsystemscareer.com/jobs/?keyword=7794"
+  },
+  {
+   "company": "Nvidia",
+   "title": "RTL Design Engineer, DFT",
+   "location": "Israel, Yokneam; Israel, Tel Aviv",
+   "url": "https://jobs.nvidia.com/careers/job/893398323088"
   }
  ],
  "subs": [],
@@ -4930,7 +4932,8 @@
   "LinkedIn": 1796572100.8466845,
   "PTC": 1796618773.2363932,
   "Intel": 1796626935.6211855,
-  "Red Hat": 1796626966.925339
+  "Red Hat": 1796626966.925339,
+  "Marvell": 1796629750.2949674
  },
  "fail_alerted": {
   "LinkedIn": 1796580345.73354,
