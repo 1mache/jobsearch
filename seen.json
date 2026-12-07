@@ -931,6 +931,7 @@
   "LinkedIn:4477137290",
   "LinkedIn:4477164539",
   "LinkedIn:4477180774",
+  "LinkedIn:4477193425",
   "LinkedIn:4477255634",
   "LinkedIn:4477258510",
   "LinkedIn:4477274512",
@@ -1610,6 +1611,7 @@
   "LinkedIn:4491198684",
   "LinkedIn:4491222650",
   "LinkedIn:4491225769",
+  "LinkedIn:4491226445",
   "LinkedIn:4491226798",
   "LinkedIn:4491229784",
   "LinkedIn:4491234557",
@@ -2311,6 +2313,7 @@
   "LinkedIn:4496193669",
   "LinkedIn:4496194824",
   "LinkedIn:4496197527",
+  "LinkedIn:4496197714",
   "LinkedIn:4496198857",
   "LinkedIn:4496199622",
   "LinkedIn:4496221874",
@@ -2370,8 +2373,13 @@
   "LinkedIn:4496424892",
   "LinkedIn:4496428866",
   "LinkedIn:4496432609",
+  "LinkedIn:4496436527",
   "LinkedIn:4496437499",
+  "LinkedIn:4496437818",
   "LinkedIn:4496440236",
+  "LinkedIn:4496441787",
+  "LinkedIn:4496442117",
+  "LinkedIn:4496458058",
   "LinkedIn:4496503892",
   "LinkedIn:4496507102",
   "LinkedIn:4496548823",
@@ -2519,6 +2527,10 @@
   "LinkedIn:4498000616",
   "LinkedIn:4498001188",
   "LinkedIn:4498080548",
+  "LinkedIn:4498089388",
+  "LinkedIn:4498093827",
+  "LinkedIn:4498095477",
+  "LinkedIn:4498095887",
   "LinkedIn:4498109937",
   "LinkedIn:4498111179",
   "LinkedIn:4498112496",
@@ -2530,6 +2542,7 @@
   "LinkedIn:4498126958",
   "LinkedIn:4498128435",
   "LinkedIn:4498130087",
+  "LinkedIn:4498141637",
   "LinkedIn:4498143960",
   "LinkedIn:4498144893",
   "LinkedIn:4498146916",
@@ -2560,6 +2573,8 @@
   "LinkedIn:4498250485",
   "LinkedIn:4498276504",
   "LinkedIn:4498288657",
+  "LinkedIn:4498407047",
+  "LinkedIn:4498409045",
   "LinkedIn:4498501144",
   "LinkedIn:4498562494",
   "LinkedIn:4498822814",
@@ -2589,6 +2604,7 @@
   "LinkedIn:4498958040",
   "LinkedIn:4498962031",
   "LinkedIn:4498963725",
+  "LinkedIn:4498966578",
   "LinkedIn:4498967276",
   "LinkedIn:4498967427",
   "LinkedIn:4498967950",
@@ -2601,14 +2617,18 @@
   "LinkedIn:4498976839",
   "LinkedIn:4498981108",
   "LinkedIn:4498981769",
+  "LinkedIn:4498987588",
   "LinkedIn:4498988157",
   "LinkedIn:4498989513",
   "LinkedIn:4498991453",
   "LinkedIn:4499207163",
   "LinkedIn:4499220488",
   "LinkedIn:4499221158",
+  "LinkedIn:4499222695",
   "LinkedIn:4499223134",
   "LinkedIn:4499227287",
+  "LinkedIn:4499230636",
+  "LinkedIn:4499230652",
   "LinkedIn:4499232186",
   "Marvell:2603477",
   "Marvell:2604465",
@@ -3789,25 +3809,8 @@
   "Yael Group:26197",
   "Yael Group:26199"
  ],
- "fails": {
-  "PTC": 8,
-  "LinkedIn": 8,
-  "Red Hat": 2,
-  "Intel": 1
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "Pi-Cardia",
-   "title": "QC Technician",
-   "location": "Rehovot, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4446739613/"
-  },
-  {
-   "company": "SAP",
-   "title": "Junior Developer and Data Analyst \u2013 SAP HANA Cloud Control Plane \u2013 Cost Optimization & TCO",
-   "location": "Ra'anana, Israel",
-   "url": "https://jobs.sap.com/en/jobs/744000164020899/junior-developer-and-data-analyst-sap-hana-cloud-control-plane-cost-optimization-tco/"
-  },
   {
    "company": "KLA",
    "title": "Customer Acceptance Engineer",
@@ -4995,15 +4998,22 @@
    "title": "FPV Pilot & Systems Integration Specialist",
    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4497778871/"
+  },
+  {
+   "company": "UAV Latam Costa Rica",
+   "title": "QA Analyst",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4499230636/"
+  },
+  {
+   "company": "Yael Korentec Technologies",
+   "title": "Electronics Test Technician",
+   "location": "Yehud Monosson, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4498141637/"
   }
  ],
  "subs": [],
  "tg_offset": 188715558,
- "fail_since": {
-  "PTC": 1796632295.756036,
-  "LinkedIn": 1796632420.7325933,
-  "Red Hat": 1796637330.5855887,
-  "Intel": 1796637742.8159046
- },
+ "fail_since": {},
  "fail_alerted": {}
 }
