@@ -432,6 +432,7 @@
   "LinkedIn:4395487172",
   "LinkedIn:4395489214",
   "LinkedIn:4395490122",
+  "LinkedIn:4395921029",
   "LinkedIn:4399721956",
   "LinkedIn:4400443731",
   "LinkedIn:4401122570",
@@ -672,6 +673,8 @@
   "LinkedIn:4455798569",
   "LinkedIn:4455799737",
   "LinkedIn:4455903010",
+  "LinkedIn:4455904921",
+  "LinkedIn:4455904938",
   "LinkedIn:4455905012",
   "LinkedIn:4455905865",
   "LinkedIn:4455907039",
@@ -680,6 +683,7 @@
   "LinkedIn:4455910198",
   "LinkedIn:4455915351",
   "LinkedIn:4455915396",
+  "LinkedIn:4455915979",
   "LinkedIn:4455916068",
   "LinkedIn:4455918437",
   "LinkedIn:4455920703",
@@ -690,6 +694,7 @@
   "LinkedIn:4457760547",
   "LinkedIn:4457953386",
   "LinkedIn:4458002487",
+  "LinkedIn:4458165457",
   "LinkedIn:4458166206",
   "LinkedIn:4458190670",
   "LinkedIn:4458203432",
@@ -892,6 +897,7 @@
   "LinkedIn:4474864016",
   "LinkedIn:4474960458",
   "LinkedIn:4475139324",
+  "LinkedIn:4475375451",
   "LinkedIn:4475390320",
   "LinkedIn:4475408190",
   "LinkedIn:4475427912",
@@ -1269,6 +1275,7 @@
   "LinkedIn:4487645403",
   "LinkedIn:4487651176",
   "LinkedIn:4487652211",
+  "LinkedIn:4487682533",
   "LinkedIn:4487683696",
   "LinkedIn:4487685931",
   "LinkedIn:4487687803",
@@ -1484,6 +1491,7 @@
   "LinkedIn:4489817023",
   "LinkedIn:4489866143",
   "LinkedIn:4489883330",
+  "LinkedIn:4489887385",
   "LinkedIn:4489887925",
   "LinkedIn:4489891808",
   "LinkedIn:4489907717",
@@ -1609,6 +1617,7 @@
   "LinkedIn:4491237953",
   "LinkedIn:4491239344",
   "LinkedIn:4491241267",
+  "LinkedIn:4491242207",
   "LinkedIn:4491242982",
   "LinkedIn:4491244936",
   "LinkedIn:4491246902",
@@ -2300,6 +2309,10 @@
   "LinkedIn:4496188497",
   "LinkedIn:4496191333",
   "LinkedIn:4496193669",
+  "LinkedIn:4496194824",
+  "LinkedIn:4496197527",
+  "LinkedIn:4496198857",
+  "LinkedIn:4496199622",
   "LinkedIn:4496221874",
   "LinkedIn:4496235350",
   "LinkedIn:4496261908",
@@ -2340,6 +2353,25 @@
   "LinkedIn:4496377289",
   "LinkedIn:4496393742",
   "LinkedIn:4496395651",
+  "LinkedIn:4496400821",
+  "LinkedIn:4496402450",
+  "LinkedIn:4496402608",
+  "LinkedIn:4496403398",
+  "LinkedIn:4496403463",
+  "LinkedIn:4496403648",
+  "LinkedIn:4496405332",
+  "LinkedIn:4496409380",
+  "LinkedIn:4496410402",
+  "LinkedIn:4496414274",
+  "LinkedIn:4496415180",
+  "LinkedIn:4496417186",
+  "LinkedIn:4496420528",
+  "LinkedIn:4496424876",
+  "LinkedIn:4496424892",
+  "LinkedIn:4496428866",
+  "LinkedIn:4496432609",
+  "LinkedIn:4496437499",
+  "LinkedIn:4496440236",
   "LinkedIn:4496503892",
   "LinkedIn:4496507102",
   "LinkedIn:4496548823",
@@ -2466,9 +2498,17 @@
   "LinkedIn:4497737065",
   "LinkedIn:4497757365",
   "LinkedIn:4497771845",
+  "LinkedIn:4497775761",
+  "LinkedIn:4497778871",
   "LinkedIn:4497781480",
   "LinkedIn:4497782511",
+  "LinkedIn:4497783496",
   "LinkedIn:4497787166",
+  "LinkedIn:4497788196",
+  "LinkedIn:4497789534",
+  "LinkedIn:4497790204",
+  "LinkedIn:4497791321",
+  "LinkedIn:4497798638",
   "LinkedIn:4497836397",
   "LinkedIn:4497844433",
   "LinkedIn:4497855210",
@@ -2476,6 +2516,9 @@
   "LinkedIn:4497886811",
   "LinkedIn:4497893446",
   "LinkedIn:4497895942",
+  "LinkedIn:4498000616",
+  "LinkedIn:4498001188",
+  "LinkedIn:4498080548",
   "LinkedIn:4498109937",
   "LinkedIn:4498111179",
   "LinkedIn:4498112496",
@@ -2534,12 +2577,39 @@
   "LinkedIn:4498940910",
   "LinkedIn:4498942914",
   "LinkedIn:4498945683",
+  "LinkedIn:4498946949",
+  "LinkedIn:4498949738",
+  "LinkedIn:4498950661",
+  "LinkedIn:4498953731",
+  "LinkedIn:4498953857",
   "LinkedIn:4498954063",
   "LinkedIn:4498955534",
+  "LinkedIn:4498956584",
   "LinkedIn:4498957006",
   "LinkedIn:4498958040",
   "LinkedIn:4498962031",
+  "LinkedIn:4498963725",
   "LinkedIn:4498967276",
+  "LinkedIn:4498967427",
+  "LinkedIn:4498967950",
+  "LinkedIn:4498968158",
+  "LinkedIn:4498970471",
+  "LinkedIn:4498972439",
+  "LinkedIn:4498973029",
+  "LinkedIn:4498976299",
+  "LinkedIn:4498976433",
+  "LinkedIn:4498976839",
+  "LinkedIn:4498981108",
+  "LinkedIn:4498981769",
+  "LinkedIn:4498988157",
+  "LinkedIn:4498989513",
+  "LinkedIn:4498991453",
+  "LinkedIn:4499207163",
+  "LinkedIn:4499220488",
+  "LinkedIn:4499221158",
+  "LinkedIn:4499223134",
+  "LinkedIn:4499227287",
+  "LinkedIn:4499232186",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -3066,6 +3136,7 @@
   "NICE:5058654101",
   "NICE:5059537101",
   "NICE:5059538101",
+  "NICE:5059752101",
   "Next Insurance:41330317312",
   "Next Insurance:41890451264",
   "Next Insurance:41890451712",
@@ -3717,98 +3788,8 @@
   "Yael Group:26197",
   "Yael Group:26199"
  ],
- "fails": {
-  "LinkedIn": 90,
-  "PTC": 12,
-  "Intel": 5,
-  "Red Hat": 5,
-  "Marvell": 2
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "Lycored",
-   "title": "Lycored-QA Specialist",
-   "location": "Be'er Sheva, South District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4495517667/"
-  },
-  {
-   "company": "NVIDIA",
-   "title": "Software Networking Engineer",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4494988776/"
-  },
-  {
-   "company": "Texas Instruments Europe",
-   "title": "DevOps SW Engineer for WiFi & MCU System-on-Chip Hardware Development Group Intern",
-   "location": "Raanana, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4495046153/"
-  },
-  {
-   "company": "MESH Executive Solutions",
-   "title": "Manufacturing Process Engineer",
-   "location": "Herzliya, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4495509370/"
-  },
-  {
-   "company": "KLA",
-   "title": "Application Engineer",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4465576253/"
-  },
-  {
-   "company": "comblack",
-   "title": "Technical Project & Systems Analyst",
-   "location": "Ramat Gan, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4495509393/"
-  },
-  {
-   "company": "Nvidia",
-   "title": "Software Design Engineer - SONiC Group",
-   "location": "Israel, Raanana",
-   "url": "https://jobs.nvidia.com/careers/job/893391708161"
-  },
-  {
-   "company": "Nextep direct regulation",
-   "title": "\u05d9\u05d5\u05e2\u05e5/\u05ea \u05d0\u05d9\u05db\u05d5\u05ea \u05e1\u05d1\u05d9\u05d1\u05d4 \u05d5\u05d1\u05d8\u05d9\u05d7\u05d5\u05ea - \u05dc\u05d9\u05e8\u05d5\u05e9\u05dc\u05d9\u05dd \u05d5\u05d4\u05e1\u05d1\u05d9\u05d1\u05d4",
-   "location": "Israel",
-   "url": "https://www.linkedin.com/jobs/view/4481439270/"
-  },
-  {
-   "company": "SolarEdge Technologies",
-   "title": "Junior Battery Data Analytics & Algorithm Engineer",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4495503022/"
-  },
-  {
-   "company": "Confidental",
-   "title": "COBOL Developer | Mainframe & Core Systems",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4493825052/"
-  },
-  {
-   "company": "Red Hat",
-   "title": "Cloud Consultant - Openshift",
-   "location": "Raanana, Remote Israel / Israel",
-   "url": "https://redhat.wd5.myworkdayjobs.com/jobs/job/Raanana/Cloud-Consultant---Openshift_R-055393-2"
-  },
-  {
-   "company": "Elbit Systems Israel",
-   "title": "\u05de\u05d4\u05e0\u05d3\u05e1.\u05ea \u05d0\u05d9\u05db\u05d5\u05ea- \u05d4\u05d7\u05dc\u05e4\u05d4 \u05dc\u05d7\u05dc\u05d3",
-   "location": "Ramla, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4449873123/"
-  },
-  {
-   "company": "Ness",
-   "title": "\u05de\u05d4\u05e0\u05d3\u05e1 \u05d1\u05d3\u05d9\u05e7\u05d5\u05ea \u05ea\u05e0\u05d0\u05d9 \u05e1\u05d1\u05d9\u05d1\u05d4 Environmental Test Engineer",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4492684588/"
-  },
-  {
-   "company": "IAI - Israel Aerospace Industries",
-   "title": "\u05de\u05d4\u05e0\u05d3\u05e1/\u05ea \u05de\u05e2\u05e8\u05db\u05ea \u05d7\u05d5\u05de\u05e8\u05d4",
-   "location": "Ashdod, South District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4495046308/"
-  },
   {
    "company": "Pi-Cardia",
    "title": "QC Technician",
@@ -4924,19 +4905,94 @@
    "title": "RTL Design Engineer, DFT",
    "location": "Israel, Yokneam; Israel, Tel Aviv",
    "url": "https://jobs.nvidia.com/careers/job/893398323088"
+  },
+  {
+   "company": "Annapurna Labs",
+   "title": "Chip Validation Software Engineer",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4455904921/"
+  },
+  {
+   "company": "Adte",
+   "title": "Junior Full-Stack Developer",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4497789534/"
+  },
+  {
+   "company": "Gotfriends",
+   "title": "QA Engineer",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496403648/"
+  },
+  {
+   "company": "INGIMA",
+   "title": "QA Engineer \u2013 Web & Mobile (5516)",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4498949738/"
+  },
+  {
+   "company": "QualityAI",
+   "title": "24563 - Junior Practical HW Engineer- Hardware Validation",
+   "location": "Haifa, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4498970471/"
+  },
+  {
+   "company": "Bariks Health",
+   "title": "Quality Control (QC) Technician",
+   "location": "Sderot, South District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496400821/"
+  },
+  {
+   "company": "Earnix",
+   "title": "Junior Automation and Frontend  Developer - Maternity Leave Replacement (6 months)",
+   "location": "Ramat Gan, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4475375451/"
+  },
+  {
+   "company": "Dialog",
+   "title": "NPI Engineer",
+   "location": "North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496437499/"
+  },
+  {
+   "company": "Sightec",
+   "title": "Field Integration Engineer",
+   "location": "Ramat Gan, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496414274/"
+  },
+  {
+   "company": "Confidental",
+   "title": "Systems Analyst | Mainframe & COBOL",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496409380/"
+  },
+  {
+   "company": "IAI - Israel Aerospace Industries",
+   "title": "Tooling Engineer",
+   "location": "Yehud Monosson, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496410402/"
+  },
+  {
+   "company": "Log-On Software",
+   "title": "Systems Analyst | Credit Systems",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496199622/"
+  },
+  {
+   "company": "no name",
+   "title": "Fiber Optics Integrator",
+   "location": "Hadera, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496194824/"
+  },
+  {
+   "company": "TriEye",
+   "title": "FPV Pilot & Systems Integration Specialist",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4497778871/"
   }
  ],
  "subs": [],
  "tg_offset": 188715558,
- "fail_since": {
-  "LinkedIn": 1796572100.8466845,
-  "PTC": 1796618773.2363932,
-  "Intel": 1796626935.6211855,
-  "Red Hat": 1796626966.925339,
-  "Marvell": 1796629750.2949674
- },
- "fail_alerted": {
-  "LinkedIn": 1796580345.73354,
-  "PTC": 1796625975.8869956
- }
+ "fail_since": {},
+ "fail_alerted": {}
 }
