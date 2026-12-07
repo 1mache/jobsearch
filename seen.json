@@ -3476,6 +3476,7 @@
   "PTC:JR113197",
   "PTC:JR113199",
   "PTC:JR113204",
+  "PTC:JR113217",
   "PTC:JR113219",
   "Palo Alto Networks:100013077312",
   "Palo Alto Networks:100140866976",
@@ -3815,11 +3816,8 @@
   "Yael Group:26199"
  ],
  "fails": {
-  "LinkedIn": 26,
-  "PTC": 3,
-  "Intel": 3,
-  "Red Hat": 1,
-  "Marvell": 1
+  "LinkedIn": 27,
+  "Marvell": 2
  },
  "matches": [
   {
@@ -5027,9 +5025,6 @@
  "tg_offset": 188715558,
  "fail_since": {
   "LinkedIn": 1796639658.8245804,
-  "PTC": 1796660177.3987892,
-  "Intel": 1796660219.0577414,
-  "Red Hat": 1796662039.0019383,
   "Marvell": 1796662106.9483957
  },
  "fail_alerted": {
