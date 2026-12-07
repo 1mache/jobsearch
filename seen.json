@@ -3473,6 +3473,7 @@
   "PTC:JR113174",
   "PTC:JR113197",
   "PTC:JR113199",
+  "PTC:JR113204",
   "PTC:JR113219",
   "Palo Alto Networks:100013077312",
   "Palo Alto Networks:100140866976",
@@ -3811,17 +3812,10 @@
   "Yael Group:26199"
  ],
  "fails": {
-  "LinkedIn": 4,
-  "Intel": 2,
-  "Red Hat": 2
+  "LinkedIn": 5,
+  "Intel": 3
  },
  "matches": [
-  {
-   "company": "KLA",
-   "title": "Customer Acceptance Engineer",
-   "location": "Migdal HaEmeq, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4460762448/"
-  },
   {
    "company": "Annapurna Labs",
    "title": "Software Engineer, System Verification, Graviton Team",
@@ -5015,14 +5009,19 @@
    "title": "Electronics Test Technician",
    "location": "Yehud Monosson, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4498141637/"
+  },
+  {
+   "company": "PTC",
+   "title": "Software Development Engineer",
+   "location": "Herzliya, Israel / Israel",
+   "url": "https://ptc.wd1.myworkdayjobs.com/PTC/job/Herzliya-Israel/Software-Development-Engineer_JR113204"
   }
  ],
  "subs": [],
  "tg_offset": 188715558,
  "fail_since": {
   "LinkedIn": 1796639658.8245804,
-  "Intel": 1796641343.083276,
-  "Red Hat": 1796641373.9246173
+  "Intel": 1796641343.083276
  },
  "fail_alerted": {}
 }
