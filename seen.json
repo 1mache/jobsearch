@@ -3788,7 +3788,11 @@
   "Yael Group:26197",
   "Yael Group:26199"
  ],
- "fails": {},
+ "fails": {
+  "PTC": 1,
+  "Red Hat": 1,
+  "LinkedIn": 1
+ },
  "matches": [
   {
    "company": "Pi-Cardia",
@@ -4993,6 +4997,10 @@
  ],
  "subs": [],
  "tg_offset": 188715558,
- "fail_since": {},
+ "fail_since": {
+  "PTC": 1796632295.756036,
+  "Red Hat": 1796632388.3892605,
+  "LinkedIn": 1796632420.7325933
+ },
  "fail_alerted": {}
 }
