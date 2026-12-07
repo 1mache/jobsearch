@@ -301,6 +301,7 @@
   "Elbit Systems:21276",
   "Elbit Systems:21279",
   "Elbit Systems:21284",
+  "Elbit Systems:21287",
   "Infinidat:17.476",
   "Infinidat:17.D69",
   "Infinidat:32.D60",
@@ -3715,16 +3716,14 @@
   "Yael Group:26199"
  ],
  "fails": {
-  "LinkedIn": 85,
-  "PTC": 7
+  "LinkedIn": 86,
+  "PTC": 8,
+  "Intel": 1,
+  "Red Hat": 1,
+  "Yael Group": 1,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Babysense",
-   "title": "Junior QA Tester \u2013 Mobile App & Devices (6-Month Contract)",
-   "location": "Shoham, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4493827702/"
-  },
   {
    "company": "UR Tech Jobs",
    "title": "Junior Software Tester (Manual QA) | Jerusalem",
@@ -4918,13 +4917,23 @@
    "title": "Formal Verification Engineer",
    "location": "Israel, Yokneam",
    "url": "https://jobs.nvidia.com/careers/job/893394873789"
+  },
+  {
+   "company": "Elbit Systems",
+   "title": "Airborne Operational Requirements Specialist",
+   "location": "North, Israel",
+   "url": "https://elbitsystemscareer.com/jobs/?keyword=7794"
   }
  ],
  "subs": [],
  "tg_offset": 188715558,
  "fail_since": {
   "LinkedIn": 1796572100.8466845,
-  "PTC": 1796618773.2363932
+  "PTC": 1796618773.2363932,
+  "Intel": 1796626935.6211855,
+  "Red Hat": 1796626966.925339,
+  "Yael Group": 1796626967.2728305,
+  "Marvell": 1796627072.2597787
  },
  "fail_alerted": {
   "LinkedIn": 1796580345.73354,
