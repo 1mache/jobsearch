@@ -3713,8 +3713,11 @@
   "Yael Group:26199"
  ],
  "fails": {
-  "LinkedIn": 67,
-  "PTC": 1
+  "LinkedIn": 68,
+  "PTC": 2,
+  "Intel": 1,
+  "Red Hat": 1,
+  "Marvell": 1
  },
  "matches": [
   {
@@ -4922,7 +4925,10 @@
  "tg_offset": 188715558,
  "fail_since": {
   "LinkedIn": 1796572100.8466845,
-  "PTC": 1796607102.143457
+  "PTC": 1796607102.143457,
+  "Intel": 1796608006.14333,
+  "Red Hat": 1796608036.7740896,
+  "Marvell": 1796608278.6375954
  },
  "fail_alerted": {
   "LinkedIn": 1796580345.73354
