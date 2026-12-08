@@ -3941,9 +3941,8 @@
   "Yael Group:26212"
  ],
  "fails": {
-  "PTC": 12,
-  "Marvell": 5,
-  "Yael Group": 1
+  "PTC": 13,
+  "Intel": 1
  },
  "matches": [
   {
@@ -5151,8 +5150,7 @@
  "tg_offset": 188715558,
  "fail_since": {
   "PTC": 1796729496.7989254,
-  "Marvell": 1796736041.3727462,
-  "Yael Group": 1796739394.84487
+  "Intel": 1796740330.4243243
  },
  "fail_alerted": {
   "PTC": 1796736700.0264423
