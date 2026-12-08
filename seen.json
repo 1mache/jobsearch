@@ -442,6 +442,7 @@
   "LinkedIn:4400443731",
   "LinkedIn:4401122570",
   "LinkedIn:4401260054",
+  "LinkedIn:4402547414",
   "LinkedIn:4403681435",
   "LinkedIn:4403682418",
   "LinkedIn:4403682419",
@@ -851,6 +852,7 @@
   "LinkedIn:4471082777",
   "LinkedIn:4471093163",
   "LinkedIn:4471168415",
+  "LinkedIn:4471168416",
   "LinkedIn:4471285407",
   "LinkedIn:4471286407",
   "LinkedIn:4471300437",
@@ -1074,6 +1076,7 @@
   "LinkedIn:4482473319",
   "LinkedIn:4482494612",
   "LinkedIn:4482541294",
+  "LinkedIn:4482680853",
   "LinkedIn:4482686589",
   "LinkedIn:4482703094",
   "LinkedIn:4482782054",
@@ -1089,6 +1092,7 @@
   "LinkedIn:4483270674",
   "LinkedIn:4483365929",
   "LinkedIn:4483368452",
+  "LinkedIn:4483376667",
   "LinkedIn:4483379654",
   "LinkedIn:4483383155",
   "LinkedIn:4483383716",
@@ -2531,7 +2535,10 @@
   "LinkedIn:4497417658",
   "LinkedIn:4497425119",
   "LinkedIn:4497432181",
+  "LinkedIn:4497433919",
+  "LinkedIn:4497433933",
   "LinkedIn:4497434669",
+  "LinkedIn:4497435768",
   "LinkedIn:4497441094",
   "LinkedIn:4497452322",
   "LinkedIn:4497456075",
@@ -2650,6 +2657,7 @@
   "LinkedIn:4498497332",
   "LinkedIn:4498501144",
   "LinkedIn:4498562494",
+  "LinkedIn:4498679754",
   "LinkedIn:4498693482",
   "LinkedIn:4498822814",
   "LinkedIn:4498871653",
@@ -2740,10 +2748,14 @@
   "LinkedIn:4499862695",
   "LinkedIn:4499863522",
   "LinkedIn:4499865974",
+  "LinkedIn:4499866832",
   "LinkedIn:4499869993",
   "LinkedIn:4499870218",
   "LinkedIn:4499876264",
   "LinkedIn:4499877358",
+  "LinkedIn:4499883283",
+  "LinkedIn:4500001543",
+  "LinkedIn:4500010096",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -2759,6 +2771,7 @@
   "Marvell:2605309",
   "Marvell:2605418",
   "Marvell:2605442",
+  "Marvell:2605534",
   "Matrix:%d7%90%d7%97%d7%a8%d7%90%d7%99%d7%aa-%d7%a8%d7%a9%d7%aa%d7%95%d7%aa-%d7%9e%d7%97%d7%a9%d7%95%d7%91-%d7%95%d7%a1%d7%99%d7%a1%d7%98%d7%9d",
   "Matrix:%d7%90%d7%99%d7%a9%d7%90%d7%a9%d7%aa-%d7%a1%d7%99%d7%a1%d7%98%d7%9d-%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%9e%d7%9e%d7%a9%d7%9c%d7%aa%d7%99-%d7%91%d7%99%d7%a8%d7%95%d7%a9%d7%9c%d7%99%d7%9d",
   "Matrix:%d7%90%d7%99%d7%a9-%d7%aa%d7%a7%d7%a9%d7%95%d7%a8%d7%aa",
@@ -3968,41 +3981,11 @@
   "Yael Group:26212"
  ],
  "fails": {
-  "PTC": 2,
-  "Intel": 2,
-  "LinkedIn": 2
+  "PTC": 3,
+  "Intel": 3,
+  "Yael Group": 1
  },
  "matches": [
-  {
-   "company": "Matrix",
-   "title": "\u05de\u05e4\u05ea\u05d7/\u05ea DevOps",
-   "location": "Israel",
-   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%9e%d7%a4%d7%aa%d7%97%d7%aa-devops2/"
-  },
-  {
-   "company": "Helfy",
-   "title": "Junior AI Full Stack Developer",
-   "location": "Herzliya, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4496089198/"
-  },
-  {
-   "company": "Moveo Source",
-   "title": "RPA Developer (UiPath)",
-   "location": "Petah Tikva, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4495634443/"
-  },
-  {
-   "company": "NitraEdge",
-   "title": "Production Operator, PVD Coating",
-   "location": "Kiryat Bialik, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4493864625/"
-  },
-  {
-   "company": "TAIRC",
-   "title": "Technical Product Owner",
-   "location": "Or Akiva, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4494294477/"
-  },
   {
    "company": "Apple",
    "title": "Junior Design Verification Engineer",
@@ -5172,6 +5155,36 @@
    "title": "Software Engineer",
    "location": "Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4497452322/"
+  },
+  {
+   "company": "Robotic Imaging, Inc.",
+   "title": "3D Computer Vision Engineer (Scan-to-BIM)",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4500001543/"
+  },
+  {
+   "company": "Gotfriends",
+   "title": "GO Developer",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4497433933/"
+  },
+  {
+   "company": "VAST Data",
+   "title": "Engineer-Data Path Performance",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4498679754/"
+  },
+  {
+   "company": "Lev Hai Genetics",
+   "title": "Genomic AI Engineer",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4497433919/"
+  },
+  {
+   "company": "MONTICELLOAM, LLC",
+   "title": "AI Engineer",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4471168416/"
   }
  ],
  "subs": [],
@@ -5179,7 +5192,7 @@
  "fail_since": {
   "PTC": 1796744775.2432017,
   "Intel": 1796744806.6010604,
-  "LinkedIn": 1796744868.9731536
+  "Yael Group": 1796746609.5586874
  },
  "fail_alerted": {}
 }
