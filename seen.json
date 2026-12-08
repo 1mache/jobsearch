@@ -3111,6 +3111,7 @@
   "NICE:5010848101",
   "NICE:5011031101",
   "NICE:5011751101",
+  "NICE:5012008101",
   "NICE:5013067101",
   "NICE:5013253101",
   "NICE:5014877101",
@@ -3234,6 +3235,7 @@
   "NICE:5059550101",
   "NICE:5059551101",
   "NICE:5059752101",
+  "NICE:5072019101",
   "Next Insurance:41330317312",
   "Next Insurance:41890451264",
   "Next Insurance:41890451712",
@@ -3895,7 +3897,11 @@
   "Yael Group:26210",
   "Yael Group:26212"
  ],
- "fails": {},
+ "fails": {
+  "Intel": 1,
+  "Red Hat": 1,
+  "Marvell": 1
+ },
  "matches": [
   {
    "company": "Elbit Systems Israel",
@@ -5100,6 +5106,10 @@
  ],
  "subs": [],
  "tg_offset": 188715558,
- "fail_since": {},
+ "fail_since": {
+  "Intel": 1796717805.6513188,
+  "Red Hat": 1796717837.2168195,
+  "Marvell": 1796717917.928535
+ },
  "fail_alerted": {}
 }
