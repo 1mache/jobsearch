@@ -2466,6 +2466,8 @@
   "LinkedIn:4496805126",
   "LinkedIn:4496810042",
   "LinkedIn:4496827604",
+  "LinkedIn:4496829619",
+  "LinkedIn:4496887995",
   "LinkedIn:4496890055",
   "LinkedIn:4496894830",
   "LinkedIn:4496906648",
@@ -2513,6 +2515,12 @@
   "LinkedIn:4497321339",
   "LinkedIn:4497322331",
   "LinkedIn:4497324018",
+  "LinkedIn:4497402980",
+  "LinkedIn:4497403291",
+  "LinkedIn:4497403768",
+  "LinkedIn:4497415423",
+  "LinkedIn:4497416412",
+  "LinkedIn:4497417658",
   "LinkedIn:4497500843",
   "LinkedIn:4497508041",
   "LinkedIn:4497517921",
@@ -2698,6 +2706,12 @@
   "LinkedIn:4499296897",
   "LinkedIn:4499443483",
   "LinkedIn:4499445477",
+  "LinkedIn:4499800629",
+  "LinkedIn:4499811821",
+  "LinkedIn:4499821277",
+  "LinkedIn:4499830733",
+  "LinkedIn:4499833088",
+  "LinkedIn:4499833899",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -3910,29 +3924,8 @@
   "Yael Group:26210",
   "Yael Group:26212"
  ],
- "fails": {
-  "LinkedIn": 1,
-  "Marvell": 1
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "EY",
-   "title": "Finance Technology Consultant",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4432703229/"
-  },
-  {
-   "company": "Elbit Systems Israel",
-   "title": "\u05e8\u05d0\u05e9.\u05ea \u05e6\u05d5\u05d5\u05ea \u05de\u05d5\u05d1\u05d9\u05dc\u05d9 \u05d0\u05d9\u05db\u05d5\u05ea",
-   "location": "Yoqneam Illit, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4383679990/"
-  },
-  {
-   "company": "KLA",
-   "title": "Systems Integration Engineer",
-   "location": "Migdal HaEmeq, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4460750525/"
-  },
   {
    "company": "Elbit Systems Israel",
    "title": "Process Engineer",
@@ -5114,13 +5107,28 @@
    "title": "\u05d1\u05d5\u05d3\u05e7\u05d9/\u05d5\u05ea \u05ea\u05d5\u05db\u05e0\u05d4 QA \u05dc\u05d7\u05d1\u05e8\u05ea \u05d4\u05e1\u05d9\u05d9\u05d1\u05e8",
    "location": "Israel",
    "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%91%d7%95%d7%93%d7%a7%d7%99%d7%95%d7%aa-%d7%aa%d7%95%d7%9b%d7%a0%d7%94-qa-%d7%9c%d7%97%d7%91%d7%a8%d7%aa-%d7%94%d7%a1%d7%99%d7%99%d7%91%d7%a8/"
+  },
+  {
+   "company": "PTC",
+   "title": "Software Development Engineer",
+   "location": "Herzliya, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4499833899/"
+  },
+  {
+   "company": "Experis Israel",
+   "title": "Embedded Software Engineer \u2013 Linux Kernel 246302",
+   "location": "Raanana, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4497403291/"
+  },
+  {
+   "company": "Jobist",
+   "title": "Simulation Software Developer \u05dc\u05d0\u05e8\u05d2\u05d5\u05df \u05d1\u05d9\u05d8\u05d7\u05d5\u05e0\u05d9 \u05de\u05d5\u05d1\u05d9\u05dc",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496829619/"
   }
  ],
  "subs": [],
  "tg_offset": 188715558,
- "fail_since": {
-  "LinkedIn": 1796726790.8455687,
-  "Marvell": 1796726858.5666852
- },
+ "fail_since": {},
  "fail_alerted": {}
 }
