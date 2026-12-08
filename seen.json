@@ -3892,9 +3892,10 @@
   "Yael Group:26212"
  ],
  "fails": {
-  "Marvell": 2,
-  "Infinidat": 1,
-  "Yael Group": 1
+  "Marvell": 3,
+  "PTC": 1,
+  "Next Insurance": 1,
+  "LinkedIn": 1
  },
  "matches": [
   {
@@ -5102,8 +5103,9 @@
  "tg_offset": 188715558,
  "fail_since": {
   "Marvell": 1796707136.3810687,
-  "Infinidat": 1796707911.2479634,
-  "Yael Group": 1796707924.3589814
+  "PTC": 1796708775.150592,
+  "Next Insurance": 1796708796.9862099,
+  "LinkedIn": 1796708828.810957
  },
  "fail_alerted": {}
 }
