@@ -2463,6 +2463,7 @@
   "LinkedIn:4496776758",
   "LinkedIn:4496805126",
   "LinkedIn:4496810042",
+  "LinkedIn:4496827604",
   "LinkedIn:4496906648",
   "LinkedIn:4496912543",
   "LinkedIn:4496917541",
@@ -3891,16 +3892,10 @@
   "Yael Group:26212"
  ],
  "fails": {
-  "PTC": 3,
-  "Marvell": 2
+  "Marvell": 3,
+  "Intel": 1
  },
  "matches": [
-  {
-   "company": "Red Hat",
-   "title": "Cloud Consultant - Openshift",
-   "location": "Israel",
-   "url": "https://www.linkedin.com/jobs/view/4495095335/"
-  },
   {
    "company": "Annapurna Labs",
    "title": "Junior Formal Verification Engineer, Annapurna Labs",
@@ -5094,13 +5089,19 @@
    "title": "Full Stack Engineer",
    "location": "Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4499443483/"
+  },
+  {
+   "company": "Jobist",
+   "title": "\u05d1\u05d5\u05d3\u05e7/\u05ea QA \u05dc\u05d0\u05e8\u05d2\u05d5\u05df \u05e8\u05e4\u05d5\u05d0\u05d9 \u05de\u05d5\u05d1\u05d9\u05dc \u05d1\u05d0\u05d6\u05d5\u05e8 \u05d4\u05de\u05e8\u05db\u05d6",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496827604/"
   }
  ],
  "subs": [],
  "tg_offset": 188715558,
  "fail_since": {
-  "PTC": 1796698907.513073,
-  "Marvell": 1796699906.5875607
+  "Marvell": 1796699906.5875607,
+  "Intel": 1796701607.6969342
  },
  "fail_alerted": {}
 }
