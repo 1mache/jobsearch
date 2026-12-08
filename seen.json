@@ -3258,6 +3258,7 @@
   "NICE:5059551101",
   "NICE:5059752101",
   "NICE:5072019101",
+  "NICE:5072026101",
   "Next Insurance:41330317312",
   "Next Insurance:41890451264",
   "Next Insurance:41890451712",
@@ -3930,8 +3931,9 @@
   "Yael Group:26212"
  ],
  "fails": {
-  "PTC": 2,
-  "Marvell": 1
+  "PTC": 3,
+  "Marvell": 2,
+  "Intel": 1
  },
  "matches": [
   {
@@ -5139,7 +5141,8 @@
  "tg_offset": 188715558,
  "fail_since": {
   "PTC": 1796729496.7989254,
-  "Marvell": 1796730461.8025336
+  "Marvell": 1796730461.8025336,
+  "Intel": 1796731342.6318483
  },
  "fail_alerted": {}
 }
