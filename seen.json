@@ -3909,7 +3909,10 @@
   "Yael Group:26210",
   "Yael Group:26212"
  ],
- "fails": {},
+ "fails": {
+  "PTC": 1,
+  "Intel": 1
+ },
  "matches": [
   {
    "company": "Menlo Security Inc.",
@@ -5114,6 +5117,9 @@
  ],
  "subs": [],
  "tg_offset": 188715558,
- "fail_since": {},
+ "fail_since": {
+  "PTC": 1796725897.1926374,
+  "Intel": 1796725928.0337422
+ },
  "fail_alerted": {}
 }
