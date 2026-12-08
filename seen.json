@@ -2718,6 +2718,7 @@
   "Matrix:%d7%90%d7%99%d7%a9-%d7%aa%d7%a7%d7%a9%d7%95%d7%a8%d7%aa",
   "Matrix:%d7%90%d7%a8%d7%9b%d7%99%d7%98%d7%a7%d7%98%d7%99%d7%aa-%d7%a4%d7%aa%d7%a8%d7%95%d7%a0%d7%95%d7%aa-%e2%80%93-%d7%93%d7%95%d7%9e%d7%99%d7%99%d7%9f-%d7%a4%d7%99%d7%a0%d7%a0%d7%a1%d7%99-%d7%9c%d7%90%d7",
   "Matrix:%d7%90%d7%a8%d7%9b%d7%99%d7%98%d7%a7%d7%98%d7%99%d7%aa-%d7%aa%d7%a9%d7%aa%d7%99%d7%95%d7%aa-%d7%aa%d7%a7%d7%a9%d7%95%d7%a8%d7%aa-%d7%95%d7%a4%d7%aa%d7%a8%d7%95%d7%a0%d7%95%d7%aa-%d7%a2%d7%a0%d7%9f",
+  "Matrix:%d7%91%d7%95%d7%93%d7%a7%d7%99%d7%95%d7%aa-%d7%aa%d7%95%d7%9b%d7%a0%d7%94-qa-%d7%9c%d7%97%d7%91%d7%a8%d7%aa-%d7%94%d7%a1%d7%99%d7%99%d7%91%d7%a8",
   "Matrix:%d7%91%d7%95%d7%93%d7%a7%d7%aa-%d7%aa%d7%95%d7%9b%d7%a0%d7%94-%d7%9e%d7%a0%d7%95%d7%a1%d7%94",
   "Matrix:%d7%91%d7%95%d7%93%d7%a7%d7%aa-%d7%aa%d7%95%d7%9b%d7%a0%d7%94-%d7%9e%d7%a0%d7%95%d7%a1%d7%942",
   "Matrix:%d7%91%d7%95%d7%93%d7%a7%d7%aa-%d7%aa%d7%95%d7%9b%d7%a0%d7%94-24-%d7%a8%d7%9e%d7%94-%d7%92",
@@ -3910,16 +3911,10 @@
   "Yael Group:26212"
  ],
  "fails": {
-  "PTC": 1,
-  "Intel": 1
+  "LinkedIn": 1,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Menlo Security Inc.",
-   "title": "External Post",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4462734425/"
-  },
   {
    "company": "EY",
    "title": "Finance Technology Consultant",
@@ -5113,13 +5108,19 @@
    "title": "Software Development Engineer",
    "location": "Herzliya, Israel / Israel",
    "url": "https://ptc.wd1.myworkdayjobs.com/PTC/job/Herzliya-Israel/Software-Development-Engineer_JR113223"
+  },
+  {
+   "company": "Matrix",
+   "title": "\u05d1\u05d5\u05d3\u05e7\u05d9/\u05d5\u05ea \u05ea\u05d5\u05db\u05e0\u05d4 QA \u05dc\u05d7\u05d1\u05e8\u05ea \u05d4\u05e1\u05d9\u05d9\u05d1\u05e8",
+   "location": "Israel",
+   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%91%d7%95%d7%93%d7%a7%d7%99%d7%95%d7%aa-%d7%aa%d7%95%d7%9b%d7%a0%d7%94-qa-%d7%9c%d7%97%d7%91%d7%a8%d7%aa-%d7%94%d7%a1%d7%99%d7%99%d7%91%d7%a8/"
   }
  ],
  "subs": [],
  "tg_offset": 188715558,
  "fail_since": {
-  "PTC": 1796725897.1926374,
-  "Intel": 1796725928.0337422
+  "LinkedIn": 1796726790.8455687,
+  "Marvell": 1796726858.5666852
  },
  "fail_alerted": {}
 }
