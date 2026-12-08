@@ -2522,6 +2522,8 @@
   "LinkedIn:4497416412",
   "LinkedIn:4497417658",
   "LinkedIn:4497432181",
+  "LinkedIn:4497434669",
+  "LinkedIn:4497441094",
   "LinkedIn:4497500843",
   "LinkedIn:4497508041",
   "LinkedIn:4497517921",
@@ -2710,9 +2712,11 @@
   "LinkedIn:4499800629",
   "LinkedIn:4499811821",
   "LinkedIn:4499821277",
+  "LinkedIn:4499827826",
   "LinkedIn:4499830733",
   "LinkedIn:4499833088",
   "LinkedIn:4499833899",
+  "LinkedIn:4499862695",
   "LinkedIn:4499863522",
   "LinkedIn:4499870218",
   "LinkedIn:4499876264",
@@ -3936,23 +3940,12 @@
   "Yael Group:26212"
  ],
  "fails": {
-  "PTC": 7,
-  "Intel": 5,
-  "Yael Group": 1
+  "PTC": 8,
+  "Intel": 6,
+  "Red Hat": 1,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Connecteam",
-   "title": "Gen AI Engineer",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4416223252/"
-  },
-  {
-   "company": "Veeva Systems",
-   "title": "QA Automation Engineer - CDH",
-   "location": "Kiryat Ono, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4460488609/"
-  },
   {
    "company": "Siemens EDA (Siemens Digital Industries Software)",
    "title": "Application Engineer",
@@ -5140,6 +5133,18 @@
    "title": "Junior Platform Engineer",
    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4499870218/"
+  },
+  {
+   "company": "Ethosia",
+   "title": "Junior Product Testing Practical Engineer",
+   "location": "Yokneam Ilit, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4497434669/"
+  },
+  {
+   "company": "Maof - \u05de\u05e2\u05d5\u05e3",
+   "title": "Mechanical Quality Inspector",
+   "location": "Beer Yaakov, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4499827826/"
   }
  ],
  "subs": [],
@@ -5147,7 +5152,8 @@
  "fail_since": {
   "PTC": 1796729496.7989254,
   "Intel": 1796731342.6318483,
-  "Yael Group": 1796734990.7666302
+  "Red Hat": 1796735855.7385232,
+  "Marvell": 1796736041.3727462
  },
  "fail_alerted": {}
 }
