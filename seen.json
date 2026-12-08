@@ -2691,6 +2691,8 @@
   "LinkedIn:4499278165",
   "LinkedIn:4499279026",
   "LinkedIn:4499296897",
+  "LinkedIn:4499443483",
+  "LinkedIn:4499445477",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -3889,18 +3891,12 @@
   "Yael Group:26212"
  ],
  "fails": {
-  "LinkedIn": 13,
-  "Red Hat": 6,
-  "Intel": 4,
-  "PTC": 1
+  "Red Hat": 7,
+  "Intel": 5,
+  "PTC": 2,
+  "Yael Group": 1
  },
  "matches": [
-  {
-   "company": "Cellebrite",
-   "title": "iOS Vulnerability Researcher",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4412914318/"
-  },
   {
    "company": "Red Hat",
    "title": "Cloud Consultant - Openshift",
@@ -5094,17 +5090,21 @@
    "title": "Electronics Lab Operator",
    "location": "North District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4496454873/"
+  },
+  {
+   "company": "Hello Heart",
+   "title": "Full Stack Engineer",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4499443483/"
   }
  ],
  "subs": [],
  "tg_offset": 188715558,
  "fail_since": {
-  "LinkedIn": 1796679157.8115373,
   "Red Hat": 1796685437.719965,
   "Intel": 1796687121.2788966,
-  "PTC": 1796689892.4771163
+  "PTC": 1796689892.4771163,
+  "Yael Group": 1796690835.0050561
  },
- "fail_alerted": {
-  "LinkedIn": 1796686443.7948842
- }
+ "fail_alerted": {}
 }
