@@ -228,7 +228,9 @@ def fetch_sap(site, seen):
 
 
 def fetch_linkedin(site, seen):
-    """Public guest search (no login), plus the guest job page for each new job's description."""
+    """Public guest search (no login), plus the guest job page for each new job's description.
+    Results sorted newest first (sortBy=DD in params), so paging stops at the first page with nothing new.
+    A 429 mid-run keeps the jobs already collected; only a 429 before any job counts as a failure."""
     card = re.compile(r'(?s)jobPosting:(\d+)".*?base-search-card__title">(.*?)</h3>.*?'
                       r'base-search-card__subtitle">(.*?)</h4>.*?job-search-card__location">(.*?)</span>'
                       r'(?:(?:(?!jobPosting:).)*?<time[^>]*datetime="([^"]*)")?')  # optional date, never the next card's
@@ -236,7 +238,14 @@ def fetch_linkedin(site, seen):
     for kw in site["keywords"]:
         for page in range(site.get("max_pages", 2)):
             q = urllib.parse.urlencode({"keywords": kw, "start": page * 10, **site["params"]})
-            cards = card.findall(http(f"https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?{q}"))
+            try:
+                cards = card.findall(http(f"https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?{q}"))
+            except urllib.error.HTTPError as e:
+                if e.code != 429 or not ids:
+                    raise
+                print(f"[LinkedIn] rate-limited at '{kw}' page {page}, keeping {len(ids)} jobs")
+                return
+            new_on_page = any(f"{site['name']}:{c[0]}" not in seen for c in cards)
             for id, title, company, loc, posted in cards:
                 if id in ids:  # same job found by two keywords
                     continue
@@ -253,7 +262,7 @@ def fetch_linkedin(site, seen):
                     time.sleep(1)
                 yield j
             time.sleep(3)  # ponytail: fixed pause, LinkedIn may still 429 from CI IPs; failure alert covers it
-            if len(cards) < 10:
+            if len(cards) < 10 or (seen and not new_on_page):  # newest first: rest of the pages are old too
                 break
 
 
@@ -567,6 +576,30 @@ def selftest():
         "Software Engineer", "Algorithm Developer", "QA Engineer", "בודק/ת תוכנה"]
     a = {**j("Dev"), "company": "C", "url": "u"}
     assert alert_text({**a, "posted": "2026-11-13"}).endswith("u\n🗓 Posted: 2026-11-13") and alert_text(a).endswith("u")
+    # LinkedIn: early stop on an all-seen page, keep partial results on 429, fail on 429 before any job
+    global http
+    real_http, calls = http, []
+    card = lambda i: f'jobPosting:{i}" base-search-card__title">T{i}</h3> base-search-card__subtitle">C</h4> job-search-card__location">Israel</span>'
+    def fake(url, data=None):
+        calls.append(url)
+        if "jobPosting/" in url:
+            return ""
+        if "keywords=b" in url:
+            raise urllib.error.HTTPError(url, 429, "Too Many Requests", None, None)
+        return "".join(card(i) for i in range(10))
+    site, sleep = {"name": "LinkedIn", "keywords": ["a", "b"], "max_pages": 5, "params": {}}, time.sleep
+    http, time.sleep = fake, lambda s: None
+    try:
+        got = list(fetch_linkedin(site, {f"LinkedIn:{i}" for i in range(10)}))
+        assert len(got) == 10 and sum("search?" in u for u in calls) == 2  # 1 page of "a", then 429 on "b"
+        site["keywords"] = ["b"]
+        try:
+            list(fetch_linkedin(site, set()))
+            assert False, "429 before any job must raise"
+        except urllib.error.HTTPError:
+            pass
+    finally:
+        http, time.sleep = real_http, sleep
     print("selftest ok")
 
 

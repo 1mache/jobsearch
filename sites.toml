@@ -91,7 +91,7 @@ name = "LinkedIn"
 type = "linkedin"         # public guest search, no login; may get rate-limited (429)
 keywords = ["software engineer", "developer", "QA"]
 max_pages = 5             # 10 jobs per page, per keyword
-params = { location = "Israel", f_TPR = "r86400" }   # last 24h; no f_E seniority filter: recruiters mislabel junior jobs, title/years filter decides
+params = { location = "Israel", f_TPR = "r86400", sortBy = "DD" }   # last 24h, newest first (lets paging stop early); no f_E seniority filter: recruiters mislabel junior jobs, title/years filter decides
 page = "https://www.linkedin.com/jobs/search/?keywords=software%20engineer&location=Israel&f_TPR=r86400"
 
 [[site]]
