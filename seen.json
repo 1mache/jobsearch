@@ -2466,6 +2466,7 @@
   "LinkedIn:4496810042",
   "LinkedIn:4496827604",
   "LinkedIn:4496890055",
+  "LinkedIn:4496894830",
   "LinkedIn:4496906648",
   "LinkedIn:4496912543",
   "LinkedIn:4496917541",
@@ -3698,6 +3699,7 @@
   "Parallel Wireless:23a4ff35-490d-4c44-bee5-4b0d58734184",
   "Parallel Wireless:2d33d99a-3c67-4ac9-bdaa-5d738624a439",
   "Parallel Wireless:2e18b10b-15f5-469b-a839-2869af44570f",
+  "Parallel Wireless:3e1bebd2-952f-4724-8ce3-fe95beb5b499",
   "Parallel Wireless:3f811b61-e2ce-48d0-b503-7578b0b3df53",
   "Parallel Wireless:3fd7bb8a-41d8-47a0-a9bf-95e3ccd406d7",
   "Parallel Wireless:43d1b164-8a34-4606-b2ba-855f45c99301",
@@ -3900,17 +3902,10 @@
   "Yael Group:26212"
  ],
  "fails": {
-  "PTC": 4,
-  "Red Hat": 3,
-  "Marvell": 1
+  "PTC": 5,
+  "Marvell": 2
  },
  "matches": [
-  {
-   "company": "Elbit Systems Israel",
-   "title": "System Engineer",
-   "location": "Netanya, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4485817426/"
-  },
   {
    "company": "Thermo Fisher Scientific",
    "title": "Operations Intern",
@@ -5104,13 +5099,18 @@
    "title": "Software Tester / QA Analyst / Automation Engineer",
    "location": "Israel",
    "url": "https://www.linkedin.com/jobs/view/4496890055/"
+  },
+  {
+   "company": "Palate",
+   "title": "Software Tester / QA Analyst / Automation Assistant",
+   "location": "Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496894830/"
   }
  ],
  "subs": [],
  "tg_offset": 188715558,
  "fail_since": {
   "PTC": 1796718694.8364778,
-  "Red Hat": 1796719221.0076344,
   "Marvell": 1796720656.8324156
  },
  "fail_alerted": {}
