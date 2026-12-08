@@ -3486,6 +3486,10 @@
   "Nvidia:893399128193",
   "Nvidia:893399128209",
   "Nvidia:893399128212",
+  "Nvidia:893399159861",
+  "Nvidia:893399159872",
+  "Nvidia:893399159873",
+  "Nvidia:893399159928",
   "PTC:JR110649",
   "PTC:JR111720",
   "PTC:JR111744",
@@ -3924,7 +3928,10 @@
   "Yael Group:26210",
   "Yael Group:26212"
  ],
- "fails": {},
+ "fails": {
+  "Intel": 1,
+  "Marvell": 1
+ },
  "matches": [
   {
    "company": "Elbit Systems Israel",
@@ -5129,6 +5136,9 @@
  ],
  "subs": [],
  "tg_offset": 188715558,
- "fail_since": {},
+ "fail_since": {
+  "Intel": 1796728637.7627132,
+  "Marvell": 1796728709.5806541
+ },
  "fail_alerted": {}
 }
