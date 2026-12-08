@@ -3563,6 +3563,9 @@
   "PTC:JR113204",
   "PTC:JR113217",
   "PTC:JR113219",
+  "PTC:JR113220",
+  "PTC:JR113221",
+  "PTC:JR113223",
   "Palo Alto Networks:100013077312",
   "Palo Alto Networks:100140866976",
   "Palo Alto Networks:100140867104",
@@ -3906,19 +3909,8 @@
   "Yael Group:26210",
   "Yael Group:26212"
  ],
- "fails": {
-  "PTC": 8,
-  "LinkedIn": 3,
-  "Intel": 1,
-  "Marvell": 1
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "Thermo Fisher Scientific",
-   "title": "Operations Intern",
-   "location": "Rosh Pina, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4494239462/"
-  },
   {
    "company": "Menlo Security Inc.",
    "title": "External Post",
@@ -5112,15 +5104,16 @@
    "title": "Software Tester / QA Analyst / Automation Assistant",
    "location": "Israel",
    "url": "https://www.linkedin.com/jobs/view/4496894830/"
+  },
+  {
+   "company": "PTC",
+   "title": "Software Development Engineer",
+   "location": "Herzliya, Israel / Israel",
+   "url": "https://ptc.wd1.myworkdayjobs.com/PTC/job/Herzliya-Israel/Software-Development-Engineer_JR113223"
   }
  ],
  "subs": [],
  "tg_offset": 188715558,
- "fail_since": {
-  "PTC": 1796718694.8364778,
-  "LinkedIn": 1796722390.8004155,
-  "Intel": 1796724145.7845297,
-  "Marvell": 1796724225.0662959
- },
+ "fail_since": {},
  "fail_alerted": {}
 }
