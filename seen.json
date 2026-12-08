@@ -892,6 +892,7 @@
   "LinkedIn:4473150122",
   "LinkedIn:4473205757",
   "LinkedIn:4473455968",
+  "LinkedIn:4473475540",
   "LinkedIn:4473475885",
   "LinkedIn:4473478879",
   "LinkedIn:4473481184",
@@ -914,6 +915,8 @@
   "LinkedIn:4475450035",
   "LinkedIn:4475479183",
   "LinkedIn:4475527124",
+  "LinkedIn:4475544472",
+  "LinkedIn:4475581768",
   "LinkedIn:4475664249",
   "LinkedIn:4475702983",
   "LinkedIn:4475705895",
@@ -1453,6 +1456,7 @@
   "LinkedIn:4489388706",
   "LinkedIn:4489389668",
   "LinkedIn:4489390189",
+  "LinkedIn:4489390269",
   "LinkedIn:4489390618",
   "LinkedIn:4489391033",
   "LinkedIn:4489396356",
@@ -1590,6 +1594,7 @@
   "LinkedIn:4490655500",
   "LinkedIn:4490659108",
   "LinkedIn:4490682418",
+  "LinkedIn:4490691632",
   "LinkedIn:4490695312",
   "LinkedIn:4490723990",
   "LinkedIn:4490734606",
@@ -1616,6 +1621,7 @@
   "LinkedIn:4491126262",
   "LinkedIn:4491129323",
   "LinkedIn:4491129627",
+  "LinkedIn:4491129633",
   "LinkedIn:4491131795",
   "LinkedIn:4491136368",
   "LinkedIn:4491146177",
@@ -1755,6 +1761,7 @@
   "LinkedIn:4492366956",
   "LinkedIn:4492380432",
   "LinkedIn:4492385437",
+  "LinkedIn:4492386714",
   "LinkedIn:4492386823",
   "LinkedIn:4492387703",
   "LinkedIn:4492389290",
@@ -2518,12 +2525,16 @@
   "LinkedIn:4497402980",
   "LinkedIn:4497403291",
   "LinkedIn:4497403768",
+  "LinkedIn:4497412350",
   "LinkedIn:4497415423",
   "LinkedIn:4497416412",
   "LinkedIn:4497417658",
+  "LinkedIn:4497425119",
   "LinkedIn:4497432181",
   "LinkedIn:4497434669",
   "LinkedIn:4497441094",
+  "LinkedIn:4497452322",
+  "LinkedIn:4497456075",
   "LinkedIn:4497500843",
   "LinkedIn:4497508041",
   "LinkedIn:4497517921",
@@ -2669,6 +2680,7 @@
   "LinkedIn:4498963725",
   "LinkedIn:4498966578",
   "LinkedIn:4498967276",
+  "LinkedIn:4498967369",
   "LinkedIn:4498967427",
   "LinkedIn:4498967950",
   "LinkedIn:4498968158",
@@ -2708,19 +2720,30 @@
   "LinkedIn:4499278165",
   "LinkedIn:4499279026",
   "LinkedIn:4499296897",
+  "LinkedIn:4499412286",
   "LinkedIn:4499443483",
   "LinkedIn:4499445477",
+  "LinkedIn:4499465728",
   "LinkedIn:4499800629",
   "LinkedIn:4499811821",
+  "LinkedIn:4499817482",
   "LinkedIn:4499821277",
   "LinkedIn:4499827826",
   "LinkedIn:4499830733",
+  "LinkedIn:4499831884",
   "LinkedIn:4499833088",
+  "LinkedIn:4499833805",
   "LinkedIn:4499833899",
+  "LinkedIn:4499834312",
+  "LinkedIn:4499846951",
+  "LinkedIn:4499847139",
   "LinkedIn:4499862695",
   "LinkedIn:4499863522",
+  "LinkedIn:4499865974",
+  "LinkedIn:4499869993",
   "LinkedIn:4499870218",
   "LinkedIn:4499876264",
+  "LinkedIn:4499877358",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -3619,6 +3642,7 @@
   "Palo Alto Networks:101035435104",
   "Palo Alto Networks:101035436304",
   "Palo Alto Networks:101043908000",
+  "Palo Alto Networks:101070730368",
   "Palo Alto Networks:101081217872",
   "Palo Alto Networks:101209917648",
   "Palo Alto Networks:101264331968",
@@ -3690,6 +3714,8 @@
   "Palo Alto Networks:104134564528",
   "Palo Alto Networks:104299571408",
   "Palo Alto Networks:104332547680",
+  "Palo Alto Networks:104342085920",
+  "Palo Alto Networks:104342086592",
   "Palo Alto Networks:96174867392",
   "Palo Alto Networks:96174868064",
   "Palo Alto Networks:96174876144",
@@ -3941,76 +3967,12 @@
   "Yael Group:26212"
  ],
  "fails": {
-  "PTC": 13,
-  "Intel": 1
+  "PTC": 14,
+  "Intel": 2,
+  "Red Hat": 1,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Siemens EDA (Siemens Digital Industries Software)",
-   "title": "Application Engineer",
-   "location": "Israel",
-   "url": "https://www.linkedin.com/jobs/view/4487302999/"
-  },
-  {
-   "company": "TELUS Digital",
-   "title": "Online Data Analyst - Israel",
-   "location": "Israel",
-   "url": "https://www.linkedin.com/jobs/view/4416630977/"
-  },
-  {
-   "company": "Cisco",
-   "title": "Transfer to Production (T2P) \u2013 Cisco Silicon One",
-   "location": "Caesarea, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4488187898/"
-  },
-  {
-   "company": "SkyGini",
-   "title": "AI-Native Junior Software Engineer",
-   "location": "Ramat Gan, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4494282561/"
-  },
-  {
-   "company": "abra",
-   "title": "Angular Developer",
-   "location": "West Jerusalem, Jerusalem District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4495611508/"
-  },
-  {
-   "company": "Mobileye",
-   "title": "System Integration Engineer",
-   "location": "Jerusalem District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4479921562/"
-  },
-  {
-   "company": "Compie Technologies",
-   "title": "Implementation Specialist",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4496074759/"
-  },
-  {
-   "company": "SQLink Group",
-   "title": "DevSecOps Engineer",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4494277785/"
-  },
-  {
-   "company": "Matrix",
-   "title": "\u05de\u05e4\u05ea\u05d7/\u05ea DevOps",
-   "location": "Israel",
-   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%9e%d7%a4%d7%aa%d7%97%d7%aa-devops/"
-  },
-  {
-   "company": "Allpha Innovation",
-   "title": "C/C++ Developer",
-   "location": "Hadera, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4495624010/"
-  },
-  {
-   "company": "Alstom",
-   "title": "Installation Quality Document Controller",
-   "location": "Holon, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4494287628/"
-  },
   {
    "company": "Matrix",
    "title": "\u05de\u05e4\u05ea\u05d7/\u05ea DevOps",
@@ -5144,13 +5106,81 @@
    "title": "Mechanical Quality Inspector",
    "location": "Beer Yaakov, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4499827826/"
+  },
+  {
+   "company": "QualityAI",
+   "title": "23562 - Test Automation and Software development",
+   "location": "Haifa, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4497412350/"
+  },
+  {
+   "company": "Log-On Software",
+   "title": "Financial QA Engineer | Core Banking Systems",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4499869993/"
+  },
+  {
+   "company": "BATM Networks",
+   "title": "Production Test Engineer",
+   "location": "Hod HaSharon, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4499833805/"
+  },
+  {
+   "company": "abra",
+   "title": "Junior Integration Support Engineer",
+   "location": "Herzliya, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4499877358/"
+  },
+  {
+   "company": "Teva Pharmaceuticals",
+   "title": "Quality Analyst - Temporary position",
+   "location": "Shoham, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4499847139/"
+  },
+  {
+   "company": "Yael Korentec Technologies",
+   "title": "Software Integration/Devops Engineer",
+   "location": "Ashdod, South District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4499846951/"
+  },
+  {
+   "company": "KLA",
+   "title": "Systems Integration Engineer",
+   "location": "Migdal HaEmeq, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4473475540/"
+  },
+  {
+   "company": "ESP710",
+   "title": "Integration Specialist",
+   "location": "Kfar Saba, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4492386714/"
+  },
+  {
+   "company": "ESP710",
+   "title": "Core UAV R&D & Systems Integration Engineer (Avionics, Flight & Field)",
+   "location": "Kfar Saba, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4489390269/"
+  },
+  {
+   "company": "Nestl\u00e9",
+   "title": "\u05de\u05d9\u05e7\u05e8\u05d5\u05d1\u05d9\u05d5\u05dc\u05d5\u05d2/\u05d9\u05ea \u05d0\u05e0\u05d0\u05dc\u05d9\u05d8\u05d9/\u05d9\u05ea \u05dc\u05de\u05e2\u05d1\u05d3\u05d4 \u05d4\u05de\u05e8\u05db\u05d6\u05d9\u05ea \u05e9\u05dc \u05e7\u05d1\u05d5\u05e6\u05ea \u05d0\u05e1\u05dd \u05e0\u05e1\u05d8\u05dc\u05d4",
+   "location": "Hevel Modiin Regional Council, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4499412286/"
+  },
+  {
+   "company": "KEC International Ltd.",
+   "title": "Software Engineer",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4497452322/"
   }
  ],
  "subs": [],
  "tg_offset": 188715558,
  "fail_since": {
   "PTC": 1796729496.7989254,
-  "Intel": 1796740330.4243243
+  "Intel": 1796740330.4243243,
+  "Red Hat": 1796741263.5763822,
+  "Marvell": 1796741615.745709
  },
  "fail_alerted": {
   "PTC": 1796736700.0264423
