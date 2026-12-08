@@ -2713,6 +2713,9 @@
   "LinkedIn:4499830733",
   "LinkedIn:4499833088",
   "LinkedIn:4499833899",
+  "LinkedIn:4499863522",
+  "LinkedIn:4499870218",
+  "LinkedIn:4499876264",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -2775,6 +2778,7 @@
   "Matrix:%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%a0%d7%aa%d7%97%d7%aa-%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa",
   "Matrix:%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%a0%d7%aa%d7%97%d7%aa-%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-%d7%95%d7%9e%d7%a0%d7%94%d7%9c",
   "Matrix:%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%a0%d7%aa%d7%97%d7%aa-%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-%d7%9c%d7%99%d7%91%d7%94",
+  "Matrix:%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%a0%d7%aa%d7%97%d7%aa-%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-%d7%a8%d7%9e%d7%94-%d7%92",
   "Matrix:%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%a0%d7%aa%d7%97%d7%aa-%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-as400",
   "Matrix:%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%a4%d7%aa%d7%97%d7%aa%c2%a0cobol-%d7%91%d7%a1%d7%91%d7%99%d7%91%d7%aa%c2%a0as400",
   "Matrix:%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%a8%d7%90%d7%a9%d7%aa-%d7%a6%d7%95%d7%95%d7%aa-system-%d7%95%d7%aa%d7%a9%d7%aa%d7%99%d7%95%d7%aa",
@@ -3242,6 +3246,7 @@
   "NICE:5057304101",
   "NICE:5057680101",
   "NICE:5057946101",
+  "NICE:5058064101",
   "NICE:5058085101",
   "NICE:5058120101",
   "NICE:5058245101",
@@ -3931,17 +3936,11 @@
   "Yael Group:26212"
  ],
  "fails": {
-  "PTC": 6,
-  "Marvell": 5,
-  "Intel": 4
+  "PTC": 7,
+  "Intel": 5,
+  "Yael Group": 1
  },
  "matches": [
-  {
-   "company": "Elbit Systems Israel",
-   "title": "Process Engineer",
-   "location": "Holon, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4421590651/"
-  },
   {
    "company": "Connecteam",
    "title": "Gen AI Engineer",
@@ -5135,14 +5134,20 @@
    "title": "Simulation Software Developer \u05dc\u05d0\u05e8\u05d2\u05d5\u05df \u05d1\u05d9\u05d8\u05d7\u05d5\u05e0\u05d9 \u05de\u05d5\u05d1\u05d9\u05dc",
    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4496829619/"
+  },
+  {
+   "company": "Connecteam",
+   "title": "Junior Platform Engineer",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4499870218/"
   }
  ],
  "subs": [],
  "tg_offset": 188715558,
  "fail_since": {
   "PTC": 1796729496.7989254,
-  "Marvell": 1796730461.8025336,
-  "Intel": 1796731342.6318483
+  "Intel": 1796731342.6318483,
+  "Yael Group": 1796734990.7666302
  },
  "fail_alerted": {}
 }
