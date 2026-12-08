@@ -112,6 +112,7 @@
   "Elbit Systems:19614",
   "Elbit Systems:19620",
   "Elbit Systems:19629",
+  "Elbit Systems:19637",
   "Elbit Systems:19640",
   "Elbit Systems:19641",
   "Elbit Systems:19648",
@@ -2464,6 +2465,7 @@
   "LinkedIn:4496805126",
   "LinkedIn:4496810042",
   "LinkedIn:4496827604",
+  "LinkedIn:4496890055",
   "LinkedIn:4496906648",
   "LinkedIn:4496912543",
   "LinkedIn:4496917541",
@@ -3083,6 +3085,7 @@
   "NICE:5001049101",
   "NICE:5001151101",
   "NICE:5001167101",
+  "NICE:5001634101",
   "NICE:5003084101",
   "NICE:5003302101",
   "NICE:5003377101",
@@ -3112,6 +3115,7 @@
   "NICE:5013253101",
   "NICE:5014877101",
   "NICE:5015282101",
+  "NICE:5015552101",
   "NICE:5016443101",
   "NICE:5018612101",
   "NICE:5018656101",
@@ -3891,20 +3895,8 @@
   "Yael Group:26210",
   "Yael Group:26212"
  ],
- "fails": {
-  "LinkedIn": 3,
-  "PTC": 2,
-  "Intel": 2,
-  "Red Hat": 2,
-  "Marvell": 2
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "Annapurna Labs",
-   "title": "Junior Formal Verification Engineer, Annapurna Labs",
-   "location": "Haifa, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4480107737/"
-  },
   {
    "company": "Elbit Systems Israel",
    "title": "System Engineer",
@@ -5098,16 +5090,16 @@
    "title": "\u05d1\u05d5\u05d3\u05e7/\u05ea QA \u05dc\u05d0\u05e8\u05d2\u05d5\u05df \u05e8\u05e4\u05d5\u05d0\u05d9 \u05de\u05d5\u05d1\u05d9\u05dc \u05d1\u05d0\u05d6\u05d5\u05e8 \u05d4\u05de\u05e8\u05db\u05d6",
    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4496827604/"
+  },
+  {
+   "company": "Palate",
+   "title": "Software Tester / QA Analyst / Automation Engineer",
+   "location": "Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496890055/"
   }
  ],
  "subs": [],
  "tg_offset": 188715558,
- "fail_since": {
-  "LinkedIn": 1796714226.7457788,
-  "PTC": 1796715094.9205198,
-  "Intel": 1796715125.9548185,
-  "Red Hat": 1796715157.2106245,
-  "Marvell": 1796715227.7280352
- },
+ "fail_since": {},
  "fail_alerted": {}
 }
