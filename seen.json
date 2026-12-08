@@ -4000,7 +4000,9 @@
   "Yael Group:26216",
   "Yael Group:26217"
  ],
- "fails": {},
+ "fails": {
+  "Red Hat": 1
+ },
  "matches": [
   {
    "company": "Apple",
@@ -5205,6 +5207,8 @@
  ],
  "subs": [],
  "tg_offset": 188715558,
- "fail_since": {},
+ "fail_since": {
+  "Red Hat": 1796773590.5027
+ },
  "fail_alerted": {}
 }
