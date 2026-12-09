@@ -806,6 +806,7 @@
   "LinkedIn:4465782237",
   "LinkedIn:4465786397",
   "LinkedIn:4466046438",
+  "LinkedIn:4466080757",
   "LinkedIn:4466102607",
   "LinkedIn:4466169218",
   "LinkedIn:4466193851",
@@ -1443,6 +1444,7 @@
   "LinkedIn:4489132159",
   "LinkedIn:4489192992",
   "LinkedIn:4489198997",
+  "LinkedIn:4489242921",
   "LinkedIn:4489250241",
   "LinkedIn:4489250618",
   "LinkedIn:4489255244",
@@ -1587,6 +1589,7 @@
   "LinkedIn:4490424958",
   "LinkedIn:4490427454",
   "LinkedIn:4490428822",
+  "LinkedIn:4490434150",
   "LinkedIn:4490438064",
   "LinkedIn:4490440281",
   "LinkedIn:4490449357",
@@ -1710,6 +1713,7 @@
   "LinkedIn:4491656214",
   "LinkedIn:4491718566",
   "LinkedIn:4491720503",
+  "LinkedIn:4491724310",
   "LinkedIn:4491726280",
   "LinkedIn:4491791882",
   "LinkedIn:4491801955",
@@ -2628,11 +2632,19 @@
   "LinkedIn:4497911488",
   "LinkedIn:4497912448",
   "LinkedIn:4497934728",
+  "LinkedIn:4497935760",
+  "LinkedIn:4497941748",
   "LinkedIn:4497945088",
   "LinkedIn:4497948319",
+  "LinkedIn:4497949385",
   "LinkedIn:4497950206",
   "LinkedIn:4497957496",
+  "LinkedIn:4497958605",
+  "LinkedIn:4497959905",
+  "LinkedIn:4497961707",
+  "LinkedIn:4497963622",
   "LinkedIn:4497964154",
+  "LinkedIn:4497982030",
   "LinkedIn:4498000616",
   "LinkedIn:4498001188",
   "LinkedIn:4498080548",
@@ -2692,6 +2704,7 @@
   "LinkedIn:4498501144",
   "LinkedIn:4498562494",
   "LinkedIn:4498679754",
+  "LinkedIn:4498690664",
   "LinkedIn:4498693482",
   "LinkedIn:4498822814",
   "LinkedIn:4498871653",
@@ -2764,6 +2777,8 @@
   "LinkedIn:4499279026",
   "LinkedIn:4499296897",
   "LinkedIn:4499314455",
+  "LinkedIn:4499351503",
+  "LinkedIn:4499354272",
   "LinkedIn:4499412286",
   "LinkedIn:4499415091",
   "LinkedIn:4499443483",
@@ -2802,7 +2817,11 @@
   "LinkedIn:4500236641",
   "LinkedIn:4500239637",
   "LinkedIn:4500255227",
+  "LinkedIn:4500255413",
   "LinkedIn:4500258348",
+  "LinkedIn:4500264283",
+  "LinkedIn:4500279863",
+  "LinkedIn:4500288331",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -4045,23 +4064,10 @@
   "Yael Group:26224"
  ],
  "fails": {
-  "Red Hat": 1,
-  "Yael Group": 1,
-  "Marvell": 1
+  "Marvell": 2,
+  "PTC": 1
  },
  "matches": [
-  {
-   "company": "EraBorn",
-   "title": "Back End Developer",
-   "location": "Israel",
-   "url": "https://www.linkedin.com/jobs/view/4494510859/"
-  },
-  {
-   "company": "Gini-Apps",
-   "title": "C++ RT Embedded Engineer",
-   "location": "Hadera, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4496336634/"
-  },
   {
    "company": "Manpower Israel",
    "title": "Quality Assurance Engineer",
@@ -5249,14 +5255,25 @@
    "title": "Back End Developer",
    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4497422901/"
+  },
+  {
+   "company": "AES Embedded Solutions",
+   "title": "Embedded QA Engineer",
+   "location": "Yokneam Ilit, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4499351503/"
+  },
+  {
+   "company": "SQLink Group",
+   "title": "Integration Technician",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4497941748/"
   }
  ],
  "subs": [],
  "tg_offset": 188715558,
  "fail_since": {
-  "Red Hat": 1796823164.375939,
-  "Yael Group": 1796823165.0291817,
-  "Marvell": 1796823239.2826998
+  "Marvell": 1796823239.2826998,
+  "PTC": 1796823976.1396182
  },
  "fail_alerted": {}
 }
