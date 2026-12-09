@@ -397,6 +397,7 @@
   "LinkedIn:4363077371",
   "LinkedIn:4364576271",
   "LinkedIn:4369678841",
+  "LinkedIn:4370514688",
   "LinkedIn:4372533717",
   "LinkedIn:4373808142",
   "LinkedIn:4374289767",
@@ -849,6 +850,7 @@
   "LinkedIn:4470485589",
   "LinkedIn:4470495033",
   "LinkedIn:4470926030",
+  "LinkedIn:4470930006",
   "LinkedIn:4470972108",
   "LinkedIn:4470983510",
   "LinkedIn:4471082777",
@@ -1080,6 +1082,7 @@
   "LinkedIn:4482494612",
   "LinkedIn:4482541294",
   "LinkedIn:4482680853",
+  "LinkedIn:4482685708",
   "LinkedIn:4482686589",
   "LinkedIn:4482703094",
   "LinkedIn:4482782054",
@@ -2547,6 +2550,7 @@
   "LinkedIn:4497417658",
   "LinkedIn:4497417944",
   "LinkedIn:4497418667",
+  "LinkedIn:4497422901",
   "LinkedIn:4497425119",
   "LinkedIn:4497427565",
   "LinkedIn:4497432181",
@@ -2623,6 +2627,12 @@
   "LinkedIn:4497904902",
   "LinkedIn:4497911488",
   "LinkedIn:4497912448",
+  "LinkedIn:4497934728",
+  "LinkedIn:4497945088",
+  "LinkedIn:4497948319",
+  "LinkedIn:4497950206",
+  "LinkedIn:4497957496",
+  "LinkedIn:4497964154",
   "LinkedIn:4498000616",
   "LinkedIn:4498001188",
   "LinkedIn:4498080548",
@@ -2789,7 +2799,10 @@
   "LinkedIn:4500083318",
   "LinkedIn:4500229945",
   "LinkedIn:4500230813",
+  "LinkedIn:4500236641",
+  "LinkedIn:4500239637",
   "LinkedIn:4500255227",
+  "LinkedIn:4500258348",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -4032,28 +4045,11 @@
   "Yael Group:26224"
  ],
  "fails": {
-  "PTC": 3,
-  "Red Hat": 2
+  "PTC": 4,
+  "Red Hat": 3,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Elbit Systems",
-   "title": "Instrumentation Technician",
-   "location": "North, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=7624"
-  },
-  {
-   "company": "Medulla",
-   "title": "Back End Developer",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4496333033/"
-  },
-  {
-   "company": "Twine Security",
-   "title": "Software Engineer - Solution",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4495916646/"
-  },
   {
    "company": "EraBorn",
    "title": "Back End Developer",
@@ -5235,13 +5231,32 @@
    "title": "Research Intern - Deep Learning",
    "location": "Israel, Tel Aviv",
    "url": "https://jobs.nvidia.com/careers/job/893397953695"
+  },
+  {
+   "company": "Mobileye",
+   "title": "Deep Learning Algorithm Developer",
+   "location": "Ramat Gan, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4482685708/"
+  },
+  {
+   "company": "RainGuard AI",
+   "title": "ML Engineer",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4500258348/"
+  },
+  {
+   "company": "Talent Integration",
+   "title": "Back End Developer",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4497422901/"
   }
  ],
  "subs": [],
  "tg_offset": 188715558,
  "fail_since": {
   "PTC": 1796814977.4050288,
-  "Red Hat": 1796815954.735186
+  "Red Hat": 1796815954.735186,
+  "Marvell": 1796818027.5319705
  },
  "fail_alerted": {}
 }
