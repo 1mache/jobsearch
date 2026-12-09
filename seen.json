@@ -4000,7 +4000,10 @@
   "Yael Group:26216",
   "Yael Group:26217"
  ],
- "fails": {},
+ "fails": {
+  "PTC": 1,
+  "Marvell": 1
+ },
  "matches": [
   {
    "company": "Apple",
@@ -5205,6 +5208,9 @@
  ],
  "subs": [],
  "tg_offset": 188715558,
- "fail_since": {},
+ "fail_since": {
+  "PTC": 1796783495.588183,
+  "Marvell": 1796783616.7233336
+ },
  "fail_alerted": {}
 }
