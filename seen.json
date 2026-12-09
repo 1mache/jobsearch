@@ -4086,7 +4086,10 @@
   "Yael Group:26223",
   "Yael Group:26224"
  ],
- "fails": {},
+ "fails": {
+  "PTC": 1,
+  "Red Hat": 1
+ },
  "matches": [
   {
    "company": "Extreme",
@@ -5291,6 +5294,9 @@
  ],
  "subs": [],
  "tg_offset": 188715558,
- "fail_since": {},
+ "fail_since": {
+  "PTC": 1796854578.243832,
+  "Red Hat": 1796854612.3585534
+ },
  "fail_alerted": {}
 }
