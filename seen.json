@@ -4027,9 +4027,7 @@
   "Yael Group:26223",
   "Yael Group:26224"
  ],
- "fails": {
-  "Marvell": 2
- },
+ "fails": {},
  "matches": [
   {
    "company": "Elbit Systems",
@@ -5234,8 +5232,6 @@
  ],
  "subs": [],
  "tg_offset": 188715558,
- "fail_since": {
-  "Marvell": 1796811499.193323
- },
+ "fail_since": {},
  "fail_alerted": {}
 }
