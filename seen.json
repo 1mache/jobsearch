@@ -4027,7 +4027,11 @@
   "Yael Group:26223",
   "Yael Group:26224"
  ],
- "fails": {},
+ "fails": {
+  "PTC": 1,
+  "Intel": 1,
+  "Marvell": 1
+ },
  "matches": [
   {
    "company": "Elbit Systems",
@@ -5232,6 +5236,10 @@
  ],
  "subs": [],
  "tg_offset": 188715558,
- "fail_since": {},
+ "fail_since": {
+  "PTC": 1796814977.4050288,
+  "Intel": 1796815009.1938202,
+  "Marvell": 1796815108.9634197
+ },
  "fail_alerted": {}
 }
