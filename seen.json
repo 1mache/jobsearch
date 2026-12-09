@@ -3827,6 +3827,9 @@
   "Palo Alto Networks:104342086592",
   "Palo Alto Networks:104383380688",
   "Palo Alto Networks:104383381232",
+  "Palo Alto Networks:104399359392",
+  "Palo Alto Networks:104399360576",
+  "Palo Alto Networks:104399360816",
   "Palo Alto Networks:96174867392",
   "Palo Alto Networks:96174868064",
   "Palo Alto Networks:96174876144",
@@ -4084,10 +4087,7 @@
   "Yael Group:26224"
  ],
  "fails": {
-  "Intel": 3,
-  "Red Hat": 3,
-  "Marvell": 3,
-  "PTC": 2
+  "LinkedIn": 1
  },
  "matches": [
   {
@@ -5294,10 +5294,7 @@
  "subs": [],
  "tg_offset": 188715558,
  "fail_since": {
-  "Intel": 1796850128.220974,
-  "Red Hat": 1796850159.4648404,
-  "Marvell": 1796850217.8308778,
-  "PTC": 1796850980.8300514
+  "LinkedIn": 1796852813.9686947
  },
  "fail_alerted": {}
 }
