@@ -508,6 +508,7 @@
   "LinkedIn:4428770671",
   "LinkedIn:4428829912",
   "LinkedIn:4428917980",
+  "LinkedIn:4429219577",
   "LinkedIn:4429311891",
   "LinkedIn:4429362033",
   "LinkedIn:4429552650",
@@ -821,6 +822,7 @@
   "LinkedIn:4466603963",
   "LinkedIn:4466841629",
   "LinkedIn:4466919007",
+  "LinkedIn:4467226953",
   "LinkedIn:4467276160",
   "LinkedIn:4467493415",
   "LinkedIn:4467801130",
@@ -914,6 +916,7 @@
   "LinkedIn:4474792133",
   "LinkedIn:4474864016",
   "LinkedIn:4474960458",
+  "LinkedIn:4474967219",
   "LinkedIn:4475139324",
   "LinkedIn:4475375451",
   "LinkedIn:4475390320",
@@ -1711,6 +1714,7 @@
   "LinkedIn:4491617899",
   "LinkedIn:4491618696",
   "LinkedIn:4491656214",
+  "LinkedIn:4491711893",
   "LinkedIn:4491718566",
   "LinkedIn:4491720503",
   "LinkedIn:4491724310",
@@ -2634,6 +2638,7 @@
   "LinkedIn:4497934728",
   "LinkedIn:4497935760",
   "LinkedIn:4497941748",
+  "LinkedIn:4497942370",
   "LinkedIn:4497945088",
   "LinkedIn:4497948319",
   "LinkedIn:4497949385",
@@ -2644,6 +2649,8 @@
   "LinkedIn:4497961707",
   "LinkedIn:4497963622",
   "LinkedIn:4497964154",
+  "LinkedIn:4497973433",
+  "LinkedIn:4497979178",
   "LinkedIn:4497982030",
   "LinkedIn:4498000616",
   "LinkedIn:4498001188",
@@ -2694,6 +2701,7 @@
   "LinkedIn:4498250485",
   "LinkedIn:4498276504",
   "LinkedIn:4498288657",
+  "LinkedIn:4498306139",
   "LinkedIn:4498407047",
   "LinkedIn:4498409045",
   "LinkedIn:4498413758",
@@ -2778,7 +2786,9 @@
   "LinkedIn:4499296897",
   "LinkedIn:4499314455",
   "LinkedIn:4499351503",
+  "LinkedIn:4499353771",
   "LinkedIn:4499354272",
+  "LinkedIn:4499370347",
   "LinkedIn:4499412286",
   "LinkedIn:4499415091",
   "LinkedIn:4499443483",
@@ -2816,12 +2826,16 @@
   "LinkedIn:4500230813",
   "LinkedIn:4500236641",
   "LinkedIn:4500239637",
+  "LinkedIn:4500254116",
   "LinkedIn:4500255227",
   "LinkedIn:4500255413",
   "LinkedIn:4500258348",
   "LinkedIn:4500264283",
   "LinkedIn:4500279863",
   "LinkedIn:4500288331",
+  "LinkedIn:4500413167",
+  "LinkedIn:4500416428",
+  "LinkedIn:4500422052",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -4070,47 +4084,11 @@
   "Yael Group:26224"
  ],
  "fails": {
-  "PTC": 3,
-  "Marvell": 3,
-  "Red Hat": 1
+  "PTC": 4,
+  "Red Hat": 2,
+  "Intel": 1
  },
  "matches": [
-  {
-   "company": "Matrix",
-   "title": "\u05d3\u05e8\u05d5\u05e9/\u05d4 \u05e0\u05e6\u05d9\u05d2/\u05ea Help Desk (HD)",
-   "location": "Israel",
-   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%a0%d7%a6%d7%99%d7%92%d7%aa-help-desk-hd/"
-  },
-  {
-   "company": "Recruitx",
-   "title": "Signal Processing Software Engineer JB-5556",
-   "location": "Binyamina - Givat Ada, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4496377289/"
-  },
-  {
-   "company": "Alcon Systems Ltd.",
-   "title": "Embedded Software Engineer",
-   "location": "Shoham, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4496092253/"
-  },
-  {
-   "company": "Applied Materials - Israel",
-   "title": "Electro Optics Supplier Engineer",
-   "location": "Rehovot, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4494572025/"
-  },
-  {
-   "company": "SQLink Group",
-   "title": "Electrical Test Technician",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4494539478/"
-  },
-  {
-   "company": "Flex",
-   "title": "Product Engineer",
-   "location": "Migdal HaEmek, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4471386361/"
-  },
   {
    "company": "Extreme",
    "title": "Digital Systems Analyst",
@@ -5274,14 +5252,50 @@
    "title": "Software QA Engineer",
    "location": "Israel, Yokneam",
    "url": "https://jobs.nvidia.com/careers/job/893399187573"
+  },
+  {
+   "company": "QualityAI",
+   "title": "24024 - Junior System Tester",
+   "location": "Modiin-Maccabim-Reut, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4500416428/"
+  },
+  {
+   "company": "Get SAT",
+   "title": "Integration Engineer",
+   "location": "Rehovot, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4499353771/"
+  },
+  {
+   "company": "Mobileye",
+   "title": "ATE & Manufacturing Engineer",
+   "location": "Petah Tikva, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4474967219/"
+  },
+  {
+   "company": "Nisha Pro",
+   "title": "Embedded Software Engineer",
+   "location": "Hod HaSharon, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4497973433/"
+  },
+  {
+   "company": "Confidental",
+   "title": "Systems Analyst | Mainframe & COBOL",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4498306139/"
+  },
+  {
+   "company": "Aeronautics Group",
+   "title": "System Engineer",
+   "location": "Modiin-Maccabim-Reut, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4497979178/"
   }
  ],
  "subs": [],
  "tg_offset": 188715558,
  "fail_since": {
   "PTC": 1796834776.8029895,
-  "Marvell": 1796834907.654227,
-  "Red Hat": 1796837562.2226994
+  "Red Hat": 1796837562.2226994,
+  "Intel": 1796838435.8623989
  },
  "fail_alerted": {}
 }
