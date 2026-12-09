@@ -4044,12 +4044,7 @@
   "Yael Group:26223",
   "Yael Group:26224"
  ],
- "fails": {
-  "PTC": 8,
-  "Intel": 3,
-  "Red Hat": 2,
-  "LinkedIn": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "EraBorn",
@@ -5254,11 +5249,6 @@
  ],
  "subs": [],
  "tg_offset": 188715558,
- "fail_since": {
-  "PTC": 1796814977.4050288,
-  "Intel": 1796819534.4581017,
-  "Red Hat": 1796820435.8093977,
-  "LinkedIn": 1796821429.7412562
- },
+ "fail_since": {},
  "fail_alerted": {}
 }
