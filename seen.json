@@ -3425,6 +3425,7 @@
   "Nvidia:893397830945",
   "Nvidia:893397891053",
   "Nvidia:893397953674",
+  "Nvidia:893397953695",
   "Nvidia:893397960028",
   "Nvidia:893398023838",
   "Nvidia:893398024832",
@@ -4024,16 +4025,11 @@
   "Yael Group:26224"
  ],
  "fails": {
-  "PTC": 4,
-  "Intel": 1
+  "PTC": 5,
+  "Intel": 2,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Yael Korentec Technologies",
-   "title": "System Engineer \u2013 Hardware Integration",
-   "location": "Beer Yaakov, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4493641169/"
-  },
   {
    "company": "Elbit Systems",
    "title": "Instrumentation Technician",
@@ -5227,13 +5223,20 @@
    "title": "\u05de\u05e0\u05ea\u05d7/\u05ea \u05de\u05e2\u05e8\u05db\u05d5\u05ea Mainframe \u05d5-COBOL",
    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4497911488/"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Research Intern - Deep Learning",
+   "location": "Israel, Tel Aviv",
+   "url": "https://jobs.nvidia.com/careers/job/893397953695"
   }
  ],
  "subs": [],
  "tg_offset": 188715558,
  "fail_since": {
   "PTC": 1796805976.9025576,
-  "Intel": 1796808725.1451583
+  "Intel": 1796808725.1451583,
+  "Marvell": 1796809679.020774
  },
  "fail_alerted": {}
 }
