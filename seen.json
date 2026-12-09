@@ -4086,9 +4086,7 @@
   "Yael Group:26223",
   "Yael Group:26224"
  ],
- "fails": {
-  "LinkedIn": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "Extreme",
@@ -5293,8 +5291,6 @@
  ],
  "subs": [],
  "tg_offset": 188715558,
- "fail_since": {
-  "LinkedIn": 1796852813.9686947
- },
+ "fail_since": {},
  "fail_alerted": {}
 }
