@@ -4044,7 +4044,11 @@
   "Yael Group:26223",
   "Yael Group:26224"
  ],
- "fails": {},
+ "fails": {
+  "Red Hat": 1,
+  "Yael Group": 1,
+  "Marvell": 1
+ },
  "matches": [
   {
    "company": "EraBorn",
@@ -5249,6 +5253,10 @@
  ],
  "subs": [],
  "tg_offset": 188715558,
- "fail_since": {},
+ "fail_since": {
+  "Red Hat": 1796823164.375939,
+  "Yael Group": 1796823165.0291817,
+  "Marvell": 1796823239.2826998
+ },
  "fail_alerted": {}
 }
