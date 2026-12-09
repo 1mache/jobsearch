@@ -665,6 +665,7 @@
   "LinkedIn:4454437443",
   "LinkedIn:4454456244",
   "LinkedIn:4454999709",
+  "LinkedIn:4455160887",
   "LinkedIn:4455178820",
   "LinkedIn:4455178923",
   "LinkedIn:4455211049",
@@ -1507,6 +1508,7 @@
   "LinkedIn:4489729434",
   "LinkedIn:4489734523",
   "LinkedIn:4489738803",
+  "LinkedIn:4489739546",
   "LinkedIn:4489741474",
   "LinkedIn:4489741678",
   "LinkedIn:4489743080",
@@ -2542,8 +2544,10 @@
   "LinkedIn:4497415423",
   "LinkedIn:4497416412",
   "LinkedIn:4497417658",
+  "LinkedIn:4497417944",
   "LinkedIn:4497418667",
   "LinkedIn:4497425119",
+  "LinkedIn:4497427565",
   "LinkedIn:4497432181",
   "LinkedIn:4497432907",
   "LinkedIn:4497433919",
@@ -2552,9 +2556,12 @@
   "LinkedIn:4497435768",
   "LinkedIn:4497441094",
   "LinkedIn:4497443843",
+  "LinkedIn:4497447993",
   "LinkedIn:4497452322",
+  "LinkedIn:4497454710",
   "LinkedIn:4497456075",
   "LinkedIn:4497462298",
+  "LinkedIn:4497469287",
   "LinkedIn:4497500843",
   "LinkedIn:4497508041",
   "LinkedIn:4497517921",
@@ -2612,6 +2619,9 @@
   "LinkedIn:4497886811",
   "LinkedIn:4497893446",
   "LinkedIn:4497895942",
+  "LinkedIn:4497904902",
+  "LinkedIn:4497911488",
+  "LinkedIn:4497912448",
   "LinkedIn:4498000616",
   "LinkedIn:4498001188",
   "LinkedIn:4498080548",
@@ -2717,6 +2727,7 @@
   "LinkedIn:4498988157",
   "LinkedIn:4498989513",
   "LinkedIn:4498991453",
+  "LinkedIn:4499050109",
   "LinkedIn:4499207163",
   "LinkedIn:4499220488",
   "LinkedIn:4499221158",
@@ -2750,6 +2761,7 @@
   "LinkedIn:4499811821",
   "LinkedIn:4499817482",
   "LinkedIn:4499821277",
+  "LinkedIn:4499824922",
   "LinkedIn:4499827826",
   "LinkedIn:4499830733",
   "LinkedIn:4499831884",
@@ -2767,9 +2779,11 @@
   "LinkedIn:4499870218",
   "LinkedIn:4499876264",
   "LinkedIn:4499877358",
+  "LinkedIn:4499881717",
   "LinkedIn:4499883283",
   "LinkedIn:4500001543",
   "LinkedIn:4500010096",
+  "LinkedIn:4500030877",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -4001,35 +4015,12 @@
   "Yael Group:26217"
  ],
  "fails": {
-  "PTC": 2,
-  "Marvell": 2,
-  "Intel": 1
+  "PTC": 3,
+  "Marvell": 3,
+  "Intel": 2,
+  "Matrix": 1
  },
  "matches": [
-  {
-   "company": "Apple",
-   "title": "Junior Design Verification Engineer",
-   "location": "Haifa, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4495687421/"
-  },
-  {
-   "company": "Apple",
-   "title": "Junior Design Verification Engineer",
-   "location": "Herzliya, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4495695167/"
-  },
-  {
-   "company": "Amazon",
-   "title": "Chip Validation Software Engineer",
-   "location": "IL, Haifa",
-   "url": "https://www.amazon.jobs/en/jobs/10616247/chip-validation-software-engineer"
-  },
-  {
-   "company": "Experis",
-   "title": "Electronics Testing Technician: Flying Probe (FP) 245817",
-   "location": "Yehud Monosson, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4494512670/"
-  },
   {
    "company": "Yael Korentec Technologies",
    "title": "System Engineer \u2013 Hardware Integration",
@@ -5205,6 +5196,30 @@
    "title": "AI Engineer",
    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4471168416/"
+  },
+  {
+   "company": "Elbit Systems Israel",
+   "title": "\u05de\u05d4\u05e0\u05d3\u05e1.\u05ea \u05d0\u05d9\u05db\u05d5\u05ea",
+   "location": "Yoqneam Illit, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4497417944/"
+  },
+  {
+   "company": "Elbit Systems Israel",
+   "title": "\u05de\u05d4\u05e0\u05d3\u05e1.\u05ea \u05d0\u05d9\u05e0\u05d8\u05d2\u05e8\u05e6\u05d9\u05d4 \u05d5\u05d1\u05d3\u05d9\u05e7\u05d5\u05ea \u05de\u05e2\u05e8\u05db\u05ea \u05de\u05e0\u05d5\u05e1\u05d4",
+   "location": "Yoqneam Illit, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4497427565/"
+  },
+  {
+   "company": "U.P.PRO",
+   "title": "Practical Mechanical Engineer",
+   "location": "Mevaseret Zion, Jerusalem District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4500030877/"
+  },
+  {
+   "company": "Jobist",
+   "title": "\u05de\u05e0\u05ea\u05d7/\u05ea \u05de\u05e2\u05e8\u05db\u05d5\u05ea Mainframe \u05d5-COBOL",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4497911488/"
   }
  ],
  "subs": [],
@@ -5212,7 +5227,8 @@
  "fail_since": {
   "PTC": 1796783495.588183,
   "Marvell": 1796783616.7233336,
-  "Intel": 1796784405.8744323
+  "Intel": 1796784405.8744323,
+  "Matrix": 1796785616.991718
  },
  "fail_alerted": {}
 }
