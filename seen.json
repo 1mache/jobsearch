@@ -4083,12 +4083,7 @@
   "Yael Group:26223",
   "Yael Group:26224"
  ],
- "fails": {
-  "Red Hat": 2,
-  "PTC": 1,
-  "Intel": 1,
-  "Marvell": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "Extreme",
@@ -5293,11 +5288,6 @@
  ],
  "subs": [],
  "tg_offset": 188715558,
- "fail_since": {
-  "Red Hat": 1796847392.6173716,
-  "PTC": 1796848292.4697683,
-  "Intel": 1796848324.0133467,
-  "Marvell": 1796848407.1317713
- },
+ "fail_since": {},
  "fail_alerted": {}
 }
