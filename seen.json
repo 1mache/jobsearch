@@ -2713,6 +2713,7 @@
   "LinkedIn:4498276504",
   "LinkedIn:4498288657",
   "LinkedIn:4498306139",
+  "LinkedIn:4498385895",
   "LinkedIn:4498407047",
   "LinkedIn:4498409045",
   "LinkedIn:4498413758",
@@ -2858,6 +2859,9 @@
   "LinkedIn:4500418612",
   "LinkedIn:4500422052",
   "LinkedIn:4500423200",
+  "LinkedIn:4500659628",
+  "LinkedIn:4500667555",
+  "LinkedIn:4500668574",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -4118,31 +4122,10 @@
   "Yael Group:26224"
  ],
  "fails": {
-  "Intel": 3,
-  "LinkedIn": 3,
-  "PTC": 1,
-  "Red Hat": 1,
-  "Marvell": 1
+  "Red Hat": 2,
+  "Marvell": 2
  },
  "matches": [
-  {
-   "company": "Applied Materials - Israel",
-   "title": "Algorithm Developer",
-   "location": "Rehovot, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4494554739/"
-  },
-  {
-   "company": "Annapurna Labs",
-   "title": "Chip Validation Software Engineer",
-   "location": "Haifa, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4496393742/"
-  },
-  {
-   "company": "Aitech Systems",
-   "title": "Electronics Testing & Integration Technician \u2013 Evening Shift",
-   "location": "Kfar Saba, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4496507102/"
-  },
   {
    "company": "Credo",
    "title": "Product Configuration Engineer",
@@ -5324,14 +5307,29 @@
    "title": "AI software Graduate Developer",
    "location": "Raanana, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4497958310/"
+  },
+  {
+   "company": "NVIDIA",
+   "title": "Software QA Engineer",
+   "location": "Yokneam Ilit, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4500668574/"
+  },
+  {
+   "company": "NVIDIA",
+   "title": "QA Automation Engineer",
+   "location": "Tel Hai, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4500659628/"
+  },
+  {
+   "company": "INGIMA",
+   "title": "QA Engineer \u2013 Web & Mobile (5516)",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4500667555/"
   }
  ],
  "subs": [],
  "tg_offset": 188715558,
  "fail_since": {
-  "Intel": 1796896969.288606,
-  "LinkedIn": 1796897030.8771434,
-  "PTC": 1796898697.09265,
   "Red Hat": 1796898759.1211267,
   "Marvell": 1796898828.096545
  },
