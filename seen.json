@@ -3413,6 +3413,7 @@
   "NICE:5072037101",
   "NICE:5072754101",
   "NICE:5072879101",
+  "NICE:5073958101",
   "Next Insurance:41330317312",
   "Next Insurance:41890451264",
   "Next Insurance:41890451712",
@@ -4110,9 +4111,11 @@
   "Yael Group:26224"
  ],
  "fails": {
-  "Marvell": 4,
-  "Intel": 3,
-  "Red Hat": 1
+  "Marvell": 5,
+  "Red Hat": 2,
+  "PTC": 1,
+  "Infinidat": 1,
+  "Yael Group": 1
  },
  "matches": [
   {
@@ -5320,8 +5323,10 @@
  "tg_offset": 188715558,
  "fail_since": {
   "Marvell": 1796876318.0863686,
-  "Intel": 1796877125.1697047,
-  "Red Hat": 1796878941.8497686
+  "Red Hat": 1796878941.8497686,
+  "PTC": 1796879780.4338248,
+  "Infinidat": 1796879780.7394316,
+  "Yael Group": 1796879843.120865
  },
  "fail_alerted": {}
 }
