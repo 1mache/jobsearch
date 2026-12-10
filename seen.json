@@ -4117,10 +4117,10 @@
   "Yael Group:26224"
  ],
  "fails": {
-  "Red Hat": 2,
-  "PTC": 1,
-  "Yael Group": 1,
-  "Marvell": 1
+  "Red Hat": 3,
+  "PTC": 2,
+  "Yael Group": 2,
+  "Marvell": 2
  },
  "matches": [
   {
