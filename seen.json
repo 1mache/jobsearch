@@ -4175,8 +4175,7 @@
   "Yael Group:26224"
  ],
  "fails": {
-  "Red Hat": 5,
-  "Yael Group": 2
+  "Intel": 1
  },
  "matches": [
   {
@@ -5383,8 +5382,7 @@
  "subs": [],
  "tg_offset": 188715558,
  "fail_since": {
-  "Red Hat": 1796936575.3275628,
-  "Yael Group": 1796939241.7253792
+  "Intel": 1796941008.142559
  },
  "fail_alerted": {}
 }
