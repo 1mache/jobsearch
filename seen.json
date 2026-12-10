@@ -1050,6 +1050,7 @@
   "LinkedIn:4480228500",
   "LinkedIn:4480247899",
   "LinkedIn:4480500976",
+  "LinkedIn:4480523017",
   "LinkedIn:4480610534",
   "LinkedIn:4480715258",
   "LinkedIn:4480721047",
@@ -4137,11 +4138,7 @@
   "Yael Group:26223",
   "Yael Group:26224"
  ],
- "fails": {
-  "Red Hat": 3,
-  "Marvell": 3,
-  "PTC": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "\u05de\u05e8\u05d8\u05e0\u05e1 | Mertens \u2013 \u05de\u05e7\u05d1\u05d5\u05e6\u05ea \u05de\u05dc\u05dd \u05ea\u05d9\u05dd",
@@ -5346,10 +5343,6 @@
  ],
  "subs": [],
  "tg_offset": 188715558,
- "fail_since": {
-  "Red Hat": 1796898759.1211267,
-  "Marvell": 1796898828.096545,
-  "PTC": 1796900511.6446192
- },
+ "fail_since": {},
  "fail_alerted": {}
 }
