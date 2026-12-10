@@ -2734,7 +2734,9 @@
   "LinkedIn:4498679754",
   "LinkedIn:4498690664",
   "LinkedIn:4498693482",
+  "LinkedIn:4498716834",
   "LinkedIn:4498719250",
+  "LinkedIn:4498738536",
   "LinkedIn:4498822814",
   "LinkedIn:4498871653",
   "LinkedIn:4498871666",
@@ -2820,6 +2822,7 @@
   "LinkedIn:4499445477",
   "LinkedIn:4499465728",
   "LinkedIn:4499612063",
+  "LinkedIn:4499703080",
   "LinkedIn:4499800629",
   "LinkedIn:4499811821",
   "LinkedIn:4499817482",
@@ -2878,6 +2881,8 @@
   "LinkedIn:4500673302",
   "LinkedIn:4500674092",
   "LinkedIn:4500677005",
+  "LinkedIn:4500800949",
+  "LinkedIn:4500802840",
   "LinkedIn:4500804094",
   "Marvell:2603477",
   "Marvell:2604465",
@@ -4139,24 +4144,11 @@
   "Yael Group:26224"
  ],
  "fails": {
-  "PTC": 6,
-  "Intel": 5,
-  "Marvell": 3,
-  "Red Hat": 1
+  "PTC": 7,
+  "Marvell": 4,
+  "Red Hat": 2
  },
  "matches": [
-  {
-   "company": "\u05de\u05e8\u05d8\u05e0\u05e1 | Mertens \u2013 \u05de\u05e7\u05d1\u05d5\u05e6\u05ea \u05de\u05dc\u05dd \u05ea\u05d9\u05dd",
-   "title": "Software QA Engineer (38216)",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4496596810/"
-  },
-  {
-   "company": "Manpower Israel",
-   "title": "Environmental Monitoring Technician (Cleanroom & Sterile Manufacturing)",
-   "location": "Petah Tikva, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4496716088/"
-  },
   {
    "company": "Nvidia",
    "title": "AI Engineering Platform Development Engineer",
@@ -5344,13 +5336,24 @@
    "title": "Emulation Engineer",
    "location": "Israel",
    "url": "https://www.linkedin.com/jobs/view/4455339662/"
+  },
+  {
+   "company": "Reshet 13 Media Group",
+   "title": "Junior QA",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4500800949/"
+  },
+  {
+   "company": "Compie Technologies",
+   "title": "QA Engineer",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4500802840/"
   }
  ],
  "subs": [],
  "tg_offset": 188715558,
  "fail_since": {
   "PTC": 1796903178.7005687,
-  "Intel": 1796904147.8169289,
   "Marvell": 1796906048.7518766,
   "Red Hat": 1796908641.690722
  },
