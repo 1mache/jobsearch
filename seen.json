@@ -4139,9 +4139,9 @@
   "Yael Group:26224"
  ],
  "fails": {
-  "Infinidat": 1,
-  "Yael Group": 1,
-  "LinkedIn": 1
+  "LinkedIn": 2,
+  "PTC": 1,
+  "Red Hat": 1
  },
  "matches": [
   {
@@ -5348,9 +5348,9 @@
  "subs": [],
  "tg_offset": 188715558,
  "fail_since": {
-  "Infinidat": 1796902278.9167905,
-  "Yael Group": 1796902292.5413043,
-  "LinkedIn": 1796902322.9094768
+  "LinkedIn": 1796902322.9094768,
+  "PTC": 1796903178.7005687,
+  "Red Hat": 1796903221.7388344
  },
  "fail_alerted": {}
 }
