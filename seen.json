@@ -3651,6 +3651,7 @@
   "Nvidia:893399169609",
   "Nvidia:893399187553",
   "Nvidia:893399187573",
+  "Nvidia:893399198151",
   "PTC:JR110649",
   "PTC:JR111720",
   "PTC:JR111744",
@@ -4107,7 +4108,10 @@
   "Yael Group:26223",
   "Yael Group:26224"
  ],
- "fails": {},
+ "fails": {
+  "LinkedIn": 1,
+  "Marvell": 1
+ },
  "matches": [
   {
    "company": "Applied Materials - Israel",
@@ -5312,6 +5316,9 @@
  ],
  "subs": [],
  "tg_offset": 188715558,
- "fail_since": {},
+ "fail_since": {
+  "LinkedIn": 1796863604.0048614,
+  "Marvell": 1796863642.2875535
+ },
  "fail_alerted": {}
 }
