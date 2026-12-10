@@ -678,6 +678,7 @@
   "LinkedIn:4455283382",
   "LinkedIn:4455302163",
   "LinkedIn:4455303144",
+  "LinkedIn:4455339662",
   "LinkedIn:4455771383",
   "LinkedIn:4455778878",
   "LinkedIn:4455781758",
@@ -825,6 +826,7 @@
   "LinkedIn:4466603963",
   "LinkedIn:4466841629",
   "LinkedIn:4466919007",
+  "LinkedIn:4467070726",
   "LinkedIn:4467226953",
   "LinkedIn:4467276160",
   "LinkedIn:4467493415",
@@ -1002,6 +1004,7 @@
   "LinkedIn:4478603131",
   "LinkedIn:4478696542",
   "LinkedIn:4478763967",
+  "LinkedIn:4478788963",
   "LinkedIn:4478817543",
   "LinkedIn:4478821479",
   "LinkedIn:4478994867",
@@ -1084,6 +1087,7 @@
   "LinkedIn:4482137307",
   "LinkedIn:4482152132",
   "LinkedIn:4482156021",
+  "LinkedIn:4482200919",
   "LinkedIn:4482443329",
   "LinkedIn:4482453549",
   "LinkedIn:4482473319",
@@ -1123,6 +1127,8 @@
   "LinkedIn:4483787229",
   "LinkedIn:4483809932",
   "LinkedIn:4483833120",
+  "LinkedIn:4483854698",
+  "LinkedIn:4483867097",
   "LinkedIn:4483868031",
   "LinkedIn:4483869585",
   "LinkedIn:4483870227",
@@ -2648,6 +2654,7 @@
   "LinkedIn:4497942370",
   "LinkedIn:4497945088",
   "LinkedIn:4497948319",
+  "LinkedIn:4497948997",
   "LinkedIn:4497949385",
   "LinkedIn:4497950188",
   "LinkedIn:4497950206",
@@ -2726,6 +2733,7 @@
   "LinkedIn:4498679754",
   "LinkedIn:4498690664",
   "LinkedIn:4498693482",
+  "LinkedIn:4498719250",
   "LinkedIn:4498822814",
   "LinkedIn:4498871653",
   "LinkedIn:4498871666",
@@ -2799,6 +2807,7 @@
   "LinkedIn:4499314455",
   "LinkedIn:4499331831",
   "LinkedIn:4499342944",
+  "LinkedIn:4499346984",
   "LinkedIn:4499351503",
   "LinkedIn:4499353771",
   "LinkedIn:4499354272",
@@ -2853,15 +2862,22 @@
   "LinkedIn:4500279863",
   "LinkedIn:4500288331",
   "LinkedIn:4500299669",
+  "LinkedIn:4500406632",
   "LinkedIn:4500407413",
   "LinkedIn:4500413167",
   "LinkedIn:4500416428",
   "LinkedIn:4500418612",
   "LinkedIn:4500422052",
   "LinkedIn:4500423200",
+  "LinkedIn:4500491869",
   "LinkedIn:4500659628",
+  "LinkedIn:4500660729",
   "LinkedIn:4500667555",
   "LinkedIn:4500668574",
+  "LinkedIn:4500673302",
+  "LinkedIn:4500674092",
+  "LinkedIn:4500677005",
+  "LinkedIn:4500804094",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -4122,40 +4138,11 @@
   "Yael Group:26224"
  ],
  "fails": {
-  "Red Hat": 2,
-  "Marvell": 2
+  "Red Hat": 3,
+  "Marvell": 3,
+  "PTC": 1
  },
  "matches": [
-  {
-   "company": "Credo",
-   "title": "Product Configuration Engineer",
-   "location": "Modiin-Maccabim-Reut, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4496221874/"
-  },
-  {
-   "company": "intent",
-   "title": "Founding Software Engineer \u2014 Robotics Systems & Runtime",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4494556983/"
-  },
-  {
-   "company": "Confidential",
-   "title": "ERP Developer (Priority ERP)",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4486088559/"
-  },
-  {
-   "company": "AllCloud",
-   "title": "GenAI Engineer",
-   "location": "Raanana, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4496702469/"
-  },
-  {
-   "company": "Arad Technologies",
-   "title": "R&D Quality & Excellence Engineer",
-   "location": "Yokneam Ilit, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4496702526/"
-  },
   {
    "company": "\u05de\u05e8\u05d8\u05e0\u05e1 | Mertens \u2013 \u05de\u05e7\u05d1\u05d5\u05e6\u05ea \u05de\u05dc\u05dd \u05ea\u05d9\u05dd",
    "title": "Software QA Engineer (38216)",
@@ -5325,13 +5312,44 @@
    "title": "QA Engineer \u2013 Web & Mobile (5516)",
    "location": "Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4500667555/"
+  },
+  {
+   "company": "\u05d3\u05d9\u05dd \u05e1\u05d0\u05dd",
+   "title": "\u05d0\u05d1\u05d8\u05d7\u05ea \u05d0\u05d9\u05db\u05d5\u05ea",
+   "location": "Hadera, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4497948997/"
+  },
+  {
+   "company": "MatX",
+   "title": "Silicon Validation Engineer",
+   "location": "Israel",
+   "url": "https://www.linkedin.com/jobs/view/4500491869/"
+  },
+  {
+   "company": "Marvell Technology",
+   "title": "Design Verification- Intern",
+   "location": "Petah Tikva, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4482200919/"
+  },
+  {
+   "company": "Airobotics",
+   "title": "UAV Integrator",
+   "location": "Petah Tikva, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4499346984/"
+  },
+  {
+   "company": "MatX",
+   "title": "Emulation Engineer",
+   "location": "Israel",
+   "url": "https://www.linkedin.com/jobs/view/4455339662/"
   }
  ],
  "subs": [],
  "tg_offset": 188715558,
  "fail_since": {
   "Red Hat": 1796898759.1211267,
-  "Marvell": 1796898828.096545
+  "Marvell": 1796898828.096545,
+  "PTC": 1796900511.6446192
  },
  "fail_alerted": {}
 }
