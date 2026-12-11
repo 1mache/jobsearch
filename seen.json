@@ -4188,9 +4188,7 @@
   "Yael Group:26223",
   "Yael Group:26224"
  ],
- "fails": {
-  "PTC": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "Elbit Systems",
@@ -5395,8 +5393,6 @@
  ],
  "subs": [],
  "tg_offset": 188715558,
- "fail_since": {
-  "PTC": 1796961704.7366087
- },
+ "fail_since": {},
  "fail_alerted": {}
 }
