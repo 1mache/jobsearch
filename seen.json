@@ -2831,6 +2831,7 @@
   "LinkedIn:4498989513",
   "LinkedIn:4498991453",
   "LinkedIn:4499050109",
+  "LinkedIn:4499176762",
   "LinkedIn:4499188410",
   "LinkedIn:4499207163",
   "LinkedIn:4499220488",
@@ -2962,6 +2963,8 @@
   "LinkedIn:4501304249",
   "LinkedIn:4501367476",
   "LinkedIn:4501370777",
+  "LinkedIn:4501386725",
+  "LinkedIn:4501394005",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -4245,12 +4248,6 @@
  "fails": {},
  "matches": [
   {
-   "company": "ABB",
-   "title": "Application Engineer",
-   "location": "Caesarea, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4496775301/"
-  },
-  {
    "company": "Neolithics",
    "title": "Field Deployment Engineer & Lab Specialist",
    "location": "Tel Aviv District, Israel",
@@ -5443,6 +5440,12 @@
    "title": "Data Engineering Developer",
    "location": "Jerusalem District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4499694981/"
+  },
+  {
+   "company": "Applied Materials - Israel",
+   "title": "Computing Engineer",
+   "location": "Rehovot, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4499176762/"
   }
  ],
  "subs": [],
