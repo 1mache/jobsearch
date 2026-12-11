@@ -419,6 +419,7 @@
   "LinkedIn:4377360770",
   "LinkedIn:4377757429",
   "LinkedIn:4377852936",
+  "LinkedIn:4377852943",
   "LinkedIn:4377874010",
   "LinkedIn:4378001180",
   "LinkedIn:4383679990",
@@ -710,6 +711,7 @@
   "LinkedIn:4456940494",
   "LinkedIn:4457052201",
   "LinkedIn:4457252176",
+  "LinkedIn:4457257964",
   "LinkedIn:4457442885",
   "LinkedIn:4457645660",
   "LinkedIn:4457760547",
@@ -796,6 +798,7 @@
   "LinkedIn:4464185919",
   "LinkedIn:4464194034",
   "LinkedIn:4464523846",
+  "LinkedIn:4464567957",
   "LinkedIn:4464602105",
   "LinkedIn:4464645596",
   "LinkedIn:4464773894",
@@ -956,6 +959,7 @@
   "LinkedIn:4476238301",
   "LinkedIn:4476241164",
   "LinkedIn:4476290117",
+  "LinkedIn:4476330183",
   "LinkedIn:4476345064",
   "LinkedIn:4476418627",
   "LinkedIn:4476460325",
@@ -1862,6 +1866,8 @@
   "LinkedIn:4492684588",
   "LinkedIn:4492697895",
   "LinkedIn:4492699773",
+  "LinkedIn:4492739590",
+  "LinkedIn:4492742523",
   "LinkedIn:4492800760",
   "LinkedIn:4492853864",
   "LinkedIn:4492906039",
@@ -2867,6 +2873,7 @@
   "LinkedIn:4499687220",
   "LinkedIn:4499691679",
   "LinkedIn:4499693282",
+  "LinkedIn:4499694981",
   "LinkedIn:4499697460",
   "LinkedIn:4499701759",
   "LinkedIn:4499701801",
@@ -2952,6 +2959,8 @@
   "LinkedIn:4500891155",
   "LinkedIn:4501097441",
   "LinkedIn:4501304249",
+  "LinkedIn:4501367476",
+  "LinkedIn:4501370777",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -4231,16 +4240,12 @@
   "Yael Group:26224"
  ],
  "fails": {
-  "Intel": 23,
-  "PTC": 5
+  "Intel": 24,
+  "PTC": 6,
+  "Red Hat": 1,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Implant Direct",
-   "title": "CNC Quality Control",
-   "location": "Israel",
-   "url": "https://www.linkedin.com/jobs/view/4496776758/"
-  },
   {
    "company": "ABB",
    "title": "Application Engineer",
@@ -5434,13 +5439,21 @@
    "title": "Experienced Verification Engineer",
    "location": "Haifa District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4456823341/"
+  },
+  {
+   "company": "Mobileye",
+   "title": "Data Engineering Developer",
+   "location": "Jerusalem District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4499694981/"
   }
  ],
  "subs": [],
  "tg_offset": 188715559,
  "fail_since": {
   "Intel": 1796984212.2493854,
-  "PTC": 1797000375.207776
+  "PTC": 1797000375.207776,
+  "Red Hat": 1797005000.3287997,
+  "Marvell": 1797005274.2524543
  },
  "fail_alerted": {
   "Intel": 1796992327.5570982
