@@ -4245,7 +4245,14 @@
   "Yael Group:26223",
   "Yael Group:26224"
  ],
- "fails": {},
+ "fails": {
+  "PTC": 1,
+  "Infinidat": 1,
+  "Intel": 1,
+  "Red Hat": 1,
+  "Yael Group": 1,
+  "Marvell": 1
+ },
  "matches": [
   {
    "company": "Neolithics",
@@ -5450,6 +5457,13 @@
  ],
  "subs": [],
  "tg_offset": 188715559,
- "fail_since": {},
+ "fail_since": {
+  "PTC": 1797017503.4435163,
+  "Infinidat": 1797017504.0604022,
+  "Intel": 1797017534.179474,
+  "Red Hat": 1797017565.6708262,
+  "Yael Group": 1797017566.206125,
+  "Marvell": 1797017642.9373496
+ },
  "fail_alerted": {}
 }
