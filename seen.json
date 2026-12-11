@@ -4188,11 +4188,7 @@
   "Yael Group:26223",
   "Yael Group:26224"
  ],
- "fails": {
-  "PTC": 3,
-  "Intel": 3,
-  "Red Hat": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "Elbit Systems",
@@ -5397,10 +5393,6 @@
  ],
  "subs": [],
  "tg_offset": 188715558,
- "fail_since": {
-  "PTC": 1796957177.1263967,
-  "Intel": 1796957208.0978982,
-  "Red Hat": 1796959038.6838772
- },
+ "fail_since": {},
  "fail_alerted": {}
 }
