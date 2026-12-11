@@ -4197,10 +4197,7 @@
   "Yael Group:26223",
   "Yael Group:26224"
  ],
- "fails": {
-  "PTC": 1,
-  "Intel": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "Flex",
@@ -5405,9 +5402,6 @@
  ],
  "subs": [],
  "tg_offset": 188715558,
- "fail_since": {
-  "PTC": 1796980576.7701204,
-  "Intel": 1796980639.849393
- },
+ "fail_since": {},
  "fail_alerted": {}
 }
