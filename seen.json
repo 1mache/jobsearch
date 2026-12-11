@@ -4197,10 +4197,7 @@
   "Yael Group:26223",
   "Yael Group:26224"
  ],
- "fails": {
-  "Red Hat": 1,
-  "Marvell": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "Flex",
@@ -5405,9 +5402,6 @@
  ],
  "subs": [],
  "tg_offset": 188715558,
- "fail_since": {
-  "Red Hat": 1796982380.1613276,
-  "Marvell": 1796982428.666101
- },
+ "fail_since": {},
  "fail_alerted": {}
 }
