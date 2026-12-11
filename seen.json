@@ -4242,9 +4242,7 @@
   "Yael Group:26223",
   "Yael Group:26224"
  ],
- "fails": {
-  "PTC": 2
- },
+ "fails": {},
  "matches": [
   {
    "company": "ABB",
@@ -5449,8 +5447,6 @@
  ],
  "subs": [],
  "tg_offset": 188715559,
- "fail_since": {
-  "PTC": 1797013898.0936053
- },
+ "fail_since": {},
  "fail_alerted": {}
 }
