@@ -2960,6 +2960,7 @@
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%91%d7%95%d7%93%d7%a7%d7%aa-%d7%aa%d7%95%d7%9b%d7%a0%d7%94-qa",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%99%d7%99%d7%a9%d7%9d%d7%aa-sap-%d7%91%d7%9b%d7%99%d7%a8%d7%94-pscd",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%99%d7%99%d7%a9%d7%9d%d7%aa-sap-%d7%91%d7%9b%d7%99%d7%a8%d7%94-trm-cml",
+  "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%99%d7%99%d7%a9%d7%9d%d7%aa-sap-s4hana-%d7%90%d7%a4%d7%99%d7%95%d7%9f-%d7%90%d7%99%d7%a0%d7%98%d7%92%d7%a8%d7%a6%d7%99%d7%94-%d7%95%d6%begenai",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%99%d7%99%d7%a9%d7%9d%d7%aa-servicenow-%d7%91%d7%9b%d7%99%d7%a8%d7%94",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%a0%d7%aa%d7%97%d7%aa-%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-%d7%95%d7%9e%d7%a0%d7%94%d7%9c%d7%aa-%d7%a4%d7%a8%d7%95%d7%99%d7%a7%d7%98%d7%99%d7%9d-%d7%91%d7%9b",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%a0%d7%aa%d7%97%d7%aa-%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-%d7%9e%d7%97%d7%a9%d7%91-%d7%9e%d7%a8%d7%9b%d7%96%d7%99-mf",
@@ -2974,6 +2975,7 @@
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-cloud-platform-engineer",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-devops-engineer-azure-kubernetes",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%99%d7%9d%d7%95%d7%aa-%d7%9e%d7%99%d7%99%d7%a9%d7%9e%d7%99%d7%95%d7%aa-sap-%d7%9e%d7%95%d7%91%d7%99%d7%9c%d7%99%d7%9d%d7%95%d7%aa-fi",
+  "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%99%d7%9d%d7%95%d7%aa-%d7%9e%d7%99%d7%99%d7%a9%d7%9e%d7%99%d7%95%d7%aa-sap-%d7%9e%d7%95%d7%91%d7%99%d7%9c%d7%99%d7%9d%d7%95%d7%aa-mm",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%99%d7%9d%d7%95%d7%aa-%d7%9e%d7%99%d7%99%d7%a9%d7%9e%d7%99%d7%95%d7%aa-sap-mm-%d7%a8%d7%9b%d7%a9-%d7%95%d7%a0%d7%99%d7%94%d7%95%d7%9c-%d7%9e%d7%9c%d7%90%d7%99",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%99%d7%9d%d7%95%d7%aa-%d7%9e%d7%a4%d7%aa%d7%97%d7%99%d7%95%d7%aa-sap-abap",
   "Matrix:%d7%97%d7%95%d7%a7%d7%a8%d7%aa-%d7%a1%d7%99%d7%99%d7%91%d7%a8-%d7%9c%d7%9e%d7%a9%d7%a8%d7%94-%d7%91%d7%99%d7%a8%d7%95%d7%a9%d7%9c%d7%99%d7%9d",
@@ -3019,6 +3021,7 @@
   "Matrix:%d7%9e%d7%95%d7%9e%d7%97%d7%94%d7%99%d7%aa-%d7%aa%d7%a9%d7%aa%d7%99%d7%95%d7%aa-%d7%95%d7%a4%d7%9c%d7%98%d7%a4%d7%95%d7%a8%d7%9e%d7%95%d7%aa-it",
   "Matrix:%d7%9e%d7%95%d7%9e%d7%97%d7%94-%d7%aa%d7%a9%d7%aa%d7%99%d7%95%d7%aa-%d7%90%d7%a4%d7%9c%d7%99%d7%a7%d7%98%d7%99%d7%91%d7%99%d7%95%d7%aa",
   "Matrix:%d7%9e%d7%99%d7%99%d7%a9%d7%9d%d7%aa-sap-fi-%d7%91%d7%9b%d7%99%d7%a8%d7%94-%d7%9c%d7%94%d7%a9%d7%aa%d7%9c%d7%91%d7%95%d7%aa-%d7%91%d7%a4%d7%a8%d7%95%d7%99%d7%a7%d7%98-%d7%9e%d7%95%d7%91%d7%99%d7%9c",
+  "Matrix:%d7%9e%d7%99%d7%99%d7%a9%d7%9d%d7%aa-sap-fm",
   "Matrix:%d7%9e%d7%99%d7%99%d7%a9%d7%9e%d7%99%d7%95%d7%aa-sap",
   "Matrix:%d7%9e%d7%9b%d7%a8%d7%96-%d7%9e%d7%a1-2-20329-%d7%9e%d7%a4%d7%aa%d7%97%d7%aa-%d7%99%d7%99%d7%97%d7%95%d7%93%d7%99-%d7%91%d7%a7%d7%a9%d7%94-%d7%9c%d7%a7%d7%95%d7%a8%d7%95%d7%aa-%d7%97%d7%99%d7%99",
   "Matrix:%d7%9e%d7%a0%d7%94%d7%9c%d7%aa-%d7%99%d7%99%d7%a9%d7%95%d7%9e%d7%99%d7%9d-%d7%a2%d7%a1%d7%a7%d7%99%d7%99%d7%9d-crm",
@@ -4190,10 +4193,8 @@
   "Yael Group:26224"
  ],
  "fails": {
-  "PTC": 3,
-  "Red Hat": 3,
-  "Marvell": 2,
-  "Intel": 1
+  "PTC": 4,
+  "Red Hat": 4
  },
  "matches": [
   {
@@ -5401,9 +5402,7 @@
  "tg_offset": 188715558,
  "fail_since": {
   "PTC": 1796968007.139778,
-  "Red Hat": 1796968069.0303106,
-  "Marvell": 1796969088.034778,
-  "Intel": 1796969812.3158045
+  "Red Hat": 1796968069.0303106
  },
  "fail_alerted": {}
 }
