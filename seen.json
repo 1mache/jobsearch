@@ -3730,6 +3730,7 @@
   "Nvidia:893399187553",
   "Nvidia:893399187573",
   "Nvidia:893399198151",
+  "Nvidia:893399233217",
   "PTC:JR110649",
   "PTC:JR111720",
   "PTC:JR111744",
@@ -4197,7 +4198,12 @@
   "Yael Group:26223",
   "Yael Group:26224"
  ],
- "fails": {},
+ "fails": {
+  "PTC": 1,
+  "Intel": 1,
+  "Red Hat": 1,
+  "Marvell": 1
+ },
  "matches": [
   {
    "company": "Flex",
@@ -5402,6 +5408,11 @@
  ],
  "subs": [],
  "tg_offset": 188715558,
- "fail_since": {},
+ "fail_since": {
+  "PTC": 1796984178.8315215,
+  "Intel": 1796984212.2493854,
+  "Red Hat": 1796984243.970212,
+  "Marvell": 1796984314.935053
+ },
  "fail_alerted": {}
 }
