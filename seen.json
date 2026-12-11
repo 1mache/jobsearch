@@ -492,6 +492,7 @@
   "LinkedIn:4422066404",
   "LinkedIn:4422278143",
   "LinkedIn:4422723139",
+  "LinkedIn:4422832805",
   "LinkedIn:4423145834",
   "LinkedIn:4424528133",
   "LinkedIn:4425090894",
@@ -705,6 +706,8 @@
   "LinkedIn:4455920703",
   "LinkedIn:4455921120",
   "LinkedIn:4456491386",
+  "LinkedIn:4456823341",
+  "LinkedIn:4456940494",
   "LinkedIn:4457052201",
   "LinkedIn:4457252176",
   "LinkedIn:4457442885",
@@ -827,6 +830,7 @@
   "LinkedIn:4466539338",
   "LinkedIn:4466598420",
   "LinkedIn:4466603963",
+  "LinkedIn:4466809306",
   "LinkedIn:4466841629",
   "LinkedIn:4466919007",
   "LinkedIn:4467070726",
@@ -926,6 +930,7 @@
   "LinkedIn:4474864016",
   "LinkedIn:4474960458",
   "LinkedIn:4474967219",
+  "LinkedIn:4475137363",
   "LinkedIn:4475139324",
   "LinkedIn:4475375451",
   "LinkedIn:4475390320",
@@ -1108,6 +1113,8 @@
   "LinkedIn:4483010948",
   "LinkedIn:4483020824",
   "LinkedIn:4483032207",
+  "LinkedIn:4483053981",
+  "LinkedIn:4483055813",
   "LinkedIn:4483060895",
   "LinkedIn:4483078934",
   "LinkedIn:4483136503",
@@ -1132,12 +1139,15 @@
   "LinkedIn:4483597291",
   "LinkedIn:4483787229",
   "LinkedIn:4483809932",
+  "LinkedIn:4483819475",
+  "LinkedIn:4483827147",
   "LinkedIn:4483833120",
   "LinkedIn:4483854698",
   "LinkedIn:4483867097",
   "LinkedIn:4483868031",
   "LinkedIn:4483869585",
   "LinkedIn:4483870227",
+  "LinkedIn:4483879179",
   "LinkedIn:4483898372",
   "LinkedIn:4483990163",
   "LinkedIn:4483995888",
@@ -1185,6 +1195,7 @@
   "LinkedIn:4484795709",
   "LinkedIn:4484796576",
   "LinkedIn:4484861038",
+  "LinkedIn:4484927514",
   "LinkedIn:4484929534",
   "LinkedIn:4484931774",
   "LinkedIn:4484936105",
@@ -1736,6 +1747,7 @@
   "LinkedIn:4491617398",
   "LinkedIn:4491617899",
   "LinkedIn:4491618696",
+  "LinkedIn:4491625853",
   "LinkedIn:4491656214",
   "LinkedIn:4491711893",
   "LinkedIn:4491718566",
@@ -1819,6 +1831,7 @@
   "LinkedIn:4492399628",
   "LinkedIn:4492400718",
   "LinkedIn:4492402704",
+  "LinkedIn:4492405874",
   "LinkedIn:4492409534",
   "LinkedIn:4492411560",
   "LinkedIn:4492425187",
@@ -2746,6 +2759,7 @@
   "LinkedIn:4498679754",
   "LinkedIn:4498690664",
   "LinkedIn:4498693482",
+  "LinkedIn:4498707557",
   "LinkedIn:4498716834",
   "LinkedIn:4498719250",
   "LinkedIn:4498722487",
@@ -2756,10 +2770,14 @@
   "LinkedIn:4498738961",
   "LinkedIn:4498740661",
   "LinkedIn:4498750815",
+  "LinkedIn:4498752837",
   "LinkedIn:4498756079",
   "LinkedIn:4498758731",
   "LinkedIn:4498762619",
   "LinkedIn:4498767302",
+  "LinkedIn:4498771157",
+  "LinkedIn:4498774030",
+  "LinkedIn:4498775252",
   "LinkedIn:4498778209",
   "LinkedIn:4498822814",
   "LinkedIn:4498871653",
@@ -2846,13 +2864,17 @@
   "LinkedIn:4499445477",
   "LinkedIn:4499465728",
   "LinkedIn:4499612063",
+  "LinkedIn:4499687220",
   "LinkedIn:4499691679",
   "LinkedIn:4499693282",
   "LinkedIn:4499697460",
   "LinkedIn:4499701759",
+  "LinkedIn:4499701801",
   "LinkedIn:4499703080",
+  "LinkedIn:4499707746",
   "LinkedIn:4499724092",
   "LinkedIn:4499748876",
+  "LinkedIn:4499797933",
   "LinkedIn:4499800629",
   "LinkedIn:4499811821",
   "LinkedIn:4499817482",
@@ -2922,8 +2944,14 @@
   "LinkedIn:4500804094",
   "LinkedIn:4500805412",
   "LinkedIn:4500824159",
+  "LinkedIn:4500833852",
   "LinkedIn:4500845628",
+  "LinkedIn:4500860722",
   "LinkedIn:4500889165",
+  "LinkedIn:4500891075",
+  "LinkedIn:4500891155",
+  "LinkedIn:4501097441",
+  "LinkedIn:4501304249",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -3487,6 +3515,7 @@
   "NICE:5072019101",
   "NICE:5072026101",
   "NICE:5072037101",
+  "NICE:5072191101",
   "NICE:5072754101",
   "NICE:5072879101",
   "NICE:5073612101",
@@ -4202,58 +4231,12 @@
   "Yael Group:26224"
  ],
  "fails": {
-  "Intel": 18,
-  "LinkedIn": 1
+  "Intel": 19,
+  "PTC": 1,
+  "Red Hat": 1,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Flex",
-   "title": "Quality Engineer",
-   "location": "Migdal HaEmek, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4496297981/"
-  },
-  {
-   "company": "Rafael Advanced Defense Systems",
-   "title": "\u05de\u05d4\u05e0\u05d3\u05e1.\u05ea \u05d0\u05dc\u05d2\u05d5\u05e8\u05d9\u05ea\u05de\u05d9 \u05e8\u05d0\u05d9\u05d9\u05d4 \u05de\u05de\u05d5\u05d7\u05e9\u05d1\u05ea",
-   "location": "Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4487706795/"
-  },
-  {
-   "company": "Nvidia",
-   "title": "Software Verification Engineer, DOCA",
-   "location": "Israel, Yokneam; Israel, Raanana",
-   "url": "https://jobs.nvidia.com/careers/job/893398512777"
-  },
-  {
-   "company": "Annapurna Labs",
-   "title": "Junior SW Engineer - Virtual Platforms",
-   "location": "Haifa, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4480967628/"
-  },
-  {
-   "company": "NVIDIA",
-   "title": "VLSI Design Automation Software Engineer",
-   "location": "Yokneam Ilit, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4489434163/"
-  },
-  {
-   "company": "MKS Inc.",
-   "title": "Production Tech 2 \u05d8\u05db\u05e0\u05d0\u05d9/\u05ea \u05d1\u05d3\"\u05e1",
-   "location": "Karmiel, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4487482063/"
-  },
-  {
-   "company": "Rafael Advanced Defense Systems",
-   "title": "Reliability Systems Engineer",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4496503892/"
-  },
-  {
-   "company": "Teva Pharmaceuticals",
-   "title": "\u05d0\u05e0\u05dc\u05d9\u05d8\u05d9\u05e7\u05d0\u05d9/\u05ea \u05de\u05e2\u05d1\u05d3\u05ea \u05d7\u05d5\u05de\u05e8\u05d9\u05dd",
-   "location": "Kfar Saba, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4496768365/"
-  },
   {
    "company": "Implant Direct",
    "title": "CNC Quality Control",
@@ -5405,13 +5388,63 @@
    "title": "Supplier quality engineer",
    "location": "Rehovot, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4498778209/"
+  },
+  {
+   "company": "Arm",
+   "title": "GPU Software Engineering Intern \u2013 Product Integration",
+   "location": "Raanana, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4499687220/"
+  },
+  {
+   "company": "KLA",
+   "title": "Final Integration Engineer",
+   "location": "Migdal HaEmeq, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4483055813/"
+  },
+  {
+   "company": "Alignerr",
+   "title": "Software Engineer (AI Training)",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4501304249/"
+  },
+  {
+   "company": "\u05d9\u05e6\u05d7\u05e7 \u05d9\u05e9\u05e8",
+   "title": "\u05de\u05d4\u05e0\u05d3\u05e1 \u05de\u05db\u05d5\u05e0\u05d5\u05ea/\u05de\u05d4\u05e0\u05d3\u05e1 \u05d4\u05e0\u05d3\u05e1\u05ea \u05ea\u05e2\u05e9\u05d9\u05d9\u05d4 \u05d5\u05e0\u05d9\u05d4\u05d5\u05dc",
+   "location": "Israel",
+   "url": "https://www.linkedin.com/jobs/view/4498707557/"
+  },
+  {
+   "company": "Qualcomm",
+   "title": "FY27 Intern - Firmware Engineering Intern, 5G/6G Modem - Hod HaSharon",
+   "location": "Hod HaSharon, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4499707746/"
+  },
+  {
+   "company": "Crossing Hurdles",
+   "title": "Linguist (Russian) | $180/hr | Remote",
+   "location": "Israel",
+   "url": "https://www.linkedin.com/jobs/view/4483879179/"
+  },
+  {
+   "company": "Alignerr",
+   "title": "Back End Developer (AI Infrastructure)",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4501097441/"
+  },
+  {
+   "company": "Mobileye",
+   "title": "Experienced Verification Engineer",
+   "location": "Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4456823341/"
   }
  ],
  "subs": [],
  "tg_offset": 188715559,
  "fail_since": {
   "Intel": 1796984212.2493854,
-  "LinkedIn": 1796999593.8734062
+  "PTC": 1797000375.207776,
+  "Red Hat": 1797000437.7991202,
+  "Marvell": 1797000785.1718316
  },
  "fail_alerted": {
   "Intel": 1796992327.5570982
