@@ -2974,6 +2974,7 @@
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-cloud-platform-engineer",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-devops-engineer-azure-kubernetes",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%99%d7%9d%d7%95%d7%aa-%d7%9e%d7%99%d7%99%d7%a9%d7%9e%d7%99%d7%95%d7%aa-sap-%d7%9e%d7%95%d7%91%d7%99%d7%9c%d7%99%d7%9d%d7%95%d7%aa-fi",
+  "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%99%d7%9d%d7%95%d7%aa-%d7%9e%d7%99%d7%99%d7%a9%d7%9e%d7%99%d7%95%d7%aa-sap-mm-%d7%a8%d7%9b%d7%a9-%d7%95%d7%a0%d7%99%d7%94%d7%95%d7%9c-%d7%9e%d7%9c%d7%90%d7%99",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%99%d7%9d%d7%95%d7%aa-%d7%9e%d7%a4%d7%aa%d7%97%d7%99%d7%95%d7%aa-sap-abap",
   "Matrix:%d7%97%d7%95%d7%a7%d7%a8%d7%aa-%d7%a1%d7%99%d7%99%d7%91%d7%a8-%d7%9c%d7%9e%d7%a9%d7%a8%d7%94-%d7%91%d7%99%d7%a8%d7%95%d7%a9%d7%9c%d7%99%d7%9d",
   "Matrix:%d7%98%d7%9b%d7%a0%d7%90%d7%99%d7%aa-%d7%9e%d7%97%d7%a9%d7%91%d7%99%d7%9d",
@@ -4189,8 +4190,9 @@
   "Yael Group:26224"
  ],
  "fails": {
-  "Intel": 2,
-  "Marvell": 1
+  "Intel": 3,
+  "PTC": 1,
+  "Red Hat": 1
  },
  "matches": [
   {
@@ -5398,7 +5400,8 @@
  "tg_offset": 188715558,
  "fail_since": {
   "Intel": 1796966189.147919,
-  "Marvell": 1796967200.139377
+  "PTC": 1796968007.139778,
+  "Red Hat": 1796968069.0303106
  },
  "fail_alerted": {}
 }
