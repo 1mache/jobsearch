@@ -4197,11 +4197,7 @@
   "Yael Group:26223",
   "Yael Group:26224"
  ],
- "fails": {
-  "Infinidat": 1,
-  "Intel": 1,
-  "Yael Group": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "Flex",
@@ -5406,10 +5402,6 @@
  ],
  "subs": [],
  "tg_offset": 188715558,
- "fail_since": {
-  "Infinidat": 1796977905.9722815,
-  "Intel": 1796977936.065435,
-  "Yael Group": 1796977967.4119325
- },
+ "fail_since": {},
  "fail_alerted": {}
 }
