@@ -4249,9 +4249,7 @@
   "Yael Group:26223",
   "Yael Group:26224"
  ],
- "fails": {
-  "Intel": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "Neolithics",
@@ -5456,8 +5454,6 @@
  ],
  "subs": [],
  "tg_offset": 188715559,
- "fail_since": {
-  "Intel": 1797050823.5884688
- },
+ "fail_since": {},
  "fail_alerted": {}
 }
