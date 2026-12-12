@@ -521,6 +521,7 @@
   "LinkedIn:4429905299",
   "LinkedIn:4430213989",
   "LinkedIn:4430225732",
+  "LinkedIn:4430561292",
   "LinkedIn:4431047073",
   "LinkedIn:4431081382",
   "LinkedIn:4431520390",
@@ -813,6 +814,7 @@
   "LinkedIn:4465167793",
   "LinkedIn:4465533754",
   "LinkedIn:4465576253",
+  "LinkedIn:4465590761",
   "LinkedIn:4465635334",
   "LinkedIn:4465638608",
   "LinkedIn:4465644082",
@@ -831,6 +833,8 @@
   "LinkedIn:4466280471",
   "LinkedIn:4466533015",
   "LinkedIn:4466539338",
+  "LinkedIn:4466593472",
+  "LinkedIn:4466596552",
   "LinkedIn:4466598420",
   "LinkedIn:4466603963",
   "LinkedIn:4466809306",
@@ -1000,6 +1004,7 @@
   "LinkedIn:4478170996",
   "LinkedIn:4478172747",
   "LinkedIn:4478179505",
+  "LinkedIn:4478181479",
   "LinkedIn:4478184398",
   "LinkedIn:4478202837",
   "LinkedIn:4478224970",
@@ -1156,6 +1161,7 @@
   "LinkedIn:4483990163",
   "LinkedIn:4483995888",
   "LinkedIn:4483996037",
+  "LinkedIn:4484103998",
   "LinkedIn:4484145814",
   "LinkedIn:4484161283",
   "LinkedIn:4484163187",
@@ -1196,6 +1202,7 @@
   "LinkedIn:4484507764",
   "LinkedIn:4484511023",
   "LinkedIn:4484673179",
+  "LinkedIn:4484706316",
   "LinkedIn:4484795709",
   "LinkedIn:4484796576",
   "LinkedIn:4484861038",
@@ -1205,6 +1212,7 @@
   "LinkedIn:4484936105",
   "LinkedIn:4484969290",
   "LinkedIn:4484983643",
+  "LinkedIn:4484987857",
   "LinkedIn:4484988155",
   "LinkedIn:4484991366",
   "LinkedIn:4484995879",
@@ -1741,6 +1749,7 @@
   "LinkedIn:4491556875",
   "LinkedIn:4491561892",
   "LinkedIn:4491563178",
+  "LinkedIn:4491572893",
   "LinkedIn:4491576990",
   "LinkedIn:4491588258",
   "LinkedIn:4491599531",
@@ -1850,8 +1859,10 @@
   "LinkedIn:4492478687",
   "LinkedIn:4492490786",
   "LinkedIn:4492492584",
+  "LinkedIn:4492551769",
   "LinkedIn:4492553439",
   "LinkedIn:4492557915",
+  "LinkedIn:4492558307",
   "LinkedIn:4492560309",
   "LinkedIn:4492564197",
   "LinkedIn:4492581466",
@@ -2831,8 +2842,10 @@
   "LinkedIn:4498989513",
   "LinkedIn:4498991453",
   "LinkedIn:4499050109",
+  "LinkedIn:4499160917",
   "LinkedIn:4499176762",
   "LinkedIn:4499188410",
+  "LinkedIn:4499192423",
   "LinkedIn:4499207163",
   "LinkedIn:4499220488",
   "LinkedIn:4499221158",
@@ -2913,6 +2926,10 @@
   "LinkedIn:4500030877",
   "LinkedIn:4500083318",
   "LinkedIn:4500096531",
+  "LinkedIn:4500166471",
+  "LinkedIn:4500171308",
+  "LinkedIn:4500176146",
+  "LinkedIn:4500192799",
   "LinkedIn:4500229945",
   "LinkedIn:4500230813",
   "LinkedIn:4500236641",
@@ -2959,10 +2976,12 @@
   "LinkedIn:4500889165",
   "LinkedIn:4500891075",
   "LinkedIn:4500891155",
+  "LinkedIn:4501091854",
   "LinkedIn:4501097441",
   "LinkedIn:4501304249",
   "LinkedIn:4501367476",
   "LinkedIn:4501370777",
+  "LinkedIn:4501381308",
   "LinkedIn:4501386725",
   "LinkedIn:4501394005",
   "Marvell:2603477",
@@ -4250,57 +4269,11 @@
   "Yael Group:26224"
  ],
  "fails": {
-  "PTC": 3,
-  "Intel": 3,
-  "Red Hat": 3,
-  "Marvell": 3,
-  "Infinidat": 1,
-  "Yael Group": 1,
-  "LinkedIn": 1
+  "PTC": 4,
+  "Intel": 4,
+  "Marvell": 4
  },
  "matches": [
-  {
-   "company": "Neolithics",
-   "title": "Field Deployment Engineer & Lab Specialist",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4494864390/"
-  },
-  {
-   "company": "ENDOR Systems 2009 Ltd",
-   "title": "\u05d8\u05db\u05e0\u05d0\u05d9/\u05ea \u05d1\u05d3\u05d9\u05e7\u05d5\u05ea \u05dc\u05d7\u05d3\u05e8\u05d9\u05dd \u05e0\u05e7\u05d9\u05d9\u05dd",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4494872700/"
-  },
-  {
-   "company": "Yael Group",
-   "title": "\u05de\u05e4\u05ea\u05d7/\u05ea cobol cics",
-   "location": "Israel",
-   "url": "https://yaelgroup.com/jobs/order/26169/"
-  },
-  {
-   "company": "Confidential",
-   "title": "ERP Developer (Priority ERP)",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4496661793/"
-  },
-  {
-   "company": "Elad Software Systems",
-   "title": "Digital Systems Analyst (1008518)",
-   "location": "Rishon LeZion, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4496755600/"
-  },
-  {
-   "company": "Parallel Wireless",
-   "title": "Junior System Integration Engineer",
-   "location": "Kfar Saba",
-   "url": "https://jobs.lever.co/parallelwireless/56786ab6-bdb3-41f2-b749-b77b7c834ef2"
-  },
-  {
-   "company": "Yael Group",
-   "title": "\u05de\u05e4\u05ea\u05d7/\u05ea \u05d0\u05d5\u05d8\u05d5\u05de\u05e6\u05d9\u05d4",
-   "location": "Israel",
-   "url": "https://yaelgroup.com/jobs/order/26176/"
-  },
   {
    "company": "Matrix",
    "title": "\u05d3\u05e8\u05d5\u05e9/\u05d4 \u05d0\u05d9\u05e9/\u05d0\u05e9\u05ea \u05ea\u05de\u05d9\u05db\u05d4 \u05d5\u05e1\u05d9\u05d5\u05e2 \u05d8\u05db\u05e0\u05d9 \u2013 \u05ea\u05dc \u05d0\u05d1\u05d9\u05d1",
@@ -5458,6 +5431,48 @@
    "title": "Computing Engineer",
    "location": "Rehovot, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4499176762/"
+  },
+  {
+   "company": "Qualcomm",
+   "title": "FY27 Intern - System Integration - Hod HaSharon",
+   "location": "Hod HaSharon, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4500171308/"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Hardware Verification Engineer",
+   "location": "Israel",
+   "url": "https://www.linkedin.com/jobs/view/4501381308/"
+  },
+  {
+   "company": "Cisco",
+   "title": "Junior DFT Engineer- ETR- Israel",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4484987857/"
+  },
+  {
+   "company": "Elbit Systems Israel",
+   "title": "Experiance components engineer",
+   "location": "Haifa, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4499192423/"
+  },
+  {
+   "company": "Alignerr",
+   "title": "Software Engineer - Project Creation",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4501091854/"
+  },
+  {
+   "company": "NVIDIA",
+   "title": "Hardware Validation Engineer",
+   "location": "Yokneam Ilit, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4478181479/"
+  },
+  {
+   "company": "Qualcomm",
+   "title": "FY27 Intern - Software Engineering Intern - Ramat Gan",
+   "location": "Ramat Gan, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4500166471/"
   }
  ],
  "subs": [],
@@ -5465,11 +5480,7 @@
  "fail_since": {
   "PTC": 1797052570.912627,
   "Intel": 1797052601.8140576,
-  "Red Hat": 1797052632.8219938,
-  "Marvell": 1797052710.6135974,
-  "Infinidat": 1797054382.8835833,
-  "Yael Group": 1797054444.7077453,
-  "LinkedIn": 1797054474.932545
+  "Marvell": 1797052710.6135974
  },
  "fail_alerted": {}
 }
