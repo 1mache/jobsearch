@@ -4305,11 +4305,7 @@
   "Yael Group:26223",
   "Yael Group:26224"
  ],
- "fails": {
-  "Intel": 6,
-  "PTC": 1,
-  "Marvell": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "IFF",
@@ -5514,10 +5510,6 @@
  ],
  "subs": [],
  "tg_offset": 188715559,
- "fail_since": {
-  "Intel": 1797105735.013301,
-  "PTC": 1797110178.727134,
-  "Marvell": 1797110288.5542793
- },
+ "fail_since": {},
  "fail_alerted": {}
 }
