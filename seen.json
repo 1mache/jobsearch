@@ -575,10 +575,12 @@
   "LinkedIn:4438983294",
   "LinkedIn:4439670616",
   "LinkedIn:4439692031",
+  "LinkedIn:4439944719",
   "LinkedIn:4440035079",
   "LinkedIn:4440146034",
   "LinkedIn:4440192298",
   "LinkedIn:4440229270",
+  "LinkedIn:4440295592",
   "LinkedIn:4440428879",
   "LinkedIn:4440434689",
   "LinkedIn:4440445240",
@@ -642,6 +644,7 @@
   "LinkedIn:4448975787",
   "LinkedIn:4448998538",
   "LinkedIn:4449107701",
+  "LinkedIn:4449318603",
   "LinkedIn:4449466584",
   "LinkedIn:4449749779",
   "LinkedIn:4449770305",
@@ -734,7 +737,9 @@
   "LinkedIn:4458203432",
   "LinkedIn:4458244264",
   "LinkedIn:4458301880",
+  "LinkedIn:4458310802",
   "LinkedIn:4458310805",
+  "LinkedIn:4458319407",
   "LinkedIn:4458550620",
   "LinkedIn:4458700044",
   "LinkedIn:4458720106",
@@ -2912,6 +2917,7 @@
   "LinkedIn:4499445477",
   "LinkedIn:4499465728",
   "LinkedIn:4499556934",
+  "LinkedIn:4499566826",
   "LinkedIn:4499572633",
   "LinkedIn:4499612063",
   "LinkedIn:4499687220",
@@ -2982,6 +2988,7 @@
   "LinkedIn:4500422052",
   "LinkedIn:4500423200",
   "LinkedIn:4500491869",
+  "LinkedIn:4500554412",
   "LinkedIn:4500561177",
   "LinkedIn:4500576209",
   "LinkedIn:4500587293",
@@ -3020,6 +3027,7 @@
   "LinkedIn:4501527790",
   "LinkedIn:4501542063",
   "LinkedIn:4501709580",
+  "LinkedIn:4501736411",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -4307,23 +4315,11 @@
   "Yael Group:26224"
  ],
  "fails": {
-  "PTC": 3,
-  "Intel": 3,
-  "Red Hat": 3
+  "PTC": 4,
+  "Red Hat": 4,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "IFF",
-   "title": "\u05e8\u05e4\u05e8\u05e0\u05d8/\u05d9\u05ea \u05d0\u05d9\u05db\u05d5\u05ea",
-   "location": "Israel",
-   "url": "https://www.linkedin.com/jobs/view/4495190054/"
-  },
-  {
-   "company": "JobsSeek",
-   "title": "Quality Inspector",
-   "location": "Yad Binyamin, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4497282845/"
-  },
   {
    "company": "KLA",
    "title": "Customer Success",
@@ -5511,14 +5507,26 @@
    "title": "Civil commissioning engineer",
    "location": "Dimona, South District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4499556934/"
+  },
+  {
+   "company": "BTC searching",
+   "title": "Physicist - Optical & Multidisciplinary Systems.",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4501736411/"
+  },
+  {
+   "company": "NVIDIA",
+   "title": "IC Packaging Engineer",
+   "location": "Yokneam Ilit, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4439944719/"
   }
  ],
  "subs": [],
  "tg_offset": 188715559,
  "fail_since": {
   "PTC": 1797115574.947668,
-  "Intel": 1797115605.6861525,
-  "Red Hat": 1797115636.6441407
+  "Red Hat": 1797115636.6441407,
+  "Marvell": 1797118541.8913786
  },
  "fail_alerted": {}
 }
