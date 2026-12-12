@@ -394,6 +394,7 @@
   "LinkedIn:4333895102",
   "LinkedIn:4340340593",
   "LinkedIn:4346417997",
+  "LinkedIn:4349468671",
   "LinkedIn:4349812918",
   "LinkedIn:4360460066",
   "LinkedIn:4361708308",
@@ -426,8 +427,10 @@
   "LinkedIn:4388067942",
   "LinkedIn:4388473159",
   "LinkedIn:4389733116",
+  "LinkedIn:4392037463",
   "LinkedIn:4395474371",
   "LinkedIn:4395475358",
+  "LinkedIn:4395475641",
   "LinkedIn:4395476436",
   "LinkedIn:4395477258",
   "LinkedIn:4395479256",
@@ -443,11 +446,13 @@
   "LinkedIn:4395487172",
   "LinkedIn:4395489214",
   "LinkedIn:4395490122",
+  "LinkedIn:4395491108",
   "LinkedIn:4395921029",
   "LinkedIn:4399721956",
   "LinkedIn:4400443731",
   "LinkedIn:4401122570",
   "LinkedIn:4401260054",
+  "LinkedIn:4401801045",
   "LinkedIn:4402547414",
   "LinkedIn:4403681435",
   "LinkedIn:4403682418",
@@ -527,6 +532,7 @@
   "LinkedIn:4431520390",
   "LinkedIn:4431522387",
   "LinkedIn:4431596962",
+  "LinkedIn:4431775301",
   "LinkedIn:4431915164",
   "LinkedIn:4432284289",
   "LinkedIn:4432526254",
@@ -579,6 +585,7 @@
   "LinkedIn:4440845950",
   "LinkedIn:4440861458",
   "LinkedIn:4441123589",
+  "LinkedIn:4441211611",
   "LinkedIn:4441266677",
   "LinkedIn:4441362838",
   "LinkedIn:4441520093",
@@ -628,6 +635,7 @@
   "LinkedIn:4448163339",
   "LinkedIn:4448202404",
   "LinkedIn:4448232548",
+  "LinkedIn:4448264344",
   "LinkedIn:4448756313",
   "LinkedIn:4448836606",
   "LinkedIn:4448902528",
@@ -716,6 +724,7 @@
   "LinkedIn:4457257964",
   "LinkedIn:4457442885",
   "LinkedIn:4457645660",
+  "LinkedIn:4457739889",
   "LinkedIn:4457760547",
   "LinkedIn:4457953386",
   "LinkedIn:4458002487",
@@ -725,6 +734,7 @@
   "LinkedIn:4458203432",
   "LinkedIn:4458244264",
   "LinkedIn:4458301880",
+  "LinkedIn:4458310805",
   "LinkedIn:4458550620",
   "LinkedIn:4458700044",
   "LinkedIn:4458720106",
@@ -851,7 +861,10 @@
   "LinkedIn:4468031750",
   "LinkedIn:4468260752",
   "LinkedIn:4468604541",
+  "LinkedIn:4468607217",
   "LinkedIn:4468632473",
+  "LinkedIn:4468654805",
+  "LinkedIn:4468663560",
   "LinkedIn:4468771528",
   "LinkedIn:4468985922",
   "LinkedIn:4469066659",
@@ -974,6 +987,7 @@
   "LinkedIn:4476642724",
   "LinkedIn:4476750475",
   "LinkedIn:4476836438",
+  "LinkedIn:4476857729",
   "LinkedIn:4476868313",
   "LinkedIn:4477087068",
   "LinkedIn:4477127202",
@@ -987,6 +1001,7 @@
   "LinkedIn:4477274512",
   "LinkedIn:4477314972",
   "LinkedIn:4477411356",
+  "LinkedIn:4477411745",
   "LinkedIn:4477418013",
   "LinkedIn:4477571463",
   "LinkedIn:4477574192",
@@ -1128,6 +1143,7 @@
   "LinkedIn:4483053981",
   "LinkedIn:4483055813",
   "LinkedIn:4483060895",
+  "LinkedIn:4483063244",
   "LinkedIn:4483078934",
   "LinkedIn:4483136503",
   "LinkedIn:4483140291",
@@ -1204,10 +1220,12 @@
   "LinkedIn:4484495591",
   "LinkedIn:4484507764",
   "LinkedIn:4484511023",
+  "LinkedIn:4484583957",
   "LinkedIn:4484673179",
   "LinkedIn:4484706316",
   "LinkedIn:4484795709",
   "LinkedIn:4484796576",
+  "LinkedIn:4484828766",
   "LinkedIn:4484861038",
   "LinkedIn:4484927514",
   "LinkedIn:4484929534",
@@ -1229,6 +1247,7 @@
   "LinkedIn:4485208666",
   "LinkedIn:4485222436",
   "LinkedIn:4485281107",
+  "LinkedIn:4485388423",
   "LinkedIn:4485408603",
   "LinkedIn:4485469362",
   "LinkedIn:4485506990",
@@ -1765,6 +1784,7 @@
   "LinkedIn:4491618696",
   "LinkedIn:4491625853",
   "LinkedIn:4491656214",
+  "LinkedIn:4491667331",
   "LinkedIn:4491711893",
   "LinkedIn:4491718566",
   "LinkedIn:4491720503",
@@ -1869,6 +1889,7 @@
   "LinkedIn:4492560309",
   "LinkedIn:4492564197",
   "LinkedIn:4492581466",
+  "LinkedIn:4492599505",
   "LinkedIn:4492599750",
   "LinkedIn:4492600137",
   "LinkedIn:4492601948",
@@ -1885,6 +1906,7 @@
   "LinkedIn:4492800760",
   "LinkedIn:4492818398",
   "LinkedIn:4492853864",
+  "LinkedIn:4492878439",
   "LinkedIn:4492906039",
   "LinkedIn:4492913012",
   "LinkedIn:4493012776",
@@ -2958,6 +2980,8 @@
   "LinkedIn:4500423200",
   "LinkedIn:4500491869",
   "LinkedIn:4500561177",
+  "LinkedIn:4500576209",
+  "LinkedIn:4500587293",
   "LinkedIn:4500659628",
   "LinkedIn:4500660729",
   "LinkedIn:4500665891",
@@ -2989,6 +3013,9 @@
   "LinkedIn:4501381308",
   "LinkedIn:4501386725",
   "LinkedIn:4501394005",
+  "LinkedIn:4501519522",
+  "LinkedIn:4501527790",
+  "LinkedIn:4501542063",
   "LinkedIn:4501709580",
   "Marvell:2603477",
   "Marvell:2604465",
@@ -4277,40 +4304,11 @@
   "Yael Group:26224"
  ],
  "fails": {
-  "PTC": 1,
-  "Yael Group": 1
+  "PTC": 2,
+  "Intel": 1,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Mobileye",
-   "title": "Deep Learning Algorithm Engineer \u2013 Sensing Group (Temporary Position)",
-   "location": "Jerusalem, Israel",
-   "url": "https://jobs.eu.lever.co/mobileye/a5f9e2a7-0642-4bfd-8d00-25730788a521"
-  },
-  {
-   "company": "Mobileye",
-   "title": "Deep Learning Algorithm Engineer \u2013 Sensing Group (Temporary Position)",
-   "location": "Ramat Gan, Israel",
-   "url": "https://jobs.eu.lever.co/mobileye/eb428a41-16a8-43b4-9ef9-6eea2153c974"
-  },
-  {
-   "company": "NVIDIA",
-   "title": "AI Engineering Platform Development Engineer",
-   "location": "Yokneam Ilit, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4497288991/"
-  },
-  {
-   "company": "OpticSolution",
-   "title": "RT Embedded Software Engineer",
-   "location": "Kfar Saba, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4495190011/"
-  },
-  {
-   "company": "ARAN Software",
-   "title": "Embedded Software Engineer",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4497615887/"
-  },
   {
    "company": "Yael Korentec Technologies",
    "title": "System Test Engineer - Complex Systems",
@@ -5480,13 +5478,44 @@
    "title": "AI Data Specialist - Hebrew",
    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4492818398/"
+  },
+  {
+   "company": "Stealth Startup",
+   "title": "Founding Backend Engineer",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4500576209/"
+  },
+  {
+   "company": "Revolut",
+   "title": "Applied AI Engineer (InfoSec)",
+   "location": "Israel",
+   "url": "https://www.linkedin.com/jobs/view/4492599505/"
+  },
+  {
+   "company": "Qualcomm",
+   "title": "FY27 Intern - Software Engineering \u2013 Platform Engineering / DevOps - Ramat Gan",
+   "location": "Ramat Gan, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4500587293/"
+  },
+  {
+   "company": "Alignerr",
+   "title": "Technical Project Builder \u2013 AI-Assisted Development",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4501542063/"
+  },
+  {
+   "company": "Brevan Howard",
+   "title": "6-Month Internship \u2013 Trading, Tel Aviv",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4485388423/"
   }
  ],
  "subs": [],
  "tg_offset": 188715559,
  "fail_since": {
   "PTC": 1797099377.1084783,
-  "Yael Group": 1797099422.3017805
+  "Intel": 1797100351.9165304,
+  "Marvell": 1797100763.8731775
  },
  "fail_alerted": {}
 }
