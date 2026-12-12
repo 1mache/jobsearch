@@ -4305,10 +4305,7 @@
   "Yael Group:26223",
   "Yael Group:26224"
  ],
- "fails": {
-  "Intel": 2,
-  "Red Hat": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "IFF",
@@ -5513,9 +5510,6 @@
  ],
  "subs": [],
  "tg_offset": 188715559,
- "fail_since": {
-  "Intel": 1797100351.9165304,
-  "Red Hat": 1797101235.8808737
- },
+ "fail_since": {},
  "fail_alerted": {}
 }
