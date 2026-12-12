@@ -2813,6 +2813,7 @@
   "LinkedIn:4498738961",
   "LinkedIn:4498740661",
   "LinkedIn:4498750815",
+  "LinkedIn:4498751228",
   "LinkedIn:4498752837",
   "LinkedIn:4498756079",
   "LinkedIn:4498758731",
@@ -2910,6 +2911,7 @@
   "LinkedIn:4499443483",
   "LinkedIn:4499445477",
   "LinkedIn:4499465728",
+  "LinkedIn:4499556934",
   "LinkedIn:4499612063",
   "LinkedIn:4499687220",
   "LinkedIn:4499691679",
@@ -4304,23 +4306,10 @@
   "Yael Group:26224"
  ],
  "fails": {
-  "PTC": 2,
-  "Intel": 1,
-  "Marvell": 1
+  "Intel": 2,
+  "Red Hat": 1
  },
  "matches": [
-  {
-   "company": "Yael Korentec Technologies",
-   "title": "System Test Engineer - Complex Systems",
-   "location": "Holon, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4497602725/"
-  },
-  {
-   "company": "United Nations in Micronesia",
-   "title": "QA Analyst",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4495192170/"
-  },
   {
    "company": "IFF",
    "title": "\u05e8\u05e4\u05e8\u05e0\u05d8/\u05d9\u05ea \u05d0\u05d9\u05db\u05d5\u05ea",
@@ -5508,14 +5497,25 @@
    "title": "6-Month Internship \u2013 Trading, Tel Aviv",
    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4485388423/"
+  },
+  {
+   "company": "Experis",
+   "title": "Electronics Engineering Practical engineer- 245065",
+   "location": "Yehud Monosson, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4498751228/"
+  },
+  {
+   "company": "Cx Plus Commissioning & Operation Services LTD",
+   "title": "Civil commissioning engineer",
+   "location": "Dimona, South District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4499556934/"
   }
  ],
  "subs": [],
  "tg_offset": 188715559,
  "fail_since": {
-  "PTC": 1797099377.1084783,
   "Intel": 1797100351.9165304,
-  "Marvell": 1797100763.8731775
+  "Red Hat": 1797101235.8808737
  },
  "fail_alerted": {}
 }
