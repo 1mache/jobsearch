@@ -4249,12 +4249,7 @@
   "Yael Group:26223",
   "Yael Group:26224"
  ],
- "fails": {
-  "PTC": 9,
-  "Marvell": 3,
-  "Intel": 1,
-  "Red Hat": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "Neolithics",
@@ -5459,13 +5454,6 @@
  ],
  "subs": [],
  "tg_offset": 188715559,
- "fail_since": {
-  "PTC": 1797036372.1479619,
-  "Marvell": 1797041909.1775353,
-  "Intel": 1797043604.77618,
-  "Red Hat": 1797043636.0243864
- },
- "fail_alerted": {
-  "PTC": 1797043573.4803267
- }
+ "fail_since": {},
+ "fail_alerted": {}
 }
