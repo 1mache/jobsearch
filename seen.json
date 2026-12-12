@@ -3877,6 +3877,7 @@
   "PTC:JR113197",
   "PTC:JR113199",
   "PTC:JR113204",
+  "PTC:JR113211",
   "PTC:JR113217",
   "PTC:JR113219",
   "PTC:JR113220",
@@ -4248,13 +4249,7 @@
   "Yael Group:26223",
   "Yael Group:26224"
  ],
- "fails": {
-  "PTC": 16,
-  "Red Hat": 10,
-  "Intel": 2,
-  "LinkedIn": 1,
-  "Marvell": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "Neolithics",
@@ -5459,15 +5454,6 @@
  ],
  "subs": [],
  "tg_offset": 188715559,
- "fail_since": {
-  "PTC": 1797021091.3598666,
-  "Red Hat": 1797026549.3514857,
-  "Intel": 1797033736.5790877,
-  "LinkedIn": 1797034669.9067907,
-  "Marvell": 1797034706.172188
- },
- "fail_alerted": {
-  "PTC": 1797028295.4111912,
-  "Red Hat": 1797033767.8170125
- }
+ "fail_since": {},
+ "fail_alerted": {}
 }
