@@ -626,6 +626,7 @@
   "LinkedIn:4447647823",
   "LinkedIn:4447894244",
   "LinkedIn:4448163339",
+  "LinkedIn:4448202404",
   "LinkedIn:4448232548",
   "LinkedIn:4448756313",
   "LinkedIn:4448836606",
@@ -866,6 +867,7 @@
   "LinkedIn:4469677242",
   "LinkedIn:4469680426",
   "LinkedIn:4469687293",
+  "LinkedIn:4469689192",
   "LinkedIn:4469716514",
   "LinkedIn:4469753691",
   "LinkedIn:4470464828",
@@ -972,6 +974,7 @@
   "LinkedIn:4476642724",
   "LinkedIn:4476750475",
   "LinkedIn:4476836438",
+  "LinkedIn:4476868313",
   "LinkedIn:4477087068",
   "LinkedIn:4477127202",
   "LinkedIn:4477133548",
@@ -1880,6 +1883,7 @@
   "LinkedIn:4492739590",
   "LinkedIn:4492742523",
   "LinkedIn:4492800760",
+  "LinkedIn:4492818398",
   "LinkedIn:4492853864",
   "LinkedIn:4492906039",
   "LinkedIn:4492913012",
@@ -2985,6 +2989,7 @@
   "LinkedIn:4501381308",
   "LinkedIn:4501386725",
   "LinkedIn:4501394005",
+  "LinkedIn:4501709580",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -4272,21 +4277,12 @@
   "Yael Group:26224"
  ],
  "fails": {
-  "LinkedIn": 1
+  "PTC": 1,
+  "Intel": 1,
+  "Red Hat": 1,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Matrix",
-   "title": "\u05d3\u05e8\u05d5\u05e9/\u05d4 \u05d0\u05d9\u05e9/\u05d0\u05e9\u05ea \u05ea\u05de\u05d9\u05db\u05d4 \u05d5\u05e1\u05d9\u05d5\u05e2 \u05d8\u05db\u05e0\u05d9 \u2013 \u05ea\u05dc \u05d0\u05d1\u05d9\u05d1",
-   "location": "Israel",
-   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%90%d7%99%d7%a9%d7%90%d7%a9%d7%aa-%d7%aa%d7%9e%d7%99%d7%9b%d7%94-%d7%95%d7%a1%d7%99%d7%95%d7%a2-%d7%98%d7%9b%d7%a0%d7%99-%e2%80%93-%d7%aa%d7%9c-%d7%90%d7%91%d7%99/"
-  },
-  {
-   "company": "Elbit Systems",
-   "title": "System Engineer",
-   "location": "North, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=7801"
-  },
   {
    "company": "Mobileye",
    "title": "Deep Learning Algorithm Engineer \u2013 Sensing Group (Temporary Position)",
@@ -5474,12 +5470,27 @@
    "title": "FY27 Intern - Software Engineering Intern - Ramat Gan",
    "location": "Ramat Gan, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4500166471/"
+  },
+  {
+   "company": "Mauli natural soaps",
+   "title": "Quality Control Specialist",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4501709580/"
+  },
+  {
+   "company": "RWS",
+   "title": "AI Data Specialist - Hebrew",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4492818398/"
   }
  ],
  "subs": [],
  "tg_offset": 188715559,
  "fail_since": {
-  "LinkedIn": 1797079580.892145
+  "PTC": 1797080502.313722,
+  "Intel": 1797080533.520613,
+  "Red Hat": 1797080564.305326,
+  "Marvell": 1797080727.4485505
  },
  "fail_alerted": {}
 }
