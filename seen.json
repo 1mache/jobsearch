@@ -1012,6 +1012,7 @@
   "LinkedIn:4477193425",
   "LinkedIn:4477255634",
   "LinkedIn:4477258510",
+  "LinkedIn:4477270004",
   "LinkedIn:4477274512",
   "LinkedIn:4477314972",
   "LinkedIn:4477411356",
@@ -1256,6 +1257,7 @@
   "LinkedIn:4485099821",
   "LinkedIn:4485110375",
   "LinkedIn:4485190589",
+  "LinkedIn:4485193834",
   "LinkedIn:4485199768",
   "LinkedIn:4485199962",
   "LinkedIn:4485208666",
@@ -1647,6 +1649,7 @@
   "LinkedIn:4490262690",
   "LinkedIn:4490265943",
   "LinkedIn:4490269856",
+  "LinkedIn:4490272863",
   "LinkedIn:4490277153",
   "LinkedIn:4490290386",
   "LinkedIn:4490292815",
@@ -2939,6 +2942,7 @@
   "LinkedIn:4499584117",
   "LinkedIn:4499588734",
   "LinkedIn:4499593732",
+  "LinkedIn:4499593896",
   "LinkedIn:4499594786",
   "LinkedIn:4499596425",
   "LinkedIn:4499596698",
@@ -2987,10 +2991,14 @@
   "LinkedIn:4499901134",
   "LinkedIn:4499901280",
   "LinkedIn:4499901486",
+  "LinkedIn:4499901669",
+  "LinkedIn:4499906223",
   "LinkedIn:4499906264",
   "LinkedIn:4499907006",
   "LinkedIn:4499907187",
   "LinkedIn:4499908039",
+  "LinkedIn:4499909143",
+  "LinkedIn:4499917054",
   "LinkedIn:4500001543",
   "LinkedIn:4500010096",
   "LinkedIn:4500030877",
@@ -3051,11 +3059,15 @@
   "LinkedIn:4500891075",
   "LinkedIn:4500891155",
   "LinkedIn:4500900809",
+  "LinkedIn:4500903986",
+  "LinkedIn:4500905809",
   "LinkedIn:4500910423",
   "LinkedIn:4500910425",
   "LinkedIn:4500913262",
   "LinkedIn:4500913296",
   "LinkedIn:4500915427",
+  "LinkedIn:4500917190",
+  "LinkedIn:4500927110",
   "LinkedIn:4501091854",
   "LinkedIn:4501097441",
   "LinkedIn:4501304249",
@@ -3084,8 +3096,10 @@
   "LinkedIn:4501772379",
   "LinkedIn:4501773382",
   "LinkedIn:4501775119",
+  "LinkedIn:4501776020",
   "LinkedIn:4501778168",
   "LinkedIn:4501779161",
+  "LinkedIn:4501782017",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -4378,35 +4392,11 @@
   "Yael Group:26239"
  ],
  "fails": {
-  "PTC": 5,
-  "Intel": 2,
-  "Yael Group": 1
+  "PTC": 6,
+  "Intel": 3,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Matrix",
-   "title": "\u05d3\u05e8\u05d5\u05e9/\u05d4 \u05d0\u05d9\u05e9/\u05ea \u05ea\u05de\u05d9\u05db\u05d4 Junior\u2013 \u05ea\u05dc \u05d0\u05d1\u05d9\u05d1",
-   "location": "Israel",
-   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%90%d7%99%d7%a9%d7%aa-%d7%aa%d7%9e%d7%99%d7%9b%d7%94-junior%e2%80%93-%d7%aa%d7%9c-%d7%90%d7%91%d7%99%d7%91/"
-  },
-  {
-   "company": "Matrix",
-   "title": "\u05d3\u05e8\u05d5\u05e9/\u05d4 \u05de\u05e4\u05ea\u05d7/\u05ea SAP ABAP Backend (S/4HANA)",
-   "location": "Israel",
-   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%a4%d7%aa%d7%97%d7%aa-sap-abap-backend-s4hana/"
-  },
-  {
-   "company": "SQLink Group",
-   "title": "Electronics Practical Engineer",
-   "location": "North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4495453963/"
-  },
-  {
-   "company": "Wix",
-   "title": "Full Stack Engineer - Wix Code",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4482073651/"
-  },
   {
    "company": "Aikido Security",
    "title": "Software Engineer (Go)",
@@ -5582,6 +5572,30 @@
    "title": "SW Engineer",
    "location": "Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4499906264/"
+  },
+  {
+   "company": "Mobile Group Ltd.",
+   "title": "Verification Validation Engineer",
+   "location": "North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4500927110/"
+  },
+  {
+   "company": "Parallel Wireless",
+   "title": "Junior System Integration Engineer",
+   "location": "Kfar Saba, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4485193834/"
+  },
+  {
+   "company": "Nogamy",
+   "title": "System Analyst Core Systems",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4501782017/"
+  },
+  {
+   "company": "IAI - Israel Aerospace Industries",
+   "title": "Component Engineer",
+   "location": "Ashdod, South District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4499909143/"
   }
  ],
  "subs": [],
@@ -5589,7 +5603,7 @@
  "fail_since": {
   "PTC": 1797166906.8450646,
   "Intel": 1797169604.2402673,
-  "Yael Group": 1797170207.2790096
+  "Marvell": 1797170929.8344817
  },
  "fail_alerted": {}
 }
