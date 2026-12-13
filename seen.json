@@ -3243,6 +3243,7 @@
   "Matrix:mlops-%d7%91%d7%aa%d7%a2%d7%a9%d7%99%d7%99%d7%94-%d7%91%d7%99%d7%98%d7%97%d7%95%d7%a0%d7%99%d7%aa-%d7%9e%d7%95%d7%91%d7%99%d7%9c%d7%94",
   "Matrix:pmo-%d7%aa%d7%a7%d7%9f-%d7%96%d7%9e%d7%a0%d7%99",
   "Matrix:senior-cloud-devops-engineer-google-cloud-gcp",
+  "Matrix:senior-qa-automation-developer-c-java",
   "Mobileye:0029e8b1-bdf1-4d0a-9895-7b5ee22c4837",
   "Mobileye:01a16cde-2ce4-4c80-a6df-fe56bc223816",
   "Mobileye:02a48a84-5044-42c0-b179-cda1399dbdd2",
@@ -4402,8 +4403,10 @@
   "Yael Group:26239"
  ],
  "fails": {
-  "PTC": 5,
-  "Marvell": 3
+  "PTC": 6,
+  "Marvell": 4,
+  "Intel": 1,
+  "Red Hat": 1
  },
  "matches": [
   {
@@ -5611,7 +5614,9 @@
  "tg_offset": 188715559,
  "fail_since": {
   "PTC": 1797190287.8533895,
-  "Marvell": 1797192240.655185
+  "Marvell": 1797192240.655185,
+  "Intel": 1797194809.646881,
+  "Red Hat": 1797194840.1627777
  },
  "fail_alerted": {}
 }
