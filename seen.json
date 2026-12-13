@@ -1685,6 +1685,7 @@
   "LinkedIn:4490563590",
   "LinkedIn:4490598380",
   "LinkedIn:4490606266",
+  "LinkedIn:4490627584",
   "LinkedIn:4490634877",
   "LinkedIn:4490647272",
   "LinkedIn:4490648641",
@@ -2934,6 +2935,7 @@
   "LinkedIn:4499588734",
   "LinkedIn:4499596425",
   "LinkedIn:4499597408",
+  "LinkedIn:4499599488",
   "LinkedIn:4499612063",
   "LinkedIn:4499687220",
   "LinkedIn:4499691679",
@@ -2974,6 +2976,8 @@
   "LinkedIn:4499883283",
   "LinkedIn:4499901134",
   "LinkedIn:4499901280",
+  "LinkedIn:4499907006",
+  "LinkedIn:4499908039",
   "LinkedIn:4500001543",
   "LinkedIn:4500010096",
   "LinkedIn:4500030877",
@@ -3057,6 +3061,8 @@
   "LinkedIn:4501767454",
   "LinkedIn:4501769465",
   "LinkedIn:4501771366",
+  "LinkedIn:4501771454",
+  "LinkedIn:4501772379",
   "LinkedIn:4501775119",
   "Marvell:2603477",
   "Marvell:2604465",
@@ -4347,19 +4353,8 @@
   "Yael Group:26223",
   "Yael Group:26224"
  ],
- "fails": {
-  "Marvell": 6,
-  "Intel": 5,
-  "PTC": 4,
-  "Red Hat": 3
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "Pearson",
-   "title": "Quality Assurance Engineer",
-   "location": "Israel",
-   "url": "https://www.linkedin.com/jobs/view/4496980162/"
-  },
   {
    "company": "One Systems",
    "title": "Cobol Programmer",
@@ -5553,15 +5548,16 @@
    "title": "Software Engineer",
    "location": "Haifa, Haifa District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4501753932/"
+  },
+  {
+   "company": "comblack",
+   "title": "Salesforce Developer",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4501772379/"
   }
  ],
  "subs": [],
  "tg_offset": 188715559,
- "fail_since": {
-  "Marvell": 1797152631.3917062,
-  "Intel": 1797153384.3763604,
-  "PTC": 1797154295.4719129,
-  "Red Hat": 1797155240.3229477
- },
+ "fail_since": {},
  "fail_alerted": {}
 }
