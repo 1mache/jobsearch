@@ -4399,7 +4399,9 @@
   "Yael Group:26224",
   "Yael Group:26239"
  ],
- "fails": {},
+ "fails": {
+  "LinkedIn": 1
+ },
  "matches": [
   {
    "company": "uTest",
@@ -5604,6 +5606,8 @@
  ],
  "subs": [],
  "tg_offset": 188715559,
- "fail_since": {},
+ "fail_since": {
+  "LinkedIn": 1797184925.0003417
+ },
  "fail_alerted": {}
 }
