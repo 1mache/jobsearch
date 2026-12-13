@@ -4314,7 +4314,14 @@
   "Yael Group:26223",
   "Yael Group:26224"
  ],
- "fails": {},
+ "fails": {
+  "PTC": 1,
+  "Infinidat": 1,
+  "Intel": 1,
+  "Red Hat": 1,
+  "Yael Group": 1,
+  "Marvell": 1
+ },
  "matches": [
   {
    "company": "KLA",
@@ -5519,6 +5526,13 @@
  ],
  "subs": [],
  "tg_offset": 188715559,
- "fail_since": {},
+ "fail_since": {
+  "PTC": 1797125503.0426338,
+  "Infinidat": 1797125503.7301543,
+  "Intel": 1797125533.8751874,
+  "Red Hat": 1797125564.7627745,
+  "Yael Group": 1797125565.3104584,
+  "Marvell": 1797125612.1042223
+ },
  "fail_alerted": {}
 }
