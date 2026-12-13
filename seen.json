@@ -4314,7 +4314,12 @@
   "Yael Group:26223",
   "Yael Group:26224"
  ],
- "fails": {},
+ "fails": {
+  "PTC": 1,
+  "Intel": 1,
+  "Red Hat": 1,
+  "Marvell": 1
+ },
  "matches": [
   {
    "company": "KLA",
@@ -5519,6 +5524,11 @@
  ],
  "subs": [],
  "tg_offset": 188715559,
- "fail_since": {},
+ "fail_since": {
+  "PTC": 1797134508.784423,
+  "Intel": 1797134539.822481,
+  "Red Hat": 1797134571.5522144,
+  "Marvell": 1797134646.2358053
+ },
  "fail_alerted": {}
 }
