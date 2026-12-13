@@ -3967,6 +3967,7 @@
   "PTC:JR112883",
   "PTC:JR112885",
   "PTC:JR112892",
+  "PTC:JR112893",
   "PTC:JR112909",
   "PTC:JR113007",
   "PTC:JR113012",
@@ -4001,6 +4002,7 @@
   "PTC:JR113094",
   "PTC:JR113097",
   "PTC:JR113099-1",
+  "PTC:JR113104",
   "PTC:JR113107",
   "PTC:JR113114",
   "PTC:JR113115",
@@ -4400,10 +4402,9 @@
   "Yael Group:26239"
  ],
  "fails": {
-  "Intel": 4,
-  "Marvell": 4,
-  "PTC": 3,
-  "Yael Group": 1
+  "Intel": 5,
+  "Marvell": 5,
+  "LinkedIn": 1
  },
  "matches": [
   {
@@ -5612,8 +5613,7 @@
  "fail_since": {
   "Intel": 1797185779.8200781,
   "Marvell": 1797185870.6245642,
-  "PTC": 1797186690.1294096,
-  "Yael Group": 1797188582.1781976
+  "LinkedIn": 1797189456.8994381
  },
  "fail_alerted": {}
 }
