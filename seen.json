@@ -4314,9 +4314,7 @@
   "Yael Group:26223",
   "Yael Group:26224"
  ],
- "fails": {
-  "Intel": 7
- },
+ "fails": {},
  "matches": [
   {
    "company": "KLA",
@@ -5521,8 +5519,6 @@
  ],
  "subs": [],
  "tg_offset": 188715559,
- "fail_since": {
-  "Intel": 1797119203.6456912
- },
+ "fail_since": {},
  "fail_alerted": {}
 }
