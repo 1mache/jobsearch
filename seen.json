@@ -3165,6 +3165,7 @@
   "Matrix:%d7%97%d7%95%d7%a7%d7%a8%d7%aa-%d7%a1%d7%99%d7%99%d7%91%d7%a8-%d7%9c%d7%9e%d7%a9%d7%a8%d7%94-%d7%91%d7%99%d7%a8%d7%95%d7%a9%d7%9c%d7%99%d7%9d",
   "Matrix:%d7%98%d7%9b%d7%a0%d7%90%d7%99%d7%aa-%d7%9e%d7%97%d7%a9%d7%91%d7%99%d7%9d",
   "Matrix:%d7%98%d7%9b%d7%a0%d7%90%d7%99%d7%aa-pc",
+  "Matrix:%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%91%d7%9e%d7%a8%d7%9b%d7%96-%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%99%d7%99%d7%a9%d7%9d%d7%aa-ai",
   "Matrix:%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%91%d7%a8%d7%99%d7%90%d7%95%d7%aa-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%a0%d7%aa%d7%97%d7%aa-%d7%9e%d7%a2%d7%a8%d7%9b%d7%95",
   "Matrix:%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%91%d7%9e%d7%a8%d7%9b%d7%96-%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%99%d7%99%d7%a9%d7%9d%d7%aa-%d7%90%d7%91%d7%98%d7%97%d7",
   "Matrix:%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%90%d7%99%d7%a9%d7%90%d7%a9%d7%aa-%d7%aa%d7%a9%d7%aa%d7%99%d7%95%d7%aa-iis-%d7%91%d7%9b%d7%99",
@@ -4397,19 +4398,12 @@
   "Yael Group:26239"
  ],
  "fails": {
-  "Marvell": 2,
-  "PTC": 1,
-  "Intel": 1,
-  "Red Hat": 1,
-  "LinkedIn": 1
+  "Marvell": 3,
+  "PTC": 2,
+  "Intel": 2,
+  "Red Hat": 2
  },
  "matches": [
-  {
-   "company": "Aikido Security",
-   "title": "Software Engineer (Go)",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4498143960/"
-  },
   {
    "company": "uTest",
    "title": "Quality Engineer",
@@ -5603,6 +5597,12 @@
    "title": "Component Engineer",
    "location": "Ashdod, South District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4499909143/"
+  },
+  {
+   "company": "Matrix",
+   "title": "\u05dc\u05d0\u05e8\u05d2\u05d5\u05df \u05d1\u05de\u05e8\u05db\u05d6 \u05d3\u05e8\u05d5\u05e9/\u05d4 \u05de\u05d9\u05d9\u05e9\u05dd/\u05ea AI",
+   "location": "Israel",
+   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%91%d7%9e%d7%a8%d7%9b%d7%96-%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%99%d7%99%d7%a9%d7%9d%d7%aa-ai/"
   }
  ],
  "subs": [],
@@ -5611,8 +5611,7 @@
   "Marvell": 1797175938.774602,
   "PTC": 1797176774.0439131,
   "Intel": 1797176804.7019212,
-  "Red Hat": 1797176835.0694065,
-  "LinkedIn": 1797176866.7197526
+  "Red Hat": 1797176835.0694065
  },
  "fail_alerted": {}
 }
