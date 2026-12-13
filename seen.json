@@ -575,6 +575,7 @@
   "LinkedIn:4438983294",
   "LinkedIn:4439670616",
   "LinkedIn:4439692031",
+  "LinkedIn:4439825873",
   "LinkedIn:4439944719",
   "LinkedIn:4440035079",
   "LinkedIn:4440146034",
@@ -983,6 +984,7 @@
   "LinkedIn:4476238301",
   "LinkedIn:4476241164",
   "LinkedIn:4476290117",
+  "LinkedIn:4476296224",
   "LinkedIn:4476330183",
   "LinkedIn:4476345064",
   "LinkedIn:4476418627",
@@ -1527,6 +1529,7 @@
   "LinkedIn:4489296311",
   "LinkedIn:4489304138",
   "LinkedIn:4489361000",
+  "LinkedIn:4489378530",
   "LinkedIn:4489378976",
   "LinkedIn:4489380156",
   "LinkedIn:4489380504",
@@ -2917,8 +2920,12 @@
   "LinkedIn:4499445477",
   "LinkedIn:4499465728",
   "LinkedIn:4499556934",
+  "LinkedIn:4499560995",
   "LinkedIn:4499566826",
   "LinkedIn:4499572633",
+  "LinkedIn:4499584117",
+  "LinkedIn:4499588734",
+  "LinkedIn:4499596425",
   "LinkedIn:4499612063",
   "LinkedIn:4499687220",
   "LinkedIn:4499691679",
@@ -2946,6 +2953,7 @@
   "LinkedIn:4499834312",
   "LinkedIn:4499846951",
   "LinkedIn:4499847139",
+  "LinkedIn:4499858522",
   "LinkedIn:4499862695",
   "LinkedIn:4499863522",
   "LinkedIn:4499865974",
@@ -2956,6 +2964,7 @@
   "LinkedIn:4499877358",
   "LinkedIn:4499881717",
   "LinkedIn:4499883283",
+  "LinkedIn:4499901134",
   "LinkedIn:4500001543",
   "LinkedIn:4500010096",
   "LinkedIn:4500030877",
@@ -3015,6 +3024,8 @@
   "LinkedIn:4500889165",
   "LinkedIn:4500891075",
   "LinkedIn:4500891155",
+  "LinkedIn:4500900809",
+  "LinkedIn:4500913262",
   "LinkedIn:4501091854",
   "LinkedIn:4501097441",
   "LinkedIn:4501304249",
@@ -3028,6 +3039,9 @@
   "LinkedIn:4501542063",
   "LinkedIn:4501709580",
   "LinkedIn:4501736411",
+  "LinkedIn:4501748879",
+  "LinkedIn:4501771366",
+  "LinkedIn:4501775119",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -4316,52 +4330,12 @@
   "Yael Group:26224"
  ],
  "fails": {
-  "PTC": 1,
-  "Marvell": 1
+  "PTC": 2,
+  "Marvell": 2,
+  "Intel": 1,
+  "Red Hat": 1
  },
  "matches": [
-  {
-   "company": "Elbit Systems Israel",
-   "title": "System Engineer",
-   "location": "Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4495186352/"
-  },
-  {
-   "company": "Recruitx",
-   "title": "Process Engineer for Production Lines",
-   "location": "Afula, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4497601725/"
-  },
-  {
-   "company": "Ubiqam",
-   "title": "Junior Software Engineer",
-   "location": "Petah Tikva, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4494866495/"
-  },
-  {
-   "company": "Elad Software Systems",
-   "title": "Databricks Developer (1008524)",
-   "location": "Yavne, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4497641520/"
-  },
-  {
-   "company": "Mobileye",
-   "title": "Control Algorithms Engineer",
-   "location": "Ramat Gan, Israel",
-   "url": "https://jobs.eu.lever.co/mobileye/06289ebe-d521-4dcd-81a8-a1b388367ecd"
-  },
-  {
-   "company": "NVIDIA",
-   "title": "Software Verification Engineer, DOCA",
-   "location": "Yokneam Ilit, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4497601325/"
-  },
-  {
-   "company": "QSphera",
-   "title": "Quantum Algorithm Developer",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4495190610/"
-  },
   {
    "company": "Marvell",
    "title": "Signal Integrity Intern",
@@ -5519,13 +5493,57 @@
    "title": "Junior VLSI Verification Engineer",
    "location": "Haifa, Israel",
    "url": "https://jobs.eu.lever.co/mobileye/a605d0cf-7240-4e60-9536-09ab5949dfaf"
+  },
+  {
+   "company": "Gotfriends",
+   "title": "AI Platform Software Engineer",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4499588734/"
+  },
+  {
+   "company": "Gotfriends",
+   "title": "AI Researcher",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4499596425/"
+  },
+  {
+   "company": "Rafael Advanced Defense Systems",
+   "title": "\u05de\u05d4\u05e0\u05d3\u05e1.\u05ea \u05de\u05e2\u05e8\u05db\u05ea \u05ea\u05d5\u05db\u05e0\u05d4 \u05e9\u05d5\"\u05d1",
+   "location": "Be'er Sheva, South District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4501748879/"
+  },
+  {
+   "company": "Innodata Inc.",
+   "title": "Offensive Cyber Researcher",
+   "location": "Israel",
+   "url": "https://www.linkedin.com/jobs/view/4489378530/"
+  },
+  {
+   "company": "Lenovo",
+   "title": "Security Researcher - Edge Team",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4476296224/"
+  },
+  {
+   "company": "Nisha Pro",
+   "title": "Product Analyst",
+   "location": "Petah Tikva, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4499560995/"
+  },
+  {
+   "company": "Challenge Group",
+   "title": "ERP Support Implementor",
+   "location": "Shoham, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4439825873/"
   }
  ],
  "subs": [],
  "tg_offset": 188715559,
  "fail_since": {
   "PTC": 1797147976.766812,
-  "Marvell": 1797148037.6929078
+  "Marvell": 1797148037.6929078,
+  "Intel": 1797148942.6843538,
+  "Red Hat": 1797148973.7312694
  },
  "fail_alerted": {}
 }
