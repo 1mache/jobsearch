@@ -306,6 +306,7 @@
   "Elbit Systems:21280",
   "Elbit Systems:21284",
   "Elbit Systems:21287",
+  "Elbit Systems:21312",
   "Infinidat:17.476",
   "Infinidat:17.D69",
   "Infinidat:32.D60",
@@ -721,6 +722,7 @@
   "LinkedIn:4455918437",
   "LinkedIn:4455920703",
   "LinkedIn:4455921120",
+  "LinkedIn:4456157687",
   "LinkedIn:4456491386",
   "LinkedIn:4456823341",
   "LinkedIn:4456940494",
@@ -1918,6 +1920,7 @@
   "LinkedIn:4492878439",
   "LinkedIn:4492906039",
   "LinkedIn:4492913012",
+  "LinkedIn:4493001022",
   "LinkedIn:4493012776",
   "LinkedIn:4493015619",
   "LinkedIn:4493020544",
@@ -2927,6 +2930,7 @@
   "LinkedIn:4499584117",
   "LinkedIn:4499588734",
   "LinkedIn:4499596425",
+  "LinkedIn:4499597408",
   "LinkedIn:4499612063",
   "LinkedIn:4499687220",
   "LinkedIn:4499691679",
@@ -3027,6 +3031,7 @@
   "LinkedIn:4500891155",
   "LinkedIn:4500900809",
   "LinkedIn:4500913262",
+  "LinkedIn:4500913296",
   "LinkedIn:4501091854",
   "LinkedIn:4501097441",
   "LinkedIn:4501304249",
@@ -3041,6 +3046,8 @@
   "LinkedIn:4501709580",
   "LinkedIn:4501736411",
   "LinkedIn:4501748879",
+  "LinkedIn:4501755836",
+  "LinkedIn:4501769465",
   "LinkedIn:4501771366",
   "LinkedIn:4501775119",
   "Marvell:2603477",
@@ -4333,38 +4340,10 @@
   "Yael Group:26224"
  ],
  "fails": {
-  "PTC": 4,
-  "Marvell": 4,
-  "Intel": 3,
-  "Red Hat": 3,
-  "LinkedIn": 2,
-  "Yael Group": 1
+  "PTC": 5,
+  "Intel": 4
  },
  "matches": [
-  {
-   "company": "Marvell",
-   "title": "Signal Integrity Intern",
-   "location": "Yokneam / Israel",
-   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Yokneam/Signal-Integrity-Intern_2604465"
-  },
-  {
-   "company": "Teva Pharmaceuticals",
-   "title": "\u05e8\u05d5\u05e7\u05d7/\u05ea \u05d4\u05d1\u05d8\u05d7\u05ea \u05d0\u05d9\u05db\u05d5\u05ea",
-   "location": "Shoham, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4497664802/"
-  },
-  {
-   "company": "Vishay Intertechnology, Inc.",
-   "title": "System Analyst",
-   "location": "Dimona, South District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4489915993/"
-  },
-  {
-   "company": "Wiz (a Google Company)",
-   "title": "Technical Product Associate",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4406762510/"
-  },
   {
    "company": "Kobre & Kim",
    "title": "AI Engineer",
@@ -5540,17 +5519,37 @@
    "title": "ERP Support Implementor",
    "location": "Shoham, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4439825873/"
+  },
+  {
+   "company": "Gotfriends",
+   "title": "QA Engineer",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4499597408/"
+  },
+  {
+   "company": "M.D. Mechanical Devices Ltd.",
+   "title": "R&D Technical Assistant",
+   "location": "Haifa, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4501755836/"
+  },
+  {
+   "company": "Fayrix",
+   "title": "ATE & Laboratory Technician il",
+   "location": "Netanya, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4493001022/"
+  },
+  {
+   "company": "Elbit Systems",
+   "title": "Radar Algorithm Engineer",
+   "location": "South, Israel",
+   "url": "https://elbitsystemscareer.com/jobs/?keyword=7837"
   }
  ],
  "subs": [],
  "tg_offset": 188715559,
  "fail_since": {
   "PTC": 1797147976.766812,
-  "Marvell": 1797148037.6929078,
-  "Intel": 1797148942.6843538,
-  "Red Hat": 1797148973.7312694,
-  "LinkedIn": 1797149871.7627318,
-  "Yael Group": 1797150767.5416465
+  "Intel": 1797148942.6843538
  },
  "fail_alerted": {}
 }
