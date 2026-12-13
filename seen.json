@@ -4314,7 +4314,11 @@
   "Yael Group:26223",
   "Yael Group:26224"
  ],
- "fails": {},
+ "fails": {
+  "PTC": 1,
+  "Red Hat": 1,
+  "LinkedIn": 1
+ },
  "matches": [
   {
    "company": "KLA",
@@ -5519,6 +5523,10 @@
  ],
  "subs": [],
  "tg_offset": 188715559,
- "fail_since": {},
+ "fail_since": {
+  "PTC": 1797131777.8079588,
+  "Red Hat": 1797131831.9690225,
+  "LinkedIn": 1797131864.0074701
+ },
  "fail_alerted": {}
 }
