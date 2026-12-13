@@ -746,6 +746,7 @@
   "LinkedIn:4458310805",
   "LinkedIn:4458319407",
   "LinkedIn:4458550620",
+  "LinkedIn:4458639250",
   "LinkedIn:4458700044",
   "LinkedIn:4458720106",
   "LinkedIn:4458744067",
@@ -2986,7 +2987,9 @@
   "LinkedIn:4499901134",
   "LinkedIn:4499901280",
   "LinkedIn:4499901486",
+  "LinkedIn:4499906264",
   "LinkedIn:4499907006",
+  "LinkedIn:4499907187",
   "LinkedIn:4499908039",
   "LinkedIn:4500001543",
   "LinkedIn:4500010096",
@@ -3052,6 +3055,7 @@
   "LinkedIn:4500910425",
   "LinkedIn:4500913262",
   "LinkedIn:4500913296",
+  "LinkedIn:4500915427",
   "LinkedIn:4501091854",
   "LinkedIn:4501097441",
   "LinkedIn:4501304249",
@@ -3069,6 +3073,9 @@
   "LinkedIn:4501753932",
   "LinkedIn:4501754924",
   "LinkedIn:4501755836",
+  "LinkedIn:4501760990",
+  "LinkedIn:4501763837",
+  "LinkedIn:4501764917",
   "LinkedIn:4501767454",
   "LinkedIn:4501769465",
   "LinkedIn:4501771366",
@@ -3077,6 +3084,8 @@
   "LinkedIn:4501772379",
   "LinkedIn:4501773382",
   "LinkedIn:4501775119",
+  "LinkedIn:4501778168",
+  "LinkedIn:4501779161",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -4369,30 +4378,11 @@
   "Yael Group:26239"
  ],
  "fails": {
-  "PTC": 4,
-  "Red Hat": 2,
-  "Intel": 1,
-  "Marvell": 1
+  "PTC": 5,
+  "Intel": 2,
+  "Yael Group": 1
  },
  "matches": [
-  {
-   "company": "Alignerr",
-   "title": "Software Engineer (AI Training)",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4497893446/"
-  },
-  {
-   "company": "Confidental",
-   "title": "Mainframe Systems Analyst | COBOL & Core Systems",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4495472427/"
-  },
-  {
-   "company": "Vishay Precision Group, Inc. (VPG)",
-   "title": "Process Engineer",
-   "location": "Holon, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4498126958/"
-  },
   {
    "company": "Matrix",
    "title": "\u05d3\u05e8\u05d5\u05e9/\u05d4 \u05d0\u05d9\u05e9/\u05ea \u05ea\u05de\u05d9\u05db\u05d4 Junior\u2013 \u05ea\u05dc \u05d0\u05d1\u05d9\u05d1",
@@ -5574,15 +5564,32 @@
    "title": "DevSecOps Engineer",
    "location": "Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4499593732/"
+  },
+  {
+   "company": "Connecteam",
+   "title": "Full Stack Engineer",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4501763837/"
+  },
+  {
+   "company": "Pacaya HR Experts",
+   "title": "C# / Windows Software Engineer | Where Software Meets Machines \u2699\ufe0f",
+   "location": "Yoqneam Illit, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4500915427/"
+  },
+  {
+   "company": "Cato Networks",
+   "title": "SW Engineer",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4499906264/"
   }
  ],
  "subs": [],
  "tg_offset": 188715559,
  "fail_since": {
   "PTC": 1797166906.8450646,
-  "Red Hat": 1797168753.3457427,
   "Intel": 1797169604.2402673,
-  "Marvell": 1797169705.7284021
+  "Yael Group": 1797170207.2790096
  },
  "fail_alerted": {}
 }
