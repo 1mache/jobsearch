@@ -849,6 +849,7 @@
   "LinkedIn:4466202317",
   "LinkedIn:4466203271",
   "LinkedIn:4466247393",
+  "LinkedIn:4466253596",
   "LinkedIn:4466273468",
   "LinkedIn:4466280471",
   "LinkedIn:4466533015",
@@ -1637,6 +1638,7 @@
   "LinkedIn:4490210671",
   "LinkedIn:4490212728",
   "LinkedIn:4490218812",
+  "LinkedIn:4490219570",
   "LinkedIn:4490224560",
   "LinkedIn:4490230154",
   "LinkedIn:4490234396",
@@ -2933,7 +2935,9 @@
   "LinkedIn:4499583932",
   "LinkedIn:4499584117",
   "LinkedIn:4499588734",
+  "LinkedIn:4499594786",
   "LinkedIn:4499596425",
+  "LinkedIn:4499596698",
   "LinkedIn:4499597408",
   "LinkedIn:4499599488",
   "LinkedIn:4499612063",
@@ -2974,6 +2978,7 @@
   "LinkedIn:4499877358",
   "LinkedIn:4499881717",
   "LinkedIn:4499883283",
+  "LinkedIn:4499900533",
   "LinkedIn:4499901134",
   "LinkedIn:4499901280",
   "LinkedIn:4499907006",
@@ -4354,11 +4359,7 @@
   "Yael Group:26224",
   "Yael Group:26239"
  ],
- "fails": {
-  "PTC": 3,
-  "Intel": 3,
-  "Red Hat": 2
- },
+ "fails": {},
  "matches": [
   {
    "company": "One Systems",
@@ -5563,10 +5564,6 @@
  ],
  "subs": [],
  "tg_offset": 188715559,
- "fail_since": {
-  "PTC": 1797159705.2859316,
-  "Intel": 1797159746.042681,
-  "Red Hat": 1797160669.4020667
- },
+ "fail_since": {},
  "fail_alerted": {}
 }
