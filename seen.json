@@ -3165,6 +3165,7 @@
   "LinkedIn:4501979117",
   "LinkedIn:4501980173",
   "LinkedIn:4501986035",
+  "LinkedIn:4502212765",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -3220,6 +3221,7 @@
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%a4%d7%aa%d7%97%d7%aa-sap-abap-backend-s4hana",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%a0%d7%a6%d7%99%d7%92%d7%aa-help-desk-hd",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%a8%d7%9b%d7%96%d7%aa-%d7%91%d7%a7%d7%a8%d7%95%d7%aa-%d7%95%d7%aa%d7%a9%d7%9c%d7%95%d7%9e%d7%99%d7%9d",
+  "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%aa%d7%95%d7%9e%d7%9a%d7%aa-%d7%95%d7%9e%d7%98%d7%9e%d7%99%d7%a2%d7%94-%d7%9e%d7%a2%d7%a8%d7%9b%d7%aa-sap",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-ai-project-implementation-coordinator",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-cloud-platform-engineer",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-devops-engineer-azure-kubernetes",
@@ -4492,7 +4494,8 @@
   "Yael Group:26245"
  ],
  "fails": {
-  "Red Hat": 1
+  "Intel": 1,
+  "Marvell": 1
  },
  "matches": [
   {
@@ -5699,7 +5702,8 @@
  "subs": [],
  "tg_offset": 188715559,
  "fail_since": {
-  "Red Hat": 1797273100.471544
+  "Intel": 1797274009.446831,
+  "Marvell": 1797274140.1733158
  },
  "fail_alerted": {}
 }
