@@ -4492,20 +4492,16 @@
   "Yael Group:26224",
   "Yael Group:26239",
   "Yael Group:26240",
-  "Yael Group:26245"
+  "Yael Group:26245",
+  "Yael Group:26252",
+  "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 2,
-  "Marvell": 2,
-  "Intel": 1
+  "Marvell": 3,
+  "Intel": 2,
+  "PTC": 1
  },
  "matches": [
-  {
-   "company": "Mobileye",
-   "title": "Experienced DFT Engineer",
-   "location": "Ramat Gan, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4462974179/"
-  },
   {
    "company": "KLA",
    "title": "Manufacturing Instructor (FaST)",
@@ -5699,14 +5695,20 @@
    "title": "Linux Kernel & BSP Developer",
    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4501986035/"
+  },
+  {
+   "company": "Yael Group",
+   "title": "\u05de\u05e4\u05ea\u05d7/\u05ea \u05ea\u05d5\u05db\u05e0\u05d4 bi",
+   "location": "Israel",
+   "url": "https://yaelgroup.com/jobs/order/26254/"
   }
  ],
  "subs": [],
  "tg_offset": 188715559,
  "fail_since": {
-  "Red Hat": 1797276724.0372458,
   "Marvell": 1797276801.761893,
-  "Intel": 1797277609.3309512
+  "Intel": 1797277609.3309512,
+  "PTC": 1797278509.854731
  },
  "fail_alerted": {}
 }
