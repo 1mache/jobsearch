@@ -3007,6 +3007,7 @@
   "LinkedIn:4499910364",
   "LinkedIn:4499912033",
   "LinkedIn:4499917054",
+  "LinkedIn:4499935830",
   "LinkedIn:4499939862",
   "LinkedIn:4499942641",
   "LinkedIn:4499942914",
@@ -3019,8 +3020,10 @@
   "LinkedIn:4499962250",
   "LinkedIn:4499963045",
   "LinkedIn:4499964016",
+  "LinkedIn:4499965947",
   "LinkedIn:4499970048",
   "LinkedIn:4499971418",
+  "LinkedIn:4499985378",
   "LinkedIn:4500001543",
   "LinkedIn:4500010096",
   "LinkedIn:4500030877",
@@ -3098,8 +3101,10 @@
   "LinkedIn:4500966470",
   "LinkedIn:4500983245",
   "LinkedIn:4500985069",
+  "LinkedIn:4500996897",
   "LinkedIn:4501091854",
   "LinkedIn:4501097441",
+  "LinkedIn:4501209386",
   "LinkedIn:4501304249",
   "LinkedIn:4501367476",
   "LinkedIn:4501370777",
@@ -3147,6 +3152,7 @@
   "LinkedIn:4501946423",
   "LinkedIn:4501948786",
   "LinkedIn:4501951212",
+  "LinkedIn:4501958431",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -4467,15 +4473,10 @@
   "Yael Group:26245"
  ],
  "fails": {
-  "Intel": 8
+  "PTC": 1,
+  "Red Hat": 1
  },
  "matches": [
-  {
-   "company": "Workday",
-   "title": "LLM Engineer - Paradox",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4463057730/"
-  },
   {
    "company": "Alignerr",
    "title": "Software Engineer - Project Creation",
@@ -5669,12 +5670,19 @@
    "title": "Physical Design Backend Engineer",
    "location": "Israel, Yokneam",
    "url": "https://jobs.nvidia.com/careers/job/893394437052"
+  },
+  {
+   "company": "Alma Lasers",
+   "title": "Junior Android SW Engineer",
+   "location": "Caesarea, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4501958431/"
   }
  ],
  "subs": [],
  "tg_offset": 188715559,
  "fail_since": {
-  "Intel": 1797245205.3789284
+  "PTC": 1797252405.3724072,
+  "Red Hat": 1797252467.2510264
  },
  "fail_alerted": {}
 }
