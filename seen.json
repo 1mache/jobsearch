@@ -3012,6 +3012,7 @@
   "LinkedIn:4499962250",
   "LinkedIn:4499963045",
   "LinkedIn:4499964016",
+  "LinkedIn:4499970048",
   "LinkedIn:4500001543",
   "LinkedIn:4500010096",
   "LinkedIn:4500030877",
@@ -4442,7 +4443,11 @@
   "Yael Group:26240",
   "Yael Group:26245"
  ],
- "fails": {},
+ "fails": {
+  "PTC": 1,
+  "Red Hat": 1,
+  "Marvell": 1
+ },
  "matches": [
   {
    "company": "Nextpower",
@@ -5647,6 +5652,10 @@
  ],
  "subs": [],
  "tg_offset": 188715559,
- "fail_since": {},
+ "fail_since": {
+  "PTC": 1797244291.5323699,
+  "Red Hat": 1797244333.4592335,
+  "Marvell": 1797244441.8161175
+ },
  "fail_alerted": {}
 }
