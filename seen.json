@@ -3269,6 +3269,7 @@
   "Mobileye:16bfb65e-79eb-4a25-b803-0a24f40489b8",
   "Mobileye:173fb0c4-6d9d-4131-93d4-a41845dc6398",
   "Mobileye:18798a36-f350-4166-a3aa-1d863708cfc9",
+  "Mobileye:19f2bd7b-2a34-416f-8e04-cdee78e84d55",
   "Mobileye:1b3f71b9-fe39-41d3-bd43-4ae7ad18f92e",
   "Mobileye:1eac824a-39bf-40a8-90d5-dc120f004302",
   "Mobileye:20a11252-02b4-43c0-9449-6247fb6617fe",
@@ -3313,6 +3314,7 @@
   "Mobileye:5d23dc1d-fc84-427d-96cf-cd151087561d",
   "Mobileye:5f2f6179-1784-48cc-bd30-4571ea29aba9",
   "Mobileye:603cb801-760e-4155-be2c-f7f8951d75dc",
+  "Mobileye:618a3df6-c072-4688-b518-bd9bef588a88",
   "Mobileye:628faaf0-a7df-4043-b720-e2fd3acb89b4",
   "Mobileye:62f6ee02-6f82-4044-819e-c7207995cd24",
   "Mobileye:69573dbb-51f5-4442-a874-396b76206498",
@@ -4405,28 +4407,17 @@
   "Yael Group:26217",
   "Yael Group:26223",
   "Yael Group:26224",
-  "Yael Group:26239"
+  "Yael Group:26239",
+  "Yael Group:26240",
+  "Yael Group:26245"
  ],
  "fails": {
-  "PTC": 5,
-  "Red Hat": 5,
-  "Intel": 1,
-  "Yael Group": 1,
-  "Marvell": 1
+  "PTC": 6,
+  "Red Hat": 6,
+  "Intel": 2,
+  "LinkedIn": 1
  },
  "matches": [
-  {
-   "company": "uTest",
-   "title": "Quality Engineer",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4495492362/"
-  },
-  {
-   "company": "IEC - Israel Electric Corporation \u05d7\u05d1\u05e8\u05ea \u05d4\u05d7\u05e9\u05de\u05dc \u05dc\u05d9\u05e9\u05e8\u05d0\u05dc \u05d1\u05e2\"\u05de",
-   "title": "Electrical Engineer",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4498159513/"
-  },
   {
    "company": "Compie Technologies",
    "title": "QA Engineer",
@@ -5614,6 +5605,18 @@
    "title": "\u05dc\u05d0\u05e8\u05d2\u05d5\u05df \u05d1\u05de\u05e8\u05db\u05d6 \u05d3\u05e8\u05d5\u05e9/\u05d4 \u05de\u05d9\u05d9\u05e9\u05dd/\u05ea AI",
    "location": "Israel",
    "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%91%d7%9e%d7%a8%d7%9b%d7%96-%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%99%d7%99%d7%a9%d7%9d%d7%aa-ai/"
+  },
+  {
+   "company": "Mobileye",
+   "title": "Junior DFT Engineer",
+   "location": "Ramat Gan, Israel",
+   "url": "https://jobs.eu.lever.co/mobileye/19f2bd7b-2a34-416f-8e04-cdee78e84d55"
+  },
+  {
+   "company": "Mobileye",
+   "title": "Junior DFT Engineer",
+   "location": "Haifa, Israel",
+   "url": "https://jobs.eu.lever.co/mobileye/618a3df6-c072-4688-b518-bd9bef588a88"
   }
  ],
  "subs": [],
@@ -5622,8 +5625,7 @@
   "PTC": 1797229890.7234166,
   "Red Hat": 1797229952.2935915,
   "Intel": 1797233528.9035542,
-  "Yael Group": 1797233560.503947,
-  "Marvell": 1797233629.093717
+  "LinkedIn": 1797234469.837662
  },
  "fail_alerted": {}
 }
