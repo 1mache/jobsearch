@@ -4480,9 +4480,7 @@
   "Yael Group:26240",
   "Yael Group:26245"
  ],
- "fails": {
-  "LinkedIn": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "Texas Instruments Europe",
@@ -5687,8 +5685,6 @@
  ],
  "subs": [],
  "tg_offset": 188715559,
- "fail_since": {
-  "LinkedIn": 1797266792.9164605
- },
+ "fail_since": {},
  "fail_alerted": {}
 }
