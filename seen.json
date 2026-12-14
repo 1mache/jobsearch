@@ -3678,6 +3678,7 @@
   "NICE:5072191101",
   "NICE:5072754101",
   "NICE:5072879101",
+  "NICE:5073377101",
   "NICE:5073612101",
   "NICE:5073767101",
   "NICE:5073958101",
@@ -4404,11 +4405,7 @@
   "Yael Group:26224",
   "Yael Group:26239"
  ],
- "fails": {
-  "PTC": 6,
-  "Marvell": 5,
-  "Intel": 2
- },
+ "fails": {},
  "matches": [
   {
    "company": "uTest",
@@ -5613,10 +5610,6 @@
  ],
  "subs": [],
  "tg_offset": 188715559,
- "fail_since": {
-  "PTC": 1797224283.978788,
-  "Marvell": 1797224658.639158,
-  "Intel": 1797227206.5306144
- },
+ "fail_since": {},
  "fail_alerted": {}
 }
