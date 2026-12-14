@@ -2847,6 +2847,7 @@
   "LinkedIn:4498774030",
   "LinkedIn:4498775252",
   "LinkedIn:4498778209",
+  "LinkedIn:4498778407",
   "LinkedIn:4498822814",
   "LinkedIn:4498871653",
   "LinkedIn:4498871666",
@@ -3001,7 +3002,16 @@
   "LinkedIn:4499907187",
   "LinkedIn:4499908039",
   "LinkedIn:4499909143",
+  "LinkedIn:4499910364",
   "LinkedIn:4499917054",
+  "LinkedIn:4499942641",
+  "LinkedIn:4499942914",
+  "LinkedIn:4499951872",
+  "LinkedIn:4499954726",
+  "LinkedIn:4499961472",
+  "LinkedIn:4499962250",
+  "LinkedIn:4499963045",
+  "LinkedIn:4499964016",
   "LinkedIn:4500001543",
   "LinkedIn:4500010096",
   "LinkedIn:4500030877",
@@ -3071,7 +3081,9 @@
   "LinkedIn:4500915427",
   "LinkedIn:4500917190",
   "LinkedIn:4500922306",
+  "LinkedIn:4500926246",
   "LinkedIn:4500927110",
+  "LinkedIn:4500965600",
   "LinkedIn:4501091854",
   "LinkedIn:4501097441",
   "LinkedIn:4501304249",
@@ -3104,10 +3116,16 @@
   "LinkedIn:4501778168",
   "LinkedIn:4501779161",
   "LinkedIn:4501782017",
+  "LinkedIn:4501784364",
   "LinkedIn:4501787018",
+  "LinkedIn:4501792960",
+  "LinkedIn:4501793011",
   "LinkedIn:4501904873",
+  "LinkedIn:4501924827",
+  "LinkedIn:4501926557",
   "LinkedIn:4501943114",
   "LinkedIn:4501943151",
+  "LinkedIn:4501946423",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -3738,6 +3756,7 @@
   "Nvidia:893395089636",
   "Nvidia:893395092939",
   "Nvidia:893395170451",
+  "Nvidia:893395286356",
   "Nvidia:893395478487",
   "Nvidia:893395525951",
   "Nvidia:893395620205",
@@ -4056,6 +4075,7 @@
   "PTC:JR113247",
   "PTC:JR113252",
   "PTC:JR113260-1",
+  "PTC:JR113262",
   "Palo Alto Networks:100013077312",
   "Palo Alto Networks:100140866976",
   "Palo Alto Networks:100140867104",
@@ -4422,50 +4442,8 @@
   "Yael Group:26240",
   "Yael Group:26245"
  ],
- "fails": {
-  "PTC": 15,
-  "Red Hat": 5,
-  "Intel": 1,
-  "LinkedIn": 1,
-  "Marvell": 1
- },
+ "fails": {},
  "matches": [
-  {
-   "company": "Manpower Israel",
-   "title": "Process Engineer / Food Technologist",
-   "location": "Netanya, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4498148109/"
-  },
-  {
-   "company": "Matrix",
-   "title": "\u05d3\u05e8\u05d5\u05e9\u05d9\u05dd/\u05d5\u05ea \u05de\u05e4\u05ea\u05d7\u05d9/\u05d5\u05ea SAP ABAP",
-   "location": "Israel",
-   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%93%d7%a8%d7%95%d7%a9%d7%99%d7%9d%d7%95%d7%aa-%d7%9e%d7%a4%d7%aa%d7%97%d7%99%d7%95%d7%aa-sap-abap/"
-  },
-  {
-   "company": "Palo Alto Networks",
-   "title": "Security Researcher Intern (Idira Labs)",
-   "location": "Petach Tikva, Israel",
-   "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/security-researcher-intern-idira-labs/47263/104134564528"
-  },
-  {
-   "company": "Sandisk",
-   "title": "Software Test Technician",
-   "location": "Kfar Saba, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4498207170/"
-  },
-  {
-   "company": "Elbit Systems Israel",
-   "title": "\u05d1\u05d5\u05d7\u05e0.\u05ea \u05d0\u05d9\u05db\u05d5\u05ea",
-   "location": "Rehovot, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4495721011/"
-  },
-  {
-   "company": "Flexitech",
-   "title": "Process Engineer",
-   "location": "Haifa, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4495716218/"
-  },
   {
    "company": "Nextpower",
    "title": "Prototyping Engineer",
@@ -5629,18 +5607,46 @@
    "title": "QA & Integration Engineer",
    "location": "Israel",
    "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/qa-integration-engineer/"
+  },
+  {
+   "company": "QualityAI",
+   "title": "24477 - Manual QA Tester",
+   "location": "Rishon LeZion, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4501946423/"
+  },
+  {
+   "company": "RealSense",
+   "title": "Junior Product Quality and Reliability Engineer",
+   "location": "Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4501784364/"
+  },
+  {
+   "company": "iTalent - Hire Smarter",
+   "title": "Application Development Engineer",
+   "location": "Migdal HaEmeq, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4499951872/"
+  },
+  {
+   "company": "IAI - Israel Aerospace Industries",
+   "title": "Hardware Systems Engineer",
+   "location": "Ashdod, South District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4499963045/"
+  },
+  {
+   "company": "Elad Software Systems",
+   "title": "Systems Analyst (1008656)",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4501926557/"
+  },
+  {
+   "company": "Cisco",
+   "title": "DFT Intern- ETR- Israel",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4501792960/"
   }
  ],
  "subs": [],
  "tg_offset": 188715559,
- "fail_since": {
-  "PTC": 1797229890.7234166,
-  "Red Hat": 1797238959.2718976,
-  "Intel": 1797242536.306719,
-  "LinkedIn": 1797242597.9427757,
-  "Marvell": 1797242661.9910822
- },
- "fail_alerted": {
-  "PTC": 1797237095.0844915
- }
+ "fail_since": {},
+ "fail_alerted": {}
 }
