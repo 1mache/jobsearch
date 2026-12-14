@@ -4491,7 +4491,12 @@
   "Yael Group:26240",
   "Yael Group:26245"
  ],
- "fails": {},
+ "fails": {
+  "PTC": 1,
+  "Intel": 1,
+  "Red Hat": 1,
+  "Marvell": 1
+ },
  "matches": [
   {
    "company": "Mobileye",
@@ -5696,6 +5701,11 @@
  ],
  "subs": [],
  "tg_offset": 188715559,
- "fail_since": {},
+ "fail_since": {
+  "PTC": 1797270374.656781,
+  "Intel": 1797270405.5253868,
+  "Red Hat": 1797270436.3837435,
+  "Marvell": 1797270510.5046828
+ },
  "fail_alerted": {}
 }
