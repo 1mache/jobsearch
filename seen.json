@@ -3770,6 +3770,7 @@
   "Nvidia:893393561562",
   "Nvidia:893393816103",
   "Nvidia:893393945967",
+  "Nvidia:893394437052",
   "Nvidia:893394618554",
   "Nvidia:893394703259",
   "Nvidia:893394742934",
@@ -4464,21 +4465,11 @@
   "Yael Group:26245"
  ],
  "fails": {
-  "Intel": 6,
-  "Red Hat": 2,
-  "Marvell": 2,
-  "PTC": 1,
-  "Infinidat": 1,
-  "Yael Group": 1,
-  "DOU": 1
+  "Intel": 7,
+  "PTC": 2,
+  "Yael Group": 2
  },
  "matches": [
-  {
-   "company": "Medtronic",
-   "title": "Assembler",
-   "location": "Yoqneam Illit, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4496760997/"
-  },
   {
    "company": "Workday",
    "title": "LLM Engineer - Paradox",
@@ -5672,18 +5663,20 @@
    "title": "Signal Processing Software Engineer JB-5556",
    "location": "Haifa District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4501784876/"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Physical Design Backend Engineer",
+   "location": "Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893394437052"
   }
  ],
  "subs": [],
  "tg_offset": 188715559,
  "fail_since": {
   "Intel": 1797245205.3789284,
-  "Red Hat": 1797248828.958542,
-  "Marvell": 1797248897.1111362,
   "PTC": 1797249711.3990886,
-  "Infinidat": 1797249711.774097,
-  "Yael Group": 1797249772.864273,
-  "DOU": 1797249839.7728548
+  "Yael Group": 1797249772.864273
  },
  "fail_alerted": {}
 }
