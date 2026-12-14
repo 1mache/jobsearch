@@ -484,6 +484,7 @@
   "LinkedIn:4412562592",
   "LinkedIn:4412577031",
   "LinkedIn:4412914318",
+  "LinkedIn:4414406149",
   "LinkedIn:4414943776",
   "LinkedIn:4415508476",
   "LinkedIn:4415735565",
@@ -506,6 +507,7 @@
   "LinkedIn:4422723139",
   "LinkedIn:4422832805",
   "LinkedIn:4423145834",
+  "LinkedIn:4424338339",
   "LinkedIn:4424528133",
   "LinkedIn:4425090894",
   "LinkedIn:4425182069",
@@ -646,6 +648,7 @@
   "LinkedIn:4448232548",
   "LinkedIn:4448264344",
   "LinkedIn:4448756313",
+  "LinkedIn:4448759136",
   "LinkedIn:4448836606",
   "LinkedIn:4448902528",
   "LinkedIn:4448975787",
@@ -755,6 +758,7 @@
   "LinkedIn:4458720106",
   "LinkedIn:4458744067",
   "LinkedIn:4458748974",
+  "LinkedIn:4458838556",
   "LinkedIn:4458843358",
   "LinkedIn:4459540292",
   "LinkedIn:4460055084",
@@ -1015,6 +1019,7 @@
   "LinkedIn:4477164539",
   "LinkedIn:4477180774",
   "LinkedIn:4477193425",
+  "LinkedIn:4477242934",
   "LinkedIn:4477255634",
   "LinkedIn:4477258510",
   "LinkedIn:4477270004",
@@ -1261,6 +1266,7 @@
   "LinkedIn:4485080020",
   "LinkedIn:4485099821",
   "LinkedIn:4485110375",
+  "LinkedIn:4485185996",
   "LinkedIn:4485190589",
   "LinkedIn:4485193834",
   "LinkedIn:4485199768",
@@ -2783,6 +2789,7 @@
   "LinkedIn:4498126958",
   "LinkedIn:4498128435",
   "LinkedIn:4498130087",
+  "LinkedIn:4498133573",
   "LinkedIn:4498141637",
   "LinkedIn:4498143960",
   "LinkedIn:4498144893",
@@ -3017,17 +3024,23 @@
   "LinkedIn:4499949451",
   "LinkedIn:4499951872",
   "LinkedIn:4499954726",
+  "LinkedIn:4499955854",
+  "LinkedIn:4499955855",
+  "LinkedIn:4499956900",
   "LinkedIn:4499958398",
   "LinkedIn:4499959493",
   "LinkedIn:4499961472",
   "LinkedIn:4499962250",
   "LinkedIn:4499963045",
   "LinkedIn:4499964016",
+  "LinkedIn:4499964862",
   "LinkedIn:4499965947",
   "LinkedIn:4499970048",
   "LinkedIn:4499971418",
+  "LinkedIn:4499984617",
   "LinkedIn:4499985378",
   "LinkedIn:4499995130",
+  "LinkedIn:4499999072",
   "LinkedIn:4500001543",
   "LinkedIn:4500010096",
   "LinkedIn:4500030877",
@@ -3052,6 +3065,9 @@
   "LinkedIn:4500288331",
   "LinkedIn:4500296836",
   "LinkedIn:4500299669",
+  "LinkedIn:4500302959",
+  "LinkedIn:4500308685",
+  "LinkedIn:4500344426",
   "LinkedIn:4500406632",
   "LinkedIn:4500407413",
   "LinkedIn:4500413167",
@@ -3105,10 +3121,12 @@
   "LinkedIn:4500966470",
   "LinkedIn:4500983245",
   "LinkedIn:4500985069",
+  "LinkedIn:4500987192",
   "LinkedIn:4500996897",
   "LinkedIn:4501091854",
   "LinkedIn:4501097441",
   "LinkedIn:4501209386",
+  "LinkedIn:4501237549",
   "LinkedIn:4501241768",
   "LinkedIn:4501245442",
   "LinkedIn:4501304249",
@@ -3152,6 +3170,7 @@
   "LinkedIn:4501904873",
   "LinkedIn:4501924827",
   "LinkedIn:4501926557",
+  "LinkedIn:4501934862",
   "LinkedIn:4501943114",
   "LinkedIn:4501943151",
   "LinkedIn:4501944829",
@@ -3160,12 +3179,17 @@
   "LinkedIn:4501951212",
   "LinkedIn:4501956987",
   "LinkedIn:4501958431",
+  "LinkedIn:4501966937",
   "LinkedIn:4501974291",
   "LinkedIn:4501976283",
   "LinkedIn:4501979117",
   "LinkedIn:4501980173",
+  "LinkedIn:4501985087",
   "LinkedIn:4501986035",
+  "LinkedIn:4502211390",
   "LinkedIn:4502212765",
+  "LinkedIn:4502226366",
+  "LinkedIn:4502230777",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -4500,51 +4524,13 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Intel": 10
+  "Intel": 11,
+  "PTC": 1,
+  "Infinidat": 1,
+  "Red Hat": 1,
+  "Yael Group": 1
  },
  "matches": [
-  {
-   "company": "KLA",
-   "title": "Manufacturing Instructor (FaST)",
-   "location": "Migdal HaEmeq, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4488549093/"
-  },
-  {
-   "company": "NLP IL - Natural Language Processing Israel",
-   "title": "DevOps / SRE Engineer",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4497153188/"
-  },
-  {
-   "company": "Applied Materials - Israel",
-   "title": "New Product Mfg Engineer",
-   "location": "Rehovot, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4484373890/"
-  },
-  {
-   "company": "JobsSeek",
-   "title": "Quality And Reliability Engineer",
-   "location": "Rishon LeZion, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4498877067/"
-  },
-  {
-   "company": "Applied Materials - Israel",
-   "title": "System Integration Engineer",
-   "location": "Rehovot, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4487814341/"
-  },
-  {
-   "company": "Malta Innovation Forum",
-   "title": "QA Analyst",
-   "location": "South District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4497734248/"
-  },
-  {
-   "company": "Amazon",
-   "title": "Applied Scientist, Personalization, Personalization",
-   "location": "Haifa, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4455921120/"
-  },
   {
    "company": "ONE datAI",
    "title": "Data Engineer (Databricks)",
@@ -5702,12 +5688,58 @@
    "title": "\u05de\u05e4\u05ea\u05d7/\u05ea \u05ea\u05d5\u05db\u05e0\u05d4 bi",
    "location": "Israel",
    "url": "https://yaelgroup.com/jobs/order/26254/"
+  },
+  {
+   "company": "Smart QA",
+   "title": "Quality Inspector",
+   "location": "Modiin-Maccabim-Reut, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4499984617/"
+  },
+  {
+   "company": "Vishay Intertechnology, Inc.",
+   "title": "Operator QC In-line Inspection",
+   "location": "Migdal HaEmek, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4501934862/"
+  },
+  {
+   "company": "KLA",
+   "title": "Process Engineer (Temporary Position)",
+   "location": "Migdal HaEmeq, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4458838556/"
+  },
+  {
+   "company": "Elbit Systems Israel",
+   "title": "\u05e8\u05d0\u05e9.\u05ea \u05e6\u05d5\u05d5\u05ea \u05d8\u05db\u05e0\u05d0\u05d9 \u05d1\u05d3\u05e1",
+   "location": "Karmiel, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4499956900/"
+  },
+  {
+   "company": "KLA",
+   "title": "Final Integration Engineer",
+   "location": "Migdal HaEmeq, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4500308685/"
+  },
+  {
+   "company": "WAXMAN GROUP",
+   "title": "SUPERVISOR FOR THE DELIVERY TEAM",
+   "location": "Bnei Brak, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4502230777/"
+  },
+  {
+   "company": "Matrix",
+   "title": "System Analyst",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4499955854/"
   }
  ],
  "subs": [],
  "tg_offset": 188715559,
  "fail_since": {
-  "Intel": 1797277609.3309512
+  "Intel": 1797277609.3309512,
+  "PTC": 1797286581.4903944,
+  "Infinidat": 1797286582.0704792,
+  "Red Hat": 1797286643.003639,
+  "Yael Group": 1797286643.517774
  },
  "fail_alerted": {
   "Intel": 1797284813.1001909
