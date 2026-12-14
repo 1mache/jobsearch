@@ -3008,6 +3008,7 @@
   "LinkedIn:4499942914",
   "LinkedIn:4499951872",
   "LinkedIn:4499954726",
+  "LinkedIn:4499959493",
   "LinkedIn:4499961472",
   "LinkedIn:4499962250",
   "LinkedIn:4499963045",
@@ -4444,17 +4445,11 @@
   "Yael Group:26245"
  ],
  "fails": {
-  "PTC": 1,
-  "Red Hat": 1,
-  "Marvell": 1
+  "PTC": 2,
+  "Red Hat": 2,
+  "Intel": 1
  },
  "matches": [
-  {
-   "company": "Nextpower",
-   "title": "Prototyping Engineer",
-   "location": "Ahihud, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4472832577/"
-  },
   {
    "company": "Airlogix",
    "title": "GNC Algorithms Engineer (math/\u0441\u0438\u043c\u0443\u043b\u044f\u0446\u0456\u0457)",
@@ -5648,6 +5643,12 @@
    "title": "DFT Intern- ETR- Israel",
    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4501792960/"
+  },
+  {
+   "company": "abra",
+   "title": "Embedded Software Engineer",
+   "location": "Karmiel, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4499959493/"
   }
  ],
  "subs": [],
@@ -5655,7 +5656,7 @@
  "fail_since": {
   "PTC": 1797244291.5323699,
   "Red Hat": 1797244333.4592335,
-  "Marvell": 1797244441.8161175
+  "Intel": 1797245205.3789284
  },
  "fail_alerted": {}
 }
