@@ -3805,6 +3805,7 @@
   "Next Insurance:46721568704",
   "Next Insurance:46809153472",
   "Next Insurance:47286465664",
+  "Next Insurance:47776434880",
   "Nvidia:893378852867",
   "Nvidia:893382576389",
   "Nvidia:893383731678",
@@ -4530,9 +4531,11 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "PTC": 3,
-  "Red Hat": 3,
-  "LinkedIn": 1
+  "PTC": 4,
+  "Red Hat": 4,
+  "LinkedIn": 2,
+  "Intel": 1,
+  "Marvell": 1
  },
  "matches": [
   {
@@ -5741,7 +5744,9 @@
  "fail_since": {
   "PTC": 1797286581.4903944,
   "Red Hat": 1797286643.003639,
-  "LinkedIn": 1797288468.8074038
+  "LinkedIn": 1797288468.8074038,
+  "Intel": 1797289338.830231,
+  "Marvell": 1797289438.8501484
  },
  "fail_alerted": {}
 }
