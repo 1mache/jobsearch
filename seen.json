@@ -380,6 +380,7 @@
   "Intel:JR0289613",
   "Intel:JR0289701",
   "Intel:JR0289839",
+  "Intel:JR0290070",
   "LinkedIn:3948705957",
   "LinkedIn:3951420920",
   "LinkedIn:4020355994",
@@ -4474,18 +4475,10 @@
   "Yael Group:26245"
  ],
  "fails": {
-  "Intel": 2,
-  "PTC": 1,
-  "LinkedIn": 1,
-  "Marvell": 1
+  "PTC": 2,
+  "LinkedIn": 2
  },
  "matches": [
-  {
-   "company": "Alignerr",
-   "title": "Software Engineer - Project Creation",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4497886811/"
-  },
   {
    "company": "Google",
    "title": "Part-Time Software Engineering PhD Intern, 2027",
@@ -5679,15 +5672,19 @@
    "title": "Junior Android SW Engineer",
    "location": "Caesarea, Haifa District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4501958431/"
+  },
+  {
+   "company": "Intel",
+   "title": "Manufacturing Technician for Intel Kiryat Gat",
+   "location": "Israel, Kiryat-Gat / Israel",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Manufacturing-Technician-for-Intel-Kiryat-Gat_JR0290070"
   }
  ],
  "subs": [],
  "tg_offset": 188715559,
  "fail_since": {
-  "Intel": 1797256933.7229555,
   "PTC": 1797257785.0054407,
-  "LinkedIn": 1797257860.0113013,
-  "Marvell": 1797257908.7236633
+  "LinkedIn": 1797257860.0113013
  },
  "fail_alerted": {}
 }
