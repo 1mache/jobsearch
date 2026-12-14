@@ -4404,7 +4404,13 @@
   "Yael Group:26224",
   "Yael Group:26239"
  ],
- "fails": {},
+ "fails": {
+  "PTC": 1,
+  "Intel": 1,
+  "Red Hat": 1,
+  "Yael Group": 1,
+  "Marvell": 1
+ },
  "matches": [
   {
    "company": "uTest",
@@ -5609,6 +5615,12 @@
  ],
  "subs": [],
  "tg_offset": 188715559,
- "fail_since": {},
+ "fail_since": {
+  "PTC": 1797222697.8050005,
+  "Intel": 1797222728.777953,
+  "Red Hat": 1797222759.5102766,
+  "Yael Group": 1797222760.029176,
+  "Marvell": 1797222835.6560812
+ },
  "fail_alerted": {}
 }
