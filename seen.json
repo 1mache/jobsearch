@@ -4161,6 +4161,7 @@
   "Palo Alto Networks:104509074256",
   "Palo Alto Networks:104556164592",
   "Palo Alto Networks:104556202960",
+  "Palo Alto Networks:104587720224",
   "Palo Alto Networks:96174867392",
   "Palo Alto Networks:96174868064",
   "Palo Alto Networks:96174876144",
@@ -4421,17 +4422,10 @@
   "Yael Group:26245"
  ],
  "fails": {
-  "PTC": 13,
-  "Red Hat": 3,
-  "Intel": 1
+  "PTC": 14,
+  "Red Hat": 4
  },
  "matches": [
-  {
-   "company": "Compie Technologies",
-   "title": "QA Engineer",
-   "location": "Modiin-Maccabim-Reut, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4498177297/"
-  },
   {
    "company": "ORNA RAZ NORKIN",
    "title": "\u05e1\u05de\u05e0\u05db\u05f4\u05dc/\u05d9\u05ea \u05d0\u05d9\u05db\u05d5\u05ea \u05d2\u05dc\u05d5\u05d1\u05dc\u05d9/\u05ea.",
@@ -5625,14 +5619,19 @@
    "title": "Junior DFT Engineer",
    "location": "Haifa, Israel",
    "url": "https://jobs.eu.lever.co/mobileye/618a3df6-c072-4688-b518-bd9bef588a88"
+  },
+  {
+   "company": "Palo Alto Networks",
+   "title": "Security Researcher Intern (Dark Phoenix-Idira Labs)",
+   "location": "Petach Tikva, Israel",
+   "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/security-researcher-intern-dark-phoenix-idira-labs/47263/104587720224"
   }
  ],
  "subs": [],
  "tg_offset": 188715559,
  "fail_since": {
   "PTC": 1797229890.7234166,
-  "Red Hat": 1797238959.2718976,
-  "Intel": 1797240721.8521864
+  "Red Hat": 1797238959.2718976
  },
  "fail_alerted": {
   "PTC": 1797237095.0844915
