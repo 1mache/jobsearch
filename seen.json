@@ -754,6 +754,7 @@
   "LinkedIn:4458744067",
   "LinkedIn:4458748974",
   "LinkedIn:4458843358",
+  "LinkedIn:4459540292",
   "LinkedIn:4460055084",
   "LinkedIn:4460098310",
   "LinkedIn:4460488609",
@@ -2873,6 +2874,7 @@
   "LinkedIn:4498956584",
   "LinkedIn:4498957006",
   "LinkedIn:4498958040",
+  "LinkedIn:4498961761",
   "LinkedIn:4498962031",
   "LinkedIn:4498963725",
   "LinkedIn:4498966578",
@@ -3003,11 +3005,15 @@
   "LinkedIn:4499908039",
   "LinkedIn:4499909143",
   "LinkedIn:4499910364",
+  "LinkedIn:4499912033",
   "LinkedIn:4499917054",
+  "LinkedIn:4499939862",
   "LinkedIn:4499942641",
   "LinkedIn:4499942914",
+  "LinkedIn:4499949451",
   "LinkedIn:4499951872",
   "LinkedIn:4499954726",
+  "LinkedIn:4499958398",
   "LinkedIn:4499959493",
   "LinkedIn:4499961472",
   "LinkedIn:4499962250",
@@ -3082,10 +3088,15 @@
   "LinkedIn:4500913296",
   "LinkedIn:4500915427",
   "LinkedIn:4500917190",
+  "LinkedIn:4500922117",
   "LinkedIn:4500922306",
   "LinkedIn:4500926246",
   "LinkedIn:4500927110",
   "LinkedIn:4500965600",
+  "LinkedIn:4500965646",
+  "LinkedIn:4500966470",
+  "LinkedIn:4500983245",
+  "LinkedIn:4500985069",
   "LinkedIn:4501091854",
   "LinkedIn:4501097441",
   "LinkedIn:4501304249",
@@ -3111,7 +3122,9 @@
   "LinkedIn:4501771366",
   "LinkedIn:4501771397",
   "LinkedIn:4501771454",
+  "LinkedIn:4501771921",
   "LinkedIn:4501772379",
+  "LinkedIn:4501772943",
   "LinkedIn:4501773382",
   "LinkedIn:4501775119",
   "LinkedIn:4501776020",
@@ -3119,15 +3132,19 @@
   "LinkedIn:4501779161",
   "LinkedIn:4501782017",
   "LinkedIn:4501784364",
+  "LinkedIn:4501784876",
   "LinkedIn:4501787018",
   "LinkedIn:4501792960",
   "LinkedIn:4501793011",
+  "LinkedIn:4501903770",
   "LinkedIn:4501904873",
   "LinkedIn:4501924827",
   "LinkedIn:4501926557",
   "LinkedIn:4501943114",
   "LinkedIn:4501943151",
+  "LinkedIn:4501944829",
   "LinkedIn:4501946423",
+  "LinkedIn:4501951212",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -3203,6 +3220,7 @@
   "Matrix:%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%a0%d7%aa%d7%97%d7%aa-%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-%d7%a8%d7%9e%d7%94-%d7%92",
   "Matrix:%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%a0%d7%aa%d7%97%d7%aa-%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-as400",
   "Matrix:%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%a4%d7%aa%d7%97%d7%aa%c2%a0cobol-%d7%91%d7%a1%d7%91%d7%99%d7%91%d7%aa%c2%a0as400",
+  "Matrix:%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%a4%d7%aa%d7%97%d7%aa-android-flutter-%d7%91%d7%a6%d7%95%d7%95%d7%aa-%d7%a4%d7%99%d7%aa",
   "Matrix:%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%a8%d7%90%d7%a9%d7%aa-%d7%a6%d7%95%d7%95%d7%aa-system-%d7%95%d7%aa%d7%a9%d7%aa%d7%99%d7%95%d7%aa",
   "Matrix:%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%a8%d7%90%d7%a9-%d7%a6%d7%95%d7%95%d7%aa-%d7%a4%d7%99%d7%aa%d7%95%d7%97-%d7%93%d7%99%d7%92%d7",
   "Matrix:%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-ai-agent-maker-ai-engineer",
@@ -4445,36 +4463,12 @@
   "Yael Group:26245"
  ],
  "fails": {
-  "PTC": 3,
-  "Red Hat": 3,
-  "Intel": 2,
-  "Marvell": 1
+  "PTC": 4,
+  "Red Hat": 4,
+  "Intel": 3,
+  "Marvell": 2
  },
  "matches": [
-  {
-   "company": "Airlogix",
-   "title": "GNC Algorithms Engineer (math/\u0441\u0438\u043c\u0443\u043b\u044f\u0446\u0456\u0457)",
-   "location": "\u041a\u0438\u0457\u0432, \u0425\u0430\u0440\u043a\u0456\u0432, \u0414\u043d\u0456\u043f\u0440\u043e, \u0432\u0456\u0434\u0434\u0430\u043b\u0435\u043d\u043e",
-   "url": "https://jobs.dou.ua/companies/airlogix/vacancies/340489/"
-  },
-  {
-   "company": "Challenge Group",
-   "title": "ERP developer",
-   "location": "Shoham, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4464185919/"
-  },
-  {
-   "company": "MedDev Soft",
-   "title": "\u05d2'\u05d5\u05e0\u05d9\u05d5\u05e8/\u05d9\u05ea \u05d0\u05d1\u05d8\u05d7\u05ea \u05d0\u05d9\u05db\u05d5\u05ea (QMS / ISMS)",
-   "location": "Ramot Menashe, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4495728103/"
-  },
-  {
-   "company": "TSG",
-   "title": "Java Developer - 2142",
-   "location": "Or Yehuda, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4498149799/"
-  },
   {
    "company": "Medtronic",
    "title": "Assembler",
@@ -5650,6 +5644,30 @@
    "title": "Embedded Software Engineer",
    "location": "Karmiel, North District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4499959493/"
+  },
+  {
+   "company": "Shavit Software",
+   "title": "Android & Flutter Developer",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4501944829/"
+  },
+  {
+   "company": "Gotfriends",
+   "title": "LLM Inference Engineer",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4499912033/"
+  },
+  {
+   "company": "Sojo Industries",
+   "title": "AI Backend Engineer (Agents & LLMs)",
+   "location": "Ramat Gan, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4500965646/"
+  },
+  {
+   "company": "Recruitx",
+   "title": "Signal Processing Software Engineer JB-5556",
+   "location": "Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4501784876/"
   }
  ],
  "subs": [],
