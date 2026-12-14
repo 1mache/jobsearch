@@ -405,6 +405,7 @@
   "LinkedIn:4361708308",
   "LinkedIn:4363077371",
   "LinkedIn:4364576271",
+  "LinkedIn:4365751301",
   "LinkedIn:4369678841",
   "LinkedIn:4370514688",
   "LinkedIn:4372533717",
@@ -2052,6 +2053,7 @@
   "LinkedIn:4493987988",
   "LinkedIn:4493988976",
   "LinkedIn:4493992803",
+  "LinkedIn:4494010260",
   "LinkedIn:4494067063",
   "LinkedIn:4494102899",
   "LinkedIn:4494106886",
@@ -3025,6 +3027,7 @@
   "LinkedIn:4499970048",
   "LinkedIn:4499971418",
   "LinkedIn:4499985378",
+  "LinkedIn:4499995130",
   "LinkedIn:4500001543",
   "LinkedIn:4500010096",
   "LinkedIn:4500030877",
@@ -3106,6 +3109,8 @@
   "LinkedIn:4501091854",
   "LinkedIn:4501097441",
   "LinkedIn:4501209386",
+  "LinkedIn:4501241768",
+  "LinkedIn:4501245442",
   "LinkedIn:4501304249",
   "LinkedIn:4501367476",
   "LinkedIn:4501370777",
@@ -3153,7 +3158,13 @@
   "LinkedIn:4501946423",
   "LinkedIn:4501948786",
   "LinkedIn:4501951212",
+  "LinkedIn:4501956987",
   "LinkedIn:4501958431",
+  "LinkedIn:4501974291",
+  "LinkedIn:4501976283",
+  "LinkedIn:4501979117",
+  "LinkedIn:4501980173",
+  "LinkedIn:4501986035",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -4480,14 +4491,11 @@
   "Yael Group:26240",
   "Yael Group:26245"
  ],
- "fails": {},
+ "fails": {
+  "Intel": 1,
+  "Marvell": 1
+ },
  "matches": [
-  {
-   "company": "Texas Instruments Europe",
-   "title": "Software Engineering Intern",
-   "location": "Raanana, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4497541502/"
-  },
   {
    "company": "Mobileye",
    "title": "Experienced DFT Engineer",
@@ -5681,10 +5689,19 @@
    "title": "DFT ATPG Engineer",
    "location": "Israel, Yokneam; Israel, Tel Aviv",
    "url": "https://jobs.nvidia.com/careers/job/893399277887"
+  },
+  {
+   "company": "Yael Korentec Technologies",
+   "title": "Linux Kernel & BSP Developer",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4501986035/"
   }
  ],
  "subs": [],
  "tg_offset": 188715559,
- "fail_since": {},
+ "fail_since": {
+  "Intel": 1797268590.5120506,
+  "Marvell": 1797268939.6136465
+ },
  "fail_alerted": {}
 }
