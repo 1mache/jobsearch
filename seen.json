@@ -3248,6 +3248,7 @@
   "Matrix:it-support-specialist",
   "Matrix:mlops-%d7%91%d7%aa%d7%a2%d7%a9%d7%99%d7%99%d7%94-%d7%91%d7%99%d7%98%d7%97%d7%95%d7%a0%d7%99%d7%aa-%d7%9e%d7%95%d7%91%d7%99%d7%9c%d7%94",
   "Matrix:pmo-%d7%aa%d7%a7%d7%9f-%d7%96%d7%9e%d7%a0%d7%99",
+  "Matrix:qa-integration-engineer",
   "Matrix:senior-cloud-devops-engineer-google-cloud-gcp",
   "Matrix:senior-qa-automation-developer-c-java",
   "Mobileye:0029e8b1-bdf1-4d0a-9895-7b5ee22c4837",
@@ -4422,16 +4423,13 @@
   "Yael Group:26245"
  ],
  "fails": {
-  "PTC": 14,
-  "Red Hat": 4
+  "PTC": 15,
+  "Red Hat": 5,
+  "Intel": 1,
+  "LinkedIn": 1,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "ORNA RAZ NORKIN",
-   "title": "\u05e1\u05de\u05e0\u05db\u05f4\u05dc/\u05d9\u05ea \u05d0\u05d9\u05db\u05d5\u05ea \u05d2\u05dc\u05d5\u05d1\u05dc\u05d9/\u05ea.",
-   "location": "North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4497198607/"
-  },
   {
    "company": "Manpower Israel",
    "title": "Process Engineer / Food Technologist",
@@ -5625,13 +5623,22 @@
    "title": "Security Researcher Intern (Dark Phoenix-Idira Labs)",
    "location": "Petach Tikva, Israel",
    "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/security-researcher-intern-dark-phoenix-idira-labs/47263/104587720224"
+  },
+  {
+   "company": "Matrix",
+   "title": "QA & Integration Engineer",
+   "location": "Israel",
+   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/qa-integration-engineer/"
   }
  ],
  "subs": [],
  "tg_offset": 188715559,
  "fail_since": {
   "PTC": 1797229890.7234166,
-  "Red Hat": 1797238959.2718976
+  "Red Hat": 1797238959.2718976,
+  "Intel": 1797242536.306719,
+  "LinkedIn": 1797242597.9427757,
+  "Marvell": 1797242661.9910822
  },
  "fail_alerted": {
   "PTC": 1797237095.0844915
