@@ -4498,9 +4498,13 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Intel": 6,
-  "PTC": 5,
-  "Marvell": 1
+  "Intel": 7,
+  "PTC": 6,
+  "Marvell": 2,
+  "Infinidat": 1,
+  "Red Hat": 1,
+  "Yael Group": 1,
+  "LinkedIn": 1
  },
  "matches": [
   {
@@ -5709,7 +5713,11 @@
  "fail_since": {
   "Intel": 1797277609.3309512,
   "PTC": 1797278509.854731,
-  "Marvell": 1797282260.0301363
+  "Marvell": 1797282260.0301363,
+  "Infinidat": 1797282985.8337522,
+  "Red Hat": 1797283046.9896245,
+  "Yael Group": 1797283047.542574,
+  "LinkedIn": 1797283077.7962832
  },
  "fail_alerted": {}
 }
