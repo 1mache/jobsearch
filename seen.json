@@ -4531,10 +4531,7 @@
   "Yael Group:26252",
   "Yael Group:26254"
  ],
- "fails": {
-  "PTC": 6,
-  "Marvell": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "ONE datAI",
@@ -5739,9 +5736,6 @@
  ],
  "subs": [],
  "tg_offset": 188715559,
- "fail_since": {
-  "PTC": 1797301890.2870684,
-  "Marvell": 1797306523.5739145
- },
+ "fail_since": {},
  "fail_alerted": {}
 }
