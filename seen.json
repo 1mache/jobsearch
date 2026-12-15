@@ -937,6 +937,7 @@
   "LinkedIn:4471962923",
   "LinkedIn:4471986020",
   "LinkedIn:4471986021",
+  "LinkedIn:4472100948",
   "LinkedIn:4472150848",
   "LinkedIn:4472171070",
   "LinkedIn:4472422980",
@@ -1075,6 +1076,7 @@
   "LinkedIn:4479016945",
   "LinkedIn:4479037803",
   "LinkedIn:4479065592",
+  "LinkedIn:4479096504",
   "LinkedIn:4479109640",
   "LinkedIn:4479135601",
   "LinkedIn:4479158393",
@@ -3071,7 +3073,11 @@
   "LinkedIn:4500308685",
   "LinkedIn:4500340704",
   "LinkedIn:4500344426",
+  "LinkedIn:4500387782",
+  "LinkedIn:4500389886",
   "LinkedIn:4500390302",
+  "LinkedIn:4500390924",
+  "LinkedIn:4500393352",
   "LinkedIn:4500406632",
   "LinkedIn:4500407413",
   "LinkedIn:4500413167",
@@ -3097,6 +3103,10 @@
   "LinkedIn:4500677333",
   "LinkedIn:4500699871",
   "LinkedIn:4500702114",
+  "LinkedIn:4500702647",
+  "LinkedIn:4500706381",
+  "LinkedIn:4500708453",
+  "LinkedIn:4500717044",
   "LinkedIn:4500800949",
   "LinkedIn:4500802840",
   "LinkedIn:4500804094",
@@ -3134,14 +3144,19 @@
   "LinkedIn:4501237549",
   "LinkedIn:4501241768",
   "LinkedIn:4501245442",
+  "LinkedIn:4501255335",
+  "LinkedIn:4501292716",
   "LinkedIn:4501304249",
   "LinkedIn:4501367476",
   "LinkedIn:4501370777",
   "LinkedIn:4501381308",
   "LinkedIn:4501386725",
   "LinkedIn:4501394005",
+  "LinkedIn:4501401457",
   "LinkedIn:4501435415",
   "LinkedIn:4501457682",
+  "LinkedIn:4501465482",
+  "LinkedIn:4501483144",
   "LinkedIn:4501519522",
   "LinkedIn:4501527790",
   "LinkedIn:4501542063",
@@ -3202,6 +3217,7 @@
   "LinkedIn:4502622534",
   "LinkedIn:4502622796",
   "LinkedIn:4502627488",
+  "LinkedIn:4502634704",
   "LinkedIn:4502636382",
   "LinkedIn:4502645341",
   "Marvell:2603477",
@@ -4557,32 +4573,11 @@
   "Yael Group:26252",
   "Yael Group:26254"
  ],
- "fails": {},
+ "fails": {
+  "PTC": 1,
+  "Red Hat": 1
+ },
  "matches": [
-  {
-   "company": "GE Vernova",
-   "title": "I&C and Cybersecurity Engineer \u2013 Control Systems Specialist",
-   "location": "Ashalim, South District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4489808231/"
-  },
-  {
-   "company": "SearchApi",
-   "title": "AI Loop Engineer",
-   "location": "Israel",
-   "url": "https://www.linkedin.com/jobs/view/4498927451/"
-  },
-  {
-   "company": "SearchApi",
-   "title": "AI Search Engineer",
-   "location": "Israel",
-   "url": "https://www.linkedin.com/jobs/view/4498930420/"
-  },
-  {
-   "company": "NVIDIA",
-   "title": "Firmware Engineer",
-   "location": "Raanana, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4481983989/"
-  },
   {
    "company": "SearchApi",
    "title": "Captcha Solver Engineer",
@@ -5758,10 +5753,37 @@
    "title": "QA Engineer \u2013 Web & Mobile (5516)",
    "location": "Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4502622796/"
+  },
+  {
+   "company": "Yael Group",
+   "title": "Manual & Automation QA Engineer (26223)",
+   "location": "West Jerusalem, Jerusalem District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4500702647/"
+  },
+  {
+   "company": "Elbit Systems Israel",
+   "title": "\u05de\u05d1\u05e7\u05e8.\u05ea \u05d0\u05d9\u05db\u05d5\u05ea \u05dc\u05dc\u05d0 \u05e0\u05d9\u05e1\u05d9\u05d5\u05df",
+   "location": "Ramat HaSharon, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4500708453/"
+  },
+  {
+   "company": "Meala Foodtech",
+   "title": "Laboratory Technician",
+   "location": "Haifa, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4500389886/"
+  },
+  {
+   "company": "Nisha Pro",
+   "title": "AI Evaluation Specialist",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4500717044/"
   }
  ],
  "subs": [],
  "tg_offset": 188715559,
- "fail_since": {},
+ "fail_since": {
+  "PTC": 1797338777.9526715,
+  "Red Hat": 1797338811.0313365
+ },
  "fail_alerted": {}
 }
