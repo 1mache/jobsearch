@@ -4531,10 +4531,7 @@
   "Yael Group:26252",
   "Yael Group:26254"
  ],
- "fails": {
-  "PTC": 1,
-  "Intel": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "ONE datAI",
@@ -5739,9 +5736,6 @@
  ],
  "subs": [],
  "tg_offset": 188715559,
- "fail_since": {
-  "PTC": 1797310907.5612862,
-  "Intel": 1797310938.6400144
- },
+ "fail_since": {},
  "fail_alerted": {}
 }
