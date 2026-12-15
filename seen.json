@@ -4557,11 +4557,7 @@
   "Yael Group:26252",
   "Yael Group:26254"
  ],
- "fails": {
-  "PTC": 2,
-  "Intel": 1,
-  "Marvell": 1
- },
+ "fails": {},
  "matches": [
   {
    "company": "GE Vernova",
@@ -5766,10 +5762,6 @@
  ],
  "subs": [],
  "tg_offset": 188715559,
- "fail_since": {
-  "PTC": 1797336107.4663815,
-  "Intel": 1797337009.7318375,
-  "Marvell": 1797337098.008383
- },
+ "fail_since": {},
  "fail_alerted": {}
 }
