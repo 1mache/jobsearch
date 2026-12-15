@@ -3121,6 +3121,7 @@
   "LinkedIn:4500708595",
   "LinkedIn:4500717044",
   "LinkedIn:4500719579",
+  "LinkedIn:4500727895",
   "LinkedIn:4500731158",
   "LinkedIn:4500800949",
   "LinkedIn:4500802840",
@@ -4606,15 +4607,9 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 10
+  "Red Hat": 11
  },
  "matches": [
-  {
-   "company": "mPrest",
-   "title": "Quality Control Engineer",
-   "location": "Petah Tikva, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4496182956/"
-  },
   {
    "company": "Marvell",
    "title": "Software/Firmware Engineering Intern",
@@ -5808,6 +5803,12 @@
    "title": "Platform Engineer",
    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4481405125/"
+  },
+  {
+   "company": "Civan Lasers",
+   "title": "Production Quality Engineer",
+   "location": "West Jerusalem, Jerusalem District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4500727895/"
   }
  ],
  "subs": [],
