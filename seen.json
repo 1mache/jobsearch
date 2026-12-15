@@ -3070,6 +3070,7 @@
   "LinkedIn:4500308685",
   "LinkedIn:4500340704",
   "LinkedIn:4500344426",
+  "LinkedIn:4500390302",
   "LinkedIn:4500406632",
   "LinkedIn:4500407413",
   "LinkedIn:4500413167",
@@ -3094,6 +3095,7 @@
   "LinkedIn:4500677005",
   "LinkedIn:4500677333",
   "LinkedIn:4500699871",
+  "LinkedIn:4500702114",
   "LinkedIn:4500800949",
   "LinkedIn:4500802840",
   "LinkedIn:4500804094",
@@ -3194,7 +3196,10 @@
   "LinkedIn:4502226366",
   "LinkedIn:4502230777",
   "LinkedIn:4502238865",
+  "LinkedIn:4502615836",
   "LinkedIn:4502622534",
+  "LinkedIn:4502622796",
+  "LinkedIn:4502636382",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -4544,18 +4549,12 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "PTC": 7,
-  "Red Hat": 3,
-  "Intel": 1,
-  "Marvell": 1
+  "PTC": 8,
+  "Red Hat": 4,
+  "Intel": 2,
+  "Marvell": 2
  },
  "matches": [
-  {
-   "company": "Begun",
-   "title": "Full Stack Engineer ($200/hr)",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4497714739/"
-  },
   {
    "company": "GE Vernova",
    "title": "I&C and Cybersecurity Engineer \u2013 Control Systems Specialist",
@@ -5749,6 +5748,12 @@
    "title": "HR Service Consultant",
    "location": "Ra'anana, Israel",
    "url": "https://jobs.sap.com/en/jobs/744000167101090/hr-service-consultant/"
+  },
+  {
+   "company": "INGIMA",
+   "title": "QA Engineer \u2013 Web & Mobile (5516)",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4502622796/"
   }
  ],
  "subs": [],
