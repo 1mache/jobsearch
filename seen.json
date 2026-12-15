@@ -3118,6 +3118,7 @@
   "LinkedIn:4500706381",
   "LinkedIn:4500708015",
   "LinkedIn:4500708453",
+  "LinkedIn:4500708595",
   "LinkedIn:4500717044",
   "LinkedIn:4500719579",
   "LinkedIn:4500731158",
@@ -3246,6 +3247,7 @@
   "LinkedIn:4502652536",
   "LinkedIn:4502665751",
   "LinkedIn:4502666635",
+  "LinkedIn:4502677602",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -4604,9 +4606,7 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 9,
-  "PTC": 1,
-  "Marvell": 1
+  "Red Hat": 10
  },
  "matches": [
   {
@@ -5813,9 +5813,7 @@
  "subs": [],
  "tg_offset": 188715559,
  "fail_since": {
-  "Red Hat": 1797342445.87123,
-  "PTC": 1797350511.7717857,
-  "Marvell": 1797350622.197079
+  "Red Hat": 1797342445.87123
  },
  "fail_alerted": {
   "Red Hat": 1797350544.5055926
