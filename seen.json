@@ -3136,6 +3136,7 @@
   "LinkedIn:4501381308",
   "LinkedIn:4501386725",
   "LinkedIn:4501394005",
+  "LinkedIn:4501435415",
   "LinkedIn:4501519522",
   "LinkedIn:4501527790",
   "LinkedIn:4501542063",
@@ -3192,6 +3193,7 @@
   "LinkedIn:4502226366",
   "LinkedIn:4502230777",
   "LinkedIn:4502238865",
+  "LinkedIn:4502622534",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -4131,7 +4133,9 @@
   "PTC:JR113115",
   "PTC:JR113116",
   "PTC:JR113119",
+  "PTC:JR113124",
   "PTC:JR113130",
+  "PTC:JR113132-1",
   "PTC:JR113142",
   "PTC:JR113147",
   "PTC:JR113151",
@@ -4140,6 +4144,7 @@
   "PTC:JR113160",
   "PTC:JR113165-2",
   "PTC:JR113166",
+  "PTC:JR113168",
   "PTC:JR113169",
   "PTC:JR113173",
   "PTC:JR113174",
@@ -4534,19 +4539,9 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "PTC": 7,
-  "Intel": 6,
-  "Yael Group": 3,
-  "Red Hat": 2,
-  "Marvell": 2
+  "Intel": 7
  },
  "matches": [
-  {
-   "company": "ONE datAI",
-   "title": "Data Engineer (Databricks)",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4496102068/"
-  },
   {
    "company": "Begun",
    "title": "AI Engineer ($200/hr)",
@@ -5740,16 +5735,18 @@
    "title": "System Analyst",
    "location": "Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4499955854/"
+  },
+  {
+   "company": "Rafael Advanced Defense Systems",
+   "title": "\u05de\u05e4\u05ea\u05d7.\u05ea \u05ea\u05d5\u05db\u05e0\u05d4 \u05d5\u05d0\u05dc\u05d2\u05d5\u05e8\u05d9\u05ea\u05de\u05d9\u05dd \u05dc\u05e8\u05d0\u05d9\u05d9\u05d4 \u05d5\u05d2\u05e8\u05e4\u05d9\u05e7\u05d4 \u05de\u05de\u05d5\u05d7\u05e9\u05d1\u05ea",
+   "location": "West Jerusalem, Jerusalem District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4502622534/"
   }
  ],
  "subs": [],
  "tg_offset": 188715559,
  "fail_since": {
-  "PTC": 1797312690.0329788,
-  "Intel": 1797313606.656828,
-  "Yael Group": 1797316343.5526485,
-  "Red Hat": 1797317244.9748726,
-  "Marvell": 1797317310.886149
+  "Intel": 1797313606.656828
  },
  "fail_alerted": {}
 }
