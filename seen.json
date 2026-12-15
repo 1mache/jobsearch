@@ -309,6 +309,7 @@
   "Elbit Systems:21287",
   "Elbit Systems:21292",
   "Elbit Systems:21312",
+  "Elbit Systems:21320",
   "Infinidat:17.476",
   "Infinidat:17.D69",
   "Infinidat:32.D60",
@@ -4387,6 +4388,7 @@
   "SAP:744000164025449",
   "SAP:744000164754629",
   "SAP:744000166158886",
+  "SAP:744000167101090",
   "Yael Group:16122",
   "Yael Group:16123",
   "Yael Group:16274",
@@ -4540,16 +4542,13 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "PTC": 4,
-  "Marvell": 3
+  "PTC": 5,
+  "Infinidat": 1,
+  "Intel": 1,
+  "Red Hat": 1,
+  "Yael Group": 1
  },
  "matches": [
-  {
-   "company": "Begun",
-   "title": "AI Engineer ($200/hr)",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4497717707/"
-  },
   {
    "company": "Begun",
    "title": "Full Stack Engineer ($200/hr)",
@@ -5743,13 +5742,22 @@
    "title": "\u05de\u05e4\u05ea\u05d7.\u05ea \u05ea\u05d5\u05db\u05e0\u05d4 \u05d5\u05d0\u05dc\u05d2\u05d5\u05e8\u05d9\u05ea\u05de\u05d9\u05dd \u05dc\u05e8\u05d0\u05d9\u05d9\u05d4 \u05d5\u05d2\u05e8\u05e4\u05d9\u05e7\u05d4 \u05de\u05de\u05d5\u05d7\u05e9\u05d1\u05ea",
    "location": "West Jerusalem, Jerusalem District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4502622534/"
+  },
+  {
+   "company": "SAP",
+   "title": "HR Service Consultant",
+   "location": "Ra'anana, Israel",
+   "url": "https://jobs.sap.com/en/jobs/744000167101090/hr-service-consultant/"
   }
  ],
  "subs": [],
  "tg_offset": 188715559,
  "fail_since": {
   "PTC": 1797319893.3282447,
-  "Marvell": 1797320904.9577408
+  "Infinidat": 1797323500.2465155,
+  "Intel": 1797323530.3602242,
+  "Red Hat": 1797323561.541772,
+  "Yael Group": 1797323561.8641906
  },
  "fail_alerted": {}
 }
