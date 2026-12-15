@@ -3107,6 +3107,8 @@
   "LinkedIn:4500706381",
   "LinkedIn:4500708453",
   "LinkedIn:4500717044",
+  "LinkedIn:4500719579",
+  "LinkedIn:4500731158",
   "LinkedIn:4500800949",
   "LinkedIn:4500802840",
   "LinkedIn:4500804094",
@@ -3220,6 +3222,7 @@
   "LinkedIn:4502634704",
   "LinkedIn:4502636382",
   "LinkedIn:4502645341",
+  "LinkedIn:4502666635",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -3267,6 +3270,7 @@
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%99%d7%99%d7%a9%d7%9d%d7%aa-sap-icm-%d7%9e%d7%a0%d7%95%d7%a1%d7%94",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%99%d7%99%d7%a9%d7%9d%d7%aa-sap-s4hana-%d7%90%d7%a4%d7%99%d7%95%d7%9f-%d7%90%d7%99%d7%a0%d7%98%d7%92%d7%a8%d7%a6%d7%99%d7%94-%d7%95%d6%begenai",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%99%d7%99%d7%a9%d7%9d%d7%aa-servicenow-%d7%91%d7%9b%d7%99%d7%a8%d7%94",
+  "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%a0%d7%94%d7%9c%d7%aa-%d7%a4%d7%99%d7%aa%d7%95%d7%97-sap-%d7%9c%d7%90%d7%92%d7%a3-erp",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%a0%d7%94%d7%9c%d7%aa-%d7%a4%d7%a8%d7%95%d7%99%d7%a7%d7%98%d7%99%d7%9d-%d7%95%d7%9e%d7%a0%d7%aa%d7%97%d7%aa-%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-ai-%d7%91%d7",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%a0%d7%aa%d7%97%d7%aa-%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-%d7%95%d7%9e%d7%a0%d7%94%d7%9c%d7%aa-%d7%a4%d7%a8%d7%95%d7%99%d7%a7%d7%98%d7%99%d7%9d-%d7%91%d7%9b",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%a0%d7%aa%d7%97%d7%aa-%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-%d7%9e%d7%97%d7%a9%d7%91-%d7%9e%d7%a8%d7%9b%d7%96%d7%99-mf",
@@ -4576,9 +4580,9 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "PTC": 6,
-  "Red Hat": 5,
-  "Marvell": 5
+  "PTC": 7,
+  "Red Hat": 6,
+  "Intel": 1
  },
  "matches": [
   {
@@ -5787,7 +5791,7 @@
  "fail_since": {
   "PTC": 1797341493.0478208,
   "Red Hat": 1797342445.87123,
-  "Marvell": 1797342513.2610993
+  "Intel": 1797347805.8703237
  },
  "fail_alerted": {}
 }
