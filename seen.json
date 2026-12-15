@@ -532,6 +532,7 @@
   "LinkedIn:4429311891",
   "LinkedIn:4429362033",
   "LinkedIn:4429552650",
+  "LinkedIn:4429845230",
   "LinkedIn:4429873356",
   "LinkedIn:4429905299",
   "LinkedIn:4430213989",
@@ -3172,6 +3173,7 @@
   "LinkedIn:4501401457",
   "LinkedIn:4501435415",
   "LinkedIn:4501436352",
+  "LinkedIn:4501444046",
   "LinkedIn:4501451783",
   "LinkedIn:4501457682",
   "LinkedIn:4501459323",
@@ -3180,6 +3182,7 @@
   "LinkedIn:4501478570",
   "LinkedIn:4501483144",
   "LinkedIn:4501486619",
+  "LinkedIn:4501491819",
   "LinkedIn:4501519522",
   "LinkedIn:4501527790",
   "LinkedIn:4501542063",
@@ -3212,6 +3215,8 @@
   "LinkedIn:4501792960",
   "LinkedIn:4501793011",
   "LinkedIn:4501800136",
+  "LinkedIn:4501804878",
+  "LinkedIn:4501817240",
   "LinkedIn:4501903770",
   "LinkedIn:4501904873",
   "LinkedIn:4501924827",
@@ -3251,6 +3256,9 @@
   "LinkedIn:4502666635",
   "LinkedIn:4502677602",
   "LinkedIn:4502703451",
+  "LinkedIn:4502705055",
+  "LinkedIn:4502720916",
+  "LinkedIn:4502744008",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -4610,18 +4618,11 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 19,
-  "Marvell": 3,
-  "PTC": 2,
-  "Intel": 1
+  "Red Hat": 20,
+  "PTC": 3,
+  "Intel": 2
  },
  "matches": [
-  {
-   "company": "Nvidia",
-   "title": "Formal Verification Engineer",
-   "location": "Israel, Tel Aviv",
-   "url": "https://jobs.nvidia.com/careers/job/893398675016"
-  },
   {
    "company": "Nvidia",
    "title": "Formal Verification Engineer",
@@ -5815,13 +5816,18 @@
    "title": "Software Storage Developer",
    "location": "Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4501436352/"
+  },
+  {
+   "company": "NVIDIA",
+   "title": "Software Storage Developer",
+   "location": "Raanana, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4501444046/"
   }
  ],
  "subs": [],
  "tg_offset": 188715559,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "Marvell": 1797356918.2462354,
   "PTC": 1797357718.8643186,
   "Intel": 1797358636.0251105
  },
