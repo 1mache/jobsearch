@@ -1066,6 +1066,7 @@
   "LinkedIn:4478540064",
   "LinkedIn:4478568501",
   "LinkedIn:4478603131",
+  "LinkedIn:4478627701",
   "LinkedIn:4478696542",
   "LinkedIn:4478763967",
   "LinkedIn:4478788963",
@@ -1136,6 +1137,7 @@
   "LinkedIn:4481367290",
   "LinkedIn:4481377341",
   "LinkedIn:4481386019",
+  "LinkedIn:4481405125",
   "LinkedIn:4481407411",
   "LinkedIn:4481434562",
   "LinkedIn:4481439270",
@@ -1214,6 +1216,7 @@
   "LinkedIn:4484161283",
   "LinkedIn:4484163187",
   "LinkedIn:4484314482",
+  "LinkedIn:4484344768",
   "LinkedIn:4484351690",
   "LinkedIn:4484353531",
   "LinkedIn:4484355731",
@@ -1430,6 +1433,7 @@
   "LinkedIn:4487859733",
   "LinkedIn:4487875153",
   "LinkedIn:4487888951",
+  "LinkedIn:4487897611",
   "LinkedIn:4487907726",
   "LinkedIn:4487911457",
   "LinkedIn:4487914474",
@@ -3071,13 +3075,18 @@
   "LinkedIn:4500299669",
   "LinkedIn:4500302959",
   "LinkedIn:4500308685",
+  "LinkedIn:4500331924",
+  "LinkedIn:4500335929",
   "LinkedIn:4500340704",
   "LinkedIn:4500344426",
   "LinkedIn:4500387782",
   "LinkedIn:4500389886",
   "LinkedIn:4500390302",
   "LinkedIn:4500390924",
+  "LinkedIn:4500392370",
+  "LinkedIn:4500392533",
   "LinkedIn:4500393352",
+  "LinkedIn:4500396288",
   "LinkedIn:4500406632",
   "LinkedIn:4500407413",
   "LinkedIn:4500413167",
@@ -3104,7 +3113,10 @@
   "LinkedIn:4500699871",
   "LinkedIn:4500702114",
   "LinkedIn:4500702647",
+  "LinkedIn:4500704620",
+  "LinkedIn:4500705248",
   "LinkedIn:4500706381",
+  "LinkedIn:4500708015",
   "LinkedIn:4500708453",
   "LinkedIn:4500717044",
   "LinkedIn:4500719579",
@@ -3145,6 +3157,7 @@
   "LinkedIn:4501209386",
   "LinkedIn:4501237549",
   "LinkedIn:4501241768",
+  "LinkedIn:4501245441",
   "LinkedIn:4501245442",
   "LinkedIn:4501255335",
   "LinkedIn:4501292716",
@@ -3156,9 +3169,14 @@
   "LinkedIn:4501394005",
   "LinkedIn:4501401457",
   "LinkedIn:4501435415",
+  "LinkedIn:4501451783",
   "LinkedIn:4501457682",
+  "LinkedIn:4501459323",
   "LinkedIn:4501465482",
+  "LinkedIn:4501477204",
+  "LinkedIn:4501478570",
   "LinkedIn:4501483144",
+  "LinkedIn:4501486619",
   "LinkedIn:4501519522",
   "LinkedIn:4501527790",
   "LinkedIn:4501542063",
@@ -3190,6 +3208,7 @@
   "LinkedIn:4501787018",
   "LinkedIn:4501792960",
   "LinkedIn:4501793011",
+  "LinkedIn:4501800136",
   "LinkedIn:4501903770",
   "LinkedIn:4501904873",
   "LinkedIn:4501924827",
@@ -3205,6 +3224,7 @@
   "LinkedIn:4501958431",
   "LinkedIn:4501966937",
   "LinkedIn:4501974291",
+  "LinkedIn:4501975981",
   "LinkedIn:4501976283",
   "LinkedIn:4501979117",
   "LinkedIn:4501980173",
@@ -3221,7 +3241,10 @@
   "LinkedIn:4502627488",
   "LinkedIn:4502634704",
   "LinkedIn:4502636382",
+  "LinkedIn:4502641135",
   "LinkedIn:4502645341",
+  "LinkedIn:4502652536",
+  "LinkedIn:4502665751",
   "LinkedIn:4502666635",
   "Marvell:2603477",
   "Marvell:2604465",
@@ -4580,41 +4603,11 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "PTC": 7,
-  "Red Hat": 6,
-  "Intel": 1
+  "PTC": 8,
+  "Red Hat": 7,
+  "Intel": 2
  },
  "matches": [
-  {
-   "company": "SearchApi",
-   "title": "Captcha Solver Engineer",
-   "location": "Israel",
-   "url": "https://www.linkedin.com/jobs/view/4498936341/"
-  },
-  {
-   "company": "Zoho Israel",
-   "title": "Information Systems & ERP Specialist",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4497730279/"
-  },
-  {
-   "company": "Nashim Ba'Gaming (Women In Games Israel)",
-   "title": "Cloud Security Engineer (DevSecOps)",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4498894042/"
-  },
-  {
-   "company": "JobsSeek",
-   "title": "System Performance Engineer",
-   "location": "Beer Yaakov, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4498962031/"
-  },
-  {
-   "company": "LTS Device Technologies",
-   "title": "SAP BO Implementer",
-   "location": "Netanya, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4495147565/"
-  },
   {
    "company": "mPrest",
    "title": "Quality Control Engineer",
@@ -5784,6 +5777,36 @@
    "title": "AI Evaluation Specialist",
    "location": "Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4500717044/"
+  },
+  {
+   "company": "Claroty for Healthcare",
+   "title": "AI Platform- Backend Software Engineer",
+   "location": "Israel",
+   "url": "https://www.linkedin.com/jobs/view/4500331924/"
+  },
+  {
+   "company": "Zenity Engineering",
+   "title": "Software Engineer - Device Agent",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4500335929/"
+  },
+  {
+   "company": "Gotfriends",
+   "title": "AI Engineer",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4500392370/"
+  },
+  {
+   "company": "BeeComm",
+   "title": "Junior Full Stack Developer",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4500708015/"
+  },
+  {
+   "company": "Zesty",
+   "title": "Platform Engineer",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4481405125/"
   }
  ],
  "subs": [],
@@ -5793,5 +5816,7 @@
   "Red Hat": 1797342445.87123,
   "Intel": 1797347805.8703237
  },
- "fail_alerted": {}
+ "fail_alerted": {
+  "PTC": 1797348693.5663867
+ }
 }
