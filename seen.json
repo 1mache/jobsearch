@@ -336,6 +336,7 @@
   "Infinidat:C5.57E",
   "Infinidat:C6.D60",
   "Infinidat:C6.D61",
+  "Infinidat:D9.374",
   "Infinidat:FD.F6B",
   "Intel:JR0281401",
   "Intel:JR0282959",
@@ -4674,10 +4675,9 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 90,
-  "Intel": 3,
-  "Marvell": 3,
-  "PTC": 1
+  "Red Hat": 91,
+  "Intel": 4,
+  "PTC": 2
  },
  "matches": [
   {
@@ -5886,7 +5886,6 @@
  "fail_since": {
   "Red Hat": 1797342445.87123,
   "Intel": 1797419805.3344991,
-  "Marvell": 1797419910.351024,
   "PTC": 1797421574.3990407
  },
  "fail_alerted": {
