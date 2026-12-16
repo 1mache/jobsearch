@@ -387,6 +387,7 @@
   "Intel:JR0289613",
   "Intel:JR0289701",
   "Intel:JR0289839",
+  "Intel:JR0290069",
   "Intel:JR0290070",
   "Intel:JR0290071",
   "LinkedIn:3948705957",
@@ -3368,6 +3369,7 @@
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%a4%d7%aa%d7%97%d7%aa-fullstack",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%a4%d7%aa%d7%97%d7%aa-sap-abap-%d7%9e%d7%a0%d7%95%d7%a1%d7%94-s4hana-%d7%9c%d7%a4%d7%a8%d7%95%d7%99%d7%a7%d7%98%d7%99%d7%9d-%d7%9e%d7%90%d7%aa%d7%92%d7%a8%d7",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%a4%d7%aa%d7%97%d7%aa-sap-abap-backend-s4hana",
+  "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%a0%d7%90%d7%9e%d7%a0%d7%94-%d7%9e%d7%97%d7%a9%d7%95%d7%91-%d7%9e%d7%a2%d7%a8%d7%9b%d7%aa-sap",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%a0%d7%a6%d7%99%d7%92%d7%aa-help-desk-hd",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%a8%d7%9b%d7%96%d7%aa-%d7%91%d7%a7%d7%a8%d7%95%d7%aa-%d7%95%d7%aa%d7%a9%d7%9c%d7%95%d7%9e%d7%99%d7%9d",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%aa%d7%95%d7%9e%d7%9a%d7%aa-%d7%95%d7%9e%d7%98%d7%9e%d7%99%d7%a2%d7%94-%d7%9e%d7%a2%d7%a8%d7%9b%d7%aa-sap",
@@ -3916,6 +3918,7 @@
   "NICE:5073767101",
   "NICE:5073958101",
   "NICE:5074439101",
+  "NICE:5075044101",
   "NICE:5075258101",
   "NICE:5075317101",
   "NICE:5077588101",
@@ -3929,6 +3932,7 @@
   "NICE:5078573101",
   "NICE:5078898101",
   "NICE:5078900101",
+  "NICE:5079912101",
   "Next Insurance:41330317312",
   "Next Insurance:41890451264",
   "Next Insurance:41890451712",
@@ -4311,6 +4315,7 @@
   "PTC:JR113280",
   "PTC:JR113281",
   "PTC:JR113282",
+  "PTC:JR113298",
   "Palo Alto Networks:100013077312",
   "Palo Alto Networks:100140866976",
   "Palo Alto Networks:100140867104",
@@ -4683,9 +4688,8 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 102,
-  "PTC": 2,
-  "Intel": 2
+  "Red Hat": 103,
+  "LinkedIn": 1
  },
  "matches": [
   {
@@ -5893,8 +5897,7 @@
  "tg_offset": 188715559,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "PTC": 1797431496.0913675,
-  "Intel": 1797431528.1657555
+  "LinkedIn": 1797434180.7053769
  },
  "fail_alerted": {
   "Red Hat": 1797350544.5055926
