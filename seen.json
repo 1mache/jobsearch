@@ -3217,6 +3217,7 @@
   "LinkedIn:4501800136",
   "LinkedIn:4501804878",
   "LinkedIn:4501817240",
+  "LinkedIn:4501829199",
   "LinkedIn:4501903770",
   "LinkedIn:4501904873",
   "LinkedIn:4501924827",
@@ -4620,15 +4621,13 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 45
+  "Red Hat": 46,
+  "PTC": 1,
+  "Intel": 1,
+  "Yael Group": 1,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Nvidia",
-   "title": "Formal Verification Engineer",
-   "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893394873789"
-  },
   {
    "company": "Elbit Systems",
    "title": "Airborne Operational Requirements Specialist",
@@ -5822,12 +5821,22 @@
    "title": "Software Storage Developer",
    "location": "Raanana, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4501444046/"
+  },
+  {
+   "company": "MONTICELLOAM, LLC",
+   "title": "Software Engineer, Data",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4501829199/"
   }
  ],
  "subs": [],
  "tg_offset": 188715559,
  "fail_since": {
-  "Red Hat": 1797342445.87123
+  "Red Hat": 1797342445.87123,
+  "PTC": 1797382926.4448218,
+  "Intel": 1797382957.419314,
+  "Yael Group": 1797382988.3838494,
+  "Marvell": 1797383039.03684
  },
  "fail_alerted": {
   "Red Hat": 1797350544.5055926
