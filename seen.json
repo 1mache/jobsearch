@@ -3308,6 +3308,7 @@
   "LinkedIn:4503051669",
   "LinkedIn:4503052617",
   "LinkedIn:4503068256",
+  "LinkedIn:4503096117",
   "LinkedIn:4503098040",
   "Marvell:2603477",
   "Marvell:2604465",
@@ -4688,20 +4689,9 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 107,
-  "Marvell": 4,
-  "Intel": 2,
-  "LinkedIn": 2,
-  "Infinidat": 1,
-  "Yael Group": 1
+  "Red Hat": 108
  },
  "matches": [
-  {
-   "company": "Sightec",
-   "title": "Field Integration Engineer",
-   "location": "Ramat Gan, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4496414274/"
-  },
   {
    "company": "Confidental",
    "title": "Systems Analyst | Mainframe & COBOL",
@@ -5895,17 +5885,18 @@
    "title": "Technical Production Engineer (Junior)",
    "location": "Ramat Gan, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4501899221/"
+  },
+  {
+   "company": "INGIMA",
+   "title": "QA Engineer \u2013 Web & Mobile (5516)",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503096117/"
   }
  ],
  "subs": [],
  "tg_offset": 188715559,
  "fail_since": {
-  "Red Hat": 1797342445.87123,
-  "Marvell": 1797435177.4738543,
-  "Intel": 1797436939.7693882,
-  "LinkedIn": 1797437002.9726171,
-  "Infinidat": 1797437796.420514,
-  "Yael Group": 1797437827.5710754
+  "Red Hat": 1797342445.87123
  },
  "fail_alerted": {
   "Red Hat": 1797350544.5055926
