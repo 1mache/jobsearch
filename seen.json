@@ -3951,6 +3951,7 @@
   "NICE:5078898101",
   "NICE:5078900101",
   "NICE:5079912101",
+  "NICE:5082170101",
   "Next Insurance:41330317312",
   "Next Insurance:41890451264",
   "Next Insurance:41890451712",
@@ -4443,6 +4444,7 @@
   "Palo Alto Networks:104587720224",
   "Palo Alto Networks:104638161856",
   "Palo Alto Networks:104680670432",
+  "Palo Alto Networks:104689132704",
   "Palo Alto Networks:96174867392",
   "Palo Alto Networks:96174868064",
   "Palo Alto Networks:96174876144",
@@ -4706,10 +4708,9 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 117,
-  "PTC": 7,
-  "Intel": 7,
-  "Marvell": 2
+  "Red Hat": 118,
+  "Intel": 8,
+  "LinkedIn": 1
  },
  "matches": [
   {
@@ -5917,9 +5918,8 @@
  "tg_offset": 188715559,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "PTC": 1797441374.6841738,
   "Intel": 1797441405.809755,
-  "Marvell": 1797445735.5059328
+  "LinkedIn": 1797446869.901962
  },
  "fail_alerted": {
   "Red Hat": 1797350544.5055926
