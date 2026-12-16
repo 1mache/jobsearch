@@ -4710,9 +4710,10 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 121,
-  "Marvell": 3,
-  "LinkedIn": 1
+  "Red Hat": 122,
+  "Infinidat": 1,
+  "Intel": 1,
+  "Yael Group": 1
  },
  "matches": [
   {
@@ -5920,8 +5921,9 @@
  "tg_offset": 188715559,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "Marvell": 1797447827.2288356,
-  "LinkedIn": 1797449517.9173815
+  "Infinidat": 1797450351.0572243,
+  "Intel": 1797450381.755275,
+  "Yael Group": 1797450393.186479
  },
  "fail_alerted": {
   "Red Hat": 1797350544.5055926
