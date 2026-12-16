@@ -3415,6 +3415,7 @@
   "Matrix:senior-qa-automation-developer-c-java",
   "Mobileye:0029e8b1-bdf1-4d0a-9895-7b5ee22c4837",
   "Mobileye:01a16cde-2ce4-4c80-a6df-fe56bc223816",
+  "Mobileye:020c7ce6-e22e-4999-ad1d-5c4816334ddd",
   "Mobileye:02a48a84-5044-42c0-b179-cda1399dbdd2",
   "Mobileye:032848ce-2904-4aeb-9caf-3374ddbe8ac4",
   "Mobileye:050c9118-b8bd-42c7-9a5d-bf0ef7e6a196",
@@ -4624,9 +4625,10 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 71,
-  "PTC": 6,
-  "Intel": 1
+  "Red Hat": 72,
+  "PTC": 7,
+  "Intel": 2,
+  "Marvell": 1
  },
  "matches": [
   {
@@ -5835,7 +5837,8 @@
  "fail_since": {
   "Red Hat": 1797342445.87123,
   "PTC": 1797400903.1298473,
-  "Intel": 1797405407.8251612
+  "Intel": 1797405407.8251612,
+  "Marvell": 1797406410.82146
  },
  "fail_alerted": {
   "Red Hat": 1797350544.5055926
