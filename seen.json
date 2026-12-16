@@ -205,6 +205,7 @@
   "Elbit Systems:20820",
   "Elbit Systems:20826",
   "Elbit Systems:20828",
+  "Elbit Systems:20835",
   "Elbit Systems:20856",
   "Elbit Systems:20862",
   "Elbit Systems:20864",
@@ -4625,10 +4626,10 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 76,
-  "PTC": 1,
-  "Infinidat": 1,
-  "Yael Group": 1
+  "Red Hat": 77,
+  "Intel": 1,
+  "LinkedIn": 1,
+  "Marvell": 1
  },
  "matches": [
   {
@@ -5836,9 +5837,9 @@
  "tg_offset": 188715559,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "PTC": 1797408977.1067498,
-  "Infinidat": 1797408977.7626069,
-  "Yael Group": 1797409040.1795774
+  "Intel": 1797409930.4056575,
+  "LinkedIn": 1797409973.8638382,
+  "Marvell": 1797410010.9599879
  },
  "fail_alerted": {
   "Red Hat": 1797350544.5055926
