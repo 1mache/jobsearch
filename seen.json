@@ -1051,6 +1051,7 @@
   "LinkedIn:4477907387",
   "LinkedIn:4477981204",
   "LinkedIn:4477981866",
+  "LinkedIn:4477983775",
   "LinkedIn:4477985706",
   "LinkedIn:4477986641",
   "LinkedIn:4477987662",
@@ -1850,6 +1851,7 @@
   "LinkedIn:4491821104",
   "LinkedIn:4491824159",
   "LinkedIn:4491826679",
+  "LinkedIn:4491828287",
   "LinkedIn:4491828968",
   "LinkedIn:4491837810",
   "LinkedIn:4491850254",
@@ -3087,6 +3089,7 @@
   "LinkedIn:4500279863",
   "LinkedIn:4500288331",
   "LinkedIn:4500296836",
+  "LinkedIn:4500296959",
   "LinkedIn:4500299669",
   "LinkedIn:4500302959",
   "LinkedIn:4500308685",
@@ -3183,6 +3186,8 @@
   "LinkedIn:4501152656",
   "LinkedIn:4501153140",
   "LinkedIn:4501163856",
+  "LinkedIn:4501177457",
+  "LinkedIn:4501180439",
   "LinkedIn:4501209386",
   "LinkedIn:4501237549",
   "LinkedIn:4501241768",
@@ -3268,11 +3273,17 @@
   "LinkedIn:4501980173",
   "LinkedIn:4501985087",
   "LinkedIn:4501986035",
+  "LinkedIn:4502110915",
+  "LinkedIn:4502111612",
   "LinkedIn:4502115385",
   "LinkedIn:4502116286",
   "LinkedIn:4502116530",
   "LinkedIn:4502119153",
+  "LinkedIn:4502120990",
   "LinkedIn:4502127196",
+  "LinkedIn:4502138246",
+  "LinkedIn:4502139129",
+  "LinkedIn:4502164065",
   "LinkedIn:4502211390",
   "LinkedIn:4502212765",
   "LinkedIn:4502226366",
@@ -3308,8 +3319,14 @@
   "LinkedIn:4503051669",
   "LinkedIn:4503052617",
   "LinkedIn:4503068256",
+  "LinkedIn:4503093830",
   "LinkedIn:4503096117",
   "LinkedIn:4503098040",
+  "LinkedIn:4503205779",
+  "LinkedIn:4503212606",
+  "LinkedIn:4503217475",
+  "LinkedIn:4503229117",
+  "LinkedIn:4503231126",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -4689,52 +4706,12 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 110,
-  "LinkedIn": 1
+  "Red Hat": 111,
+  "PTC": 1,
+  "Intel": 1,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Confidental",
-   "title": "Systems Analyst | Mainframe & COBOL",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4496409380/"
-  },
-  {
-   "company": "IAI - Israel Aerospace Industries",
-   "title": "Tooling Engineer",
-   "location": "Yehud Monosson, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4496410402/"
-  },
-  {
-   "company": "Log-On Software",
-   "title": "Systems Analyst | Credit Systems",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4496199622/"
-  },
-  {
-   "company": "no name",
-   "title": "Fiber Optics Integrator",
-   "location": "Hadera, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4496194824/"
-  },
-  {
-   "company": "TriEye",
-   "title": "FPV Pilot & Systems Integration Specialist",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4497778871/"
-  },
-  {
-   "company": "UAV Latam Costa Rica",
-   "title": "QA Analyst",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4499230636/"
-  },
-  {
-   "company": "Yael Korentec Technologies",
-   "title": "Electronics Test Technician",
-   "location": "Yehud Monosson, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4498141637/"
-  },
   {
    "company": "PTC",
    "title": "Software Development Engineer",
@@ -5892,13 +5869,57 @@
    "title": "QA Engineer \u2013 Web & Mobile (5516)",
    "location": "Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4503096117/"
+  },
+  {
+   "company": "Teva Pharmaceuticals",
+   "title": "Sterile Products Quality Assurance",
+   "location": "Kfar Saba, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503205779/"
+  },
+  {
+   "company": "QualityAI",
+   "title": "24735 - SAP Tester",
+   "location": "Lod, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503229117/"
+  },
+  {
+   "company": "Netafim",
+   "title": "QC Support Technician",
+   "location": "Magal, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4502111612/"
+  },
+  {
+   "company": "GE HealthCare",
+   "title": "V&V Intern",
+   "location": "Haifa, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503212606/"
+  },
+  {
+   "company": "Logica-IT",
+   "title": "NPI / Process Engineer 22334",
+   "location": "North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4501180439/"
+  },
+  {
+   "company": "Google",
+   "title": "Emulation Verification Engineer, Google Cloud",
+   "location": "Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4502138246/"
+  },
+  {
+   "company": "Qualcomm",
+   "title": "FY27 Intern - RF & Digital HW Intern - Kfar Netter",
+   "location": "Kfar Netter, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4502164065/"
   }
  ],
  "subs": [],
  "tg_offset": 188715559,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "LinkedIn": 1797440526.9111378
+  "PTC": 1797441374.6841738,
+  "Intel": 1797441405.809755,
+  "Marvell": 1797441670.2468588
  },
  "fail_alerted": {
   "Red Hat": 1797350544.5055926
