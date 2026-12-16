@@ -309,6 +309,7 @@
   "Elbit Systems:21284",
   "Elbit Systems:21287",
   "Elbit Systems:21292",
+  "Elbit Systems:21310",
   "Elbit Systems:21312",
   "Elbit Systems:21319",
   "Elbit Systems:21320",
@@ -4632,10 +4633,11 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 85,
-  "Intel": 4,
-  "PTC": 2,
-  "Marvell": 1
+  "Red Hat": 86,
+  "Intel": 5,
+  "PTC": 3,
+  "Marvell": 2,
+  "LinkedIn": 1
  },
  "matches": [
   {
@@ -5845,7 +5847,8 @@
   "Red Hat": 1797342445.87123,
   "Intel": 1797414387.570356,
   "PTC": 1797416180.0040536,
-  "Marvell": 1797417226.673534
+  "Marvell": 1797417226.673534,
+  "LinkedIn": 1797418047.7507832
  },
  "fail_alerted": {
   "Red Hat": 1797350544.5055926
