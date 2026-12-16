@@ -3520,6 +3520,7 @@
   "Mobileye:89b5d584-1a18-4087-a8ca-46172fdf9c29",
   "Mobileye:8ad31b79-8816-4142-a677-4bea7a452328",
   "Mobileye:8b04e895-56c8-453d-a810-7311ed7f823f",
+  "Mobileye:8bb5bf21-568d-4398-b4e6-3393fac9c34b",
   "Mobileye:8ff038b2-d755-4a6c-8c52-0da314ad932e",
   "Mobileye:9094ef44-cd99-4b42-ad8d-eb5f99beb5b1",
   "Mobileye:913ec43a-f4de-4470-ac27-907240164fea",
@@ -3867,12 +3868,14 @@
   "NICE:5075317101",
   "NICE:5077588101",
   "NICE:5077664101",
+  "NICE:5077701101",
   "NICE:5077844101",
   "NICE:5077870101",
   "NICE:5078351101",
   "NICE:5078570101",
   "NICE:5078572101",
   "NICE:5078573101",
+  "NICE:5078898101",
   "NICE:5078900101",
   "Next Insurance:41330317312",
   "Next Insurance:41890451264",
@@ -4626,10 +4629,9 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 77,
-  "Intel": 1,
-  "LinkedIn": 1,
-  "Marvell": 1
+  "Red Hat": 78,
+  "Marvell": 2,
+  "PTC": 1
  },
  "matches": [
   {
@@ -5837,9 +5839,8 @@
  "tg_offset": 188715559,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "Intel": 1797409930.4056575,
-  "LinkedIn": 1797409973.8638382,
-  "Marvell": 1797410010.9599879
+  "Marvell": 1797410010.9599879,
+  "PTC": 1797410773.1898193
  },
  "fail_alerted": {
   "Red Hat": 1797350544.5055926
