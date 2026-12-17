@@ -3381,6 +3381,7 @@
   "LinkedIn:4503477751",
   "LinkedIn:4503480819",
   "LinkedIn:4503482307",
+  "LinkedIn:4503499481",
   "LinkedIn:4503706121",
   "Marvell:2603477",
   "Marvell:2604465",
@@ -4278,6 +4279,7 @@
   "Nvidia:893399364667",
   "Nvidia:893399370765",
   "Nvidia:893399372662",
+  "Nvidia:893399377830",
   "PTC:JR110649",
   "PTC:JR111720",
   "PTC:JR111744",
@@ -4782,18 +4784,11 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 196,
-  "Marvell": 3,
-  "PTC": 2,
-  "Intel": 1
+  "Red Hat": 197,
+  "PTC": 3,
+  "Intel": 2
  },
  "matches": [
-  {
-   "company": "PTC",
-   "title": "Software Development Engineer",
-   "location": "Herzliya, Israel / Israel",
-   "url": "https://ptc.wd1.myworkdayjobs.com/PTC/job/Herzliya-Israel/Software-Development-Engineer_JR113223"
-  },
   {
    "company": "Matrix",
    "title": "\u05d1\u05d5\u05d3\u05e7\u05d9/\u05d5\u05ea \u05ea\u05d5\u05db\u05e0\u05d4 QA \u05dc\u05d7\u05d1\u05e8\u05ea \u05d4\u05e1\u05d9\u05d9\u05d1\u05e8",
@@ -5987,13 +5982,18 @@
    "title": "AI Algorithm Developer",
    "location": "Haifa, Haifa District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4503217564/"
+  },
+  {
+   "company": "Asio Technologies",
+   "title": "C# / WPF Software Engineer",
+   "location": "Kfar Saba, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503499481/"
   }
  ],
  "subs": [],
  "tg_offset": 188715559,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "Marvell": 1797515024.6417367,
   "PTC": 1797515180.0109005,
   "Intel": 1797516142.2232618
  },
