@@ -616,6 +616,7 @@
   "LinkedIn:4442256262",
   "LinkedIn:4442258179",
   "LinkedIn:4442368700",
+  "LinkedIn:4442614060",
   "LinkedIn:4442683673",
   "LinkedIn:4442811862",
   "LinkedIn:4442824254",
@@ -1957,6 +1958,7 @@
   "LinkedIn:4492640043",
   "LinkedIn:4492644067",
   "LinkedIn:4492684588",
+  "LinkedIn:4492691327",
   "LinkedIn:4492697895",
   "LinkedIn:4492699773",
   "LinkedIn:4492739590",
@@ -3228,11 +3230,15 @@
   "LinkedIn:4501519522",
   "LinkedIn:4501527790",
   "LinkedIn:4501542063",
+  "LinkedIn:4501609295",
   "LinkedIn:4501646938",
   "LinkedIn:4501664817",
   "LinkedIn:4501665431",
+  "LinkedIn:4501665926",
+  "LinkedIn:4501668333",
   "LinkedIn:4501675286",
   "LinkedIn:4501676876",
+  "LinkedIn:4501687174",
   "LinkedIn:4501709580",
   "LinkedIn:4501736411",
   "LinkedIn:4501748879",
@@ -3295,6 +3301,7 @@
   "LinkedIn:4502119153",
   "LinkedIn:4502119688",
   "LinkedIn:4502120990",
+  "LinkedIn:4502123890",
   "LinkedIn:4502127196",
   "LinkedIn:4502132207",
   "LinkedIn:4502136758",
@@ -3303,6 +3310,9 @@
   "LinkedIn:4502158918",
   "LinkedIn:4502164065",
   "LinkedIn:4502170088",
+  "LinkedIn:4502173959",
+  "LinkedIn:4502178834",
+  "LinkedIn:4502191366",
   "LinkedIn:4502211390",
   "LinkedIn:4502212765",
   "LinkedIn:4502226366",
@@ -3311,6 +3321,7 @@
   "LinkedIn:4502339698",
   "LinkedIn:4502355344",
   "LinkedIn:4502364758",
+  "LinkedIn:4502369672",
   "LinkedIn:4502615836",
   "LinkedIn:4502622534",
   "LinkedIn:4502622796",
@@ -3351,11 +3362,16 @@
   "LinkedIn:4503217475",
   "LinkedIn:4503229117",
   "LinkedIn:4503231126",
+  "LinkedIn:4503422986",
   "LinkedIn:4503445537",
   "LinkedIn:4503447590",
+  "LinkedIn:4503451880",
   "LinkedIn:4503457227",
+  "LinkedIn:4503463530",
   "LinkedIn:4503472461",
   "LinkedIn:4503473264",
+  "LinkedIn:4503474845",
+  "LinkedIn:4503477751",
   "LinkedIn:4503482307",
   "Marvell:2603477",
   "Marvell:2604465",
@@ -4753,47 +4769,10 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 188,
-  "Marvell": 2,
-  "PTC": 1
+  "Red Hat": 189,
+  "PTC": 2
  },
  "matches": [
-  {
-   "company": "INGIMA",
-   "title": "QA Engineer \u2013 Web & Mobile (5516)",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4496464796/"
-  },
-  {
-   "company": "MKS Inc.",
-   "title": "Production Tech/ \u05d8\u05db\u05e0\u05d0\u05d9\u05ea \u05d1\u05d3\"\u05e1",
-   "location": "Karmiel, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4473481184/"
-  },
-  {
-   "company": "Kornit Digital",
-   "title": "Technical Specialist & NPI Field Support",
-   "location": "Rosh HaAyin, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4483365929/"
-  },
-  {
-   "company": "Sela",
-   "title": "Software Integration Engineer",
-   "location": "South District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4496481144/"
-  },
-  {
-   "company": "SQLink Group",
-   "title": "Electronics Lab Operator",
-   "location": "North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4496454873/"
-  },
-  {
-   "company": "Hello Heart",
-   "title": "Full Stack Engineer",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4499443483/"
-  },
   {
    "company": "Jobist",
    "title": "\u05d1\u05d5\u05d3\u05e7/\u05ea QA \u05dc\u05d0\u05e8\u05d2\u05d5\u05df \u05e8\u05e4\u05d5\u05d0\u05d9 \u05de\u05d5\u05d1\u05d9\u05dc \u05d1\u05d0\u05d6\u05d5\u05e8 \u05d4\u05de\u05e8\u05db\u05d6",
@@ -5957,13 +5936,48 @@
    "title": "Founding Low-Level Engineer",
    "location": "Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4502119688/"
+  },
+  {
+   "company": "DRS RADA Technologies",
+   "title": "Final Testing Technician- EMD",
+   "location": "Beit Shean, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503474845/"
+  },
+  {
+   "company": "RWS",
+   "title": "Search Engine Evaluator - Hebrew (Israel)",
+   "location": "Petah Tikva, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4502173959/"
+  },
+  {
+   "company": "Manpower TBO Israel",
+   "title": "NPI Engineer - Mechanical & Manufacturing",
+   "location": "Rosh HaAyin, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503463530/"
+  },
+  {
+   "company": "Nova Ltd.",
+   "title": "Integration Engineer",
+   "location": "Rehovot, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4442614060/"
+  },
+  {
+   "company": "Vishay Intertechnology, Inc.",
+   "title": "Engineer Process Engineering",
+   "location": "Migdal HaEmek, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503451880/"
+  },
+  {
+   "company": "NitraEdge",
+   "title": "Production Operator, PVD Coating",
+   "location": "Kiryat Bialik, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4501609295/"
   }
  ],
  "subs": [],
  "tg_offset": 188715559,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "Marvell": 1797509021.058237,
   "PTC": 1797509821.1818573
  },
  "fail_alerted": {
