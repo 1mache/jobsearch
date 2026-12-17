@@ -3344,6 +3344,7 @@
   "Marvell:2605418",
   "Marvell:2605442",
   "Marvell:2605534",
+  "Marvell:2605729-1",
   "Matrix:%d7%90%d7%97%d7%a8%d7%90%d7%99%d7%aa-%d7%a8%d7%a9%d7%aa%d7%95%d7%aa-%d7%9e%d7%97%d7%a9%d7%95%d7%91-%d7%95%d7%a1%d7%99%d7%a1%d7%98%d7%9d",
   "Matrix:%d7%90%d7%99%d7%a9%d7%90%d7%a9%d7%aa-%d7%a1%d7%99%d7%a1%d7%98%d7%9d-%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%9e%d7%9e%d7%a9%d7%9c%d7%aa%d7%99-%d7%91%d7%99%d7%a8%d7%95%d7%a9%d7%9c%d7%99%d7%9d",
   "Matrix:%d7%90%d7%99%d7%a9-%d7%aa%d7%a7%d7%a9%d7%95%d7%a8%d7%aa",
@@ -4720,19 +4721,10 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 174,
-  "PTC": 12,
-  "Intel": 11,
-  "Infinidat": 1,
-  "Yael Group": 1
+  "Red Hat": 175,
+  "LinkedIn": 1
  },
  "matches": [
-  {
-   "company": "PTC",
-   "title": "Software Development Engineer",
-   "location": "Herzliya, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4499269609/"
-  },
   {
    "company": "Gotfriends",
    "title": "Software Engineer",
@@ -5926,20 +5918,21 @@
    "title": "Physical Design Backend Engineer",
    "location": "Israel, Tel Aviv",
    "url": "https://jobs.nvidia.com/careers/job/893399364667"
+  },
+  {
+   "company": "Marvell",
+   "title": "Deputy Regional Mgr",
+   "location": "Petah-Tikva / Israel",
+   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Petah-Tikva/Deputy-Regional-Mgr_2605729-1"
   }
  ],
  "subs": [],
  "tg_offset": 188715559,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "PTC": 1797487315.6074152,
-  "Intel": 1797488218.2898424,
-  "Infinidat": 1797497187.0382278,
-  "Yael Group": 1797497248.1387992
+  "LinkedIn": 1797498137.9169946
  },
  "fail_alerted": {
-  "Red Hat": 1797481043.9426346,
-  "PTC": 1797494531.5247204,
-  "Intel": 1797496340.6553628
+  "Red Hat": 1797481043.9426346
  }
 }
