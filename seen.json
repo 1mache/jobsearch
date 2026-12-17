@@ -3232,6 +3232,7 @@
   "LinkedIn:4501542063",
   "LinkedIn:4501609295",
   "LinkedIn:4501646938",
+  "LinkedIn:4501659674",
   "LinkedIn:4501664817",
   "LinkedIn:4501665431",
   "LinkedIn:4501665926",
@@ -3307,6 +3308,7 @@
   "LinkedIn:4502136758",
   "LinkedIn:4502138246",
   "LinkedIn:4502139129",
+  "LinkedIn:4502148641",
   "LinkedIn:4502158918",
   "LinkedIn:4502164065",
   "LinkedIn:4502170088",
@@ -3322,6 +3324,7 @@
   "LinkedIn:4502355344",
   "LinkedIn:4502364758",
   "LinkedIn:4502369672",
+  "LinkedIn:4502411661",
   "LinkedIn:4502615836",
   "LinkedIn:4502622534",
   "LinkedIn:4502622796",
@@ -3360,6 +3363,7 @@
   "LinkedIn:4503212606",
   "LinkedIn:4503214217",
   "LinkedIn:4503217475",
+  "LinkedIn:4503217564",
   "LinkedIn:4503229117",
   "LinkedIn:4503231126",
   "LinkedIn:4503422986",
@@ -3371,8 +3375,11 @@
   "LinkedIn:4503472461",
   "LinkedIn:4503473264",
   "LinkedIn:4503474845",
+  "LinkedIn:4503475882",
   "LinkedIn:4503477751",
+  "LinkedIn:4503480819",
   "LinkedIn:4503482307",
+  "LinkedIn:4503706121",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -4773,25 +4780,12 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 191,
-  "PTC": 1,
-  "Intel": 1,
-  "LinkedIn": 1,
-  "Marvell": 1
+  "Red Hat": 192,
+  "PTC": 2,
+  "Intel": 2,
+  "Marvell": 2
  },
  "matches": [
-  {
-   "company": "Palate",
-   "title": "Software Tester / QA Analyst / Automation Engineer",
-   "location": "Israel",
-   "url": "https://www.linkedin.com/jobs/view/4496890055/"
-  },
-  {
-   "company": "Palate",
-   "title": "Software Tester / QA Analyst / Automation Assistant",
-   "location": "Israel",
-   "url": "https://www.linkedin.com/jobs/view/4496894830/"
-  },
   {
    "company": "PTC",
    "title": "Software Development Engineer",
@@ -5979,6 +5973,18 @@
    "title": "\u05ea\u05d5\u05de\u05da/\u05ea \u05de\u05e2\u05e8\u05db\u05d5\u05ea SAP",
    "location": "Israel",
    "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%aa%d7%95%d7%9e%d7%9a%d7%aa-%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-sap/"
+  },
+  {
+   "company": "Compie Technologies",
+   "title": "Android Developer",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503480819/"
+  },
+  {
+   "company": "GE HealthCare",
+   "title": "AI Algorithm Developer",
+   "location": "Haifa, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503217564/"
   }
  ],
  "subs": [],
@@ -5987,7 +5993,6 @@
   "Red Hat": 1797342445.87123,
   "PTC": 1797512513.27227,
   "Intel": 1797512543.9382815,
-  "LinkedIn": 1797512576.9415958,
   "Marvell": 1797512614.583332
  },
  "fail_alerted": {
