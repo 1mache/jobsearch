@@ -4289,6 +4289,7 @@
   "Nvidia:893399372662",
   "Nvidia:893399377734",
   "Nvidia:893399377830",
+  "Nvidia:893399382999",
   "PTC:JR110649",
   "PTC:JR111720",
   "PTC:JR111744",
@@ -4795,18 +4796,13 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 205,
-  "Intel": 10,
-  "Marvell": 5,
-  "Yael Group": 3
+  "Red Hat": 206,
+  "Intel": 11,
+  "Marvell": 6,
+  "Yael Group": 4,
+  "PTC": 1
  },
  "matches": [
-  {
-   "company": "PTC",
-   "title": "Software Development Engineer",
-   "location": "Herzliya, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4499833899/"
-  },
   {
    "company": "Experis Israel",
    "title": "Embedded Software Engineer \u2013 Linux Kernel 246302",
@@ -6000,6 +5996,12 @@
    "title": "Embedded Software Engineer",
    "location": "Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4503479878/"
+  },
+  {
+   "company": "Nvidia",
+   "title": "IC Foundry Engineer",
+   "location": "Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893399382999"
   }
  ],
  "subs": [],
@@ -6008,7 +6010,8 @@
   "Red Hat": 1797342445.87123,
   "Intel": 1797516142.2232618,
   "Marvell": 1797520722.4682803,
-  "Yael Group": 1797522416.1156623
+  "Yael Group": 1797522416.1156623,
+  "PTC": 1797525100.9585083
  },
  "fail_alerted": {
   "Red Hat": 1797481043.9426346,
