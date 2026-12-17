@@ -4217,6 +4217,7 @@
   "Nvidia:893399329356",
   "Nvidia:893399354191",
   "Nvidia:893399354235",
+  "Nvidia:893399364667",
   "PTC:JR110649",
   "PTC:JR111720",
   "PTC:JR111744",
@@ -4718,18 +4719,11 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 169,
-  "PTC": 7,
-  "Intel": 6,
-  "Marvell": 4
+  "Red Hat": 170,
+  "PTC": 8,
+  "Intel": 7
  },
  "matches": [
-  {
-   "company": "PTC",
-   "title": "Software Development Engineer",
-   "location": "Herzliya, Israel / Israel",
-   "url": "https://ptc.wd1.myworkdayjobs.com/PTC/job/Herzliya-Israel/Software-Development-Engineer_JR113204"
-  },
   {
    "company": "PTC",
    "title": "Software Development Engineer",
@@ -5923,6 +5917,12 @@
    "title": "FY27 Intern - RF & Digital HW Intern - Kfar Netter",
    "location": "Kfar Netter, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4502164065/"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Physical Design Backend Engineer",
+   "location": "Israel, Tel Aviv",
+   "url": "https://jobs.nvidia.com/careers/job/893399364667"
   }
  ],
  "subs": [],
@@ -5930,8 +5930,7 @@
  "fail_since": {
   "Red Hat": 1797342445.87123,
   "PTC": 1797487315.6074152,
-  "Intel": 1797488218.2898424,
-  "Marvell": 1797490110.7943442
+  "Intel": 1797488218.2898424
  },
  "fail_alerted": {
   "Red Hat": 1797481043.9426346
