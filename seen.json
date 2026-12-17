@@ -895,6 +895,7 @@
   "LinkedIn:4468020862",
   "LinkedIn:4468031750",
   "LinkedIn:4468260752",
+  "LinkedIn:4468553451",
   "LinkedIn:4468604541",
   "LinkedIn:4468607217",
   "LinkedIn:4468632473",
@@ -1365,6 +1366,7 @@
   "LinkedIn:4487008752",
   "LinkedIn:4487026656",
   "LinkedIn:4487027836",
+  "LinkedIn:4487071929",
   "LinkedIn:4487100245",
   "LinkedIn:4487114001",
   "LinkedIn:4487119196",
@@ -2162,6 +2164,7 @@
   "LinkedIn:4494395228",
   "LinkedIn:4494428468",
   "LinkedIn:4494429124",
+  "LinkedIn:4494437503",
   "LinkedIn:4494448097",
   "LinkedIn:4494470711",
   "LinkedIn:4494476348",
@@ -3180,6 +3183,7 @@
   "LinkedIn:4500996897",
   "LinkedIn:4501091854",
   "LinkedIn:4501097441",
+  "LinkedIn:4501100194",
   "LinkedIn:4501139658",
   "LinkedIn:4501142535",
   "LinkedIn:4501144377",
@@ -3187,6 +3191,8 @@
   "LinkedIn:4501152656",
   "LinkedIn:4501153140",
   "LinkedIn:4501163856",
+  "LinkedIn:4501170764",
+  "LinkedIn:4501172464",
   "LinkedIn:4501177457",
   "LinkedIn:4501179402",
   "LinkedIn:4501180439",
@@ -3224,6 +3230,9 @@
   "LinkedIn:4501542063",
   "LinkedIn:4501646938",
   "LinkedIn:4501664817",
+  "LinkedIn:4501665431",
+  "LinkedIn:4501675286",
+  "LinkedIn:4501676876",
   "LinkedIn:4501709580",
   "LinkedIn:4501736411",
   "LinkedIn:4501748879",
@@ -3284,17 +3293,24 @@
   "LinkedIn:4502116286",
   "LinkedIn:4502116530",
   "LinkedIn:4502119153",
+  "LinkedIn:4502119688",
   "LinkedIn:4502120990",
   "LinkedIn:4502127196",
+  "LinkedIn:4502132207",
+  "LinkedIn:4502136758",
   "LinkedIn:4502138246",
   "LinkedIn:4502139129",
+  "LinkedIn:4502158918",
   "LinkedIn:4502164065",
+  "LinkedIn:4502170088",
   "LinkedIn:4502211390",
   "LinkedIn:4502212765",
   "LinkedIn:4502226366",
   "LinkedIn:4502230777",
   "LinkedIn:4502238865",
+  "LinkedIn:4502339698",
   "LinkedIn:4502355344",
+  "LinkedIn:4502364758",
   "LinkedIn:4502615836",
   "LinkedIn:4502622534",
   "LinkedIn:4502622796",
@@ -3325,17 +3341,22 @@
   "LinkedIn:4503051669",
   "LinkedIn:4503052617",
   "LinkedIn:4503068256",
+  "LinkedIn:4503092234",
   "LinkedIn:4503093830",
   "LinkedIn:4503096117",
   "LinkedIn:4503098040",
   "LinkedIn:4503205779",
   "LinkedIn:4503212606",
+  "LinkedIn:4503214217",
   "LinkedIn:4503217475",
   "LinkedIn:4503229117",
   "LinkedIn:4503231126",
+  "LinkedIn:4503445537",
   "LinkedIn:4503447590",
   "LinkedIn:4503457227",
   "LinkedIn:4503472461",
+  "LinkedIn:4503473264",
+  "LinkedIn:4503482307",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -4732,42 +4753,11 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 187,
-  "LinkedIn": 2,
-  "Intel": 1,
-  "Marvell": 1
+  "Red Hat": 188,
+  "Marvell": 2,
+  "PTC": 1
  },
  "matches": [
-  {
-   "company": "Elbit Systems Israel",
-   "title": "Computer Vision Engineer",
-   "location": "Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4496475504/"
-  },
-  {
-   "company": "IRANI CORP (FACTORY 54)",
-   "title": "NetSuite and Information Systems developer",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4496486072/"
-  },
-  {
-   "company": "Sentra",
-   "title": "Web Developer",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4496805126/"
-  },
-  {
-   "company": "Elbit Systems Israel",
-   "title": "Junior QA Engineer",
-   "location": "Ramat HaSharon, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4496477373/"
-  },
-  {
-   "company": "HR Hadarly",
-   "title": "Hardware Quality Assurance",
-   "location": "Petah Tikva, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4499261587/"
-  },
   {
    "company": "INGIMA",
    "title": "QA Engineer \u2013 Web & Mobile (5516)",
@@ -5937,15 +5927,44 @@
    "title": "System Software Engineer",
    "location": "Israel, Yokneam",
    "url": "https://jobs.nvidia.com/careers/job/893399372662"
+  },
+  {
+   "company": "Cisco",
+   "title": "Junior Software Engineer - ETR- Israel",
+   "location": "Caesarea, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4494437503/"
+  },
+  {
+   "company": "Appsforce",
+   "title": "Software Engineer",
+   "location": "Netanya, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4501665431/"
+  },
+  {
+   "company": "Huskeys",
+   "title": "Software Engineer (All Levels)",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4501100194/"
+  },
+  {
+   "company": "entrypoint",
+   "title": "Junior Software Developer-5725",
+   "location": "Or Yehuda, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4502132207/"
+  },
+  {
+   "company": "Stealth Startup",
+   "title": "Founding Low-Level Engineer",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4502119688/"
   }
  ],
  "subs": [],
  "tg_offset": 188715559,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "LinkedIn": 1797507997.9094365,
-  "Intel": 1797508922.5251942,
-  "Marvell": 1797509021.058237
+  "Marvell": 1797509021.058237,
+  "PTC": 1797509821.1818573
  },
  "fail_alerted": {
   "Red Hat": 1797481043.9426346
