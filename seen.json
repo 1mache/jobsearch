@@ -3519,6 +3519,7 @@
   "Matrix:%d7%a8%d7%90%d7%a9%d7%aa-%d7%a6%d7%95%d7%95%d7%aa-%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-%d7%9e%d7%99%d7%93%d7%a2-%d7%a7%d7%9c%d7%99%d7%a0%d7%99%d7%95%d7%aa-%d7%91%d7%a0%d7%99-%d7%91%d7%a8%d7%a7",
   "Matrix:%d7%a8%d7%90%d7%a9%d7%aa-%d7%a6%d7%95%d7%95%d7%aa-%d7%a2%d7%a0%d7%9f-%d7%95ai",
   "Matrix:%d7%a8%d7%9b%d7%96%d7%aa-%d7%92%d7%99%d7%95%d7%a1-%d7%98%d7%9b%d7%a0%d7%95%d7%9c%d7%95%d7%92%d7%99-%d7%9c%d7%97%d7%98%d7%99%d7%91%d7%aa-%d7%94-rd-%d7%91%d7%9e%d7%98%d7%a8%d7%99%d7%a7%d7%a1",
+  "Matrix:%d7%aa%d7%95%d7%9e%d7%9a%d7%aa-%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-sap",
   "Matrix:ai-data-architect-%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%91%d7%a8%d7%99%d7%90%d7%95%d7%aa-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%91%d7%a0%d7%99-%d7%91%d7%a8%d7%a7",
   "Matrix:ai-tools-operations-specialist",
   "Matrix:automation-developer",
@@ -4395,6 +4396,9 @@
   "PTC:JR113280",
   "PTC:JR113281",
   "PTC:JR113282",
+  "PTC:JR113284",
+  "PTC:JR113285",
+  "PTC:JR113287",
   "PTC:JR113298",
   "Palo Alto Networks:100013077312",
   "Palo Alto Networks:100140866976",
@@ -4769,16 +4773,9 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 189,
-  "PTC": 2
+  "Red Hat": 190
  },
  "matches": [
-  {
-   "company": "Jobist",
-   "title": "\u05d1\u05d5\u05d3\u05e7/\u05ea QA \u05dc\u05d0\u05e8\u05d2\u05d5\u05df \u05e8\u05e4\u05d5\u05d0\u05d9 \u05de\u05d5\u05d1\u05d9\u05dc \u05d1\u05d0\u05d6\u05d5\u05e8 \u05d4\u05de\u05e8\u05db\u05d6",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4496827604/"
-  },
   {
    "company": "Palate",
    "title": "Software Tester / QA Analyst / Automation Engineer",
@@ -5972,13 +5969,18 @@
    "title": "Production Operator, PVD Coating",
    "location": "Kiryat Bialik, Haifa District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4501609295/"
+  },
+  {
+   "company": "Matrix",
+   "title": "\u05ea\u05d5\u05de\u05da/\u05ea \u05de\u05e2\u05e8\u05db\u05d5\u05ea SAP",
+   "location": "Israel",
+   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%aa%d7%95%d7%9e%d7%9a%d7%aa-%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-sap/"
   }
  ],
  "subs": [],
  "tg_offset": 188715559,
  "fail_since": {
-  "Red Hat": 1797342445.87123,
-  "PTC": 1797509821.1818573
+  "Red Hat": 1797342445.87123
  },
  "fail_alerted": {
   "Red Hat": 1797481043.9426346
