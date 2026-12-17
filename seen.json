@@ -1039,6 +1039,7 @@
   "LinkedIn:4477258510",
   "LinkedIn:4477270004",
   "LinkedIn:4477274512",
+  "LinkedIn:4477283133",
   "LinkedIn:4477314972",
   "LinkedIn:4477411356",
   "LinkedIn:4477411745",
@@ -3189,6 +3190,7 @@
   "LinkedIn:4501177457",
   "LinkedIn:4501179402",
   "LinkedIn:4501180439",
+  "LinkedIn:4501193773",
   "LinkedIn:4501209386",
   "LinkedIn:4501237549",
   "LinkedIn:4501241768",
@@ -3220,6 +3222,8 @@
   "LinkedIn:4501519522",
   "LinkedIn:4501527790",
   "LinkedIn:4501542063",
+  "LinkedIn:4501646938",
+  "LinkedIn:4501664817",
   "LinkedIn:4501709580",
   "LinkedIn:4501736411",
   "LinkedIn:4501748879",
@@ -3290,6 +3294,7 @@
   "LinkedIn:4502226366",
   "LinkedIn:4502230777",
   "LinkedIn:4502238865",
+  "LinkedIn:4502355344",
   "LinkedIn:4502615836",
   "LinkedIn:4502622534",
   "LinkedIn:4502622796",
@@ -3328,6 +3333,9 @@
   "LinkedIn:4503217475",
   "LinkedIn:4503229117",
   "LinkedIn:4503231126",
+  "LinkedIn:4503447590",
+  "LinkedIn:4503457227",
+  "LinkedIn:4503472461",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -4723,23 +4731,10 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 183,
-  "PTC": 3,
-  "LinkedIn": 3
+  "Red Hat": 184,
+  "Intel": 1
  },
  "matches": [
-  {
-   "company": "ISCAR ISRAEL",
-   "title": "Software Engineer",
-   "location": "Migdal Tefen, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4456491386/"
-  },
-  {
-   "company": "Picker Agrobotics",
-   "title": "\u05de\u05d4\u05e0\u05d3\u05e1\u05ea \u05ea\u05d5\u05db\u05e0\u05d4 (Generalist) \u05d1\u05ea\u05d7\u05d5\u05dd \u05d4\u05e8\u05d5\u05d1\u05d5\u05d8\u05d9\u05e7\u05d4",
-   "location": "Emek Izrael Regional Council, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4496466015/"
-  },
   {
    "company": "Ryware",
    "title": "Back End Developer",
@@ -5927,14 +5922,25 @@
    "title": "Product Hardware Engineer",
    "location": "Israel, Yokneam",
    "url": "https://jobs.nvidia.com/careers/job/893399370765"
+  },
+  {
+   "company": "INGIMA",
+   "title": "QA Engineer \u2013 Web & Mobile (5516)",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503447590/"
+  },
+  {
+   "company": "BATM Networks",
+   "title": "Lab & Integration Engineer (Networking)",
+   "location": "Hod HaSharon, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4502355344/"
   }
  ],
  "subs": [],
  "tg_offset": 188715559,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "PTC": 1797503497.3768067,
-  "LinkedIn": 1797503592.003955
+  "Intel": 1797506212.0132089
  },
  "fail_alerted": {
   "Red Hat": 1797481043.9426346
