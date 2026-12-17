@@ -3391,6 +3391,7 @@
   "LinkedIn:4503710736",
   "LinkedIn:4503711716",
   "LinkedIn:4503712470",
+  "LinkedIn:4503735077",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -4024,6 +4025,7 @@
   "NICE:5079824101",
   "NICE:5079912101",
   "NICE:5082170101",
+  "NICE:5083185101",
   "NICE:5083273101",
   "Next Insurance:41330317312",
   "Next Insurance:41890451264",
@@ -4797,18 +4799,10 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 209,
-  "PTC": 4,
-  "Intel": 2,
-  "Marvell": 2
+  "Red Hat": 210,
+  "Intel": 3
  },
  "matches": [
-  {
-   "company": "Experis Israel",
-   "title": "Embedded Software Engineer \u2013 Linux Kernel 246302",
-   "location": "Raanana, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4497403291/"
-  },
   {
    "company": "Jobist",
    "title": "Simulation Software Developer \u05dc\u05d0\u05e8\u05d2\u05d5\u05df \u05d1\u05d9\u05d8\u05d7\u05d5\u05e0\u05d9 \u05de\u05d5\u05d1\u05d9\u05dc",
@@ -6002,15 +5996,19 @@
    "title": "IC Foundry Engineer",
    "location": "Israel, Yokneam",
    "url": "https://jobs.nvidia.com/careers/job/893399382999"
+  },
+  {
+   "company": "QualityAI",
+   "title": "24444 - Junior Manual QA Engineer",
+   "location": "Sderot, South District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503735077/"
   }
  ],
  "subs": [],
  "tg_offset": 188715559,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "PTC": 1797525100.9585083,
-  "Intel": 1797526946.6183186,
-  "Marvell": 1797527032.9852211
+  "Intel": 1797526946.6183186
  },
  "fail_alerted": {
   "Red Hat": 1797481043.9426346
