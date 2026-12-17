@@ -3298,6 +3298,9 @@
   "LinkedIn:4501985087",
   "LinkedIn:4501986035",
   "LinkedIn:4502003807",
+  "LinkedIn:4502016633",
+  "LinkedIn:4502028879",
+  "LinkedIn:4502033683",
   "LinkedIn:4502110915",
   "LinkedIn:4502111612",
   "LinkedIn:4502115385",
@@ -3390,11 +3393,13 @@
   "LinkedIn:4503482307",
   "LinkedIn:4503482517",
   "LinkedIn:4503499481",
+  "LinkedIn:4503704324",
   "LinkedIn:4503706121",
   "LinkedIn:4503710736",
   "LinkedIn:4503711716",
   "LinkedIn:4503712470",
   "LinkedIn:4503735077",
+  "LinkedIn:4503745713",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -4804,17 +4809,12 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 235,
-  "PTC": 6,
-  "Intel": 1
+  "Red Hat": 236,
+  "PTC": 7,
+  "Intel": 2,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Jobist",
-   "title": "Simulation Software Developer \u05dc\u05d0\u05e8\u05d2\u05d5\u05df \u05d1\u05d9\u05d8\u05d7\u05d5\u05e0\u05d9 \u05de\u05d5\u05d1\u05d9\u05dc",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4496829619/"
-  },
   {
    "company": "Connecteam",
    "title": "Junior Platform Engineer",
@@ -6008,6 +6008,12 @@
    "title": "24444 - Junior Manual QA Engineer",
    "location": "Sderot, South District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4503735077/"
+  },
+  {
+   "company": "Ceva, Inc.",
+   "title": "Communication Software Engineer",
+   "location": "Raanana, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503745713/"
   }
  ],
  "subs": [],
@@ -6015,7 +6021,8 @@
  "fail_since": {
   "Red Hat": 1797342445.87123,
   "PTC": 1797545781.00451,
-  "Intel": 1797550321.3620768
+  "Intel": 1797550321.3620768,
+  "Marvell": 1797551431.3473217
  },
  "fail_alerted": {
   "Red Hat": 1797481043.9426346
