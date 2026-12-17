@@ -3193,6 +3193,7 @@
   "LinkedIn:4501151336",
   "LinkedIn:4501152656",
   "LinkedIn:4501153140",
+  "LinkedIn:4501155659",
   "LinkedIn:4501163856",
   "LinkedIn:4501170764",
   "LinkedIn:4501172464",
@@ -3240,6 +3241,7 @@
   "LinkedIn:4501668333",
   "LinkedIn:4501675286",
   "LinkedIn:4501676876",
+  "LinkedIn:4501684963",
   "LinkedIn:4501687174",
   "LinkedIn:4501709580",
   "LinkedIn:4501736411",
@@ -3379,11 +3381,16 @@
   "LinkedIn:4503474845",
   "LinkedIn:4503475882",
   "LinkedIn:4503477751",
+  "LinkedIn:4503478759",
+  "LinkedIn:4503479878",
   "LinkedIn:4503480819",
   "LinkedIn:4503482307",
+  "LinkedIn:4503482517",
   "LinkedIn:4503499481",
   "LinkedIn:4503706121",
+  "LinkedIn:4503710736",
   "LinkedIn:4503711716",
+  "LinkedIn:4503712470",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -4788,20 +4795,12 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 204,
-  "Intel": 9,
-  "Marvell": 4,
-  "Infinidat": 2,
-  "Yael Group": 2,
-  "PTC": 1
+  "Red Hat": 205,
+  "Intel": 10,
+  "Marvell": 5,
+  "Yael Group": 3
  },
  "matches": [
-  {
-   "company": "Matrix",
-   "title": "\u05d1\u05d5\u05d3\u05e7\u05d9/\u05d5\u05ea \u05ea\u05d5\u05db\u05e0\u05d4 QA \u05dc\u05d7\u05d1\u05e8\u05ea \u05d4\u05e1\u05d9\u05d9\u05d1\u05e8",
-   "location": "Israel",
-   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%91%d7%95%d7%93%d7%a7%d7%99%d7%95%d7%aa-%d7%aa%d7%95%d7%9b%d7%a0%d7%94-qa-%d7%9c%d7%97%d7%91%d7%a8%d7%aa-%d7%94%d7%a1%d7%99%d7%99%d7%91%d7%a8/"
-  },
   {
    "company": "PTC",
    "title": "Software Development Engineer",
@@ -5995,6 +5994,12 @@
    "title": "C# / WPF Software Engineer",
    "location": "Kfar Saba, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4503499481/"
+  },
+  {
+   "company": "Exodigo",
+   "title": "Embedded Software Engineer",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503479878/"
   }
  ],
  "subs": [],
@@ -6003,9 +6008,7 @@
   "Red Hat": 1797342445.87123,
   "Intel": 1797516142.2232618,
   "Marvell": 1797520722.4682803,
-  "Infinidat": 1797522382.9440753,
-  "Yael Group": 1797522416.1156623,
-  "PTC": 1797523322.9523115
+  "Yael Group": 1797522416.1156623
  },
  "fail_alerted": {
   "Red Hat": 1797481043.9426346,
