@@ -4221,6 +4221,7 @@
   "Nvidia:893399354191",
   "Nvidia:893399354235",
   "Nvidia:893399364667",
+  "Nvidia:893399370765",
   "PTC:JR110649",
   "PTC:JR111720",
   "PTC:JR111744",
@@ -4722,19 +4723,13 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 181,
-  "PTC": 1,
-  "Intel": 1,
-  "LinkedIn": 1,
-  "Marvell": 1
+  "Red Hat": 182,
+  "PTC": 2,
+  "Intel": 2,
+  "LinkedIn": 2,
+  "Marvell": 2
  },
  "matches": [
-  {
-   "company": "Gotfriends",
-   "title": "Software Engineer",
-   "location": "Binyamina - Givat Ada, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4496461467/"
-  },
   {
    "company": "ISCAR ISRAEL",
    "title": "Software Engineer",
@@ -5928,6 +5923,12 @@
    "title": "Deputy Regional Mgr",
    "location": "Petah-Tikva / Israel",
    "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Petah-Tikva/Deputy-Regional-Mgr_2605729-1"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Product Hardware Engineer",
+   "location": "Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893399370765"
   }
  ],
  "subs": [],
