@@ -3342,6 +3342,7 @@
   "LinkedIn:4502453137",
   "LinkedIn:4502459015",
   "LinkedIn:4502459328",
+  "LinkedIn:4502540468",
   "LinkedIn:4502615836",
   "LinkedIn:4502622534",
   "LinkedIn:4502622796",
@@ -3417,6 +3418,9 @@
   "LinkedIn:4503901728",
   "LinkedIn:4503912354",
   "LinkedIn:4503936830",
+  "LinkedIn:4503939665",
+  "LinkedIn:4503945490",
+  "LinkedIn:4503947358",
   "LinkedIn:4503977087",
   "LinkedIn:4503980304",
   "Marvell:2603477",
@@ -4833,17 +4837,12 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 312,
-  "PTC": 11,
-  "LinkedIn": 1
+  "Red Hat": 313,
+  "PTC": 12,
+  "Intel": 1,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "BATM Networks",
-   "title": "Production Test Engineer",
-   "location": "Hod HaSharon, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4499833805/"
-  },
   {
    "company": "abra",
    "title": "Junior Integration Support Engineer",
@@ -6037,6 +6036,12 @@
    "title": "24591 - Manual Testing- Communication Systems",
    "location": "Netanya, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4503728303/"
+  },
+  {
+   "company": "NVIDIA",
+   "title": "System Software Engineer",
+   "location": "Yokneam Ilit, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503939665/"
   }
  ],
  "subs": [],
@@ -6044,7 +6049,8 @@
  "fail_since": {
   "Red Hat": 1797342445.87123,
   "PTC": 1797609719.9520998,
-  "LinkedIn": 1797618764.8113441
+  "Intel": 1797619556.5287287,
+  "Marvell": 1797619746.0374625
  },
  "fail_alerted": {
   "Red Hat": 1797611532.471066,
