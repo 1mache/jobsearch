@@ -699,6 +699,7 @@
   "LinkedIn:4452468397",
   "LinkedIn:4452923691",
   "LinkedIn:4453083556",
+  "LinkedIn:4453101966",
   "LinkedIn:4453202256",
   "LinkedIn:4453278549",
   "LinkedIn:4453419569",
@@ -2104,6 +2105,7 @@
   "LinkedIn:4494138520",
   "LinkedIn:4494145136",
   "LinkedIn:4494150835",
+  "LinkedIn:4494154544",
   "LinkedIn:4494174239",
   "LinkedIn:4494174492",
   "LinkedIn:4494178720",
@@ -3300,6 +3302,7 @@
   "LinkedIn:4501986035",
   "LinkedIn:4502003807",
   "LinkedIn:4502016633",
+  "LinkedIn:4502021443",
   "LinkedIn:4502028879",
   "LinkedIn:4502033683",
   "LinkedIn:4502042409",
@@ -3335,6 +3338,8 @@
   "LinkedIn:4502369672",
   "LinkedIn:4502411649",
   "LinkedIn:4502411661",
+  "LinkedIn:4502426494",
+  "LinkedIn:4502453137",
   "LinkedIn:4502459015",
   "LinkedIn:4502459328",
   "LinkedIn:4502615836",
@@ -3362,6 +3367,7 @@
   "LinkedIn:4502743037",
   "LinkedIn:4502744008",
   "LinkedIn:4502791840",
+  "LinkedIn:4502928572",
   "LinkedIn:4503003632",
   "LinkedIn:4503050657",
   "LinkedIn:4503051669",
@@ -3394,17 +3400,25 @@
   "LinkedIn:4503480819",
   "LinkedIn:4503482307",
   "LinkedIn:4503482517",
+  "LinkedIn:4503485700",
   "LinkedIn:4503499481",
+  "LinkedIn:4503700389",
   "LinkedIn:4503704324",
   "LinkedIn:4503706121",
   "LinkedIn:4503710736",
   "LinkedIn:4503711716",
   "LinkedIn:4503712470",
+  "LinkedIn:4503728303",
   "LinkedIn:4503735077",
+  "LinkedIn:4503736505",
   "LinkedIn:4503745713",
+  "LinkedIn:4503752019",
   "LinkedIn:4503799775",
   "LinkedIn:4503901728",
+  "LinkedIn:4503912354",
   "LinkedIn:4503936830",
+  "LinkedIn:4503977087",
+  "LinkedIn:4503980304",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -4819,36 +4833,10 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 287,
-  "PTC": 1,
-  "Infinidat": 1,
-  "Marvell": 1
+  "Red Hat": 288,
+  "Marvell": 2
  },
  "matches": [
-  {
-   "company": "Ethosia",
-   "title": "Junior Product Testing Practical Engineer",
-   "location": "Yokneam Ilit, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4497434669/"
-  },
-  {
-   "company": "Maof - \u05de\u05e2\u05d5\u05e3",
-   "title": "Mechanical Quality Inspector",
-   "location": "Beer Yaakov, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4499827826/"
-  },
-  {
-   "company": "QualityAI",
-   "title": "23562 - Test Automation and Software development",
-   "location": "Haifa, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4497412350/"
-  },
-  {
-   "company": "Log-On Software",
-   "title": "Financial QA Engineer | Core Banking Systems",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4499869993/"
-  },
   {
    "company": "BATM Networks",
    "title": "Production Test Engineer",
@@ -6024,14 +6012,36 @@
    "title": "Communication Software Engineer",
    "location": "Raanana, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4503799775/"
+  },
+  {
+   "company": "Snatch UP Jobs",
+   "title": "AI Engineer",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4502453137/"
+  },
+  {
+   "company": "Annapurna Labs",
+   "title": "Cloud Software Engineer, Annapurna Labs",
+   "location": "Haifa, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503912354/"
+  },
+  {
+   "company": "M.D. Mechanical Devices Ltd.",
+   "title": "Software Developer \u2013 AI & Business Automation (Russian-Speaking)",
+   "location": "Haifa, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503700389/"
+  },
+  {
+   "company": "QualityAI",
+   "title": "24591 - Manual Testing- Communication Systems",
+   "location": "Netanya, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503728303/"
   }
  ],
  "subs": [],
  "tg_offset": 188715559,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "PTC": 1797596174.947266,
-  "Infinidat": 1797596175.4857914,
   "Marvell": 1797596311.0200331
  },
  "fail_alerted": {
