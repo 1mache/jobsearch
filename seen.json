@@ -3400,6 +3400,9 @@
   "LinkedIn:4503712470",
   "LinkedIn:4503735077",
   "LinkedIn:4503745713",
+  "LinkedIn:4503799775",
+  "LinkedIn:4503901728",
+  "LinkedIn:4503936830",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -4809,20 +4812,12 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 265,
-  "PTC": 2,
-  "Intel": 2,
-  "LinkedIn": 2,
-  "Infinidat": 1,
-  "Marvell": 1
+  "Red Hat": 266,
+  "PTC": 3,
+  "Intel": 3,
+  "Marvell": 2
  },
  "matches": [
-  {
-   "company": "Connecteam",
-   "title": "Junior Platform Engineer",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4499870218/"
-  },
   {
    "company": "Ethosia",
    "title": "Junior Product Testing Practical Engineer",
@@ -6016,6 +6011,12 @@
    "title": "Communication Software Engineer",
    "location": "Raanana, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4503745713/"
+  },
+  {
+   "company": "Ceva, Inc.",
+   "title": "Communication Software Engineer",
+   "location": "Raanana, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503799775/"
   }
  ],
  "subs": [],
@@ -6024,8 +6025,6 @@
   "Red Hat": 1797342445.87123,
   "PTC": 1797575495.8080454,
   "Intel": 1797575526.8416953,
-  "LinkedIn": 1797575590.8439622,
-  "Infinidat": 1797576396.6065118,
   "Marvell": 1797576525.4827223
  },
  "fail_alerted": {
