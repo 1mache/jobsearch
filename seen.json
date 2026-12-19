@@ -1858,6 +1858,7 @@
   "LinkedIn:4491821104",
   "LinkedIn:4491824159",
   "LinkedIn:4491826679",
+  "LinkedIn:4491827179",
   "LinkedIn:4491828287",
   "LinkedIn:4491828968",
   "LinkedIn:4491837810",
@@ -2394,6 +2395,7 @@
   "LinkedIn:4495491085",
   "LinkedIn:4495492295",
   "LinkedIn:4495492362",
+  "LinkedIn:4495494958",
   "LinkedIn:4495496245",
   "LinkedIn:4495498635",
   "LinkedIn:4495501047",
@@ -3342,7 +3344,9 @@
   "LinkedIn:4502453137",
   "LinkedIn:4502459015",
   "LinkedIn:4502459328",
+  "LinkedIn:4502528376",
   "LinkedIn:4502540468",
+  "LinkedIn:4502590040",
   "LinkedIn:4502615836",
   "LinkedIn:4502622534",
   "LinkedIn:4502622796",
@@ -3368,6 +3372,8 @@
   "LinkedIn:4502743037",
   "LinkedIn:4502744008",
   "LinkedIn:4502791840",
+  "LinkedIn:4502911893",
+  "LinkedIn:4502925482",
   "LinkedIn:4502928572",
   "LinkedIn:4503003632",
   "LinkedIn:4503050657",
@@ -3392,6 +3398,7 @@
   "LinkedIn:4503451880",
   "LinkedIn:4503457227",
   "LinkedIn:4503463530",
+  "LinkedIn:4503467102",
   "LinkedIn:4503472461",
   "LinkedIn:4503473264",
   "LinkedIn:4503474845",
@@ -3422,8 +3429,16 @@
   "LinkedIn:4503939665",
   "LinkedIn:4503945490",
   "LinkedIn:4503947358",
+  "LinkedIn:4503949322",
+  "LinkedIn:4503950275",
+  "LinkedIn:4503955105",
   "LinkedIn:4503977087",
   "LinkedIn:4503980304",
+  "LinkedIn:4504158750",
+  "LinkedIn:4504168233",
+  "LinkedIn:4504169195",
+  "LinkedIn:4504172140",
+  "LinkedIn:4504185055",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -4841,29 +4856,12 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 339,
-  "Marvell": 2,
-  "PTC": 1
+  "Red Hat": 340,
+  "Marvell": 3,
+  "PTC": 2,
+  "Intel": 1
  },
  "matches": [
-  {
-   "company": "abra",
-   "title": "Junior Integration Support Engineer",
-   "location": "Herzliya, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4499877358/"
-  },
-  {
-   "company": "Teva Pharmaceuticals",
-   "title": "Quality Analyst - Temporary position",
-   "location": "Shoham, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4499847139/"
-  },
-  {
-   "company": "Yael Korentec Technologies",
-   "title": "Software Integration/Devops Engineer",
-   "location": "Ashdod, South District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4499846951/"
-  },
   {
    "company": "KLA",
    "title": "Systems Integration Engineer",
@@ -6045,6 +6043,24 @@
    "title": "System Software Engineer",
    "location": "Yokneam Ilit, North District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4503939665/"
+  },
+  {
+   "company": "Pi-Cardia",
+   "title": "Manufacturing Technician",
+   "location": "Rehovot, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4491827179/"
+  },
+  {
+   "company": "NVIDIA",
+   "title": "Product Hardware Engineer",
+   "location": "Yokneam Ilit, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503955105/"
+  },
+  {
+   "company": "NVIDIA",
+   "title": "IC Foundry Engineer",
+   "location": "Yokneam Ilit, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503949322/"
   }
  ],
  "subs": [],
@@ -6052,7 +6068,8 @@
  "fail_since": {
   "Red Hat": 1797342445.87123,
   "Marvell": 1797642225.230178,
-  "PTC": 1797642983.6624253
+  "PTC": 1797642983.6624253,
+  "Intel": 1797643925.627856
  },
  "fail_alerted": {
   "Red Hat": 1797611532.471066
