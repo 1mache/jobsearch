@@ -687,12 +687,14 @@
   "LinkedIn:4450508019",
   "LinkedIn:4450820092",
   "LinkedIn:4450942733",
+  "LinkedIn:4450946537",
   "LinkedIn:4450947581",
   "LinkedIn:4450981840",
   "LinkedIn:4451177462",
   "LinkedIn:4451182693",
   "LinkedIn:4451556831",
   "LinkedIn:4451967526",
+  "LinkedIn:4451974469",
   "LinkedIn:4451974472",
   "LinkedIn:4452260085",
   "LinkedIn:4452422757",
@@ -780,6 +782,7 @@
   "LinkedIn:4458843358",
   "LinkedIn:4459540292",
   "LinkedIn:4459744883",
+  "LinkedIn:4460051054",
   "LinkedIn:4460055084",
   "LinkedIn:4460098310",
   "LinkedIn:4460488609",
@@ -800,6 +803,7 @@
   "LinkedIn:4461234869",
   "LinkedIn:4461253569",
   "LinkedIn:4461608294",
+  "LinkedIn:4461789686",
   "LinkedIn:4461812860",
   "LinkedIn:4461824789",
   "LinkedIn:4461831416",
@@ -907,6 +911,7 @@
   "LinkedIn:4468654805",
   "LinkedIn:4468663560",
   "LinkedIn:4468771528",
+  "LinkedIn:4468923722",
   "LinkedIn:4468985922",
   "LinkedIn:4469066659",
   "LinkedIn:4469078244",
@@ -1122,6 +1127,7 @@
   "LinkedIn:4479794846",
   "LinkedIn:4479809766",
   "LinkedIn:4479812963",
+  "LinkedIn:4479815370",
   "LinkedIn:4479832664",
   "LinkedIn:4479873742",
   "LinkedIn:4479891006",
@@ -1350,6 +1356,8 @@
   "LinkedIn:4486430282",
   "LinkedIn:4486515027",
   "LinkedIn:4486573871",
+  "LinkedIn:4486578374",
+  "LinkedIn:4486580216",
   "LinkedIn:4486683593",
   "LinkedIn:4486684593",
   "LinkedIn:4486688512",
@@ -2816,6 +2824,7 @@
   "LinkedIn:4497961707",
   "LinkedIn:4497963622",
   "LinkedIn:4497964154",
+  "LinkedIn:4497968657",
   "LinkedIn:4497973433",
   "LinkedIn:4497979178",
   "LinkedIn:4497982030",
@@ -3256,6 +3265,7 @@
   "LinkedIn:4501665431",
   "LinkedIn:4501665926",
   "LinkedIn:4501668333",
+  "LinkedIn:4501669099",
   "LinkedIn:4501675286",
   "LinkedIn:4501676876",
   "LinkedIn:4501684963",
@@ -3361,8 +3371,10 @@
   "LinkedIn:4502528534",
   "LinkedIn:4502530423",
   "LinkedIn:4502540468",
+  "LinkedIn:4502545261",
   "LinkedIn:4502582398",
   "LinkedIn:4502590040",
+  "LinkedIn:4502595308",
   "LinkedIn:4502615836",
   "LinkedIn:4502622534",
   "LinkedIn:4502622796",
@@ -3414,6 +3426,7 @@
   "LinkedIn:4503306756",
   "LinkedIn:4503313528",
   "LinkedIn:4503341712",
+  "LinkedIn:4503370451",
   "LinkedIn:4503422986",
   "LinkedIn:4503445537",
   "LinkedIn:4503447590",
@@ -4881,18 +4894,10 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 395,
-  "PTC": 3,
-  "Intel": 3,
-  "Marvell": 3
+  "Red Hat": 396,
+  "Marvell": 4
  },
  "matches": [
-  {
-   "company": "Nestl\u00e9",
-   "title": "\u05de\u05d9\u05e7\u05e8\u05d5\u05d1\u05d9\u05d5\u05dc\u05d5\u05d2/\u05d9\u05ea \u05d0\u05e0\u05d0\u05dc\u05d9\u05d8\u05d9/\u05d9\u05ea \u05dc\u05de\u05e2\u05d1\u05d3\u05d4 \u05d4\u05de\u05e8\u05db\u05d6\u05d9\u05ea \u05e9\u05dc \u05e7\u05d1\u05d5\u05e6\u05ea \u05d0\u05e1\u05dd \u05e0\u05e1\u05d8\u05dc\u05d4",
-   "location": "Hevel Modiin Regional Council, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4499412286/"
-  },
   {
    "company": "KEC International Ltd.",
    "title": "Software Engineer",
@@ -6086,14 +6091,18 @@
    "title": "Software Specialist",
    "location": "Israel",
    "url": "https://www.linkedin.com/jobs/view/4503313528/"
+  },
+  {
+   "company": "Siemens EDA (Siemens Digital Industries Software)",
+   "title": "DFT Application Support Engineer (Tessent)",
+   "location": "Gedera, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4460051054/"
   }
  ],
  "subs": [],
  "tg_offset": 188715559,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "PTC": 1797689780.372163,
-  "Intel": 1797689811.3343544,
   "Marvell": 1797689898.2869015
  },
  "fail_alerted": {
