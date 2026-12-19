@@ -3346,6 +3346,7 @@
   "LinkedIn:4502459328",
   "LinkedIn:4502528376",
   "LinkedIn:4502540468",
+  "LinkedIn:4502582398",
   "LinkedIn:4502590040",
   "LinkedIn:4502615836",
   "LinkedIn:4502622534",
@@ -3392,6 +3393,8 @@
   "LinkedIn:4503229117",
   "LinkedIn:4503231126",
   "LinkedIn:4503306756",
+  "LinkedIn:4503313528",
+  "LinkedIn:4503341712",
   "LinkedIn:4503422986",
   "LinkedIn:4503445537",
   "LinkedIn:4503447590",
@@ -3439,6 +3442,7 @@
   "LinkedIn:4504169195",
   "LinkedIn:4504172140",
   "LinkedIn:4504185055",
+  "LinkedIn:4504349040",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -4856,32 +4860,12 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 376,
-  "PTC": 1,
-  "Infinidat": 1,
-  "Intel": 1,
-  "Yael Group": 1,
-  "Marvell": 1
+  "Red Hat": 377,
+  "Infinidat": 2,
+  "Yael Group": 2,
+  "Marvell": 2
  },
  "matches": [
-  {
-   "company": "KLA",
-   "title": "Systems Integration Engineer",
-   "location": "Migdal HaEmeq, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4473475540/"
-  },
-  {
-   "company": "ESP710",
-   "title": "Integration Specialist",
-   "location": "Kfar Saba, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4492386714/"
-  },
-  {
-   "company": "ESP710",
-   "title": "Core UAV R&D & Systems Integration Engineer (Avionics, Flight & Field)",
-   "location": "Kfar Saba, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4489390269/"
-  },
   {
    "company": "Nestl\u00e9",
    "title": "\u05de\u05d9\u05e7\u05e8\u05d5\u05d1\u05d9\u05d5\u05dc\u05d5\u05d2/\u05d9\u05ea \u05d0\u05e0\u05d0\u05dc\u05d9\u05d8\u05d9/\u05d9\u05ea \u05dc\u05de\u05e2\u05d1\u05d3\u05d4 \u05d4\u05de\u05e8\u05db\u05d6\u05d9\u05ea \u05e9\u05dc \u05e7\u05d1\u05d5\u05e6\u05ea \u05d0\u05e1\u05dd \u05e0\u05e1\u05d8\u05dc\u05d4",
@@ -6063,15 +6047,31 @@
    "title": "IC Foundry Engineer",
    "location": "Yokneam Ilit, North District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4503949322/"
+  },
+  {
+   "company": "Global App Testing",
+   "title": "QA Tester (Remote): Test Real Apps, Flexible Hours",
+   "location": "Israel",
+   "url": "https://www.linkedin.com/jobs/view/4502582398/"
+  },
+  {
+   "company": "LILT AI",
+   "title": "AI Training Contributor - Hebrew - Remote",
+   "location": "Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503341712/"
+  },
+  {
+   "company": "Maeven Property Pty. Ltd.",
+   "title": "Software Specialist",
+   "location": "Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503313528/"
   }
  ],
  "subs": [],
  "tg_offset": 188715559,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "PTC": 1797675404.2701805,
   "Infinidat": 1797675404.8833416,
-  "Intel": 1797675435.030894,
   "Yael Group": 1797675467.079565,
   "Marvell": 1797675512.2792253
  },
