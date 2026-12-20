@@ -479,6 +479,7 @@
   "LinkedIn:4404073933",
   "LinkedIn:4405646663",
   "LinkedIn:4405966585",
+  "LinkedIn:4406190097",
   "LinkedIn:4406255122",
   "LinkedIn:4406445309",
   "LinkedIn:4406552476",
@@ -1139,6 +1140,7 @@
   "LinkedIn:4479923740",
   "LinkedIn:4479964657",
   "LinkedIn:4479969781",
+  "LinkedIn:4479972737",
   "LinkedIn:4480025608",
   "LinkedIn:4480077271",
   "LinkedIn:4480107737",
@@ -3409,9 +3411,18 @@
   "LinkedIn:4502805967",
   "LinkedIn:4502809776",
   "LinkedIn:4502809779",
+  "LinkedIn:4502812734",
+  "LinkedIn:4502815589",
   "LinkedIn:4502816494",
+  "LinkedIn:4502816620",
+  "LinkedIn:4502818609",
+  "LinkedIn:4502818619",
+  "LinkedIn:4502819337",
+  "LinkedIn:4502820475",
   "LinkedIn:4502822192",
+  "LinkedIn:4502822342",
   "LinkedIn:4502825106",
+  "LinkedIn:4502826145",
   "LinkedIn:4502911893",
   "LinkedIn:4502915949",
   "LinkedIn:4502921953",
@@ -3443,7 +3454,10 @@
   "LinkedIn:4503377493",
   "LinkedIn:4503378753",
   "LinkedIn:4503379430",
+  "LinkedIn:4503390955",
   "LinkedIn:4503391792",
+  "LinkedIn:4503392886",
+  "LinkedIn:4503395679",
   "LinkedIn:4503422986",
   "LinkedIn:4503445537",
   "LinkedIn:4503447590",
@@ -3465,6 +3479,8 @@
   "LinkedIn:4503485700",
   "LinkedIn:4503494872",
   "LinkedIn:4503499481",
+  "LinkedIn:4503600538",
+  "LinkedIn:4503604385",
   "LinkedIn:4503700389",
   "LinkedIn:4503704324",
   "LinkedIn:4503706121",
@@ -3500,14 +3516,19 @@
   "LinkedIn:4504386837",
   "LinkedIn:4504386921",
   "LinkedIn:4504387942",
+  "LinkedIn:4504388961",
+  "LinkedIn:4504398513",
   "LinkedIn:4504398706",
   "LinkedIn:4504398737",
+  "LinkedIn:4504399467",
   "LinkedIn:4504501628",
   "LinkedIn:4504505298",
   "LinkedIn:4504507299",
   "LinkedIn:4504510171",
   "LinkedIn:4504512069",
+  "LinkedIn:4504512107",
   "LinkedIn:4504512120",
+  "LinkedIn:4504512217",
   "LinkedIn:4504513041",
   "Marvell:2603477",
   "Marvell:2604465",
@@ -4928,49 +4949,11 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 473,
-  "PTC": 5,
-  "Intel": 5,
-  "Infinidat": 1,
-  "Yael Group": 1
+  "Red Hat": 474,
+  "Intel": 6,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "U.P.PRO",
-   "title": "Practical Mechanical Engineer",
-   "location": "Mevaseret Zion, Jerusalem District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4500030877/"
-  },
-  {
-   "company": "Jobist",
-   "title": "\u05de\u05e0\u05ea\u05d7/\u05ea \u05de\u05e2\u05e8\u05db\u05d5\u05ea Mainframe \u05d5-COBOL",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4497911488/"
-  },
-  {
-   "company": "Nvidia",
-   "title": "Research Intern - Deep Learning",
-   "location": "Israel, Tel Aviv",
-   "url": "https://jobs.nvidia.com/careers/job/893397953695"
-  },
-  {
-   "company": "Mobileye",
-   "title": "Deep Learning Algorithm Developer",
-   "location": "Ramat Gan, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4482685708/"
-  },
-  {
-   "company": "RainGuard AI",
-   "title": "ML Engineer",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4500258348/"
-  },
-  {
-   "company": "Talent Integration",
-   "title": "Back End Developer",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4497422901/"
-  },
   {
    "company": "AES Embedded Solutions",
    "title": "Embedded QA Engineer",
@@ -6134,16 +6117,50 @@
    "title": "Azure Infrastructure Engineer \u2013 AI & Automation (5524)",
    "location": "Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4504505298/"
+  },
+  {
+   "company": "Compie Technologies",
+   "title": "Combox Implementer",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504399467/"
+  },
+  {
+   "company": "iTalent - Hire Smarter",
+   "title": "Data Scientist",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4502812734/"
+  },
+  {
+   "company": "Phibro Middle East & Europe",
+   "title": "Quality Assurance Specialist- R&D and Pilot Manufacturing",
+   "location": "Beit Shemesh, Jerusalem District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503390955/"
+  },
+  {
+   "company": "INGIMA",
+   "title": "QA Engineer \u2013 Web & Mobile (5516)",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504398513/"
+  },
+  {
+   "company": "Tadbik",
+   "title": "Product Development Technologist \u2013 Flexible Packaging",
+   "location": "Negba, South District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4502822342/"
+  },
+  {
+   "company": "Gotfriends",
+   "title": "System Engineer",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4502818609/"
   }
  ],
  "subs": [],
  "tg_offset": 188715559,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "PTC": 1797756378.1703088,
   "Intel": 1797756419.0251474,
-  "Infinidat": 1797759998.2949507,
-  "Yael Group": 1797760030.1146874
+  "Marvell": 1797761278.531448
  },
  "fail_alerted": {
   "Red Hat": 1797742042.5692647
