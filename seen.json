@@ -79,6 +79,7 @@
   "Amazon:10618711",
   "Amazon:10621670",
   "Amazon:10622283",
+  "Amazon:10633977",
   "Amazon:3038930",
   "Amazon:3138774",
   "Amazon:3147697",
@@ -4904,15 +4905,11 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 468
+  "Red Hat": 469,
+  "PTC": 1,
+  "Intel": 1
  },
  "matches": [
-  {
-   "company": "Gotfriends",
-   "title": "GO Developer",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4497433933/"
-  },
   {
    "company": "VAST Data",
    "title": "Engineer-Data Path Performance",
@@ -6106,12 +6103,20 @@
    "title": "AI & Business Automation Developer",
    "location": "Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4502802295/"
+  },
+  {
+   "company": "Amazon",
+   "title": "Embedded Software Engineer, SRD Annapurna Labs",
+   "location": "IL, Haifa",
+   "url": "https://www.amazon.jobs/en/jobs/10633977/embedded-software-engineer-srd-annapurna-labs"
   }
  ],
  "subs": [],
  "tg_offset": 188715559,
  "fail_since": {
-  "Red Hat": 1797342445.87123
+  "Red Hat": 1797342445.87123,
+  "PTC": 1797756378.1703088,
+  "Intel": 1797756419.0251474
  },
  "fail_alerted": {
   "Red Hat": 1797742042.5692647
