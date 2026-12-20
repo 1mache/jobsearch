@@ -392,6 +392,8 @@
   "Intel:JR0290069",
   "Intel:JR0290070",
   "Intel:JR0290071",
+  "Intel:JR0290157",
+  "Intel:JR0290256",
   "LinkedIn:3948705957",
   "LinkedIn:3951420920",
   "LinkedIn:4020355994",
@@ -3412,6 +3414,7 @@
   "LinkedIn:4502809776",
   "LinkedIn:4502809779",
   "LinkedIn:4502812734",
+  "LinkedIn:4502814859",
   "LinkedIn:4502815589",
   "LinkedIn:4502816494",
   "LinkedIn:4502816620",
@@ -4952,9 +4955,8 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 478,
-  "PTC": 2,
-  "Intel": 2
+  "Red Hat": 479,
+  "Yael Group": 1
  },
  "matches": [
   {
@@ -6162,8 +6164,7 @@
  "tg_offset": 188715559,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "PTC": 1797763582.864792,
-  "Intel": 1797763623.7267954
+  "Yael Group": 1797765378.8192852
  },
  "fail_alerted": {
   "Red Hat": 1797742042.5692647
