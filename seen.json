@@ -3403,6 +3403,7 @@
   "LinkedIn:4502743037",
   "LinkedIn:4502744008",
   "LinkedIn:4502791840",
+  "LinkedIn:4502802295",
   "LinkedIn:4502911893",
   "LinkedIn:4502915949",
   "LinkedIn:4502921953",
@@ -4902,18 +4903,14 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 460,
-  "Intel": 9,
-  "PTC": 3,
-  "Marvell": 1
+  "Red Hat": 461,
+  "Intel": 10,
+  "PTC": 4,
+  "Marvell": 2,
+  "Infinidat": 1,
+  "Yael Group": 1
  },
  "matches": [
-  {
-   "company": "Robotic Imaging, Inc.",
-   "title": "3D Computer Vision Engineer (Scan-to-BIM)",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4500001543/"
-  },
   {
    "company": "Gotfriends",
    "title": "GO Developer",
@@ -6107,6 +6104,12 @@
    "title": "ATE Software Engineer",
    "location": "Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4504386837/"
+  },
+  {
+   "company": "Yair Electronics",
+   "title": "AI & Business Automation Developer",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4502802295/"
   }
  ],
  "subs": [],
@@ -6115,9 +6118,12 @@
   "Red Hat": 1797342445.87123,
   "Intel": 1797742011.4187722,
   "PTC": 1797747380.695316,
-  "Marvell": 1797749268.4113083
+  "Marvell": 1797749268.4113083,
+  "Infinidat": 1797750121.1631248,
+  "Yael Group": 1797750152.999457
  },
  "fail_alerted": {
-  "Red Hat": 1797742042.5692647
+  "Red Hat": 1797742042.5692647,
+  "Intel": 1797750151.3263612
  }
 }
