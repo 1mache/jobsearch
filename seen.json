@@ -3425,6 +3425,8 @@
   "LinkedIn:4502820475",
   "LinkedIn:4502822192",
   "LinkedIn:4502822342",
+  "LinkedIn:4502822455",
+  "LinkedIn:4502823340",
   "LinkedIn:4502825106",
   "LinkedIn:4502826145",
   "LinkedIn:4502911893",
@@ -3485,6 +3487,7 @@
   "LinkedIn:4503499481",
   "LinkedIn:4503600538",
   "LinkedIn:4503604385",
+  "LinkedIn:4503604547",
   "LinkedIn:4503605376",
   "LinkedIn:4503611200",
   "LinkedIn:4503700389",
@@ -3536,6 +3539,7 @@
   "LinkedIn:4504512120",
   "LinkedIn:4504512217",
   "LinkedIn:4504513041",
+  "LinkedIn:4504518040",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -4280,6 +4284,7 @@
   "Nvidia:893397960028",
   "Nvidia:893398023838",
   "Nvidia:893398024832",
+  "Nvidia:893398051337",
   "Nvidia:893398059856",
   "Nvidia:893398060198",
   "Nvidia:893398072067",
@@ -4955,21 +4960,13 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 480
+  "Red Hat": 481,
+  "PTC": 1,
+  "Infinidat": 1,
+  "Intel": 1,
+  "Yael Group": 1
  },
  "matches": [
-  {
-   "company": "SQLink Group",
-   "title": "Integration Technician",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4497941748/"
-  },
-  {
-   "company": "Nvidia",
-   "title": "QA Automation Engineer",
-   "location": "Israel, Tel Hai",
-   "url": "https://jobs.nvidia.com/careers/job/893399187553"
-  },
   {
    "company": "Nvidia",
    "title": "Software QA Engineer",
@@ -6157,12 +6154,28 @@
    "title": "Embedded Rust Engineer (Bare-Metal Firmware)",
    "location": "Israel",
    "url": "https://www.linkedin.com/jobs/view/4502818641/"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Advanced Software Development Engineer",
+   "location": "Israel, Yokneam; Israel, Tel Aviv",
+   "url": "https://jobs.nvidia.com/careers/job/893398051337"
+  },
+  {
+   "company": "Ethosia",
+   "title": "Embedded C Software Engineer (2-4 yrs exp)",
+   "location": "Raanana, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4502823340/"
   }
  ],
  "subs": [],
  "tg_offset": 188715559,
  "fail_since": {
-  "Red Hat": 1797342445.87123
+  "Red Hat": 1797342445.87123,
+  "PTC": 1797767197.6332445,
+  "Infinidat": 1797767200.5140746,
+  "Intel": 1797767230.6635854,
+  "Yael Group": 1797767261.7249663
  },
  "fail_alerted": {
   "Red Hat": 1797742042.5692647
