@@ -1086,6 +1086,7 @@
   "LinkedIn:4478181479",
   "LinkedIn:4478184398",
   "LinkedIn:4478202837",
+  "LinkedIn:4478219750",
   "LinkedIn:4478224970",
   "LinkedIn:4478240278",
   "LinkedIn:4478265438",
@@ -1945,6 +1946,7 @@
   "LinkedIn:4492361269",
   "LinkedIn:4492362213",
   "LinkedIn:4492366956",
+  "LinkedIn:4492368195",
   "LinkedIn:4492380432",
   "LinkedIn:4492385437",
   "LinkedIn:4492386714",
@@ -3413,6 +3415,7 @@
   "LinkedIn:4502805967",
   "LinkedIn:4502809776",
   "LinkedIn:4502809779",
+  "LinkedIn:4502811795",
   "LinkedIn:4502812734",
   "LinkedIn:4502814859",
   "LinkedIn:4502814919",
@@ -3429,7 +3432,11 @@
   "LinkedIn:4502822455",
   "LinkedIn:4502823340",
   "LinkedIn:4502825106",
+  "LinkedIn:4502825293",
   "LinkedIn:4502826145",
+  "LinkedIn:4502828060",
+  "LinkedIn:4502830211",
+  "LinkedIn:4502835069",
   "LinkedIn:4502911893",
   "LinkedIn:4502915949",
   "LinkedIn:4502921953",
@@ -3465,6 +3472,7 @@
   "LinkedIn:4503391792",
   "LinkedIn:4503392886",
   "LinkedIn:4503395679",
+  "LinkedIn:4503397925",
   "LinkedIn:4503422986",
   "LinkedIn:4503445537",
   "LinkedIn:4503447590",
@@ -3491,6 +3499,7 @@
   "LinkedIn:4503604547",
   "LinkedIn:4503605376",
   "LinkedIn:4503611200",
+  "LinkedIn:4503619028",
   "LinkedIn:4503700389",
   "LinkedIn:4503704324",
   "LinkedIn:4503706121",
@@ -3532,16 +3541,22 @@
   "LinkedIn:4504398737",
   "LinkedIn:4504399467",
   "LinkedIn:4504501628",
+  "LinkedIn:4504504823",
   "LinkedIn:4504505298",
   "LinkedIn:4504507299",
   "LinkedIn:4504510171",
+  "LinkedIn:4504510469",
   "LinkedIn:4504512069",
   "LinkedIn:4504512107",
   "LinkedIn:4504512120",
   "LinkedIn:4504512217",
+  "LinkedIn:4504512476",
   "LinkedIn:4504513041",
+  "LinkedIn:4504516203",
+  "LinkedIn:4504516215",
   "LinkedIn:4504518040",
   "LinkedIn:4504523003",
+  "LinkedIn:4504523007",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -4962,16 +4977,10 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 485,
-  "Marvell": 3
+  "Red Hat": 486,
+  "PTC": 1
  },
  "matches": [
-  {
-   "company": "QualityAI",
-   "title": "24024 - Junior System Tester",
-   "location": "Modiin-Maccabim-Reut, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4500416428/"
-  },
   {
    "company": "Get SAT",
    "title": "Integration Engineer",
@@ -6165,13 +6174,19 @@
    "title": "GO Developer",
    "location": "Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4502814919/"
+  },
+  {
+   "company": "Peer Pharm Ltd",
+   "title": "Quality Assurance Specialist",
+   "location": "Kiryat Gat, South District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504523007/"
   }
  ],
  "subs": [],
  "tg_offset": 188715559,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "Marvell": 1797769132.355966
+  "PTC": 1797771708.9844646
  },
  "fail_alerted": {
   "Red Hat": 1797742042.5692647
