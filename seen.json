@@ -3434,10 +3434,13 @@
   "LinkedIn:4502825106",
   "LinkedIn:4502825293",
   "LinkedIn:4502826145",
+  "LinkedIn:4502826338",
   "LinkedIn:4502828060",
   "LinkedIn:4502830211",
   "LinkedIn:4502835068",
   "LinkedIn:4502835069",
+  "LinkedIn:4502838025",
+  "LinkedIn:4502842109",
   "LinkedIn:4502911893",
   "LinkedIn:4502915949",
   "LinkedIn:4502921953",
@@ -3501,6 +3504,7 @@
   "LinkedIn:4503605376",
   "LinkedIn:4503611200",
   "LinkedIn:4503619028",
+  "LinkedIn:4503620292",
   "LinkedIn:4503622074",
   "LinkedIn:4503700389",
   "LinkedIn:4503704324",
@@ -3546,6 +3550,8 @@
   "LinkedIn:4504504823",
   "LinkedIn:4504505298",
   "LinkedIn:4504507299",
+  "LinkedIn:4504507955",
+  "LinkedIn:4504509790",
   "LinkedIn:4504510171",
   "LinkedIn:4504510469",
   "LinkedIn:4504512069",
@@ -3554,6 +3560,7 @@
   "LinkedIn:4504512217",
   "LinkedIn:4504512476",
   "LinkedIn:4504513041",
+  "LinkedIn:4504515700",
   "LinkedIn:4504516203",
   "LinkedIn:4504516215",
   "LinkedIn:4504518040",
@@ -4980,26 +4987,12 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 500,
-  "PTC": 8,
-  "Intel": 2,
-  "Infinidat": 1,
-  "LinkedIn": 1,
-  "Marvell": 1
+  "Red Hat": 501,
+  "PTC": 9,
+  "Intel": 3,
+  "Marvell": 2
  },
  "matches": [
-  {
-   "company": "Get SAT",
-   "title": "Integration Engineer",
-   "location": "Rehovot, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4499353771/"
-  },
-  {
-   "company": "Mobileye",
-   "title": "ATE & Manufacturing Engineer",
-   "location": "Petah Tikva, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4474967219/"
-  },
   {
    "company": "Nisha Pro",
    "title": "Embedded Software Engineer",
@@ -6187,6 +6180,18 @@
    "title": "Quality Assurance Specialist",
    "location": "Kiryat Gat, South District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4504523007/"
+  },
+  {
+   "company": "Teva Pharmaceuticals",
+   "title": "QC Laboratory Planner",
+   "location": "Kfar Saba, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504507955/"
+  },
+  {
+   "company": "UVeye",
+   "title": "R&D Integration Engineer",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504509790/"
   }
  ],
  "subs": [],
@@ -6195,8 +6200,6 @@
   "Red Hat": 1797342445.87123,
   "PTC": 1797777592.9106898,
   "Intel": 1797782543.3090239,
-  "Infinidat": 1797783379.7946446,
-  "LinkedIn": 1797783472.9808474,
   "Marvell": 1797783509.9745762
  },
  "fail_alerted": {
