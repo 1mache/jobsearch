@@ -3415,6 +3415,7 @@
   "LinkedIn:4502809779",
   "LinkedIn:4502812734",
   "LinkedIn:4502814859",
+  "LinkedIn:4502814919",
   "LinkedIn:4502815589",
   "LinkedIn:4502816494",
   "LinkedIn:4502816620",
@@ -3540,6 +3541,7 @@
   "LinkedIn:4504512217",
   "LinkedIn:4504513041",
   "LinkedIn:4504518040",
+  "LinkedIn:4504523003",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -4960,17 +4962,12 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 482,
-  "PTC": 2,
-  "Intel": 2
+  "Red Hat": 483,
+  "PTC": 3,
+  "Intel": 3,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Nvidia",
-   "title": "Software QA Engineer",
-   "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893399187573"
-  },
   {
    "company": "QualityAI",
    "title": "24024 - Junior System Tester",
@@ -6164,6 +6161,12 @@
    "title": "Embedded C Software Engineer (2-4 yrs exp)",
    "location": "Raanana, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4502823340/"
+  },
+  {
+   "company": "Gotfriends",
+   "title": "GO Developer",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4502814919/"
   }
  ],
  "subs": [],
@@ -6171,7 +6174,8 @@
  "fail_since": {
   "Red Hat": 1797342445.87123,
   "PTC": 1797767197.6332445,
-  "Intel": 1797767230.6635854
+  "Intel": 1797767230.6635854,
+  "Marvell": 1797769132.355966
  },
  "fail_alerted": {
   "Red Hat": 1797742042.5692647
