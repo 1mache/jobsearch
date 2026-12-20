@@ -1414,6 +1414,7 @@
   "LinkedIn:4487261031",
   "LinkedIn:4487265533",
   "LinkedIn:4487271919",
+  "LinkedIn:4487274482",
   "LinkedIn:4487275639",
   "LinkedIn:4487281942",
   "LinkedIn:4487295415",
@@ -3405,7 +3406,12 @@
   "LinkedIn:4502744008",
   "LinkedIn:4502791840",
   "LinkedIn:4502802295",
+  "LinkedIn:4502805967",
+  "LinkedIn:4502809776",
+  "LinkedIn:4502809779",
   "LinkedIn:4502816494",
+  "LinkedIn:4502822192",
+  "LinkedIn:4502825106",
   "LinkedIn:4502911893",
   "LinkedIn:4502915949",
   "LinkedIn:4502921953",
@@ -3418,6 +3424,7 @@
   "LinkedIn:4503051669",
   "LinkedIn:4503052617",
   "LinkedIn:4503068256",
+  "LinkedIn:4503079187",
   "LinkedIn:4503092234",
   "LinkedIn:4503093830",
   "LinkedIn:4503096117",
@@ -3436,9 +3443,11 @@
   "LinkedIn:4503377493",
   "LinkedIn:4503378753",
   "LinkedIn:4503379430",
+  "LinkedIn:4503391792",
   "LinkedIn:4503422986",
   "LinkedIn:4503445537",
   "LinkedIn:4503447590",
+  "LinkedIn:4503451200",
   "LinkedIn:4503451880",
   "LinkedIn:4503457227",
   "LinkedIn:4503463530",
@@ -3454,6 +3463,7 @@
   "LinkedIn:4503482307",
   "LinkedIn:4503482517",
   "LinkedIn:4503485700",
+  "LinkedIn:4503494872",
   "LinkedIn:4503499481",
   "LinkedIn:4503700389",
   "LinkedIn:4503704324",
@@ -3488,6 +3498,17 @@
   "LinkedIn:4504349040",
   "LinkedIn:4504355644",
   "LinkedIn:4504386837",
+  "LinkedIn:4504386921",
+  "LinkedIn:4504387942",
+  "LinkedIn:4504398706",
+  "LinkedIn:4504398737",
+  "LinkedIn:4504501628",
+  "LinkedIn:4504505298",
+  "LinkedIn:4504507299",
+  "LinkedIn:4504510171",
+  "LinkedIn:4504512069",
+  "LinkedIn:4504512120",
+  "LinkedIn:4504513041",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -4907,42 +4928,12 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 470,
-  "PTC": 2,
-  "Intel": 2,
-  "Marvell": 1
+  "Red Hat": 471,
+  "PTC": 3,
+  "Intel": 3,
+  "Marvell": 2
  },
  "matches": [
-  {
-   "company": "VAST Data",
-   "title": "Engineer-Data Path Performance",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4498679754/"
-  },
-  {
-   "company": "Lev Hai Genetics",
-   "title": "Genomic AI Engineer",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4497433919/"
-  },
-  {
-   "company": "MONTICELLOAM, LLC",
-   "title": "AI Engineer",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4471168416/"
-  },
-  {
-   "company": "Elbit Systems Israel",
-   "title": "\u05de\u05d4\u05e0\u05d3\u05e1.\u05ea \u05d0\u05d9\u05db\u05d5\u05ea",
-   "location": "Yoqneam Illit, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4497417944/"
-  },
-  {
-   "company": "Elbit Systems Israel",
-   "title": "\u05de\u05d4\u05e0\u05d3\u05e1.\u05ea \u05d0\u05d9\u05e0\u05d8\u05d2\u05e8\u05e6\u05d9\u05d4 \u05d5\u05d1\u05d3\u05d9\u05e7\u05d5\u05ea \u05de\u05e2\u05e8\u05db\u05ea \u05de\u05e0\u05d5\u05e1\u05d4",
-   "location": "Yoqneam Illit, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4497427565/"
-  },
   {
    "company": "U.P.PRO",
    "title": "Practical Mechanical Engineer",
@@ -6112,6 +6103,36 @@
    "title": "Embedded Software Engineer, SRD Annapurna Labs",
    "location": "IL, Haifa",
    "url": "https://www.amazon.jobs/en/jobs/10633977/embedded-software-engineer-srd-annapurna-labs"
+  },
+  {
+   "company": "Connecteam",
+   "title": "Junior Platform Engineer",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504501628/"
+  },
+  {
+   "company": "Thinkz",
+   "title": "Junior Full-Stack Engineer",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503079187/"
+  },
+  {
+   "company": "ISCAR ISRAEL",
+   "title": "Software Engineer",
+   "location": "Migdal Tefen, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4487274482/"
+  },
+  {
+   "company": "Experis Israel",
+   "title": "Software Integration & Debugging Engineer - 246452",
+   "location": "Ashdod, South District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4502822192/"
+  },
+  {
+   "company": "INGIMA",
+   "title": "Azure Infrastructure Engineer \u2013 AI & Automation (5524)",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504505298/"
   }
  ],
  "subs": [],
