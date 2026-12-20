@@ -3484,6 +3484,7 @@
   "LinkedIn:4504337820",
   "LinkedIn:4504349040",
   "LinkedIn:4504355644",
+  "LinkedIn:4504386837",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -4901,17 +4902,11 @@
   "Yael Group:26254"
  ],
  "fails": {
-  "Red Hat": 458,
-  "Intel": 7,
-  "PTC": 1
+  "Red Hat": 459,
+  "Intel": 8,
+  "PTC": 2
  },
  "matches": [
-  {
-   "company": "KEC International Ltd.",
-   "title": "Software Engineer",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4497452322/"
-  },
   {
    "company": "Robotic Imaging, Inc.",
    "title": "3D Computer Vision Engineer (Scan-to-BIM)",
@@ -6105,6 +6100,12 @@
    "title": "DFT Application Support Engineer (Tessent)",
    "location": "Gedera, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4460051054/"
+  },
+  {
+   "company": "BizTalent",
+   "title": "ATE Software Engineer",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504386837/"
   }
  ],
  "subs": [],
