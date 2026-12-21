@@ -4839,6 +4839,8 @@
   "Palo Alto Networks:104722168784",
   "Palo Alto Networks:104844106208",
   "Palo Alto Networks:104886168400",
+  "Palo Alto Networks:104893812512",
+  "Palo Alto Networks:104893812528",
   "Palo Alto Networks:96174867392",
   "Palo Alto Networks:96174868064",
   "Palo Alto Networks:96174876144",
@@ -5105,8 +5107,8 @@
   "Yael Group:26282"
  ],
  "fails": {
-  "Red Hat": 607,
-  "PTC": 57
+  "Red Hat": 608,
+  "PTC": 58
  },
  "matches": [
   {
