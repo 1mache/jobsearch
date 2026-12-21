@@ -3638,6 +3638,7 @@
   "LinkedIn:4504581982",
   "LinkedIn:4504582059",
   "LinkedIn:4504588120",
+  "LinkedIn:4504597545",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -3649,6 +3650,7 @@
   "Marvell:2604877",
   "Marvell:2604880",
   "Marvell:2605116",
+  "Marvell:2605266",
   "Marvell:2605267",
   "Marvell:2605309",
   "Marvell:2605418",
@@ -5070,17 +5072,11 @@
   "Yael Group:26282"
  ],
  "fails": {
-  "Red Hat": 584,
-  "PTC": 34,
-  "LinkedIn": 1
+  "Red Hat": 585,
+  "PTC": 35,
+  "Intel": 1
  },
  "matches": [
-  {
-   "company": "Matrix",
-   "title": "\u05d3\u05e8\u05d5\u05e9/\u05d4 \u05d0\u05d9\u05e9/\u05d0\u05e9\u05ea \u05ea\u05e9\u05ea\u05d9\u05d5\u05ea SAP \u05d5\u05d1\u05e7\u05e8\u05ea \u05ea\u05e6\u05d5\u05e8\u05d4",
-   "location": "Israel",
-   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%90%d7%99%d7%a9%d7%90%d7%a9%d7%aa-%d7%aa%d7%a9%d7%aa%d7%99%d7%95%d7%aa-sap-%d7%95%d7%91%d7%a7%d7%a8%d7%aa-%d7%aa%d7%a6%d7%95%d7%a8%d7%94/"
-  },
   {
    "company": "Applied Materials - Israel",
    "title": "Supplier quality engineer",
@@ -6274,6 +6270,12 @@
    "title": "\u05d3\u05e8\u05d5\u05e9/\u05d4 \u05d8\u05db\u05e0\u05d0\u05d9/\u05ea PC \u05d5\u05ea\u05e7\u05e9\u05d5\u05e8\u05ea \u05e9\u05d8\u05d7",
    "location": "Israel",
    "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%98%d7%9b%d7%a0%d7%90%d7%99%d7%aa-pc-%d7%95%d7%aa%d7%a7%d7%a9%d7%95%d7%a8%d7%aa-%d7%a9%d7%98%d7%97/"
+  },
+  {
+   "company": "Marvell",
+   "title": "AI engineer intern",
+   "location": "Petah-Tikva / Israel",
+   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Petah-Tikva/AI-engineer-intern_2605266"
   }
  ],
  "subs": [],
@@ -6281,7 +6283,7 @@
  "fail_since": {
   "Red Hat": 1797342445.87123,
   "PTC": 1797829314.5756295,
-  "LinkedIn": 1797858220.939252
+  "Intel": 1797859063.872974
  },
  "fail_alerted": {
   "Red Hat": 1797742042.5692647,
