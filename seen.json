@@ -207,6 +207,7 @@
   "Elbit Systems:20820",
   "Elbit Systems:20826",
   "Elbit Systems:20828",
+  "Elbit Systems:20834",
   "Elbit Systems:20835",
   "Elbit Systems:20856",
   "Elbit Systems:20862",
@@ -3448,7 +3449,10 @@
   "LinkedIn:4502838025",
   "LinkedIn:4502839165",
   "LinkedIn:4502842109",
+  "LinkedIn:4502848865",
   "LinkedIn:4502848871",
+  "LinkedIn:4502862211",
+  "LinkedIn:4502864325",
   "LinkedIn:4502868017",
   "LinkedIn:4502911893",
   "LinkedIn:4502915949",
@@ -3520,6 +3524,7 @@
   "LinkedIn:4503621029",
   "LinkedIn:4503622074",
   "LinkedIn:4503629677",
+  "LinkedIn:4503660218",
   "LinkedIn:4503662096",
   "LinkedIn:4503700389",
   "LinkedIn:4503704324",
@@ -3592,6 +3597,7 @@
   "LinkedIn:4504535248",
   "LinkedIn:4504538338",
   "LinkedIn:4504540038",
+  "LinkedIn:4504561653",
   "LinkedIn:4504577261",
   "Marvell:2603477",
   "Marvell:2604465",
@@ -5016,42 +5022,12 @@
   "Yael Group:26277"
  ],
  "fails": {
-  "Red Hat": 565,
-  "PTC": 15,
-  "Infinidat": 1,
-  "Marvell": 1
+  "Red Hat": 566,
+  "PTC": 16,
+  "Marvell": 2,
+  "Intel": 1
  },
  "matches": [
-  {
-   "company": "NVIDIA",
-   "title": "Software QA Engineer",
-   "location": "Yokneam Ilit, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4500668574/"
-  },
-  {
-   "company": "NVIDIA",
-   "title": "QA Automation Engineer",
-   "location": "Tel Hai, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4500659628/"
-  },
-  {
-   "company": "INGIMA",
-   "title": "QA Engineer \u2013 Web & Mobile (5516)",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4500667555/"
-  },
-  {
-   "company": "\u05d3\u05d9\u05dd \u05e1\u05d0\u05dd",
-   "title": "\u05d0\u05d1\u05d8\u05d7\u05ea \u05d0\u05d9\u05db\u05d5\u05ea",
-   "location": "Hadera, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4497948997/"
-  },
-  {
-   "company": "MatX",
-   "title": "Silicon Validation Engineer",
-   "location": "Israel",
-   "url": "https://www.linkedin.com/jobs/view/4500491869/"
-  },
   {
    "company": "Marvell Technology",
    "title": "Design Verification- Intern",
@@ -6221,6 +6197,36 @@
    "title": "Algorithm Engineer",
    "location": "Haifa, Haifa District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4502830416/"
+  },
+  {
+   "company": "Yael Korentec Technologies",
+   "title": "QA Engineer - Complex Systems",
+   "location": "Holon, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504561653/"
+  },
+  {
+   "company": "AMAREL LTD",
+   "title": "System Test Engineer",
+   "location": "North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503660218/"
+  },
+  {
+   "company": "Peer Pharm Ltd",
+   "title": "Quality Representative",
+   "location": "Kiryat Gat, South District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4502862211/"
+  },
+  {
+   "company": "Dialog",
+   "title": "Control Engineer",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4502864325/"
+  },
+  {
+   "company": "Elbit Systems",
+   "title": "NPI Engineer",
+   "location": "North, Israel",
+   "url": "https://elbitsystemscareer.com/jobs/?keyword=6990"
   }
  ],
  "subs": [],
@@ -6228,8 +6234,8 @@
  "fail_since": {
   "Red Hat": 1797342445.87123,
   "PTC": 1797829314.5756295,
-  "Infinidat": 1797840982.8655403,
-  "Marvell": 1797841189.2086518
+  "Marvell": 1797841189.2086518,
+  "Intel": 1797841930.2791324
  },
  "fail_alerted": {
   "Red Hat": 1797742042.5692647,
