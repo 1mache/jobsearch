@@ -2007,6 +2007,7 @@
   "LinkedIn:4492906039",
   "LinkedIn:4492913012",
   "LinkedIn:4493001022",
+  "LinkedIn:4493004303",
   "LinkedIn:4493012776",
   "LinkedIn:4493015231",
   "LinkedIn:4493015619",
@@ -2093,6 +2094,7 @@
   "LinkedIn:4493697458",
   "LinkedIn:4493735445",
   "LinkedIn:4493744741",
+  "LinkedIn:4493785338",
   "LinkedIn:4493789016",
   "LinkedIn:4493796799",
   "LinkedIn:4493800892",
@@ -3442,6 +3444,7 @@
   "LinkedIn:4502826145",
   "LinkedIn:4502826338",
   "LinkedIn:4502827264",
+  "LinkedIn:4502827327",
   "LinkedIn:4502828060",
   "LinkedIn:4502830211",
   "LinkedIn:4502830416",
@@ -3453,12 +3456,19 @@
   "LinkedIn:4502842109",
   "LinkedIn:4502848865",
   "LinkedIn:4502848871",
+  "LinkedIn:4502861370",
   "LinkedIn:4502862211",
   "LinkedIn:4502864316",
   "LinkedIn:4502864325",
   "LinkedIn:4502868017",
+  "LinkedIn:4502868251",
   "LinkedIn:4502868362",
+  "LinkedIn:4502868753",
+  "LinkedIn:4502870858",
   "LinkedIn:4502871096",
+  "LinkedIn:4502878144",
+  "LinkedIn:4502884326",
+  "LinkedIn:4502888105",
   "LinkedIn:4502911893",
   "LinkedIn:4502915949",
   "LinkedIn:4502921953",
@@ -3529,9 +3539,17 @@
   "LinkedIn:4503621029",
   "LinkedIn:4503622074",
   "LinkedIn:4503629677",
+  "LinkedIn:4503653917",
   "LinkedIn:4503660218",
+  "LinkedIn:4503661899",
   "LinkedIn:4503662096",
+  "LinkedIn:4503663797",
   "LinkedIn:4503664711",
+  "LinkedIn:4503668421",
+  "LinkedIn:4503674213",
+  "LinkedIn:4503674519",
+  "LinkedIn:4503678238",
+  "LinkedIn:4503685058",
   "LinkedIn:4503700389",
   "LinkedIn:4503704324",
   "LinkedIn:4503706121",
@@ -3602,10 +3620,24 @@
   "LinkedIn:4504527558",
   "LinkedIn:4504535248",
   "LinkedIn:4504538338",
+  "LinkedIn:4504539112",
   "LinkedIn:4504540038",
   "LinkedIn:4504561653",
+  "LinkedIn:4504562471",
+  "LinkedIn:4504562805",
+  "LinkedIn:4504567523",
   "LinkedIn:4504572670",
+  "LinkedIn:4504573615",
+  "LinkedIn:4504573622",
+  "LinkedIn:4504576040",
   "LinkedIn:4504577261",
+  "LinkedIn:4504577464",
+  "LinkedIn:4504577507",
+  "LinkedIn:4504579179",
+  "LinkedIn:4504580433",
+  "LinkedIn:4504581982",
+  "LinkedIn:4504582059",
+  "LinkedIn:4504588120",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -3650,6 +3682,7 @@
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%91%d7%95%d7%93%d7%a7%d7%aa-%d7%aa%d7%95%d7%9b%d7%a0%d7%94-%d7%9e%d7%a0%d7%95%d7%a1%d7%94-%d7%9c%d7%a4%d7%a8%d7%95%d7%99%d7%a7%d7%98-%d7%9e%d7%a9%d7%9e%d7%a2%d7%95",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%91%d7%95%d7%93%d7%a7%d7%aa-%d7%aa%d7%95%d7%9b%d7%a0%d7%94-%d7%9e%d7%a0%d7%95%d7%a1%d7%94-web-mobile-data",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%91%d7%95%d7%93%d7%a7%d7%aa-%d7%aa%d7%95%d7%9b%d7%a0%d7%94-qa",
+  "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%98%d7%9b%d7%a0%d7%90%d7%99%d7%aa-pc-%d7%95%d7%aa%d7%a7%d7%a9%d7%95%d7%a8%d7%aa-%d7%a9%d7%98%d7%97",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%93%d7%a8%d7%99%d7%9a%d7%94-%d7%95%d7%9e%d7%98%d7%9e%d7%99%d7%a2%d7%aa-sap-%c2%a0-%d7%99%d7%a8%d7%95%d7%a9%d7%9c%d7%99%d7%9d",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%95%d7%9e%d7%97%d7%94%d7%99%d7%aa-microsoft-365-%d7%95-power-platform",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%99%d7%99%d7%a9%d7%9d%d7%aa-sap-%d7%91%d7%9b%d7%99%d7%a8%d7%94-pscd",
@@ -4322,6 +4355,7 @@
   "Nvidia:893396754730",
   "Nvidia:893396778493",
   "Nvidia:893396856232",
+  "Nvidia:893396868932",
   "Nvidia:893396877858",
   "Nvidia:893396961728",
   "Nvidia:893397008492",
@@ -5035,54 +5069,12 @@
   "Yael Group:26282"
  ],
  "fails": {
-  "Red Hat": 579,
-  "PTC": 29,
-  "Intel": 1,
-  "Marvell": 1
+  "Red Hat": 580,
+  "PTC": 30,
+  "Intel": 2,
+  "Infinidat": 1
  },
  "matches": [
-  {
-   "company": "MatX",
-   "title": "Emulation Engineer",
-   "location": "Israel",
-   "url": "https://www.linkedin.com/jobs/view/4455339662/"
-  },
-  {
-   "company": "Reshet 13 Media Group",
-   "title": "Junior QA",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4500800949/"
-  },
-  {
-   "company": "Compie Technologies",
-   "title": "QA Engineer",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4500802840/"
-  },
-  {
-   "company": "Jobgether",
-   "title": "PHP Developer",
-   "location": "Israel",
-   "url": "https://www.linkedin.com/jobs/view/4499691679/"
-  },
-  {
-   "company": "Motorola Solutions",
-   "title": "Audio DSP Software Engineer",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4476750475/"
-  },
-  {
-   "company": "OptimalNets",
-   "title": "Network Software Engineer",
-   "location": "Modiin-Maccabim-Reut, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4499693282/"
-  },
-  {
-   "company": "Kela Technologies",
-   "title": "Robotics Software Engineer",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4500824159/"
-  },
   {
    "company": "Matrix",
    "title": "\u05d3\u05e8\u05d5\u05e9/\u05d4 \u05d0\u05d9\u05e9/\u05d0\u05e9\u05ea \u05ea\u05e9\u05ea\u05d9\u05d5\u05ea SAP \u05d5\u05d1\u05e7\u05e8\u05ea \u05ea\u05e6\u05d5\u05e8\u05d4",
@@ -6240,6 +6232,48 @@
    "title": "Gas Engineer - Kiryat Gat",
    "location": "Israel, Kiryat-Gat / Israel",
    "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Gas-Engineer---Kiryat-Gat_JR0290244"
+  },
+  {
+   "company": "Yael Korentec Technologies",
+   "title": "Supplier Quality Engineer",
+   "location": "Beer Yaakov, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504562805/"
+  },
+  {
+   "company": "Maof - \u05de\u05e2\u05d5\u05e3",
+   "title": "Electrical & Electronics Testing and Quality Control Technician",
+   "location": "Binyamina - Givat Ada, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504573622/"
+  },
+  {
+   "company": "Elbit Systems Israel",
+   "title": "NPI Engineer",
+   "location": "Karmiel, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4502888105/"
+  },
+  {
+   "company": "Sentrycs | Counter-Drone Solutions Adapting at the Speed of Threats",
+   "title": "Field Specialist",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504576040/"
+  },
+  {
+   "company": "IAI - Israel Aerospace Industries",
+   "title": "\u05de\u05d4\u05e0\u05d3\u05e1/\u05ea \u05e9\u05d9\u05dc\u05d5\u05d1\u05d9\u05dd",
+   "location": "Ashdod, South District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503678238/"
+  },
+  {
+   "company": "L'Or\u00e9al",
+   "title": "\u05de\u05d5\u05d1\u05d9\u05dc.\u05ea \u05ea\u05d4\u05dc\u05d9\u05db\u05d9 \u05ea\u05e4\u05e2\u05d5\u05dc \u05d5\u05e7\u05d9\u05d9\u05de\u05d5\u05ea \u05d1\u05de\u05e8\u05dc\u05d5\"\u05d2",
+   "location": "Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503685058/"
+  },
+  {
+   "company": "Matrix",
+   "title": "\u05d3\u05e8\u05d5\u05e9/\u05d4 \u05d8\u05db\u05e0\u05d0\u05d9/\u05ea PC \u05d5\u05ea\u05e7\u05e9\u05d5\u05e8\u05ea \u05e9\u05d8\u05d7",
+   "location": "Israel",
+   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%98%d7%9b%d7%a0%d7%90%d7%99%d7%aa-pc-%d7%95%d7%aa%d7%a7%d7%a9%d7%95%d7%a8%d7%aa-%d7%a9%d7%98%d7%97/"
   }
  ],
  "subs": [],
@@ -6248,7 +6282,7 @@
   "Red Hat": 1797342445.87123,
   "PTC": 1797829314.5756295,
   "Intel": 1797853611.940489,
-  "Marvell": 1797853695.136212
+  "Infinidat": 1797854553.513959
  },
  "fail_alerted": {
   "Red Hat": 1797742042.5692647,
