@@ -3668,6 +3668,7 @@
   "LinkedIn:4504813137",
   "LinkedIn:4504826079",
   "LinkedIn:4504830494",
+  "LinkedIn:4504869231",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -5108,17 +5109,12 @@
   "Yael Group:26282"
  ],
  "fails": {
-  "Red Hat": 612,
-  "PTC": 62,
-  "Marvell": 4
+  "Red Hat": 613,
+  "PTC": 63,
+  "Marvell": 5,
+  "Intel": 1
  },
  "matches": [
-  {
-   "company": "Qualcomm",
-   "title": "FY27 Intern - Firmware Engineering Intern, 5G/6G Modem - Hod HaSharon",
-   "location": "Hod HaSharon, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4499707746/"
-  },
   {
    "company": "Crossing Hurdles",
    "title": "Linguist (Russian) | $180/hr | Remote",
@@ -6312,6 +6308,12 @@
    "title": "Sr Software Engineer",
    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4504830494/"
+  },
+  {
+   "company": "Overwolf",
+   "title": "QA & Automation Specialist",
+   "location": "Ramat Gan, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504869231/"
   }
  ],
  "subs": [],
@@ -6319,7 +6321,8 @@
  "fail_since": {
   "Red Hat": 1797342445.87123,
   "PTC": 1797829314.5756295,
-  "Marvell": 1797879868.172937
+  "Marvell": 1797879868.172937,
+  "Intel": 1797883349.9574351
  },
  "fail_alerted": {
   "Red Hat": 1797871673.1843226,
