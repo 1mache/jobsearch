@@ -2227,6 +2227,7 @@
   "LinkedIn:4494513832",
   "LinkedIn:4494521437",
   "LinkedIn:4494524808",
+  "LinkedIn:4494529162",
   "LinkedIn:4494529523",
   "LinkedIn:4494530578",
   "LinkedIn:4494534132",
@@ -3474,6 +3475,8 @@
   "LinkedIn:4502871096",
   "LinkedIn:4502878144",
   "LinkedIn:4502884326",
+  "LinkedIn:4502887496",
+  "LinkedIn:4502887558",
   "LinkedIn:4502888105",
   "LinkedIn:4502888674",
   "LinkedIn:4502898032",
@@ -3494,6 +3497,7 @@
   "LinkedIn:4503093830",
   "LinkedIn:4503096117",
   "LinkedIn:4503098040",
+  "LinkedIn:4503111245",
   "LinkedIn:4503205779",
   "LinkedIn:4503212606",
   "LinkedIn:4503214217",
@@ -3556,6 +3560,7 @@
   "LinkedIn:4503664702",
   "LinkedIn:4503664711",
   "LinkedIn:4503668421",
+  "LinkedIn:4503672823",
   "LinkedIn:4503674213",
   "LinkedIn:4503674519",
   "LinkedIn:4503678059",
@@ -3652,9 +3657,11 @@
   "LinkedIn:4504580433",
   "LinkedIn:4504581982",
   "LinkedIn:4504582059",
+  "LinkedIn:4504583351",
   "LinkedIn:4504588120",
   "LinkedIn:4504597545",
   "LinkedIn:4504598461",
+  "LinkedIn:4504808331",
   "LinkedIn:4504809920",
   "LinkedIn:4504813137",
   "LinkedIn:4504826079",
@@ -5094,24 +5101,11 @@
   "Yael Group:26282"
  ],
  "fails": {
-  "Red Hat": 599,
-  "PTC": 49,
-  "Infinidat": 1,
-  "Yael Group": 1
+  "Red Hat": 600,
+  "PTC": 50,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "KLA",
-   "title": "Final Integration Engineer",
-   "location": "Migdal HaEmeq, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4483055813/"
-  },
-  {
-   "company": "Alignerr",
-   "title": "Software Engineer (AI Training)",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4501304249/"
-  },
   {
    "company": "\u05d9\u05e6\u05d7\u05e7 \u05d9\u05e9\u05e8",
    "title": "\u05de\u05d4\u05e0\u05d3\u05e1 \u05de\u05db\u05d5\u05e0\u05d5\u05ea/\u05de\u05d4\u05e0\u05d3\u05e1 \u05d4\u05e0\u05d3\u05e1\u05ea \u05ea\u05e2\u05e9\u05d9\u05d9\u05d4 \u05d5\u05e0\u05d9\u05d4\u05d5\u05dc",
@@ -6299,6 +6293,18 @@
    "title": "Embedded Software Engineer, SRD Annapurna Labs",
    "location": "Haifa, Haifa District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4504518922/"
+  },
+  {
+   "company": "MKS Inc.",
+   "title": "Quality Engineer - \u05de\u05d5\u05d1\u05d9\u05dc/\u05ea \u05d0\u05d9\u05db\u05d5\u05ea \u05e7\u05d1\u05dc\u05e0\u05d9 \u05de\u05e9\u05e0\u05d4",
+   "location": "Karmiel, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503111245/"
+  },
+  {
+   "company": "SQLink Group",
+   "title": "Supplier Quality Engineer",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4502887558/"
   }
  ],
  "subs": [],
@@ -6306,8 +6312,7 @@
  "fail_since": {
   "Red Hat": 1797342445.87123,
   "PTC": 1797829314.5756295,
-  "Infinidat": 1797871660.1381798,
-  "Yael Group": 1797871674.1124065
+  "Marvell": 1797872710.503892
  },
  "fail_alerted": {
   "Red Hat": 1797871673.1843226,
