@@ -472,6 +472,7 @@
   "LinkedIn:4395487172",
   "LinkedIn:4395489214",
   "LinkedIn:4395490122",
+  "LinkedIn:4395490401",
   "LinkedIn:4395491108",
   "LinkedIn:4395921029",
   "LinkedIn:4399721956",
@@ -3665,6 +3666,7 @@
   "LinkedIn:4504809920",
   "LinkedIn:4504813137",
   "LinkedIn:4504826079",
+  "LinkedIn:4504830494",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -5101,18 +5103,12 @@
   "Yael Group:26282"
  ],
  "fails": {
-  "Red Hat": 601,
-  "PTC": 51,
-  "Marvell": 2,
-  "Intel": 1
+  "Red Hat": 602,
+  "PTC": 52,
+  "Intel": 2,
+  "Yael Group": 1
  },
  "matches": [
-  {
-   "company": "\u05d9\u05e6\u05d7\u05e7 \u05d9\u05e9\u05e8",
-   "title": "\u05de\u05d4\u05e0\u05d3\u05e1 \u05de\u05db\u05d5\u05e0\u05d5\u05ea/\u05de\u05d4\u05e0\u05d3\u05e1 \u05d4\u05e0\u05d3\u05e1\u05ea \u05ea\u05e2\u05e9\u05d9\u05d9\u05d4 \u05d5\u05e0\u05d9\u05d4\u05d5\u05dc",
-   "location": "Israel",
-   "url": "https://www.linkedin.com/jobs/view/4498707557/"
-  },
   {
    "company": "Qualcomm",
    "title": "FY27 Intern - Firmware Engineering Intern, 5G/6G Modem - Hod HaSharon",
@@ -6306,6 +6302,12 @@
    "title": "Supplier Quality Engineer",
    "location": "Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4502887558/"
+  },
+  {
+   "company": "Illumina",
+   "title": "Sr Software Engineer",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504830494/"
   }
  ],
  "subs": [],
@@ -6313,8 +6315,8 @@
  "fail_since": {
   "Red Hat": 1797342445.87123,
   "PTC": 1797829314.5756295,
-  "Marvell": 1797872710.503892,
-  "Intel": 1797872941.6388283
+  "Intel": 1797872941.6388283,
+  "Yael Group": 1797873573.1545742
  },
  "fail_alerted": {
   "Red Hat": 1797871673.1843226,
