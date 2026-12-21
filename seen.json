@@ -3446,6 +3446,7 @@
   "LinkedIn:4502827264",
   "LinkedIn:4502827327",
   "LinkedIn:4502828060",
+  "LinkedIn:4502828271",
   "LinkedIn:4502830211",
   "LinkedIn:4502830416",
   "LinkedIn:4502832463",
@@ -3453,6 +3454,7 @@
   "LinkedIn:4502835069",
   "LinkedIn:4502838025",
   "LinkedIn:4502839165",
+  "LinkedIn:4502842087",
   "LinkedIn:4502842109",
   "LinkedIn:4502848865",
   "LinkedIn:4502848871",
@@ -3460,6 +3462,7 @@
   "LinkedIn:4502862211",
   "LinkedIn:4502864316",
   "LinkedIn:4502864325",
+  "LinkedIn:4502866962",
   "LinkedIn:4502868017",
   "LinkedIn:4502868251",
   "LinkedIn:4502868362",
@@ -3469,6 +3472,7 @@
   "LinkedIn:4502878144",
   "LinkedIn:4502884326",
   "LinkedIn:4502888105",
+  "LinkedIn:4502888674",
   "LinkedIn:4502911893",
   "LinkedIn:4502915949",
   "LinkedIn:4502921953",
@@ -3528,6 +3532,7 @@
   "LinkedIn:4503499481",
   "LinkedIn:4503600538",
   "LinkedIn:4503600582",
+  "LinkedIn:4503600758",
   "LinkedIn:4503604385",
   "LinkedIn:4503604506",
   "LinkedIn:4503604547",
@@ -3544,10 +3549,12 @@
   "LinkedIn:4503661899",
   "LinkedIn:4503662096",
   "LinkedIn:4503663797",
+  "LinkedIn:4503664702",
   "LinkedIn:4503664711",
   "LinkedIn:4503668421",
   "LinkedIn:4503674213",
   "LinkedIn:4503674519",
+  "LinkedIn:4503678059",
   "LinkedIn:4503678238",
   "LinkedIn:4503685058",
   "LinkedIn:4503700389",
@@ -3573,6 +3580,8 @@
   "LinkedIn:4503955105",
   "LinkedIn:4503977087",
   "LinkedIn:4503980304",
+  "LinkedIn:4504003030",
+  "LinkedIn:4504016198",
   "LinkedIn:4504158750",
   "LinkedIn:4504168233",
   "LinkedIn:4504169195",
@@ -3611,6 +3620,7 @@
   "LinkedIn:4504516203",
   "LinkedIn:4504516215",
   "LinkedIn:4504518040",
+  "LinkedIn:4504518922",
   "LinkedIn:4504520026",
   "LinkedIn:4504520086",
   "LinkedIn:4504520266",
@@ -3639,6 +3649,7 @@
   "LinkedIn:4504582059",
   "LinkedIn:4504588120",
   "LinkedIn:4504597545",
+  "LinkedIn:4504813137",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -5073,24 +5084,12 @@
   "Yael Group:26282"
  ],
  "fails": {
-  "Red Hat": 588,
-  "PTC": 38,
-  "Intel": 2,
-  "Marvell": 1
+  "Red Hat": 589,
+  "PTC": 39,
+  "Intel": 3,
+  "Marvell": 2
  },
  "matches": [
-  {
-   "company": "Applied Materials - Israel",
-   "title": "Supplier quality engineer",
-   "location": "Rehovot, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4498778209/"
-  },
-  {
-   "company": "Arm",
-   "title": "GPU Software Engineering Intern \u2013 Product Integration",
-   "location": "Raanana, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4499687220/"
-  },
   {
    "company": "KLA",
    "title": "Final Integration Engineer",
@@ -6278,6 +6277,18 @@
    "title": "AI engineer intern",
    "location": "Petah-Tikva / Israel",
    "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Petah-Tikva/AI-engineer-intern_2605266"
+  },
+  {
+   "company": "Huskeys",
+   "title": "Software Engineer",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4502828271/"
+  },
+  {
+   "company": "Annapurna Labs",
+   "title": "Embedded Software Engineer, SRD Annapurna Labs",
+   "location": "Haifa, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504518922/"
   }
  ],
  "subs": [],
