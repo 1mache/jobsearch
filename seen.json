@@ -3500,6 +3500,9 @@
   "LinkedIn:4503098040",
   "LinkedIn:4503111245",
   "LinkedIn:4503112644",
+  "LinkedIn:4503116819",
+  "LinkedIn:4503127074",
+  "LinkedIn:4503135136",
   "LinkedIn:4503136129",
   "LinkedIn:4503205779",
   "LinkedIn:4503212606",
@@ -3595,6 +3598,7 @@
   "LinkedIn:4504003030",
   "LinkedIn:4504016198",
   "LinkedIn:4504032658",
+  "LinkedIn:4504034018",
   "LinkedIn:4504158750",
   "LinkedIn:4504168233",
   "LinkedIn:4504169195",
@@ -3666,10 +3670,14 @@
   "LinkedIn:4504598461",
   "LinkedIn:4504808331",
   "LinkedIn:4504809920",
+  "LinkedIn:4504812114",
   "LinkedIn:4504813137",
+  "LinkedIn:4504824863",
   "LinkedIn:4504826079",
   "LinkedIn:4504830494",
+  "LinkedIn:4504830547",
   "LinkedIn:4504869231",
+  "LinkedIn:4505106260",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -5111,16 +5119,10 @@
   "Yael Group:26282"
  ],
  "fails": {
-  "Red Hat": 627,
-  "PTC": 77
+  "Red Hat": 628,
+  "PTC": 78
  },
  "matches": [
-  {
-   "company": "Crossing Hurdles",
-   "title": "Linguist (Russian) | $180/hr | Remote",
-   "location": "Israel",
-   "url": "https://www.linkedin.com/jobs/view/4483879179/"
-  },
   {
    "company": "Alignerr",
    "title": "Back End Developer (AI Infrastructure)",
@@ -6314,6 +6316,12 @@
    "title": "QA & Automation Specialist",
    "location": "Ramat Gan, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4504869231/"
+  },
+  {
+   "company": "Yael Group",
+   "title": "AI Agent Developer(25922)",
+   "location": "Rishon LeZion, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503127074/"
   }
  ],
  "subs": [],
