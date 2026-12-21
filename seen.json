@@ -3703,6 +3703,7 @@
   "Matrix:%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%a4%d7%99%d7%a0%d7%a0%d7%a1%d7%99-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%a8%d7%90%d7%a9%d7%aa-%d7%a6%d7%95%d7%95%d7%aa-ai-%d7%95",
   "Matrix:%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%a4%d7%99%d7%a0%d7%a0%d7%a1%d7%99-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-dba",
   "Matrix:%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%a4%d7%99%d7%a0%d7%a0%d7%a1%d7%99-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-infrastructure-engineer",
+  "Matrix:%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%a4%d7%99%d7%a0%d7%a0%d7%a1%d7%99-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-it-risk-management",
   "Matrix:%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%a4%d7%99%d7%a0%d7%a0%d7%a1%d7%99-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-mf-developer",
   "Matrix:%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%a4%d7%99%d7%a0%d7%a0%d7%a1%d7%99-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-mf-system-programmer",
   "Matrix:%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%a4%d7%99%d7%a0%d7%a0%d7%a1%d7%99-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-program-manager",
@@ -5019,15 +5020,13 @@
   "Yael Group:26252",
   "Yael Group:26254",
   "Yael Group:26274",
-  "Yael Group:26277"
+  "Yael Group:26277",
+  "Yael Group:26282"
  ],
  "fails": {
-  "Red Hat": 568,
-  "PTC": 18,
-  "Intel": 3,
-  "Infinidat": 2,
-  "Yael Group": 1,
-  "Marvell": 1
+  "Red Hat": 569,
+  "PTC": 19,
+  "Intel": 4
  },
  "matches": [
   {
@@ -6236,10 +6235,7 @@
  "fail_since": {
   "Red Hat": 1797342445.87123,
   "PTC": 1797829314.5756295,
-  "Intel": 1797841930.2791324,
-  "Infinidat": 1797842824.3190415,
-  "Yael Group": 1797843765.299037,
-  "Marvell": 1797843810.6042984
+  "Intel": 1797841930.2791324
  },
  "fail_alerted": {
   "Red Hat": 1797742042.5692647,
