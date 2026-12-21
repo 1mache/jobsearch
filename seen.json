@@ -395,6 +395,8 @@
   "Intel:JR0290071",
   "Intel:JR0290156",
   "Intel:JR0290157",
+  "Intel:JR0290238",
+  "Intel:JR0290244",
   "Intel:JR0290256",
   "LinkedIn:3948705957",
   "LinkedIn:3951420920",
@@ -5031,16 +5033,12 @@
   "Yael Group:26282"
  ],
  "fails": {
-  "Red Hat": 577,
-  "PTC": 27
+  "Red Hat": 578,
+  "PTC": 28,
+  "Infinidat": 1,
+  "Yael Group": 1
  },
  "matches": [
-  {
-   "company": "Airobotics",
-   "title": "UAV Integrator",
-   "location": "Petah Tikva, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4499346984/"
-  },
   {
    "company": "MatX",
    "title": "Emulation Engineer",
@@ -6234,13 +6232,21 @@
    "title": "QA Engineer \u2013 Web & Mobile (5516)",
    "location": "Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4504572670/"
+  },
+  {
+   "company": "Intel",
+   "title": "Gas Engineer - Kiryat Gat",
+   "location": "Israel, Kiryat-Gat / Israel",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Gas-Engineer---Kiryat-Gat_JR0290244"
   }
  ],
  "subs": [],
  "tg_offset": 188715559,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "PTC": 1797829314.5756295
+  "PTC": 1797829314.5756295,
+  "Infinidat": 1797852732.4543245,
+  "Yael Group": 1797852796.3903708
  },
  "fail_alerted": {
   "Red Hat": 1797742042.5692647,
