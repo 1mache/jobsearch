@@ -4312,6 +4312,7 @@
   "NICE:5080244101",
   "NICE:5082170101",
   "NICE:5082190101",
+  "NICE:5082228101",
   "NICE:5082652101",
   "NICE:5082917101",
   "NICE:5083185101",
@@ -5109,10 +5110,10 @@
   "Yael Group:26282"
  ],
  "fails": {
-  "Red Hat": 613,
-  "PTC": 63,
-  "Marvell": 5,
-  "Intel": 1
+  "Red Hat": 614,
+  "PTC": 64,
+  "Marvell": 6,
+  "Intel": 2
  },
  "matches": [
   {
