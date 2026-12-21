@@ -4996,8 +4996,7 @@
   "Yael Group:26277"
  ],
  "fails": {
-  "Red Hat": 535,
-  "Intel": 2
+  "Red Hat": 536
  },
  "matches": [
   {
@@ -6204,8 +6203,7 @@
  "subs": [],
  "tg_offset": 188715559,
  "fail_since": {
-  "Red Hat": 1797342445.87123,
-  "Intel": 1797814951.6102839
+  "Red Hat": 1797342445.87123
  },
  "fail_alerted": {
   "Red Hat": 1797742042.5692647
