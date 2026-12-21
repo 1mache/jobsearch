@@ -318,6 +318,7 @@
   "Elbit Systems:21320",
   "Elbit Systems:21323",
   "Elbit Systems:21332",
+  "Elbit Systems:21334",
   "Infinidat:17.476",
   "Infinidat:17.D69",
   "Infinidat:32.D60",
@@ -4819,6 +4820,7 @@
   "Palo Alto Networks:104722166832",
   "Palo Alto Networks:104722168784",
   "Palo Alto Networks:104844106208",
+  "Palo Alto Networks:104886168400",
   "Palo Alto Networks:96174867392",
   "Palo Alto Networks:96174868064",
   "Palo Alto Networks:96174876144",
@@ -5085,10 +5087,10 @@
   "Yael Group:26282"
  ],
  "fails": {
-  "Red Hat": 590,
-  "PTC": 40,
-  "Intel": 4,
-  "Infinidat": 1
+  "Red Hat": 591,
+  "PTC": 41,
+  "Intel": 5,
+  "Marvell": 1
  },
  "matches": [
   {
@@ -6298,7 +6300,7 @@
   "Red Hat": 1797342445.87123,
   "PTC": 1797829314.5756295,
   "Intel": 1797860832.0527918,
-  "Infinidat": 1797863540.6026635
+  "Marvell": 1797864507.65117
  },
  "fail_alerted": {
   "Red Hat": 1797742042.5692647,
