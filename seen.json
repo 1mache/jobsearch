@@ -3469,12 +3469,14 @@
   "LinkedIn:4502868251",
   "LinkedIn:4502868362",
   "LinkedIn:4502868753",
+  "LinkedIn:4502870647",
   "LinkedIn:4502870858",
   "LinkedIn:4502871096",
   "LinkedIn:4502878144",
   "LinkedIn:4502884326",
   "LinkedIn:4502888105",
   "LinkedIn:4502888674",
+  "LinkedIn:4502898032",
   "LinkedIn:4502911893",
   "LinkedIn:4502915949",
   "LinkedIn:4502921953",
@@ -3584,6 +3586,7 @@
   "LinkedIn:4503980304",
   "LinkedIn:4504003030",
   "LinkedIn:4504016198",
+  "LinkedIn:4504032658",
   "LinkedIn:4504158750",
   "LinkedIn:4504168233",
   "LinkedIn:4504169195",
@@ -3651,7 +3654,10 @@
   "LinkedIn:4504582059",
   "LinkedIn:4504588120",
   "LinkedIn:4504597545",
+  "LinkedIn:4504598461",
+  "LinkedIn:4504809920",
   "LinkedIn:4504813137",
+  "LinkedIn:4504826079",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -5088,11 +5094,10 @@
   "Yael Group:26282"
  ],
  "fails": {
-  "Red Hat": 598,
-  "PTC": 48,
-  "Marvell": 8,
-  "Intel": 3,
-  "LinkedIn": 1
+  "Red Hat": 599,
+  "PTC": 49,
+  "Infinidat": 1,
+  "Yael Group": 1
  },
  "matches": [
   {
@@ -6301,12 +6306,11 @@
  "fail_since": {
   "Red Hat": 1797342445.87123,
   "PTC": 1797829314.5756295,
-  "Marvell": 1797864507.65117,
-  "Intel": 1797868950.8764923,
-  "LinkedIn": 1797870793.9347525
+  "Infinidat": 1797871660.1381798,
+  "Yael Group": 1797871674.1124065
  },
  "fail_alerted": {
-  "Red Hat": 1797742042.5692647,
+  "Red Hat": 1797871673.1843226,
   "PTC": 1797836533.2408926
  }
 }
