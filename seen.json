@@ -3452,6 +3452,7 @@
   "LinkedIn:4502848865",
   "LinkedIn:4502848871",
   "LinkedIn:4502862211",
+  "LinkedIn:4502864316",
   "LinkedIn:4502864325",
   "LinkedIn:4502868017",
   "LinkedIn:4502911893",
@@ -3598,6 +3599,7 @@
   "LinkedIn:4504538338",
   "LinkedIn:4504540038",
   "LinkedIn:4504561653",
+  "LinkedIn:4504572670",
   "LinkedIn:4504577261",
   "Marvell:2603477",
   "Marvell:2604465",
@@ -5024,16 +5026,12 @@
   "Yael Group:26282"
  ],
  "fails": {
-  "Red Hat": 570,
-  "PTC": 20
+  "Red Hat": 571,
+  "PTC": 21,
+  "Yael Group": 1,
+  "DOU": 1
  },
  "matches": [
-  {
-   "company": "Marvell Technology",
-   "title": "Design Verification- Intern",
-   "location": "Petah Tikva, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4482200919/"
-  },
   {
    "company": "Airobotics",
    "title": "UAV Integrator",
@@ -6227,13 +6225,21 @@
    "title": "NPI Engineer",
    "location": "North, Israel",
    "url": "https://elbitsystemscareer.com/jobs/?keyword=6990"
+  },
+  {
+   "company": "INGIMA",
+   "title": "QA Engineer \u2013 Web & Mobile (5516)",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504572670/"
   }
  ],
  "subs": [],
  "tg_offset": 188715559,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "PTC": 1797829314.5756295
+  "PTC": 1797829314.5756295,
+  "Yael Group": 1797846431.3359206,
+  "DOU": 1797846458.511488
  },
  "fail_alerted": {
   "Red Hat": 1797742042.5692647,
