@@ -1416,6 +1416,7 @@
   "LinkedIn:4487132813",
   "LinkedIn:4487135948",
   "LinkedIn:4487138527",
+  "LinkedIn:4487141649",
   "LinkedIn:4487143414",
   "LinkedIn:4487144406",
   "LinkedIn:4487145285",
@@ -3589,7 +3590,13 @@
   "LinkedIn:4503502297",
   "LinkedIn:4503506153",
   "LinkedIn:4503506239",
+  "LinkedIn:4503506696",
+  "LinkedIn:4503508669",
+  "LinkedIn:4503508670",
   "LinkedIn:4503512129",
+  "LinkedIn:4503512208",
+  "LinkedIn:4503518349",
+  "LinkedIn:4503525080",
   "LinkedIn:4503600538",
   "LinkedIn:4503600582",
   "LinkedIn:4503600758",
@@ -5250,23 +5257,13 @@
   "Yael Group:26304"
  ],
  "fails": {
-  "Red Hat": 695,
-  "PTC": 6,
-  "Marvell": 1
+  "Red Hat": 696,
+  "PTC": 7,
+  "Infinidat": 1,
+  "Intel": 1,
+  "Yael Group": 1
  },
  "matches": [
-  {
-   "company": "Regulus",
-   "title": "Junior / Mid-level Software Engineer (Flutter / Rust)",
-   "location": "Haifa, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4501767454/"
-  },
-  {
-   "company": "Human Mission",
-   "title": "Software Engineer",
-   "location": "Haifa, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4501753932/"
-  },
   {
    "company": "comblack",
    "title": "Salesforce Developer",
@@ -6468,6 +6465,20 @@
    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4503107513/",
    "student": false
+  },
+  {
+   "company": "KAMADA",
+   "title": "QA Pharmacist",
+   "location": "Beit Kama, South District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503512208/",
+   "student": false
+  },
+  {
+   "company": "MKS Inc.",
+   "title": "Software Engineer student",
+   "location": "Jerusalem District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4487141649/",
+   "student": true
   }
  ],
  "subs": [],
@@ -6478,7 +6489,9 @@
  "fail_since": {
   "Red Hat": 1797342445.87123,
   "PTC": 1797950782.9573717,
-  "Marvell": 1797956339.4475384
+  "Infinidat": 1797957129.6666205,
+  "Intel": 1797957159.823849,
+  "Yael Group": 1797957190.8929293
  },
  "fail_alerted": {
   "Red Hat": 1797871673.1843226
