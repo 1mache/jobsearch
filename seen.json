@@ -3645,6 +3645,7 @@
   "LinkedIn:4504523007",
   "LinkedIn:4504523787",
   "LinkedIn:4504527558",
+  "LinkedIn:4504531018",
   "LinkedIn:4504535248",
   "LinkedIn:4504538338",
   "LinkedIn:4504539112",
@@ -5119,19 +5120,13 @@
   "Yael Group:26282"
  ],
  "fails": {
-  "Red Hat": 632,
-  "PTC": 82,
-  "Marvell": 4,
-  "Infinidat": 1,
-  "Yael Group": 1
+  "Red Hat": 633,
+  "PTC": 83,
+  "Marvell": 5,
+  "Infinidat": 2,
+  "Yael Group": 2
  },
  "matches": [
-  {
-   "company": "Alignerr",
-   "title": "Back End Developer (AI Infrastructure)",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4501097441/"
-  },
   {
    "company": "Mobileye",
    "title": "Experienced Verification Engineer",
@@ -6325,6 +6320,12 @@
    "title": "AI Agent Developer(25922)",
    "location": "Rishon LeZion, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4503127074/"
+  },
+  {
+   "company": "Vistral",
+   "title": "AI QA Engineer",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504531018/"
   }
  ],
  "subs": [],
