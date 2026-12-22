@@ -4940,6 +4940,7 @@
   "Palo Alto Networks:104893812512",
   "Palo Alto Networks:104893812528",
   "Palo Alto Networks:104927051504",
+  "Palo Alto Networks:104927365520",
   "Palo Alto Networks:96174867392",
   "Palo Alto Networks:96174868064",
   "Palo Alto Networks:96174876144",
@@ -5204,13 +5205,17 @@
   "Yael Group:26274",
   "Yael Group:26277",
   "Yael Group:26282",
-  "Yael Group:26293"
+  "Yael Group:26293",
+  "Yael Group:26301",
+  "Yael Group:26302",
+  "Yael Group:26303",
+  "Yael Group:26304"
  ],
  "fails": {
-  "Red Hat": 690,
-  "Intel": 5,
-  "PTC": 1,
-  "Marvell": 1
+  "Red Hat": 691,
+  "Intel": 6,
+  "PTC": 2,
+  "Marvell": 2
  },
  "matches": [
   {
