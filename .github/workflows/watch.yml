@@ -26,8 +26,9 @@ jobs:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       - name: save seen jobs
+        if: ${{ !cancelled() }}   # also after a failed run, so jobs already sent aren't sent again
         run: |
           git config user.name "job-watcher"
           git config user.email "job-watcher@users.noreply.github.com"
           git add seen.json today.json
-          git diff --cached --quiet || (git commit -m "Update seen jobs" && git push)
+          git diff --cached --quiet || (git commit -m "Update seen jobs" && git pull --rebase && git push)

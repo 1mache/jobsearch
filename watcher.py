@@ -11,10 +11,12 @@ State (seen jobs, failure counts, recent matches, subscribers, per-chat settings
 Each chat toggles its own feed by sending "student" (default off) or "junior" (default on).
 Site failure alerts go only to the owner (TELEGRAM_CHAT_ID), who toggles them by sending "admin" (default on).
 today.json holds every job sent to the owner today (Israel date) with its full description, for an agent to review;
-the first run of each new day wipes it.
+the first run of each new day wipes it. Its "other_jobs" are today's jobs the owner didn't want (e.g. student jobs);
+together they are what a new subscriber gets as a catch-up.
 """
 import email.utils
 import html
+import io
 import json
 import os
 import re
@@ -405,18 +407,30 @@ def load_env():
 
 
 def telegram(msg, chat=None):
-    """Send to `chat` (default: owner). Owner errors exit loudly; subscriber errors raise for the caller."""
+    """Send to `chat` (default: owner). Network errors, rate limits and Telegram outages are retried twice.
+    A message Telegram rejects exits loudly for the owner and raises for subscribers."""
     token, owner = os.environ["TELEGRAM_TOKEN"], os.environ["TELEGRAM_CHAT_ID"]
     chat = str(chat or owner)
     for i in range(0, len(msg), 4000):  # Telegram caps messages at 4096 chars
         data = urllib.parse.urlencode({"chat_id": chat, "text": msg[i:i + 4000],
                                        "disable_web_page_preview": "true"}).encode()
-        try:
-            urllib.request.urlopen(f"https://api.telegram.org/bot{token}/sendMessage", data, timeout=30).read()
-        except urllib.error.HTTPError as e:  # Telegram explains itself, e.g. "Unauthorized", "chat not found"
-            if chat != owner:
-                raise
-            sys.exit(f"Telegram rejected the message ({e.code}): {e.read().decode('utf-8', 'replace')}")
+        for attempt in range(3):
+            try:
+                urllib.request.urlopen(f"https://api.telegram.org/bot{token}/sendMessage", data, timeout=30).read()
+                break
+            except urllib.error.HTTPError as e:  # Telegram explains itself, e.g. "Unauthorized", "chat not found"
+                why = e.read().decode("utf-8", "replace")
+                if (e.code == 429 or e.code >= 500) and attempt < 2:
+                    wait = re.search(r'"retry_after":\s*(\d+)', why)
+                    time.sleep(min(int(wait[1]) if wait else 5, 60))
+                    continue
+                if chat != owner:
+                    raise
+                sys.exit(f"Telegram rejected the message ({e.code}): {why}")
+            except OSError:  # connection reset, timeout, DNS
+                if attempt == 2:
+                    raise
+                time.sleep(5)
 
 
 def wants(chat, j, state):
@@ -441,9 +455,9 @@ def broadcast(j, state):
             continue
         try:
             telegram(msg, c)
-        except urllib.error.HTTPError as e:
-            print(f"Subscriber {c} failed ({e.code})")
-            if e.code in (400, 403):  # blocked the bot / deleted account
+        except OSError as e:  # HTTPError included
+            print(f"Subscriber {c} failed ({e!r})")
+            if getattr(e, "code", None) in (400, 403):  # blocked the bot / deleted account
                 unsubscribe(c, state)
 
 
@@ -455,6 +469,18 @@ def alert_text(j):
     src = f"🔗 via {j['via']}" if j.get("via") else "🏢 via company careers site"
     posted = f"\n🗓 Posted: {j['posted']}" if j.get("posted") else ""
     return f"{alert}{flag}{kind} {j['company']}: {j['title']}\n📍 {j['location']}\n{src}\n{j['url']}{posted}"
+
+
+def catch_up(chat, jobs):
+    """Send `jobs` as one digest, split between jobs when it would pass Telegram's message limit."""
+    msgs = [f"📅 Today's jobs so far ({len(jobs)}):"]
+    for t in map(alert_text, jobs):
+        if len(msgs[-1]) + len(t) > 3800:
+            msgs.append(t)
+        else:
+            msgs[-1] += "\n\n" + t
+    for msg in msgs if jobs else []:
+        telegram(msg, chat)
 
 
 def sites_report(state, cfg, admin):
@@ -501,8 +527,10 @@ def admin_text(state):
 def answer_commands(state, cfg):
     """Handle messages sent since the last run (replies arrive with the next scheduled run).
     Anyone who messages the bot subscribes to job alerts; /stop unsubscribes.
-    The words student / junior (any case and whitespace) toggle that chat's feed; admin works for the owner only."""
+    The words student / junior (any case and whitespace) toggle that chat's feed; admin works for the owner only.
+    New subscribers also get today's jobs so far, and turning student on sends today's student jobs."""
     token, owner = os.environ["TELEGRAM_TOKEN"], os.environ["TELEGRAM_CHAT_ID"]
+    behind = {}  # chat -> True: owed all of today's jobs, False: only the student ones
     q = urllib.parse.urlencode({"offset": state["tg_offset"], "timeout": 0})
     for u in json.loads(http(f"https://api.telegram.org/bot{token}/getUpdates?{q}"))["result"]:
         state["tg_offset"] = u["update_id"] + 1
@@ -515,15 +543,19 @@ def answer_commands(state, cfg):
         word = "".join(words).lower()  # whole message, whitespace ignored
         if chat != owner and cmd == "/stop":
             unsubscribe(chat, state)
+            behind.pop(chat, None)
             answer = "Unsubscribed. Send any message to subscribe again."
         else:
             new = chat != owner and chat not in state["subs"]
             if new:
                 state["subs"].append(chat)
+                behind[chat] = True
                 who = m.get("from", {})
                 telegram(f"👤 New subscriber: {who.get('first_name', '')} @{who.get('username', '-')} ({chat})")
             if word in ("student", "junior"):
                 toggle(chat, state["student_on" if word == "student" else "junior_off"])
+                if word == "student":
+                    behind.setdefault(chat, False)
                 answer = ("Subscribed.\n" if new else "") + settings_text(chat, state)
             elif new:
                 answer = (f"Subscribed: you'll get new junior jobs (no experience needed) in Israel as they appear.\n"
@@ -540,8 +572,15 @@ def answer_commands(state, cfg):
                 answer = f"Commands:\n{HELP}\n{extra}\n{WAIT}"
         try:
             telegram(answer, chat)
-        except urllib.error.HTTPError as e:  # one broken chat shouldn't stall everyone else's replies
-            print(f"Reply to {chat} failed ({e.code})")
+        except OSError as e:  # one broken chat shouldn't stall everyone else's replies
+            print(f"Reply to {chat} failed ({e!r})")
+    daily = json.loads(DAILY.read_text(encoding="utf-8")) if behind and DAILY.exists() else {}
+    for chat, everything in behind.items():  # after all messages, so "/start" then "student" gives one digest
+        jobs = daily.get("jobs", []) + daily.get("other_jobs", [])
+        try:
+            catch_up(chat, [j for j in jobs if wants(chat, j, state) and (everything or j.get("student"))])
+        except OSError as e:
+            print(f"Catch-up for {chat} failed ({e!r})")
 
 
 # --- main ---
@@ -556,16 +595,19 @@ def new_state(saved):
             "tg_offset": 0, "fail_since": {}, "fail_alerted": {}, **saved}
 
 
-def save_daily(sent, path=None, today=None):
+def save_daily(sent, path=None, today=None, other=()):
     """Append the jobs just sent to the owner (with descriptions) to today.json. A file from an earlier Israel date is wiped first,
-    so the first run of each day starts a fresh list. Written every run, even with nothing sent."""
+    so the first run of each day starts a fresh list. Written every run, even with nothing sent.
+    `other`: today's jobs the owner didn't want, kept under "other_jobs" for new subscribers."""
     path = path or DAILY
     today = today or datetime.now(ZoneInfo("Asia/Jerusalem")).strftime("%Y-%m-%d")
     daily = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
     if daily.get("date") != today:
         daily = {"date": today, "jobs": []}
-    daily["jobs"] += [{**{k: j.get(k, "") for k in ("key", "company", "title", "location", "url", "posted", "via")},
-                       "desc": " ".join(j.get("desc", "").split())} for j in sent]
+    for name, jobs in ("jobs", sent), ("other_jobs", other):
+        daily[name] = daily.get(name, []) + [
+            {**{k: j.get(k, "") for k in ("key", "company", "title", "location", "url", "posted", "via")},
+             "student": j.get("student", False), "desc": " ".join(j.get("desc", "").split())} for j in jobs]
     path.write_text(json.dumps(daily, indent=1, ensure_ascii=False), encoding="utf-8")
 
 
@@ -635,20 +677,29 @@ def main():
 
     if dry:
         return
-    if not quiet:
-        for j in sorted(found, key=is_qa):  # R&D first, QA after
+    jobs, error = [] if quiet else sorted(found, key=is_qa), None  # R&D first, QA after
+    for i, j in enumerate(jobs):
+        try:
             broadcast(j, state)
+        except (OSError, SystemExit) as e:  # still save state below, or the next run sends everything again
+            error, unsent, jobs = e, {x["key"] for x in jobs[i:]}, jobs[:i]
+            urls = {x["url"] for x in found if x["key"] in unsent}
+            seen -= unsent  # next run finds and sends these
+            state["matches"] = [m for m in state["matches"] if m["url"] not in urls]
+            break
     owner = os.environ["TELEGRAM_CHAT_ID"]
-    save_daily([] if quiet else [j for j in sorted(found, key=is_qa) if wants(owner, j, state)])
+    save_daily([j for j in jobs if wants(owner, j, state)], other=[j for j in jobs if not wants(owner, j, state)])
     state["seen"] = sorted(seen)  # ponytail: grows forever; prune old keys if seen.json gets too big
     state["matches"] = state["matches"][-200:]
     try:
         answer_commands(state, cfg)
-    except Exception as e:
+    except (Exception, SystemExit) as e:
         print(f"Telegram commands failed: {e!r}")
     STATE.write_text(json.dumps(state, indent=1))
     if quiet:
         print("First run: recorded existing jobs, no messages sent.")
+    if error:
+        sys.exit(f"Telegram sending failed, the rest is retried next run: {error!r}")
 
 
 def selftest():
@@ -708,7 +759,10 @@ def selftest():
     d = json.loads(p.read_text(encoding="utf-8"))
     assert d["date"] == "2026-01-01" and len(d["jobs"]) == 2 and d["jobs"][0]["desc"] == "x y"
     save_daily([], p, "2026-01-02")
-    assert json.loads(p.read_text(encoding="utf-8")) == {"date": "2026-01-02", "jobs": []}
+    assert json.loads(p.read_text(encoding="utf-8")) == {"date": "2026-01-02", "jobs": [], "other_jobs": []}
+    save_daily([a], p, "2026-01-02", [{**a, "title": "Pupil", "student": True}])  # not for the owner: kept apart from "jobs"
+    d = json.loads(p.read_text(encoding="utf-8"))
+    assert len(d["jobs"]) == 1 and [(x["title"], x["student"]) for x in d["other_jobs"]] == [("Pupil", True)]
     # LinkedIn: early stop on an all-seen page, keep partial results on 429, fail on 429 before any job
     global http
     real_http, calls = http, []
@@ -739,8 +793,10 @@ def selftest():
 
 def selftest_chats():
     """Assert-based checks for per-chat toggles and who receives what. Network-free: http and telegram are faked."""
-    global http, telegram
-    real, sent = (http, telegram), []
+    global http, telegram, DAILY
+    import tempfile
+    real, sent = (http, telegram, DAILY), []
+    DAILY = Path(tempfile.mkdtemp()) / "today.json"  # missing at first: no jobs to catch up on
     os.environ.update(TELEGRAM_TOKEN="x", TELEGRAM_CHAT_ID="1")
     state = new_state({"seen": [], "fails": {}, "matches": [], "subs": [], "tg_offset": 0})  # seen.json from before toggles
     cfg = {"site": [{"name": "S", "type": "fake", "page": "p"}]}
@@ -779,6 +835,25 @@ def selftest_chats():
         state["matches"] = [dev, stud, {k: base[k] for k in ("company", "location", "url")} | {"title": "Old"}]
         say("2", "student")
         assert "Pupil" in say("2", "/seen") and "Pupil" not in say("1", "/seen") and "Old" in say("1", "/seen")
+        # today's jobs go to new subscribers, and today's student jobs to whoever turns student on
+        save_daily([dev], other=[stud])
+        titles = lambda c: [t for t in ("Dev", "Pupil") for x, m in sent if x == c and f"C: {t}\n" in m]
+        say("3", "/start")
+        assert titles("3") == ["Dev"] and titles("1") == []
+        say("3", "hi")
+        assert titles("3") == []  # only once
+        say("3", "student")
+        assert titles("3") == ["Pupil"]
+        say("3", "student")
+        assert titles("3") == []
+        say("3", "/stop")
+        say("3", "student")  # first message
+        assert titles("3") == ["Dev", "Pupil"]
+        say("3", "/stop")
+        assert titles("3") == []
+        sent.clear()
+        catch_up("3", [{**dev, "title": f"T{i}", "url": "u" * 300} for i in range(30)])
+        assert len(sent) > 1 and all(len(m) <= 4000 for _, m in sent) and sum(m.count("C: T") for _, m in sent) == 30
         # failures: owner only, and only while admin is on
         def fail():
             raise RuntimeError("429")
@@ -811,8 +886,33 @@ def selftest_chats():
                                                    "categories": {"commitment": "Student", "location": "Israel"}}])
         assert is_student(next(fetch_lever({"name": "L", "company": "l"}, set())))
     finally:
-        http, telegram = real
+        http, telegram, DAILY = real
         FETCHERS.pop("fake", None)
+    # telegram(): a network blip or rate limit is retried, a real rejection isn't
+    real_open, sleep, calls = urllib.request.urlopen, time.sleep, []
+    def flaky(*errors):
+        left = list(errors)
+        calls.clear()
+        def f(*a, **k):
+            calls.append(1)
+            if left:
+                raise left.pop(0)
+            return io.BytesIO(b"{}")
+        urllib.request.urlopen = f
+    err = lambda code: urllib.error.HTTPError("u", code, "x", None, io.BytesIO(b'{"parameters": {"retry_after": 1}}'))
+    time.sleep = lambda s: None
+    try:
+        flaky(urllib.error.URLError("reset"), err(429))
+        telegram("hi")
+        assert len(calls) == 3
+        flaky(err(403))
+        try:
+            telegram("hi", "2")
+            assert False, "403 must raise"
+        except urllib.error.HTTPError:
+            assert len(calls) == 1
+    finally:
+        urllib.request.urlopen, time.sleep = real_open, sleep
 
 
 if __name__ == "__main__":
