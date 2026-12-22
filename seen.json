@@ -5074,6 +5074,7 @@
   "Parallel Wireless:6a2da84e-9d36-4c7f-9713-5492dd72c338",
   "Parallel Wireless:6c60e083-03aa-4aa4-b1c4-5c864bc2732e",
   "Parallel Wireless:6cff4d29-c565-4327-a1bf-5923a95da80a",
+  "Parallel Wireless:72aec0c4-e98e-48d1-b121-c24a468b14ce",
   "Parallel Wireless:73443969-f834-4d5f-bc2f-f85ac6af4dbe",
   "Parallel Wireless:77a3d8f3-8349-447a-bcdc-00826f26b96e",
   "Parallel Wireless:7e92b706-6a78-4cd6-81ae-08876cbdd4cc",
@@ -5279,8 +5280,10 @@
   "Yael Group:26304"
  ],
  "fails": {
-  "Red Hat": 719,
-  "PTC": 4
+  "Red Hat": 720,
+  "Infinidat": 1,
+  "Intel": 1,
+  "Yael Group": 1
  },
  "matches": [
   {
@@ -6510,7 +6513,9 @@
  "tg_offset": 188715559,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "PTC": 1797974186.6786942
+  "Infinidat": 1797977784.229916,
+  "Intel": 1797977814.3137014,
+  "Yael Group": 1797977845.2000954
  },
  "fail_alerted": {
   "Red Hat": 1797871673.1843226
