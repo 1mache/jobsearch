@@ -4798,6 +4798,7 @@
   "PTC:JR113287",
   "PTC:JR113291",
   "PTC:JR113298",
+  "PTC:JR113315",
   "PTC:JR113335",
   "PTC:JR113338",
   "PTC:JR113340",
@@ -5185,10 +5186,8 @@
   "Yael Group:26293"
  ],
  "fails": {
-  "Red Hat": 684,
-  "PTC": 5,
-  "Intel": 5,
-  "Yael Group": 1
+  "Red Hat": 685,
+  "Marvell": 1
  },
  "matches": [
   {
@@ -6396,9 +6395,7 @@
  "tg_offset": 188715559,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "PTC": 1797940919.1769812,
-  "Intel": 1797940950.9588947,
-  "Yael Group": 1797944613.9375296
+  "Marvell": 1797945407.6424732
  },
  "fail_alerted": {
   "Red Hat": 1797871673.1843226
