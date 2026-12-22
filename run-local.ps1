@@ -14,7 +14,7 @@ if ($LASTEXITCODE -ne 0) { Write-Output "git pull failed, skipping run"; Stop-Tr
 
 python watcher.py
 if ($LASTEXITCODE -eq 0) {
-    git add seen.json
+    git add seen.json today.json
     git diff --cached --quiet
     if ($LASTEXITCODE -ne 0) { git commit -q -m "Update seen jobs"; git push -q }
 }

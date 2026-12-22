@@ -8,6 +8,8 @@ Usage:
   python watcher.py --chat-id     print chat ids that messaged the bot (to fill TELEGRAM_CHAT_ID)
 
 State (seen jobs, failure counts, recent matches, subscribers) lives in seen.json.
+today.json holds every job sent today (Israel date) with its full description, for an agent to review;
+the first run of each new day wipes it.
 """
 import email.utils
 import html
@@ -21,10 +23,13 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from collections import Counter
+from datetime import datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).parent
 STATE = ROOT / "seen.json"
+DAILY = ROOT / "today.json"
 UA = {"User-Agent": "jobsearch-watcher/1.0"}
 
 
@@ -460,6 +465,19 @@ def answer_commands(state, cfg):
 
 # --- main ---
 
+def save_daily(sent, path=None, today=None):
+    """Append the jobs just sent (with descriptions) to today.json. A file from an earlier Israel date is wiped first,
+    so the first run of each day starts a fresh list. Written every run, even with nothing sent."""
+    path = path or DAILY
+    today = today or datetime.now(ZoneInfo("Asia/Jerusalem")).strftime("%Y-%m-%d")
+    daily = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    if daily.get("date") != today:
+        daily = {"date": today, "jobs": []}
+    daily["jobs"] += [{**{k: j.get(k, "") for k in ("key", "company", "title", "location", "url", "posted", "via")},
+                       "desc": " ".join(j.get("desc", "").split())} for j in sent]
+    path.write_text(json.dumps(daily, indent=1, ensure_ascii=False), encoding="utf-8")
+
+
 def check_site(site, state, seen, f, dry):
     """Fetch one site, record its new jobs in `seen` and state["matches"], return the new matches.
     `f` is the [filter] table; `dry` suppresses Telegram alerts.
@@ -533,6 +551,7 @@ def main():
     if not quiet:
         for j in sorted(found, key=is_qa):  # R&D first, QA after
             broadcast(alert_text(j), state)
+    save_daily([] if quiet else sorted(found, key=is_qa))
     state["seen"] = sorted(seen)  # ponytail: grows forever; prune old keys if seen.json gets too big
     state["matches"] = state["matches"][-200:]
     try:
@@ -576,6 +595,15 @@ def selftest():
         "Software Engineer", "Algorithm Developer", "QA Engineer", "בודק/ת תוכנה"]
     a = {**j("Dev"), "company": "C", "url": "u"}
     assert alert_text({**a, "posted": "2026-11-13"}).endswith("u\n🗓 Posted: 2026-11-13") and alert_text(a).endswith("u")
+    # today.json: same day appends, new day wipes, nothing sent still rolls the date
+    import tempfile
+    p = Path(tempfile.mkdtemp()) / "today.json"
+    save_daily([{**a, "desc": " x\n y "}], p, "2026-01-01")
+    save_daily([a], p, "2026-01-01")
+    d = json.loads(p.read_text(encoding="utf-8"))
+    assert d["date"] == "2026-01-01" and len(d["jobs"]) == 2 and d["jobs"][0]["desc"] == "x y"
+    save_daily([], p, "2026-01-02")
+    assert json.loads(p.read_text(encoding="utf-8")) == {"date": "2026-01-02", "jobs": []}
     # LinkedIn: early stop on an all-seen page, keep partial results on 429, fail on 429 before any job
     global http
     real_http, calls = http, []
