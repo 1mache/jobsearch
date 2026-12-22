@@ -3597,9 +3597,12 @@
   "LinkedIn:4503508670",
   "LinkedIn:4503512129",
   "LinkedIn:4503512208",
+  "LinkedIn:4503515880",
   "LinkedIn:4503518349",
+  "LinkedIn:4503523866",
   "LinkedIn:4503524477",
   "LinkedIn:4503525080",
+  "LinkedIn:4503537381",
   "LinkedIn:4503542091",
   "LinkedIn:4503544036",
   "LinkedIn:4503600538",
@@ -3700,6 +3703,7 @@
   "LinkedIn:4504455555",
   "LinkedIn:4504456654",
   "LinkedIn:4504485425",
+  "LinkedIn:4504491158",
   "LinkedIn:4504501628",
   "LinkedIn:4504504823",
   "LinkedIn:4504505298",
@@ -3799,6 +3803,7 @@
   "LinkedIn:4505410502",
   "LinkedIn:4505411555",
   "LinkedIn:4505432006",
+  "LinkedIn:4505433926",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -5272,19 +5277,12 @@
   "Yael Group:26304"
  ],
  "fails": {
-  "Red Hat": 710,
-  "PTC": 6,
-  "Marvell": 2,
-  "Infinidat": 1,
-  "Yael Group": 1
+  "Red Hat": 711,
+  "PTC": 7,
+  "Marvell": 3,
+  "Intel": 1
  },
  "matches": [
-  {
-   "company": "Matrix",
-   "title": "\u05de\u05e9\u05e8\u05ea \u05de\u05ea\u05d9\u05d9\u05d2\u05d9\u05dd \u05d1\u05d9\u05d7\u05d9\u05d3\u05d4 \u05de\u05d5\u05d1\u05d9\u05dc\u05d4!",
-   "location": "Israel",
-   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%9e%d7%a9%d7%a8%d7%aa-%d7%9e%d7%aa%d7%99%d7%99%d7%92%d7%99%d7%9d-%d7%91%d7%99%d7%97%d7%99%d7%93%d7%94-%d7%9e%d7%95%d7%91%d7%99%d7%9c%d7%94/"
-  },
   {
    "company": "Dormotech",
    "title": "Quality Assurance Specialist",
@@ -6495,6 +6493,13 @@
    "location": "Raanana, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4503524477/",
    "student": false
+  },
+  {
+   "company": "IAI - Israel Aerospace Industries",
+   "title": "\u05e8\u05d0\u05e9/\u05ea \u05ea\u05d7\u05d5\u05dd \u05d0\u05d1\u05d8\u05d7\u05ea \u05d0\u05d9\u05db\u05d5\u05ea",
+   "location": "Shaar HaGolan, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504491158/",
+   "student": false
   }
  ],
  "subs": [],
@@ -6506,8 +6511,7 @@
   "Red Hat": 1797342445.87123,
   "PTC": 1797964308.5900364,
   "Marvell": 1797968018.8871636,
-  "Infinidat": 1797968802.184876,
-  "Yael Group": 1797968856.1987462
+  "Intel": 1797969752.5958948
  },
  "fail_alerted": {
   "Red Hat": 1797871673.1843226
