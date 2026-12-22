@@ -969,6 +969,7 @@
   "LinkedIn:4471417260",
   "LinkedIn:4471487124",
   "LinkedIn:4471500600",
+  "LinkedIn:4471641203",
   "LinkedIn:4471748181",
   "LinkedIn:4471755027",
   "LinkedIn:4471780247",
@@ -1178,6 +1179,7 @@
   "LinkedIn:4480790517",
   "LinkedIn:4480792458",
   "LinkedIn:4480794354",
+  "LinkedIn:4480909022",
   "LinkedIn:4480913404",
   "LinkedIn:4480933649",
   "LinkedIn:4480966739",
@@ -2260,6 +2262,7 @@
   "LinkedIn:4494612065",
   "LinkedIn:4494613913",
   "LinkedIn:4494616327",
+  "LinkedIn:4494621955",
   "LinkedIn:4494622658",
   "LinkedIn:4494622713",
   "LinkedIn:4494623436",
@@ -3484,6 +3487,7 @@
   "LinkedIn:4502871096",
   "LinkedIn:4502878144",
   "LinkedIn:4502882983",
+  "LinkedIn:4502883867",
   "LinkedIn:4502884326",
   "LinkedIn:4502887496",
   "LinkedIn:4502887558",
@@ -3510,22 +3514,28 @@
   "LinkedIn:4503093830",
   "LinkedIn:4503096117",
   "LinkedIn:4503098040",
+  "LinkedIn:4503102681",
   "LinkedIn:4503105887",
+  "LinkedIn:4503107513",
   "LinkedIn:4503109199",
   "LinkedIn:4503111245",
   "LinkedIn:4503111417",
+  "LinkedIn:4503112421",
   "LinkedIn:4503112644",
   "LinkedIn:4503116819",
   "LinkedIn:4503127074",
   "LinkedIn:4503135136",
   "LinkedIn:4503136129",
+  "LinkedIn:4503165677",
   "LinkedIn:4503166601",
   "LinkedIn:4503167471",
   "LinkedIn:4503167708",
   "LinkedIn:4503173076",
   "LinkedIn:4503182214",
+  "LinkedIn:4503182266",
   "LinkedIn:4503183157",
   "LinkedIn:4503185339",
+  "LinkedIn:4503187374",
   "LinkedIn:4503189292",
   "LinkedIn:4503191924",
   "LinkedIn:4503192353",
@@ -3534,6 +3544,7 @@
   "LinkedIn:4503194633",
   "LinkedIn:4503194977",
   "LinkedIn:4503195042",
+  "LinkedIn:4503195301",
   "LinkedIn:4503197525",
   "LinkedIn:4503205779",
   "LinkedIn:4503212606",
@@ -3639,6 +3650,7 @@
   "LinkedIn:4504033473",
   "LinkedIn:4504034018",
   "LinkedIn:4504052292",
+  "LinkedIn:4504054027",
   "LinkedIn:4504073688",
   "LinkedIn:4504076532",
   "LinkedIn:4504158750",
@@ -3659,16 +3671,21 @@
   "LinkedIn:4504398737",
   "LinkedIn:4504399467",
   "LinkedIn:4504411974",
+  "LinkedIn:4504417807",
   "LinkedIn:4504420999",
   "LinkedIn:4504421882",
   "LinkedIn:4504430260",
+  "LinkedIn:4504433946",
   "LinkedIn:4504438427",
   "LinkedIn:4504439881",
   "LinkedIn:4504444442",
   "LinkedIn:4504444693",
+  "LinkedIn:4504446131",
+  "LinkedIn:4504447071",
   "LinkedIn:4504449969",
   "LinkedIn:4504451484",
   "LinkedIn:4504451838",
+  "LinkedIn:4504455555",
   "LinkedIn:4504456654",
   "LinkedIn:4504501628",
   "LinkedIn:4504504823",
@@ -3731,6 +3748,7 @@
   "LinkedIn:4504812114",
   "LinkedIn:4504813043",
   "LinkedIn:4504813137",
+  "LinkedIn:4504816367",
   "LinkedIn:4504818913",
   "LinkedIn:4504821406",
   "LinkedIn:4504824863",
@@ -3742,14 +3760,18 @@
   "LinkedIn:4504869231",
   "LinkedIn:4505106260",
   "LinkedIn:4505118139",
+  "LinkedIn:4505127787",
+  "LinkedIn:4505147901",
   "LinkedIn:4505147905",
   "LinkedIn:4505150888",
   "LinkedIn:4505152469",
   "LinkedIn:4505157462",
+  "LinkedIn:4505161433",
   "LinkedIn:4505162529",
   "LinkedIn:4505162691",
   "LinkedIn:4505164829",
   "LinkedIn:4505167888",
+  "LinkedIn:4505174664",
   "LinkedIn:4505174950",
   "LinkedIn:4505177026",
   "LinkedIn:4505185092",
@@ -3757,7 +3779,9 @@
   "LinkedIn:4505189964",
   "LinkedIn:4505193118",
   "LinkedIn:4505193932",
+  "LinkedIn:4505400094",
   "LinkedIn:4505410321",
+  "LinkedIn:4505410502",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -3943,6 +3967,7 @@
   "Mobileye:0b872f13-7ed8-4d69-aaf9-0efcb0b5b5b6",
   "Mobileye:0d17f0b5-29db-4e7e-8688-08f69d91ad0f",
   "Mobileye:0dc494b2-3b63-49f6-8270-6471ee0627c0",
+  "Mobileye:0ea9583a-7cee-48d2-91b7-efaa08725de2",
   "Mobileye:0f1300dc-6177-4b40-a0c3-4678149293da",
   "Mobileye:0f3e6a6a-45a7-4e4e-9bb9-f7bb11f92443",
   "Mobileye:1168e494-7215-450b-a3b8-d86dd101772e",
@@ -5223,97 +5248,13 @@
   "Yael Group:26304"
  ],
  "fails": {
-  "Red Hat": 692,
-  "Intel": 7,
-  "PTC": 3,
-  "Infinidat": 1,
-  "Yael Group": 1
+  "Red Hat": 693,
+  "Intel": 8,
+  "PTC": 4,
+  "Infinidat": 2,
+  "Yael Group": 2
  },
  "matches": [
-  {
-   "company": "BTC searching",
-   "title": "Physicist - Optical & Multidisciplinary Systems.",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4501736411/"
-  },
-  {
-   "company": "NVIDIA",
-   "title": "IC Packaging Engineer",
-   "location": "Yokneam Ilit, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4439944719/"
-  },
-  {
-   "company": "Mobileye",
-   "title": "Junior VLSI Verification Engineer",
-   "location": "Haifa, Israel",
-   "url": "https://jobs.eu.lever.co/mobileye/a605d0cf-7240-4e60-9536-09ab5949dfaf"
-  },
-  {
-   "company": "Gotfriends",
-   "title": "AI Platform Software Engineer",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4499588734/"
-  },
-  {
-   "company": "Gotfriends",
-   "title": "AI Researcher",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4499596425/"
-  },
-  {
-   "company": "Rafael Advanced Defense Systems",
-   "title": "\u05de\u05d4\u05e0\u05d3\u05e1.\u05ea \u05de\u05e2\u05e8\u05db\u05ea \u05ea\u05d5\u05db\u05e0\u05d4 \u05e9\u05d5\"\u05d1",
-   "location": "Be'er Sheva, South District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4501748879/"
-  },
-  {
-   "company": "Innodata Inc.",
-   "title": "Offensive Cyber Researcher",
-   "location": "Israel",
-   "url": "https://www.linkedin.com/jobs/view/4489378530/"
-  },
-  {
-   "company": "Lenovo",
-   "title": "Security Researcher - Edge Team",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4476296224/"
-  },
-  {
-   "company": "Nisha Pro",
-   "title": "Product Analyst",
-   "location": "Petah Tikva, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4499560995/"
-  },
-  {
-   "company": "Challenge Group",
-   "title": "ERP Support Implementor",
-   "location": "Shoham, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4439825873/"
-  },
-  {
-   "company": "Gotfriends",
-   "title": "QA Engineer",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4499597408/"
-  },
-  {
-   "company": "M.D. Mechanical Devices Ltd.",
-   "title": "R&D Technical Assistant",
-   "location": "Haifa, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4501755836/"
-  },
-  {
-   "company": "Fayrix",
-   "title": "ATE & Laboratory Technician il",
-   "location": "Netanya, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4493001022/"
-  },
-  {
-   "company": "Elbit Systems",
-   "title": "Radar Algorithm Engineer",
-   "location": "South, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=7837"
-  },
   {
    "company": "Regulus",
    "title": "Junior / Mid-level Software Engineer (Flutter / Rust)",
@@ -6429,9 +6370,110 @@
    "title": "Junior Data Engineering & AI Developer \u2013 BI & Reporting (26296)",
    "location": "West Jerusalem, Jerusalem District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4503189292/"
+  },
+  {
+   "company": "Mobileye",
+   "title": "Algorithm Developer Student",
+   "location": "Jerusalem, Israel",
+   "url": "https://jobs.eu.lever.co/mobileye/0ea9583a-7cee-48d2-91b7-efaa08725de2",
+   "student": true
+  },
+  {
+   "company": "Check Point Software",
+   "title": "Software Developer Intern",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505410502/",
+   "student": false
+  },
+  {
+   "company": "Marvell Technology",
+   "title": "AI engineer intern",
+   "location": "Petah Tikva, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503112421/",
+   "student": false
+  },
+  {
+   "company": "Altera",
+   "title": "Digital Design Verification Engineer",
+   "location": "Jerusalem District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505147901/",
+   "student": false
+  },
+  {
+   "company": "IBM",
+   "title": "LLM Adapters for Agentic Workflows- MSC/PHD Student Position- Research Lab",
+   "location": "Be'er Sheva, South District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503102681/",
+   "student": true
+  },
+  {
+   "company": "abra",
+   "title": "Financial Application Specialist",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503182266/",
+   "student": false
+  },
+  {
+   "company": "Alignerr",
+   "title": "Software Engineer - Project Creation",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505127787/",
+   "student": false
+  },
+  {
+   "company": "Mobileye",
+   "title": "NOC Service Analyst (Student Position)",
+   "location": "Jerusalem District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504433946/",
+   "student": true
+  },
+  {
+   "company": "Ben-Gurion University of the Negev",
+   "title": "Graduate Student",
+   "location": "Be'er Sheva, South District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4502883867/",
+   "student": true
+  },
+  {
+   "company": "Confidential",
+   "title": "NOC Analyst | Student Position",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503195301/",
+   "student": true
+  },
+  {
+   "company": "Immunai",
+   "title": "Clinical Data Operations Specialist",
+   "location": "Ramat Gan, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4494621955/",
+   "student": false
+  },
+  {
+   "company": "PayPlus - The Future of Payments & Commerce",
+   "title": "Technical Support Specialist",
+   "location": "Holon, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504447071/",
+   "student": false
+  },
+  {
+   "company": "TerraSafe Ltd",
+   "title": "Technical Support Specialist (Backups & Storage)",
+   "location": "Netanya, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503187374/",
+   "student": false
+  },
+  {
+   "company": "HoneyBook",
+   "title": "Forward Deployed Engineer (Stencil)",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503107513/",
+   "student": false
   }
  ],
  "subs": [],
+ "student_on": [],
+ "junior_off": [],
+ "admin_off": false,
  "tg_offset": 188715559,
  "fail_since": {
   "Red Hat": 1797342445.87123,
@@ -6441,6 +6483,7 @@
   "Yael Group": 1797952638.1262515
  },
  "fail_alerted": {
-  "Red Hat": 1797871673.1843226
+  "Red Hat": 1797871673.1843226,
+  "Intel": 1797954428.9692414
  }
 }
