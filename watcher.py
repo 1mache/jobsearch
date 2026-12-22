@@ -7,8 +7,10 @@ Usage:
   python watcher.py --selftest    run filter checks
   python watcher.py --chat-id     print chat ids that messaged the bot (to fill TELEGRAM_CHAT_ID)
 
-State (seen jobs, failure counts, recent matches, subscribers) lives in seen.json.
-today.json holds every job sent today (Israel date) with its full description, for an agent to review;
+State (seen jobs, failure counts, recent matches, subscribers, per-chat settings) lives in seen.json.
+Each chat toggles its own feed by sending "student" (default off) or "junior" (default on).
+Site failure alerts go only to the owner (TELEGRAM_CHAT_ID), who toggles them by sending "admin" (default on).
+today.json holds every job sent to the owner today (Israel date) with its full description, for an agent to review;
 the first run of each new day wipes it.
 """
 import email.utils
@@ -63,7 +65,8 @@ def day(ts):
 def job(site, id, title, location, url, desc="", posted=""):
     """Build the job dict every fetcher yields. `key` is unique across sites and is what seen.json stores.
     `posted` is the date posted as display text, "" when the site doesn't say.
-    Optional keys set by some fetchers: `via` (aggregator name), `anywhere` (skip Israel check), `remote`."""
+    Optional keys set by some fetchers: `via` (aggregator name), `anywhere` (skip Israel check), `remote`,
+    `student` (student position even if the title doesn't say so)."""
     return {"key": f"{site['name']}:{id}", "company": site["name"], "title": title.strip(),
             "location": location, "url": url, "desc": desc, "posted": posted}
 
@@ -78,9 +81,11 @@ def fetch_lever(site, seen):
     q = urllib.parse.urlencode({"mode": "json", **site.get("params", {})}, doseq=True)  # list value = repeated param = OR
     host = "api.eu.lever.co" if site.get("region") == "eu" else "api.lever.co"
     for p in json.loads(http(f"https://{host}/v0/postings/{site['company']}?{q}")):
-        yield job(site, p["id"], p["text"], p["categories"].get("location", ""), p["hostedUrl"],
-                  p.get("descriptionPlain", "") + " " + " ".join(text(l.get("content")) for l in p.get("lists", [])),
-                  day(p["createdAt"] / 1000) if p.get("createdAt") else "")
+        j = job(site, p["id"], p["text"], p["categories"].get("location", ""), p["hostedUrl"],
+                p.get("descriptionPlain", "") + " " + " ".join(text(l.get("content")) for l in p.get("lists", [])),
+                day(p["createdAt"] / 1000) if p.get("createdAt") else "")
+        j["student"] = p["categories"].get("commitment") == "Student"
+        yield j
 
 
 def fetch_workday(site, seen):
@@ -323,26 +328,53 @@ ISRAEL = re.compile(r"israel|\bIL\b|tel aviv|herzliya|haifa|jerusalem|yokne|peta
                     re.I)
 # "3 years", "3+ years", "1-2 years", "0 to 3 years". Captures (low, high); high is empty for a single number.
 YEARS = re.compile(r"(\d{1,2})\s*\+?\s*(?:[-–]|to)?\s*(\d{1,2})?\s*\+?\s*(?:years?|שנ)", re.I)  # שנים/שנות = years
-# Title words that mark a job as open to beginners, even if the description asks for some years.
+# Required years written without a digit: "one year of experience", "ניסיון של שנה לפחות", "שנה+ ניסיון", "שנת ניסיון".
+# Not when the range starts at 0 ("0-1 שנה ניסיון", "less than a year") or it's only an advantage (יתרון).
+WORD_YEARS = re.compile(r"(?:(?<!zero to )(?<!less than )(?<!up to )\b(?:an?|one|two|three|four|five|six|seven|eight|ten)\+?\s+"
+                        r"(?:\(\d+\)\s*)?years?['’]?\s+(?:of\s+)?(?:(?!stud|remain|left|until|graduat)[\w-]+\s+){0,3}experience"
+                        r"|ניסיון של שנה|(?<!\w)(?<!\d )שנ[הת]\+?\s+(?:לפחות\s+)?(?:של\s+)?ניסיון)(?![^.\n]{0,30}יתרון)", re.I)
+UP_TO = re.compile(r"(?:up to|less than|under|(?<!\w)עד)\s+$", re.I)  # before a number: 0 years is fine too
+EXPERIENCE = re.compile(r"experience|ניסיון", re.I)
+STUDIES = re.compile(r"graduat|remaining|\bleft\b|stud(?:y|ies)|לסיום|לימוד", re.I)
+STUDENT = re.compile(r"student|סטודנט|студент", re.I)
+# Title words that mark a job as open to beginners; these skip the title_exclude check.
 JUNIOR = re.compile(r"\b(junior|jr\.?|graduate|grad|intern(?:s|ship)?\b|entry|ג'וניור)", re.I)
 QA = re.compile(r"\b(qa|qc|tests?|testing|tester|validation|verification|quality)\b|בודק|בדיקות", re.I)
 
 
+def is_student(j):
+    """True for student positions; only chats that turned them on get these."""
+    return bool(j.get("student") or STUDENT.search(j["title"]))
+
+
+def about_experience(desc, m):
+    """True if the years matched by `m` are years of experience, not e.g. the company's age or years until graduation."""
+    before = re.split(r"[.;\n]", desc[max(0, m.start() - 25):m.start()])[-1]
+    after = re.split(r"[.;\n]", desc[m.end():m.end() + 50])[0]
+    exp = EXPERIENCE.search(after)
+    if exp:
+        return not STUDIES.search(after[:exp.start()])
+    return bool(EXPERIENCE.search(before)) and not STUDIES.search(after)
+
+
 def matches(j, f):
-    """True if job `j` is worth sending, using the [filter] table `f` from sites.toml.
-    Order matters: location first, then a junior title wins outright, then excluded title words,
+    """True if job `j` is worth sending to anyone, using the [filter] table `f` from sites.toml (wants() picks the chats).
+    Order matters: location first, then excluded title words (a junior title overrides them),
     then every "N years" in the description must be below f["max_years"]."""
-    title = j["title"].lower()
+    title, desc = j["title"].lower(), j["desc"]
     if not j.get("anywhere") and not ISRAEL.search(j["location"]):
         return False
-    if JUNIOR.search(title):
-        return True
-    if any(w in title for w in f["title_exclude"]):
+    junior = JUNIOR.search(title)
+    if not junior and any(w in title for w in f["title_exclude"]):
         return False
     # ranges: "0-2 years" fits 0 experience (counts as 0), "1-2 years" doesn't (counts as 2); שנתיים = "two years"
-    years = [0 if int(lo) == 0 else int(hi or lo) for lo, hi in YEARS.findall(j["desc"])]
-    years += [2] * j["desc"].count("שנתיים")
-    return all(n < f["max_years"] for n in years)
+    years = [(m, 0 if int(m[1]) == 0 else int(m[2] or m[1])) for m in YEARS.finditer(desc)]
+    years += [(m, 2) for m in re.finditer("שנתיים", desc)]
+    if junior or is_student(j):  # beginner titles: don't drop them over years that aren't about experience
+        years = [(m, n) for m, n in years if about_experience(desc, m)]
+    if f["max_years"] <= 1 and WORD_YEARS.search(desc):
+        return False
+    return all(n < f["max_years"] or UP_TO.search(desc[max(0, m.start() - 12):m.start()]) for m, n in years)
 
 
 def is_qa(j):
@@ -357,7 +389,9 @@ def is_chud(j):
 
 # --- notifications ---
 
-HELP = "/sites - tracked sites\n/seen - recent matching jobs"
+HELP = ("student - turn student jobs on/off\njunior - turn junior jobs on/off\n"
+        "/sites - tracked sites\n/seen - recent matching jobs")
+WAIT = "(I reply on my next check, up to ~15 min. Send a word once: a second time switches it back.)"
 
 
 def load_env():
@@ -385,54 +419,90 @@ def telegram(msg, chat=None):
             sys.exit(f"Telegram rejected the message ({e.code}): {e.read().decode('utf-8', 'replace')}")
 
 
-def broadcast(msg, state):
-    """Send to owner, then every subscriber; drop subscribers who blocked the bot."""
-    telegram(msg)
+def wants(chat, j, state):
+    """True if `chat` should get job `j`: student jobs are opt-in, all others opt-out."""
+    return chat in state["student_on"] if j.get("student") else chat not in state["junior_off"]
+
+
+def unsubscribe(chat, state):
+    """Forget a subscriber and their settings."""
+    for k in ("subs", "student_on", "junior_off"):
+        if chat in state[k]:
+            state[k].remove(chat)
+
+
+def broadcast(j, state):
+    """Send job `j` to the owner and every subscriber who wants it; drop subscribers who blocked the bot."""
+    msg, owner = alert_text(j), os.environ["TELEGRAM_CHAT_ID"]
+    if wants(owner, j, state):
+        telegram(msg)
     for c in list(state["subs"]):
+        if not wants(c, j, state):
+            continue
         try:
             telegram(msg, c)
         except urllib.error.HTTPError as e:
             print(f"Subscriber {c} failed ({e.code})")
             if e.code in (400, 403):  # blocked the bot / deleted account
-                state["subs"].remove(c)
+                unsubscribe(c, state)
 
 
 def alert_text(j):
     """The Telegram message for one matching job."""
     alert = "‼‼CHUD ALERT‼‼\n" if is_chud(j) else ""
     flag = "🇺🇦 " if j.get("via") == "DOU" else ""
-    kind = "🧪 QA" if is_qa(j) else "🆕"
+    kind = "🎓 Student" if j.get("student") else "🧪 QA" if is_qa(j) else "🆕"
     src = f"🔗 via {j['via']}" if j.get("via") else "🏢 via company careers site"
     posted = f"\n🗓 Posted: {j['posted']}" if j.get("posted") else ""
     return f"{alert}{flag}{kind} {j['company']}: {j['title']}\n📍 {j['location']}\n{src}\n{j['url']}{posted}"
 
 
-def sites_report(state, cfg):
-    """Reply to /sites: every tracked site with its seen-job count and failure streak."""
+def sites_report(state, cfg, admin):
+    """Reply to /sites: every tracked site with its seen-job count, plus failure streak if `admin`."""
     counts = Counter(k.split(":", 1)[0] for k in state["seen"])
     lines = []
     for s in cfg["site"]:
         line = f"{'✋' if s['type'] == 'manual' else '✅'} {s['name']} ({s['type']}, {counts[s['name']]} jobs seen)"
-        if s["name"] in state["fails"]:
+        if admin and s["name"] in state["fails"]:
             line += f" ⚠️ failing {state['fails'][s['name']]}x"
         lines.append(f"{line}\n{s['page']}")
     return "Tracked sites:\n\n" + "\n\n".join(lines)
 
 
-def seen_report(state):
-    """Reply to /seen: the last 30 matching jobs, newest first."""
-    ms = state["matches"][-30:]
+def seen_report(state, chat):
+    """Reply to /seen: the last 30 matching jobs this chat wants, newest first."""
+    ms = [j for j in state["matches"] if wants(chat, j, state)][-30:]
     if not ms:
         return "No matching jobs recorded yet."
     return f"Last {len(ms)} matching jobs (of {len(state['seen'])} jobs seen):\n\n" + "\n\n".join(
         f"{j['company']}: {j['title']}\n📍 {j['location']}\n{j['url']}" for j in reversed(ms))
 
 
+def toggle(chat, chats):
+    """Add `chat` to the list, or remove it if already there."""
+    chats.remove(chat) if chat in chats else chats.append(chat)
+
+
+def settings_text(chat, state):
+    """Reply to a feed toggle: what this chat gets from now on."""
+    student, junior = chat in state["student_on"], chat not in state["junior_off"]
+    return (f"🎓 Student jobs: {'ON' if student else 'OFF'}\n🆕 Junior jobs: {'ON' if junior else 'OFF'}"
+            + ("" if student or junior else "\n⚠️ Both are off, so you'll get no jobs.")
+            + "\nSend student or junior to switch.")
+
+
+def admin_text(state):
+    """Reply to the owner's admin toggle: alert setting and the sites failing right now."""
+    fails = "\n".join(f"⚠️ {name}: {n} failed runs in a row" for name, n in state["fails"].items())
+    return (f"🛠 Site failure messages: {'OFF' if state['admin_off'] else 'ON'}\n"
+            + (f"Failing now:\n{fails}" if fails else "All sites are responding.") + "\nSend admin to switch.")
+
+
 def answer_commands(state, cfg):
     """Handle messages sent since the last run (replies arrive with the next scheduled run).
-    Anyone who messages the bot subscribes to job alerts; /stop unsubscribes."""
+    Anyone who messages the bot subscribes to job alerts; /stop unsubscribes.
+    The words student / junior (any case and whitespace) toggle that chat's feed; admin works for the owner only."""
     token, owner = os.environ["TELEGRAM_TOKEN"], os.environ["TELEGRAM_CHAT_ID"]
-    subs = state["subs"]
     q = urllib.parse.urlencode({"offset": state["tg_offset"], "timeout": 0})
     for u in json.loads(http(f"https://api.telegram.org/bot{token}/getUpdates?{q}"))["result"]:
         state["tg_offset"] = u["update_id"] + 1
@@ -442,21 +512,32 @@ def answer_commands(state, cfg):
             continue
         words = (m.get("text") or "").split()
         cmd = words[0].split("@")[0].lower() if words else ""
+        word = "".join(words).lower()  # whole message, whitespace ignored
         if chat != owner and cmd == "/stop":
-            if chat in subs:
-                subs.remove(chat)
+            unsubscribe(chat, state)
             answer = "Unsubscribed. Send any message to subscribe again."
-        elif chat != owner and chat not in subs:
-            subs.append(chat)
-            who = m.get("from", {})
-            telegram(f"👤 New subscriber: {who.get('first_name', '')} @{who.get('username', '-')} ({chat})")
-            answer = f"Subscribed: you'll get new junior jobs in Israel as they appear.\n{HELP}\n/stop - unsubscribe"
-        elif cmd == "/sites":
-            answer = sites_report(state, cfg)
-        elif cmd == "/seen":
-            answer = seen_report(state)
         else:
-            answer = f"Commands:\n{HELP}\n(I reply on my next check, up to ~15 min.)"
+            new = chat != owner and chat not in state["subs"]
+            if new:
+                state["subs"].append(chat)
+                who = m.get("from", {})
+                telegram(f"👤 New subscriber: {who.get('first_name', '')} @{who.get('username', '-')} ({chat})")
+            if word in ("student", "junior"):
+                toggle(chat, state["student_on" if word == "student" else "junior_off"])
+                answer = ("Subscribed.\n" if new else "") + settings_text(chat, state)
+            elif new:
+                answer = (f"Subscribed: you'll get new junior jobs (no experience needed) in Israel as they appear.\n"
+                          f"{HELP}\n/stop - unsubscribe\n{WAIT}")
+            elif word == "admin" and chat == owner:
+                state["admin_off"] = not state["admin_off"]
+                answer = admin_text(state)
+            elif cmd == "/sites":
+                answer = sites_report(state, cfg, chat == owner)
+            elif cmd == "/seen":
+                answer = seen_report(state, chat)
+            else:
+                extra = "admin - turn site failure messages on/off" if chat == owner else "/stop - unsubscribe"
+                answer = f"Commands:\n{HELP}\n{extra}\n{WAIT}"
         try:
             telegram(answer, chat)
         except urllib.error.HTTPError as e:  # one broken chat shouldn't stall everyone else's replies
@@ -465,8 +546,18 @@ def answer_commands(state, cfg):
 
 # --- main ---
 
+def new_state(saved):
+    """State dict with defaults under `saved`, so a seen.json from before a key existed still loads.
+    seen: job keys already checked. fails: site name -> failed runs in a row. matches: recent hits for /seen.
+    subs: subscriber chat ids. tg_offset: next Telegram update id, so old messages aren't answered twice.
+    student_on / junior_off: chat ids that switched that feed from its default. admin_off: owner muted failure alerts.
+    fail_since / fail_alerted: site name -> unix time of first failure in the streak / last failure alert."""
+    return {"seen": [], "fails": {}, "matches": [], "subs": [], "student_on": [], "junior_off": [], "admin_off": False,
+            "tg_offset": 0, "fail_since": {}, "fail_alerted": {}, **saved}
+
+
 def save_daily(sent, path=None, today=None):
-    """Append the jobs just sent (with descriptions) to today.json. A file from an earlier Israel date is wiped first,
+    """Append the jobs just sent to the owner (with descriptions) to today.json. A file from an earlier Israel date is wiped first,
     so the first run of each day starts a fresh list. Written every run, even with nothing sent."""
     path = path or DAILY
     today = today or datetime.now(ZoneInfo("Asia/Jerusalem")).strftime("%Y-%m-%d")
@@ -481,8 +572,8 @@ def save_daily(sent, path=None, today=None):
 def check_site(site, state, seen, f, dry):
     """Fetch one site, record its new jobs in `seen` and state["matches"], return the new matches.
     `f` is the [filter] table; `dry` suppresses Telegram alerts.
-    Failures (including 0 jobs) are counted and alerted on instead of raised, so the run continues."""
-    name = site["name"]
+    Failures (including 0 jobs) are counted and alerted on (owner only) instead of raised, so the run continues."""
+    name, alerts = site["name"], not dry and not state["admin_off"]
     try:
         jobs = list(FETCHERS[site["type"]](site, seen))
         if not jobs:  # blocks and changed page layouts usually parse to nothing instead of erroring
@@ -494,7 +585,7 @@ def check_site(site, state, seen, f, dry):
         print(f"[{name}] FAILED ({n}x): {e!r}")
         last = state["fail_alerted"].get(name)
         # by time, not run count: runs are irregular (GitHub delays, manual local runs)
-        if now - since >= 2 * 3600 and (last is None or now - last >= 36 * 3600) and not dry:
+        if now - since >= 2 * 3600 and (last is None or now - last >= 36 * 3600) and alerts:
             state["fail_alerted"][name] = now
             telegram(f"⚠️ Job watcher: {name} failing for {(now - since) / 3600:.0f}h ({n} runs).\n"
                      f"Error: {e!r:.300}\nCheck {site['page']}")
@@ -502,14 +593,15 @@ def check_site(site, state, seen, f, dry):
     state["fails"].pop(name, None)
     state["fail_since"].pop(name, None)
     # only announce recovery if we earlier sent a failure alert
-    if state["fail_alerted"].pop(name, None) is not None and not dry:
+    if state["fail_alerted"].pop(name, None) is not None and alerts:
         telegram(f"✅ Job watcher: {name} is working again.")
     new = [j for j in jobs if j["key"] not in seen]
     hits = [j for j in new if matches(j, f)]
     print(f"[{name}] {len(jobs)} jobs, {len(new)} new, {len(hits)} match")
     for j in hits:
+        j["student"] = is_student(j)
         print(f"   + {j['title']} | {j['location']} | {j['url']}")
-    state["matches"] += [{k: j[k] for k in ("company", "title", "location", "url")} for j in hits]
+    state["matches"] += [{k: j[k] for k in ("company", "title", "location", "url", "student")} for j in hits]
     seen.update(j["key"] for j in new)  # non-matching jobs too, so they are never rechecked
     return hits
 
@@ -532,12 +624,7 @@ def main():
                  "GitHub: Settings > Secrets and variables > Actions > New repository secret.")
     cfg = tomllib.loads((ROOT / "sites.toml").read_text(encoding="utf-8"))
     first_run = not STATE.exists()
-    # seen: job keys already checked. fails: site name -> failed runs in a row. matches: recent hits for /seen.
-    # subs: subscriber chat ids. tg_offset: next Telegram update id, so old messages aren't answered twice.
-    # fail_since / fail_alerted: site name -> unix time of first failure in the streak / last failure alert.
-    # Defaults first, so a seen.json from before a key existed still loads.
-    state = {"seen": [], "fails": {}, "matches": [], "subs": [], "tg_offset": 0, "fail_since": {}, "fail_alerted": {},
-             **(json.loads(STATE.read_text()) if not first_run else {})}
+    state = new_state({} if first_run else json.loads(STATE.read_text()))
     seen = set(state["seen"])
     quiet = first_run and "--notify-existing" not in args  # first run: every open job is "new"; don't spam them all
 
@@ -550,8 +637,9 @@ def main():
         return
     if not quiet:
         for j in sorted(found, key=is_qa):  # R&D first, QA after
-            broadcast(alert_text(j), state)
-    save_daily([] if quiet else sorted(found, key=is_qa))
+            broadcast(j, state)
+    owner = os.environ["TELEGRAM_CHAT_ID"]
+    save_daily([] if quiet else [j for j in sorted(found, key=is_qa) if wants(owner, j, state)])
     state["seen"] = sorted(seen)  # ponytail: grows forever; prune old keys if seen.json gets too big
     state["matches"] = state["matches"][-200:]
     try:
@@ -564,8 +652,8 @@ def main():
 
 
 def selftest():
-    """Assert-based checks for matches(), is_chud() and QA sort order. Network-free."""
-    f = {"title_exclude": ["senior", "lead", "manager"], "max_years": 2}
+    """Assert-based checks for filters, message text, today.json, LinkedIn paging and chat settings. Network-free."""
+    f = {"title_exclude": ["senior", "lead", "manager"], "max_years": 1}
     il = "Jerusalem, Israel"
     j = lambda t, d="", loc=il: {"title": t, "desc": d, "location": loc}
     assert matches(j("Software Engineer"), f)
@@ -590,6 +678,23 @@ def selftest():
     assert not matches(j("מפתח/ת", "לפחות 3 שנות ניסיון"), f)
     assert not matches(j("מפתח/ת", "לפחות שנתיים ניסיון"), f)
     assert matches(j("מפתח/ת", "ניסיון של שנה - יתרון"), f)
+    # strict 0 experience: one year is already too much, ranges and limits that include 0 are fine
+    for d in ("1 year of experience", "1+ years of experience", "one year of experience", "two years of hands-on experience",
+              "ניסיון של שנה לפחות בתפקיד – חובה", "שנה+ ניסיון מעשי בבדיקות", "שנת ניסיון בפיתוח", "1 שנה ניסיון"):
+        assert not matches(j("Software Engineer", d), f), d
+    for d in ("0-1 years of experience", "up to 1 year of experience", "less than a year of experience", "0-1 שנה ניסיון"):
+        assert matches(j("Software Engineer", d), f), d
+    # junior and student titles: only years tied to experience count
+    for t in ("Junior DFT Engineer", "Software Student"):
+        for d in ("At least 2 years of experience in DFT", "ניסיון של 2 שנים", "שנתיים ניסיון בפיתוח", "one year of experience"):
+            assert not matches(j(t, d), f), (t, d)
+        for d in ("We have spent more than 15 years developing the best systems", "At least 2 years left until graduation",
+                  "2 years until graduation, experience in C is a plus", "לפחות שנתיים לסיום התואר",
+                  "At least one year of studies remaining Experience with lasers"):
+            assert matches(j(t, d), f), (t, d)
+    assert not matches(j("Senior Student Coordinator"), f)
+    assert is_student(j("Verification STUDENT")) and is_student(j("סטודנט/ית לפיתוח")) and is_student(j("Student Intern"))
+    assert is_student({**j("NOC Analyst"), "student": True}) and not is_student(j("Junior Developer"))
     jobs = [j("QA Engineer"), j("Software Engineer"), j("בודק/ת תוכנה"), j("Algorithm Developer")]
     assert [x["title"] for x in sorted(jobs, key=is_qa)] == [
         "Software Engineer", "Algorithm Developer", "QA Engineer", "בודק/ת תוכנה"]
@@ -628,7 +733,86 @@ def selftest():
             pass
     finally:
         http, time.sleep = real_http, sleep
+    selftest_chats()
     print("selftest ok")
+
+
+def selftest_chats():
+    """Assert-based checks for per-chat toggles and who receives what. Network-free: http and telegram are faked."""
+    global http, telegram
+    real, sent = (http, telegram), []
+    os.environ.update(TELEGRAM_TOKEN="x", TELEGRAM_CHAT_ID="1")
+    state = new_state({"seen": [], "fails": {}, "matches": [], "subs": [], "tg_offset": 0})  # seen.json from before toggles
+    cfg = {"site": [{"name": "S", "type": "fake", "page": "p"}]}
+
+    def say(chat, msg):
+        """One bot run in which `chat` sent `msg`; returns the reply."""
+        global http
+        u = {"update_id": state["tg_offset"], "message": {"chat": {"id": int(chat)}, "text": msg, "from": {}}}
+        http = lambda url, data=None: json.dumps({"result": [u]})
+        sent.clear()
+        answer_commands(state, cfg)
+        return [m for c, m in sent if c == chat][-1]
+
+    def got(*jobs):
+        """Chats reached when `jobs` are broadcast, as (chat, title) pairs."""
+        sent.clear()
+        for x in jobs:
+            broadcast(x, state)
+        return {(c, x["title"]) for c, m in sent for x in jobs if x["title"] in m}
+
+    base = {"company": "C", "location": "Israel", "url": "u", "desc": ""}
+    dev, stud = {**base, "title": "Dev", "student": False}, {**base, "title": "Pupil", "student": True}
+    telegram = lambda msg, chat=None: sent.append((str(chat or "1"), msg))
+    try:
+        assert got(dev, stud) == {("1", "Dev")}  # owner default: no student jobs
+        assert "Subscribed" in say("2", " StU dent\n") and state["subs"] == ["2"]  # works as the very first message
+        assert got(dev, stud) == {("1", "Dev"), ("2", "Dev"), ("2", "Pupil")}
+        say("2", "JUNIOR")
+        assert got(dev, stud) == {("1", "Dev"), ("2", "Pupil")}
+        assert "no jobs" in say("2", "student") and got(dev, stud) == {("1", "Dev")}
+        say("2", "junior")
+        assert got(dev, stud) == {("1", "Dev"), ("2", "Dev")}
+        say("1", "student")  # the owner can toggle too, without affecting others
+        assert got(stud) == {("1", "Pupil")}
+        say("1", "student")
+        state["matches"] = [dev, stud, {k: base[k] for k in ("company", "location", "url")} | {"title": "Old"}]
+        say("2", "student")
+        assert "Pupil" in say("2", "/seen") and "Pupil" not in say("1", "/seen") and "Old" in say("1", "/seen")
+        # failures: owner only, and only while admin is on
+        def fail():
+            raise RuntimeError("429")
+        FETCHERS["fake"] = lambda site, seen: fail()
+        state["fails"]["S"], state["fail_since"]["S"] = 9, time.time() - 9 * 3600
+        run = lambda: (sent.clear(), check_site(cfg["site"][0], state, set(), {}, False), [c for c, _ in sent])[2]
+        assert "admin" not in say("2", "admin").lower() and not state["admin_off"]  # friend can't touch it
+        assert "failing" in say("1", "/sites") and "failing" not in say("2", "/sites")
+        assert "S" in say("1", " Admin ") and state["admin_off"] and run() == [] and not state["fail_alerted"]
+        say("1", "admin")
+        assert run() == ["1"] and run() == []  # alerted once, to the owner
+        FETCHERS["fake"] = lambda site, seen: [{**stud, "key": "S:1", "title": "Dev Student"}]
+        sent.clear()
+        hits = check_site(cfg["site"][0], state, set(), {"title_exclude": [], "max_years": 1}, False)
+        assert [c for c, _ in sent] == ["1"] and hits[0]["student"] and state["matches"][-1]["student"]  # recovery notice
+        say("2", "/stop")
+        assert not state["subs"] and not state["student_on"] and not state["junior_off"]
+        say("2", "hi")
+        assert got(dev, stud) == {("1", "Dev"), ("2", "Dev")}  # back to defaults
+        # a subscriber who blocked the bot is removed along with their toggles
+        say("2", "student")
+        def blocked(msg, chat=None):
+            if chat == "2":
+                raise urllib.error.HTTPError("u", 403, "Forbidden", None, None)
+        telegram = blocked
+        broadcast(dev, state)
+        assert not state["subs"] and not state["student_on"]
+        # lever marks student positions by commitment, even when the title doesn't say so
+        http = lambda url, data=None: json.dumps([{"id": "1", "text": "NOC Analyst", "hostedUrl": "u",
+                                                   "categories": {"commitment": "Student", "location": "Israel"}}])
+        assert is_student(next(fetch_lever({"name": "L", "company": "l"}, set())))
+    finally:
+        http, telegram = real
+        FETCHERS.pop("fake", None)
 
 
 if __name__ == "__main__":

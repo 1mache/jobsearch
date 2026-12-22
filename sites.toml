@@ -8,12 +8,13 @@
 
 # --- Filters applied to every site ---
 [filter]
-# Job titles containing any of these words are skipped.
+# Job titles containing any of these words are skipped. Student jobs are not listed here: each chat turns them on/off
+# by sending "student" to the bot.
 title_exclude = ["senior", "sr.", "lead", "staff", "principal", "manager", "director", "architect", "head of", "expert",
-                 "mid-level", "mid level", "mid-senior", "intermediate", "student", "סטודנט",
+                 "mid-level", "mid level", "mid-senior", "intermediate",
                  "בכיר", "ראש צוות", "מנהל", "ארכיטקט", "מומחה"]   # Hebrew: senior, team lead, manager, architect, expert
-# Skip jobs whose description asks for at least this many years of experience.
-max_years = 2
+# Skip jobs whose description asks for at least this many years of experience. 1 = only jobs open to 0 experience ("0-2 years" is fine).
+max_years = 1
 
 # --- Sites ---
 
@@ -22,7 +23,7 @@ name = "Mobileye"
 type = "lever"            # Lever public API
 company = "mobileye"
 region = "eu"
-params = { department = ["R&D", "QA", "Integration & Operation Engineering"], commitment = "Full time" }   # all locations; ISRAEL regex in watcher.py drops non-Israel. "QA" = guessed name, none open now
+params = { department = ["R&D", "QA", "Integration & Operation Engineering"], commitment = ["Full time", "Student"] }   # all locations; ISRAEL regex in watcher.py drops non-Israel. "QA" = guessed name, none open now
 page = "https://jobs.eu.lever.co/mobileye?department=R%26D&commitment=Full%20time"
 
 [[site]]
@@ -89,7 +90,7 @@ page = "https://yaelgroup.com/jobs/"
 [[site]]
 name = "LinkedIn"
 type = "linkedin"         # public guest search, no login; may get rate-limited (429)
-keywords = ["software engineer", "developer", "QA"]
+keywords = ["software engineer", "developer", "QA", "software student"]
 max_pages = 5             # 10 jobs per page, per keyword
 params = { location = "Israel", f_TPR = "r86400", sortBy = "DD" }   # last 24h, newest first (lets paging stop early); no f_E seniority filter: recruiters mislabel junior jobs, title/years filter decides
 page = "https://www.linkedin.com/jobs/search/?keywords=software%20engineer&location=Israel&f_TPR=r86400"
