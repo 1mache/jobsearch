@@ -2498,6 +2498,7 @@
   "LinkedIn:4495915742",
   "LinkedIn:4495916646",
   "LinkedIn:4495920837",
+  "LinkedIn:4495921856",
   "LinkedIn:4495923619",
   "LinkedIn:4495924868",
   "LinkedIn:4495926789",
@@ -3478,6 +3479,7 @@
   "LinkedIn:4502870858",
   "LinkedIn:4502871096",
   "LinkedIn:4502878144",
+  "LinkedIn:4502882983",
   "LinkedIn:4502884326",
   "LinkedIn:4502887496",
   "LinkedIn:4502887558",
@@ -3516,6 +3518,8 @@
   "LinkedIn:4503166601",
   "LinkedIn:4503167471",
   "LinkedIn:4503167708",
+  "LinkedIn:4503173076",
+  "LinkedIn:4503185339",
   "LinkedIn:4503205779",
   "LinkedIn:4503212606",
   "LinkedIn:4503214217",
@@ -3610,7 +3614,9 @@
   "LinkedIn:4504003030",
   "LinkedIn:4504016198",
   "LinkedIn:4504024437",
+  "LinkedIn:4504024983",
   "LinkedIn:4504032658",
+  "LinkedIn:4504032745",
   "LinkedIn:4504033473",
   "LinkedIn:4504034018",
   "LinkedIn:4504076532",
@@ -3633,7 +3639,10 @@
   "LinkedIn:4504399467",
   "LinkedIn:4504411974",
   "LinkedIn:4504420999",
+  "LinkedIn:4504421882",
   "LinkedIn:4504430260",
+  "LinkedIn:4504444442",
+  "LinkedIn:4504444693",
   "LinkedIn:4504501628",
   "LinkedIn:4504504823",
   "LinkedIn:4504505298",
@@ -3704,10 +3713,16 @@
   "LinkedIn:4504830547",
   "LinkedIn:4504869231",
   "LinkedIn:4505106260",
+  "LinkedIn:4505118139",
   "LinkedIn:4505147905",
   "LinkedIn:4505152469",
   "LinkedIn:4505157462",
+  "LinkedIn:4505162529",
+  "LinkedIn:4505164829",
+  "LinkedIn:4505167888",
   "LinkedIn:4505177026",
+  "LinkedIn:4505185092",
+  "LinkedIn:4505186032",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -5155,23 +5170,14 @@
   "Yael Group:26293"
  ],
  "fails": {
-  "Red Hat": 674,
-  "PTC": 124,
-  "Intel": 2
+  "Red Hat": 675,
+  "PTC": 125,
+  "Intel": 3,
+  "Infinidat": 1,
+  "Yael Group": 1,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Stealth Startup",
-   "title": "Founding Backend Engineer",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4500576209/"
-  },
-  {
-   "company": "Revolut",
-   "title": "Applied AI Engineer (InfoSec)",
-   "location": "Israel",
-   "url": "https://www.linkedin.com/jobs/view/4492599505/"
-  },
   {
    "company": "Qualcomm",
    "title": "FY27 Intern - Software Engineering \u2013 Platform Engineering / DevOps - Ramat Gan",
@@ -6359,6 +6365,18 @@
    "title": "Test Engineer",
    "location": "Migdal HaEmek, North District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4469681110/"
+  },
+  {
+   "company": "Elad Software Systems",
+   "title": "AI Forward Deployed Engineer (1008689)",
+   "location": "Rehovot, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505162529/"
+  },
+  {
+   "company": "Mobileye",
+   "title": "Deep Learning Algorithm Developer - M.Sc. Graduate",
+   "location": "Jerusalem District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4495921856/"
   }
  ],
  "subs": [],
@@ -6366,7 +6384,10 @@
  "fail_since": {
   "Red Hat": 1797342445.87123,
   "PTC": 1797829314.5756295,
-  "Intel": 1797935536.6979058
+  "Intel": 1797935536.6979058,
+  "Infinidat": 1797937353.1609247,
+  "Yael Group": 1797937413.6982827,
+  "Marvell": 1797937629.8362067
  },
  "fail_alerted": {
   "Red Hat": 1797871673.1843226,
