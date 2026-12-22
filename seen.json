@@ -939,6 +939,7 @@
   "LinkedIn:4469613997",
   "LinkedIn:4469677242",
   "LinkedIn:4469680426",
+  "LinkedIn:4469681110",
   "LinkedIn:4469687293",
   "LinkedIn:4469689192",
   "LinkedIn:4469716514",
@@ -3506,12 +3507,15 @@
   "LinkedIn:4503105887",
   "LinkedIn:4503109199",
   "LinkedIn:4503111245",
+  "LinkedIn:4503111417",
   "LinkedIn:4503112644",
   "LinkedIn:4503116819",
   "LinkedIn:4503127074",
   "LinkedIn:4503135136",
   "LinkedIn:4503136129",
   "LinkedIn:4503166601",
+  "LinkedIn:4503167471",
+  "LinkedIn:4503167708",
   "LinkedIn:4503205779",
   "LinkedIn:4503212606",
   "LinkedIn:4503214217",
@@ -3628,6 +3632,7 @@
   "LinkedIn:4504398737",
   "LinkedIn:4504399467",
   "LinkedIn:4504411974",
+  "LinkedIn:4504420999",
   "LinkedIn:4504430260",
   "LinkedIn:4504501628",
   "LinkedIn:4504504823",
@@ -3682,6 +3687,7 @@
   "LinkedIn:4504588120",
   "LinkedIn:4504597545",
   "LinkedIn:4504598461",
+  "LinkedIn:4504801752",
   "LinkedIn:4504807074",
   "LinkedIn:4504808256",
   "LinkedIn:4504808331",
@@ -3691,13 +3697,16 @@
   "LinkedIn:4504813137",
   "LinkedIn:4504818913",
   "LinkedIn:4504824863",
+  "LinkedIn:4504825420",
   "LinkedIn:4504826079",
+  "LinkedIn:4504829052",
   "LinkedIn:4504830494",
   "LinkedIn:4504830547",
   "LinkedIn:4504869231",
   "LinkedIn:4505106260",
   "LinkedIn:4505147905",
   "LinkedIn:4505152469",
+  "LinkedIn:4505157462",
   "LinkedIn:4505177026",
   "Marvell:2603477",
   "Marvell:2604465",
@@ -4396,6 +4405,7 @@
   "Nvidia:893394618554",
   "Nvidia:893394703259",
   "Nvidia:893394742934",
+  "Nvidia:893394742956",
   "Nvidia:893394873789",
   "Nvidia:893395089636",
   "Nvidia:893395092939",
@@ -5145,29 +5155,13 @@
   "Yael Group:26293"
  ],
  "fails": {
-  "Red Hat": 672,
-  "PTC": 122,
-  "Marvell": 3
+  "Red Hat": 673,
+  "PTC": 123,
+  "Infinidat": 1,
+  "Intel": 1,
+  "Yael Group": 1
  },
  "matches": [
-  {
-   "company": "Qualcomm",
-   "title": "FY27 Intern - Software Engineering Intern - Ramat Gan",
-   "location": "Ramat Gan, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4500166471/"
-  },
-  {
-   "company": "Mauli natural soaps",
-   "title": "Quality Control Specialist",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4501709580/"
-  },
-  {
-   "company": "RWS",
-   "title": "AI Data Specialist - Hebrew",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4492818398/"
-  },
   {
    "company": "Stealth Startup",
    "title": "Founding Backend Engineer",
@@ -6349,6 +6343,24 @@
    "title": "Software Engineer-High-Performance Data Path",
    "location": "Herzliya, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4505177026/"
+  },
+  {
+   "company": "Odem Scientific Applications Ltd",
+   "title": "Quality Engineer",
+   "location": "Ness Ziona, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503167708/"
+  },
+  {
+   "company": "Strauss Group",
+   "title": "Quality Control Laboratory Technician",
+   "location": "Ahihud, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503167471/"
+  },
+  {
+   "company": "Tower Semiconductor",
+   "title": "Test Engineer",
+   "location": "Migdal HaEmek, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4469681110/"
   }
  ],
  "subs": [],
@@ -6356,7 +6368,9 @@
  "fail_since": {
   "Red Hat": 1797342445.87123,
   "PTC": 1797829314.5756295,
-  "Marvell": 1797932899.916352
+  "Infinidat": 1797935506.5227234,
+  "Intel": 1797935536.6979058,
+  "Yael Group": 1797935538.6713722
  },
  "fail_alerted": {
   "Red Hat": 1797871673.1843226,
