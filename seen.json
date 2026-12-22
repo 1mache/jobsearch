@@ -3698,6 +3698,7 @@
   "LinkedIn:4505106260",
   "LinkedIn:4505147905",
   "LinkedIn:4505152469",
+  "LinkedIn:4505177026",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -4402,6 +4403,7 @@
   "Nvidia:893395478487",
   "Nvidia:893395525951",
   "Nvidia:893395620205",
+  "Nvidia:893395656661",
   "Nvidia:893395668119",
   "Nvidia:893395672300",
   "Nvidia:893395673557",
@@ -4626,6 +4628,7 @@
   "Nvidia:893399469545",
   "Nvidia:893399469571",
   "Nvidia:893399475625",
+  "Nvidia:893399501590",
   "PTC:JR110649",
   "PTC:JR111720",
   "PTC:JR111744",
@@ -5141,24 +5144,12 @@
   "Yael Group:26293"
  ],
  "fails": {
-  "Red Hat": 669,
-  "PTC": 119,
-  "Intel": 3,
-  "LinkedIn": 1
+  "Red Hat": 670,
+  "PTC": 120,
+  "Intel": 4,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Alignerr",
-   "title": "Software Engineer - Project Creation",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4501091854/"
-  },
-  {
-   "company": "NVIDIA",
-   "title": "Hardware Validation Engineer",
-   "location": "Yokneam Ilit, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4478181479/"
-  },
   {
    "company": "Qualcomm",
    "title": "FY27 Intern - Software Engineering Intern - Ramat Gan",
@@ -6346,6 +6337,18 @@
    "title": "Experienced Integration Engineer",
    "location": "Israel",
    "url": "https://www.linkedin.com/jobs/view/4503109199/"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Chip Design Verification Engineer",
+   "location": "Israel, Tel Aviv",
+   "url": "https://jobs.nvidia.com/careers/job/893395656661"
+  },
+  {
+   "company": "NOL8",
+   "title": "Software Engineer-High-Performance Data Path",
+   "location": "Herzliya, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505177026/"
   }
  ],
  "subs": [],
@@ -6354,7 +6357,7 @@
   "Red Hat": 1797342445.87123,
   "PTC": 1797829314.5756295,
   "Intel": 1797930156.9223378,
-  "LinkedIn": 1797931997.9767885
+  "Marvell": 1797932899.916352
  },
  "fail_alerted": {
   "Red Hat": 1797871673.1843226,
