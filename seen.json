@@ -405,6 +405,7 @@
   "Intel:JR0290238",
   "Intel:JR0290244",
   "Intel:JR0290256",
+  "Intel:JR0290319-1",
   "LinkedIn:3948705957",
   "LinkedIn:3951420920",
   "LinkedIn:4020355994",
@@ -5278,19 +5279,10 @@
   "Yael Group:26304"
  ],
  "fails": {
-  "Red Hat": 713,
-  "PTC": 9,
-  "Intel": 3,
-  "Yael Group": 1,
-  "Marvell": 1
+  "Red Hat": 714,
+  "Marvell": 2
  },
  "matches": [
-  {
-   "company": "Dormotech",
-   "title": "Quality Assurance Specialist",
-   "location": "Raanana, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4499598398/"
-  },
   {
    "company": "INGIMA",
    "title": "QA Engineer \u2013 Web & Mobile (5516)",
@@ -6502,6 +6494,13 @@
    "location": "Shaar HaGolan, North District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4504491158/",
    "student": false
+  },
+  {
+   "company": "Intel",
+   "title": "Yield Data Analysis Engineer",
+   "location": "Israel, Kiryat-Gat / Israel",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Yield-Data-Analysis-Engineer_JR0290319-1",
+   "student": false
   }
  ],
  "subs": [],
@@ -6511,9 +6510,6 @@
  "tg_offset": 188715559,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "PTC": 1797964308.5900364,
-  "Intel": 1797969752.5958948,
-  "Yael Group": 1797971564.4564831,
   "Marvell": 1797971632.944011
  },
  "fail_alerted": {
