@@ -4789,7 +4789,12 @@
   "PTC:JR113284",
   "PTC:JR113285",
   "PTC:JR113287",
+  "PTC:JR113291",
   "PTC:JR113298",
+  "PTC:JR113335",
+  "PTC:JR113338",
+  "PTC:JR113340",
+  "PTC:JR113343-1",
   "Palo Alto Networks:100013077312",
   "Palo Alto Networks:100140866976",
   "Palo Alto Networks:100140867104",
@@ -5173,8 +5178,7 @@
   "Yael Group:26293"
  ],
  "fails": {
-  "Red Hat": 678,
-  "PTC": 128
+  "Red Hat": 679
  },
  "matches": [
   {
@@ -6381,11 +6385,9 @@
  "subs": [],
  "tg_offset": 188715559,
  "fail_since": {
-  "Red Hat": 1797342445.87123,
-  "PTC": 1797829314.5756295
+  "Red Hat": 1797342445.87123
  },
  "fail_alerted": {
-  "Red Hat": 1797871673.1843226,
-  "PTC": 1797836533.2408926
+  "Red Hat": 1797871673.1843226
  }
 }
