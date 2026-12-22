@@ -2581,6 +2581,7 @@
   "LinkedIn:4496301987",
   "LinkedIn:4496314712",
   "LinkedIn:4496314824",
+  "LinkedIn:4496319888",
   "LinkedIn:4496320747",
   "LinkedIn:4496321977",
   "LinkedIn:4496328889",
@@ -3521,9 +3522,15 @@
   "LinkedIn:4503167471",
   "LinkedIn:4503167708",
   "LinkedIn:4503173076",
+  "LinkedIn:4503183157",
   "LinkedIn:4503185339",
+  "LinkedIn:4503191924",
+  "LinkedIn:4503192353",
+  "LinkedIn:4503192635",
+  "LinkedIn:4503194161",
   "LinkedIn:4503194633",
   "LinkedIn:4503195042",
+  "LinkedIn:4503197525",
   "LinkedIn:4503205779",
   "LinkedIn:4503212606",
   "LinkedIn:4503214217",
@@ -3565,6 +3572,7 @@
   "LinkedIn:4503494872",
   "LinkedIn:4503499481",
   "LinkedIn:4503506153",
+  "LinkedIn:4503506239",
   "LinkedIn:4503600538",
   "LinkedIn:4503600582",
   "LinkedIn:4503600758",
@@ -3624,6 +3632,8 @@
   "LinkedIn:4504032745",
   "LinkedIn:4504033473",
   "LinkedIn:4504034018",
+  "LinkedIn:4504052292",
+  "LinkedIn:4504073688",
   "LinkedIn:4504076532",
   "LinkedIn:4504158750",
   "LinkedIn:4504168233",
@@ -3646,9 +3656,11 @@
   "LinkedIn:4504420999",
   "LinkedIn:4504421882",
   "LinkedIn:4504430260",
+  "LinkedIn:4504438427",
   "LinkedIn:4504439881",
   "LinkedIn:4504444442",
   "LinkedIn:4504444693",
+  "LinkedIn:4504456654",
   "LinkedIn:4504501628",
   "LinkedIn:4504504823",
   "LinkedIn:4504505298",
@@ -3711,6 +3723,7 @@
   "LinkedIn:4504813043",
   "LinkedIn:4504813137",
   "LinkedIn:4504818913",
+  "LinkedIn:4504821406",
   "LinkedIn:4504824863",
   "LinkedIn:4504825420",
   "LinkedIn:4504826079",
@@ -3721,6 +3734,7 @@
   "LinkedIn:4505106260",
   "LinkedIn:4505118139",
   "LinkedIn:4505147905",
+  "LinkedIn:4505150888",
   "LinkedIn:4505152469",
   "LinkedIn:4505157462",
   "LinkedIn:4505162529",
@@ -3732,6 +3746,7 @@
   "LinkedIn:4505186032",
   "LinkedIn:4505189964",
   "LinkedIn:4505193118",
+  "LinkedIn:4505193932",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -4924,6 +4939,7 @@
   "Palo Alto Networks:104886168400",
   "Palo Alto Networks:104893812512",
   "Palo Alto Networks:104893812528",
+  "Palo Alto Networks:104927051504",
   "Palo Alto Networks:96174867392",
   "Palo Alto Networks:96174868064",
   "Palo Alto Networks:96174876144",
@@ -5191,28 +5207,12 @@
   "Yael Group:26293"
  ],
  "fails": {
-  "Red Hat": 689,
-  "Intel": 4
+  "Red Hat": 690,
+  "Intel": 5,
+  "PTC": 1,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Alignerr",
-   "title": "Technical Project Builder \u2013 AI-Assisted Development",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4501542063/"
-  },
-  {
-   "company": "Brevan Howard",
-   "title": "6-Month Internship \u2013 Trading, Tel Aviv",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4485388423/"
-  },
-  {
-   "company": "Experis",
-   "title": "Electronics Engineering Practical engineer- 245065",
-   "location": "Yehud Monosson, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4498751228/"
-  },
   {
    "company": "Cx Plus Commissioning & Operation Services LTD",
    "title": "Civil commissioning engineer",
@@ -6394,13 +6394,33 @@
    "title": "Metrology Engineer",
    "location": "Yehud Monosson, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4505189964/"
+  },
+  {
+   "company": "SENSICA",
+   "title": "App & Clinical Product Coordinator",
+   "location": "Netanya, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505193932/"
+  },
+  {
+   "company": "SQLink Group",
+   "title": "Electronics Lab Operator",
+   "location": "North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503183157/"
+  },
+  {
+   "company": "QualityAI",
+   "title": "24279 - Junior Oracle Logistics Implementation Specialist",
+   "location": "Ramla, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496319888/"
   }
  ],
  "subs": [],
  "tg_offset": 188715559,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "Intel": 1797946361.5987577
+  "Intel": 1797946361.5987577,
+  "PTC": 1797950782.9573717,
+  "Marvell": 1797950965.056963
  },
  "fail_alerted": {
   "Red Hat": 1797871673.1843226
