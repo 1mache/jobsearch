@@ -399,6 +399,7 @@
   "Intel:JR0290071",
   "Intel:JR0290156",
   "Intel:JR0290157",
+  "Intel:JR0290200",
   "Intel:JR0290238",
   "Intel:JR0290244",
   "Intel:JR0290256",
@@ -5170,12 +5171,11 @@
   "Yael Group:26293"
  ],
  "fails": {
-  "Red Hat": 675,
-  "PTC": 125,
-  "Intel": 3,
-  "Infinidat": 1,
-  "Yael Group": 1,
-  "Marvell": 1
+  "Red Hat": 676,
+  "PTC": 126,
+  "Infinidat": 2,
+  "Yael Group": 2,
+  "Marvell": 2
  },
  "matches": [
   {
@@ -6384,7 +6384,6 @@
  "fail_since": {
   "Red Hat": 1797342445.87123,
   "PTC": 1797829314.5756295,
-  "Intel": 1797935536.6979058,
   "Infinidat": 1797937353.1609247,
   "Yael Group": 1797937413.6982827,
   "Marvell": 1797937629.8362067
