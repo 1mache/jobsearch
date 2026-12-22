@@ -319,6 +319,7 @@
   "Elbit Systems:21320",
   "Elbit Systems:21323",
   "Elbit Systems:21332",
+  "Elbit Systems:21333",
   "Elbit Systems:21334",
   "Elbit Systems:21335",
   "Elbit Systems:21336",
@@ -3521,6 +3522,7 @@
   "LinkedIn:4503167708",
   "LinkedIn:4503173076",
   "LinkedIn:4503185339",
+  "LinkedIn:4503195042",
   "LinkedIn:4503205779",
   "LinkedIn:4503212606",
   "LinkedIn:4503214217",
@@ -3561,6 +3563,7 @@
   "LinkedIn:4503485700",
   "LinkedIn:4503494872",
   "LinkedIn:4503499481",
+  "LinkedIn:4503506153",
   "LinkedIn:4503600538",
   "LinkedIn:4503600582",
   "LinkedIn:4503600758",
@@ -3642,6 +3645,7 @@
   "LinkedIn:4504420999",
   "LinkedIn:4504421882",
   "LinkedIn:4504430260",
+  "LinkedIn:4504439881",
   "LinkedIn:4504444442",
   "LinkedIn:4504444693",
   "LinkedIn:4504501628",
@@ -3725,6 +3729,7 @@
   "LinkedIn:4505177026",
   "LinkedIn:4505185092",
   "LinkedIn:4505186032",
+  "LinkedIn:4505189964",
   "LinkedIn:4505193118",
   "Marvell:2603477",
   "Marvell:2604465",
@@ -5180,18 +5185,12 @@
   "Yael Group:26293"
  ],
  "fails": {
-  "Red Hat": 683,
-  "PTC": 4,
-  "Intel": 4,
-  "Marvell": 4
+  "Red Hat": 684,
+  "PTC": 5,
+  "Intel": 5,
+  "Yael Group": 1
  },
  "matches": [
-  {
-   "company": "Qualcomm",
-   "title": "FY27 Intern - Software Engineering \u2013 Platform Engineering / DevOps - Ramat Gan",
-   "location": "Ramat Gan, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4500587293/"
-  },
   {
    "company": "Alignerr",
    "title": "Technical Project Builder \u2013 AI-Assisted Development",
@@ -6385,6 +6384,12 @@
    "title": "Deep Learning Algorithm Developer - M.Sc. Graduate",
    "location": "Jerusalem District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4495921856/"
+  },
+  {
+   "company": "Yael Korentec Technologies",
+   "title": "Metrology Engineer",
+   "location": "Yehud Monosson, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505189964/"
   }
  ],
  "subs": [],
@@ -6393,7 +6398,7 @@
   "Red Hat": 1797342445.87123,
   "PTC": 1797940919.1769812,
   "Intel": 1797940950.9588947,
-  "Marvell": 1797941041.2389574
+  "Yael Group": 1797944613.9375296
  },
  "fail_alerted": {
   "Red Hat": 1797871673.1843226
