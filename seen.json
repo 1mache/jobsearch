@@ -3965,6 +3965,7 @@
   "Mobileye:4defafe4-48ba-444b-8037-a56119c0956d",
   "Mobileye:4e512957-1993-4606-bd4e-4f271c38943b",
   "Mobileye:5340f213-feba-4edf-ae92-46d53b86867e",
+  "Mobileye:5479c1db-253f-4497-8367-4a10c702fd67",
   "Mobileye:570619b3-b8ec-478c-916a-04c588feb434",
   "Mobileye:58a5fc1c-dc5c-4ac3-958e-f814eb8a5271",
   "Mobileye:5a7ec5bf-3d6c-4460-9320-61583c09a76d",
@@ -4379,7 +4380,9 @@
   "NICE:5082170101",
   "NICE:5082190101",
   "NICE:5082228101",
+  "NICE:5082619101",
   "NICE:5082652101",
+  "NICE:5082872101",
   "NICE:5082917101",
   "NICE:5083185101",
   "NICE:5083273101",
@@ -5188,9 +5191,8 @@
   "Yael Group:26293"
  ],
  "fails": {
-  "Red Hat": 688,
-  "PTC": 3,
-  "Intel": 3
+  "Red Hat": 689,
+  "Intel": 4
  },
  "matches": [
   {
@@ -6398,7 +6400,6 @@
  "tg_offset": 188715559,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "PTC": 1797946329.8698485,
   "Intel": 1797946361.5987577
  },
  "fail_alerted": {
