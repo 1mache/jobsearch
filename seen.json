@@ -3480,7 +3480,10 @@
   "LinkedIn:4502887558",
   "LinkedIn:4502888105",
   "LinkedIn:4502888674",
+  "LinkedIn:4502893171",
+  "LinkedIn:4502894774",
   "LinkedIn:4502898032",
+  "LinkedIn:4502898167",
   "LinkedIn:4502911893",
   "LinkedIn:4502915949",
   "LinkedIn:4502921953",
@@ -3498,6 +3501,8 @@
   "LinkedIn:4503093830",
   "LinkedIn:4503096117",
   "LinkedIn:4503098040",
+  "LinkedIn:4503105887",
+  "LinkedIn:4503109199",
   "LinkedIn:4503111245",
   "LinkedIn:4503112644",
   "LinkedIn:4503116819",
@@ -3597,8 +3602,11 @@
   "LinkedIn:4503980304",
   "LinkedIn:4504003030",
   "LinkedIn:4504016198",
+  "LinkedIn:4504024437",
   "LinkedIn:4504032658",
+  "LinkedIn:4504033473",
   "LinkedIn:4504034018",
+  "LinkedIn:4504076532",
   "LinkedIn:4504158750",
   "LinkedIn:4504168233",
   "LinkedIn:4504169195",
@@ -3616,6 +3624,7 @@
   "LinkedIn:4504398706",
   "LinkedIn:4504398737",
   "LinkedIn:4504399467",
+  "LinkedIn:4504411974",
   "LinkedIn:4504501628",
   "LinkedIn:4504504823",
   "LinkedIn:4504505298",
@@ -3669,16 +3678,22 @@
   "LinkedIn:4504588120",
   "LinkedIn:4504597545",
   "LinkedIn:4504598461",
+  "LinkedIn:4504807074",
+  "LinkedIn:4504808256",
   "LinkedIn:4504808331",
   "LinkedIn:4504809920",
   "LinkedIn:4504812114",
+  "LinkedIn:4504813043",
   "LinkedIn:4504813137",
+  "LinkedIn:4504818913",
   "LinkedIn:4504824863",
   "LinkedIn:4504826079",
   "LinkedIn:4504830494",
   "LinkedIn:4504830547",
   "LinkedIn:4504869231",
   "LinkedIn:4505106260",
+  "LinkedIn:4505147905",
+  "LinkedIn:4505152469",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -5120,52 +5135,10 @@
   "Yael Group:26282"
  ],
  "fails": {
-  "Red Hat": 659,
-  "PTC": 109
+  "Red Hat": 660,
+  "PTC": 110
  },
  "matches": [
-  {
-   "company": "Mobileye",
-   "title": "Experienced Verification Engineer",
-   "location": "Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4456823341/"
-  },
-  {
-   "company": "Mobileye",
-   "title": "Data Engineering Developer",
-   "location": "Jerusalem District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4499694981/"
-  },
-  {
-   "company": "Applied Materials - Israel",
-   "title": "Computing Engineer",
-   "location": "Rehovot, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4499176762/"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "FY27 Intern - System Integration - Hod HaSharon",
-   "location": "Hod HaSharon, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4500171308/"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Hardware Verification Engineer",
-   "location": "Israel",
-   "url": "https://www.linkedin.com/jobs/view/4501381308/"
-  },
-  {
-   "company": "Cisco",
-   "title": "Junior DFT Engineer- ETR- Israel",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4484987857/"
-  },
-  {
-   "company": "Elbit Systems Israel",
-   "title": "Experiance components engineer",
-   "location": "Haifa, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4499192423/"
-  },
   {
    "company": "Alignerr",
    "title": "Software Engineer - Project Creation",
@@ -6323,6 +6296,48 @@
    "title": "AI QA Engineer",
    "location": "Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4504531018/"
+  },
+  {
+   "company": "INGIMA",
+   "title": "QA Engineer \u2013 Web & Mobile (5516)",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505152469/"
+  },
+  {
+   "company": "Applied Materials - Israel",
+   "title": "Supplier Quality Engineer",
+   "location": "Rehovot, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503105887/"
+  },
+  {
+   "company": "Altair Semiconductor",
+   "title": "Silicon Test & Product Engineer",
+   "location": "Hod HaSharon, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504807074/"
+  },
+  {
+   "company": "Rafael Advanced Defense Systems",
+   "title": "Test Engineer",
+   "location": "North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504808256/"
+  },
+  {
+   "company": "SQLink Group",
+   "title": "ATE Test Engineer",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4502893171/"
+  },
+  {
+   "company": "Gotfriends",
+   "title": "Electronics Testing & Integration",
+   "location": "Kfar Saba, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4502898167/"
+  },
+  {
+   "company": "abra",
+   "title": "Experienced Integration Engineer",
+   "location": "Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503109199/"
   }
  ],
  "subs": [],
