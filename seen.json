@@ -463,6 +463,7 @@
   "LinkedIn:4388473159",
   "LinkedIn:4389733116",
   "LinkedIn:4392037463",
+  "LinkedIn:4395471427",
   "LinkedIn:4395474371",
   "LinkedIn:4395475358",
   "LinkedIn:4395475641",
@@ -3875,7 +3876,9 @@
   "LinkedIn:4505937462",
   "LinkedIn:4505944162",
   "LinkedIn:4505952064",
+  "LinkedIn:4505952846",
   "LinkedIn:4505955453",
+  "LinkedIn:4505960488",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -5376,18 +5379,12 @@
   "Yael Group:26316"
  ],
  "fails": {
-  "Red Hat": 792,
-  "Infinidat": 1,
-  "Yael Group": 1,
-  "Marvell": 1
+  "Red Hat": 793,
+  "Marvell": 2,
+  "PTC": 1,
+  "Intel": 1
  },
  "matches": [
-  {
-   "company": "Shavit Software",
-   "title": "Android & Flutter Developer",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4501944829/"
-  },
   {
    "company": "Gotfriends",
    "title": "LLM Inference Engineer",
@@ -6623,6 +6620,13 @@
    "location": "Ashdod, South District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4503595049/",
    "student": false
+  },
+  {
+   "company": "Optimum",
+   "title": "Manufacturing Quality Specialist",
+   "location": "Or Akiva, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505960488/",
+   "student": false
   }
  ],
  "subs": [
@@ -6636,9 +6640,9 @@
  "tg_offset": 188715566,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "Infinidat": 1798040771.0676076,
-  "Yael Group": 1798040773.4653006,
-  "Marvell": 1798040888.725785
+  "Marvell": 1798040888.725785,
+  "PTC": 1798041722.4186645,
+  "Intel": 1798041753.5222006
  },
  "fail_alerted": {
   "Red Hat": 1798002223.011905
