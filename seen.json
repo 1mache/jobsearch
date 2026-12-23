@@ -3679,6 +3679,11 @@
   "LinkedIn:4503805539",
   "LinkedIn:4503807440",
   "LinkedIn:4503810011",
+  "LinkedIn:4503812932",
+  "LinkedIn:4503818007",
+  "LinkedIn:4503819301",
+  "LinkedIn:4503825206",
+  "LinkedIn:4503833080",
   "LinkedIn:4503901728",
   "LinkedIn:4503912354",
   "LinkedIn:4503936830",
@@ -3800,6 +3805,7 @@
   "LinkedIn:4504658245",
   "LinkedIn:4504661585",
   "LinkedIn:4504677714",
+  "LinkedIn:4504678849",
   "LinkedIn:4504687221",
   "LinkedIn:4504801752",
   "LinkedIn:4504807074",
@@ -3874,6 +3880,7 @@
   "LinkedIn:4505928638",
   "LinkedIn:4505936417",
   "LinkedIn:4505937462",
+  "LinkedIn:4505940073",
   "LinkedIn:4505944162",
   "LinkedIn:4505952064",
   "LinkedIn:4505952846",
@@ -5379,16 +5386,11 @@
   "Yael Group:26316"
  ],
  "fails": {
-  "Red Hat": 795,
-  "Intel": 1
+  "Red Hat": 796,
+  "Intel": 2,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Gotfriends",
-   "title": "LLM Inference Engineer",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4499912033/"
-  },
   {
    "company": "Sojo Industries",
    "title": "AI Backend Engineer (Agents & LLMs)",
@@ -6625,6 +6627,13 @@
    "location": "Or Akiva, Haifa District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4505960488/",
    "student": false
+  },
+  {
+   "company": "Uvision Group",
+   "title": "Real-Time Embedded Software Engineer",
+   "location": "Emek Hefer Regional Council, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505940073/",
+   "student": false
   }
  ],
  "subs": [
@@ -6638,7 +6647,8 @@
  "tg_offset": 188715566,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "Intel": 1798043566.3829513
+  "Intel": 1798043566.3829513,
+  "Marvell": 1798044554.3925507
  },
  "fail_alerted": {
   "Red Hat": 1798002223.011905
