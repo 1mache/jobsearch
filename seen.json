@@ -3759,6 +3759,7 @@
   "LinkedIn:4504515700",
   "LinkedIn:4504516203",
   "LinkedIn:4504516215",
+  "LinkedIn:4504517348",
   "LinkedIn:4504518040",
   "LinkedIn:4504518922",
   "LinkedIn:4504520026",
@@ -3797,6 +3798,7 @@
   "LinkedIn:4504654098",
   "LinkedIn:4504658245",
   "LinkedIn:4504661585",
+  "LinkedIn:4504677714",
   "LinkedIn:4504687221",
   "LinkedIn:4504801752",
   "LinkedIn:4504807074",
@@ -4832,6 +4834,7 @@
   "Nvidia:893399525491",
   "Nvidia:893399525509",
   "Nvidia:893399525600",
+  "Nvidia:893399544145",
   "PTC:JR110649",
   "PTC:JR111720",
   "PTC:JR111744",
@@ -5091,6 +5094,9 @@
   "Palo Alto Networks:104893812528",
   "Palo Alto Networks:104927051504",
   "Palo Alto Networks:104927365520",
+  "Palo Alto Networks:104967007680",
+  "Palo Alto Networks:104967029008",
+  "Palo Alto Networks:104967030048",
   "Palo Alto Networks:96174867392",
   "Palo Alto Networks:96174868064",
   "Palo Alto Networks:96174876144",
@@ -5363,8 +5369,9 @@
   "Yael Group:26304"
  ],
  "fails": {
-  "Red Hat": 787,
-  "Marvell": 4
+  "Red Hat": 788,
+  "PTC": 1,
+  "Intel": 1
  },
  "matches": [
   {
@@ -6621,7 +6628,8 @@
  "tg_offset": 188715566,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "Marvell": 1798033797.34878
+  "PTC": 1798037185.820515,
+  "Intel": 1798037219.1971982
  },
  "fail_alerted": {
   "Red Hat": 1798002223.011905
