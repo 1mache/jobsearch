@@ -392,6 +392,7 @@ def is_chud(j):
 # --- notifications ---
 
 HELP = ("student - turn student jobs on/off\njunior - turn junior jobs on/off\n"
+        "/settings - show what's on and off\n"
         "/sites - tracked sites\n/seen - recent matching jobs")
 WAIT = "(I reply on my next check, up to ~15 min. Send a word once: a second time switches it back.)"
 
@@ -563,6 +564,8 @@ def answer_commands(state, cfg):
             elif word == "admin" and chat == owner:
                 state["admin_off"] = not state["admin_off"]
                 answer = admin_text(state)
+            elif cmd == "/settings":                  
+                answer = settings_text(chat, state)   
             elif cmd == "/sites":
                 answer = sites_report(state, cfg, chat == owner)
             elif cmd == "/seen":
