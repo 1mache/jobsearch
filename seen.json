@@ -4781,6 +4781,7 @@
   "Nvidia:893399469571",
   "Nvidia:893399475625",
   "Nvidia:893399501590",
+  "Nvidia:893399513907",
   "Nvidia:893399517490",
   "Nvidia:893399525491",
   "Nvidia:893399525509",
@@ -5314,22 +5315,12 @@
   "Yael Group:26304"
  ],
  "fails": {
-  "Red Hat": 768,
-  "PTC": 1
+  "Red Hat": 769,
+  "PTC": 2,
+  "Intel": 1,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Mobileye",
-   "title": "Junior DFT Engineer",
-   "location": "Ramat Gan, Israel",
-   "url": "https://jobs.eu.lever.co/mobileye/19f2bd7b-2a34-416f-8e04-cdee78e84d55"
-  },
-  {
-   "company": "Mobileye",
-   "title": "Junior DFT Engineer",
-   "location": "Haifa, Israel",
-   "url": "https://jobs.eu.lever.co/mobileye/618a3df6-c072-4688-b518-bd9bef588a88"
-  },
   {
    "company": "Palo Alto Networks",
    "title": "Security Researcher Intern (Dark Phoenix-Idira Labs)",
@@ -6548,6 +6539,20 @@
    "location": "Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4505903864/",
    "student": false
+  },
+  {
+   "company": "Nvidia",
+   "title": "Physical Design Student",
+   "location": "Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893399513907",
+   "student": true
+  },
+  {
+   "company": "Nvidia",
+   "title": "Physical Design Student",
+   "location": "Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893399513907",
+   "student": true
   }
  ],
  "subs": [],
@@ -6557,7 +6562,9 @@
  "tg_offset": 188715559,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "PTC": 1798019154.7858193
+  "PTC": 1798019154.7858193,
+  "Intel": 1798020162.9473839,
+  "Marvell": 1798020278.9374418
  },
  "fail_alerted": {
   "Red Hat": 1798002223.011905
