@@ -5335,10 +5335,10 @@
   "Yael Group:26304"
  ],
  "fails": {
-  "Red Hat": 777,
-  "PTC": 2,
-  "Intel": 2,
-  "Marvell": 1
+  "Red Hat": 778,
+  "PTC": 3,
+  "Intel": 3,
+  "Marvell": 2
  },
  "matches": [
   {
