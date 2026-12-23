@@ -3812,6 +3812,7 @@
   "LinkedIn:4505454592",
   "LinkedIn:4505468225",
   "LinkedIn:4505608643",
+  "LinkedIn:4505611982",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -5293,16 +5294,10 @@
   "Yael Group:26304"
  ],
  "fails": {
-  "Red Hat": 747,
-  "Marvell": 2
+  "Red Hat": 748,
+  "Intel": 1
  },
  "matches": [
-  {
-   "company": "SQLink Group",
-   "title": "DevSecOps Engineer",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4499593732/"
-  },
   {
    "company": "Connecteam",
    "title": "Full Stack Engineer",
@@ -6518,6 +6513,13 @@
    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4505453599/",
    "student": false
+  },
+  {
+   "company": "EngRadar",
+   "title": "Software Developer Intern",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505611982/",
+   "student": false
   }
  ],
  "subs": [],
@@ -6527,7 +6529,7 @@
  "tg_offset": 188715559,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "Marvell": 1797999506.9024317
+  "Intel": 1798001197.2056777
  },
  "fail_alerted": {
   "Red Hat": 1797871673.1843226
