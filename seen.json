@@ -4424,6 +4424,7 @@
   "NICE:5057267101",
   "NICE:5057302101",
   "NICE:5057304101",
+  "NICE:5057452101",
   "NICE:5057680101",
   "NICE:5057946101",
   "NICE:5058064101",
@@ -5315,9 +5316,9 @@
   "Yael Group:26304"
  ],
  "fails": {
-  "Red Hat": 771,
-  "PTC": 4,
-  "Marvell": 1
+  "Red Hat": 772,
+  "PTC": 5,
+  "Intel": 1
  },
  "matches": [
   {
@@ -6560,15 +6561,13 @@
  "student_on": [
   "8076238697"
  ],
- "junior_off": [
-  "8076238697"
- ],
+ "junior_off": [],
  "admin_off": false,
- "tg_offset": 188715563,
+ "tg_offset": 188715564,
  "fail_since": {
   "Red Hat": 1797342445.87123,
   "PTC": 1798019154.7858193,
-  "Marvell": 1798021980.6439335
+  "Intel": 1798022811.2117841
  },
  "fail_alerted": {
   "Red Hat": 1798002223.011905
