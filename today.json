@@ -132,6 +132,17 @@
    "via": "LinkedIn",
    "student": false,
    "desc": "🚀 We're Hiring: RT/Embedded Software Engineer | Southern Israel Join a leading industrial company and take part in the development of advanced embedded systems and microprocessor-based solutions. 🔹 Key Responsibilities: • Lead Embedded software development for microprocessor-based products • Define software specifications and prepare technical documentation • Develop and test Embedded software • Perform system integration and support multidisciplinary development activities 🔹 Requirements: ✅ B.Sc. in Electrical Engineering, Electronics Engineering, Computer Science, or Software Engineering ✅ High level of English ✅ Experience in Embedded software development and microprocessor programming ✅ Hands-on experience with Embedded Linux ✅ Familiarity with Real-Time Operating Systems (RTOS) ✅ Strong C programming skills for Embedded environments ⭐ Advantage: • Experience with STM microcontrollers • Understanding of electrical schematics • Experience working with SOM (System on Module) platforms • Experience with Qt development and cross-compiling environments 📍 Location: Southern Israel If you're passionate about embedded technologies and looking for your next challenge, we'd love to hear from you. #Hiring #Embedded #EmbeddedSoftware #RTOS #EmbeddedLinux #CProgramming #STM32 #Qt #SoftwareEngineer #EngineeringJobs #TechJobs #IsraelJobs"
+  },
+  {
+   "key": "Mobileye:3c50dbb9-0832-4fb6-8f35-0b8a618c11db",
+   "company": "Mobileye",
+   "title": "Junior Release Integrator",
+   "location": "Jerusalem, Israel",
+   "url": "https://jobs.eu.lever.co/mobileye/3c50dbb9-0832-4fb6-8f35-0b8a618c11db",
+   "posted": "2026-12-08",
+   "via": "",
+   "student": false,
+   "desc": "You will join Mobileye’s Release Integration team. The team owns the Release lifecycle, includes scheduling, coordinating and management of the ADAS & AV SW releases. You will be responsible for developing integration scripts and tools, implementing and managing release processes for code through development, integration, and test environments, collaborating with all participants in Algo/Software Development, Product Management, and Projects. Measure and monitor progress to ensure releases are delivered on time and within quality, and meet or exceed expectations. Develop scripts and automation tools used to build, integrate and deploy software releases to various platforms. Work with Integration Engineers to understand the impact of branching and code merges. Communicate all key project plans, commitments, and changes. Continuously Release Reporting, Communicate release details and schedules. Manage risks and resolve issues that affect release scope, schedule, and quality. Constantly work towards making improvements in the release process. Maintains a release repository and manages key information such as build and release procedures, dependencies, and notification lists. Research new software development, configuration management methodologies, and technologies and analyze their application to the company's needs. Knowledge of Python and C++ - Must. Hands-on experience with Jira and/or GitLab and/or Jenkins - an advantage. Experience in SW development - an advantage. Excellent communication and management skills. Fluent in English and Hebrew. First 6 months: 4 days/week at the Jerusalem office – mandatory .Afterwards, attendance at the Jerusalem office at least once a week is required."
   }
  ],
  "other_jobs": [
