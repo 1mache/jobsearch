@@ -716,6 +716,7 @@
   "LinkedIn:4451967526",
   "LinkedIn:4451974469",
   "LinkedIn:4451974472",
+  "LinkedIn:4452250164",
   "LinkedIn:4452260085",
   "LinkedIn:4452422757",
   "LinkedIn:4452433778",
@@ -1525,6 +1526,7 @@
   "LinkedIn:4488286856",
   "LinkedIn:4488291352",
   "LinkedIn:4488293501",
+  "LinkedIn:4488300973",
   "LinkedIn:4488305314",
   "LinkedIn:4488306122",
   "LinkedIn:4488311119",
@@ -3622,9 +3624,11 @@
   "LinkedIn:4503585987",
   "LinkedIn:4503588348",
   "LinkedIn:4503592400",
+  "LinkedIn:4503595049",
   "LinkedIn:4503595248",
   "LinkedIn:4503595338",
   "LinkedIn:4503596001",
+  "LinkedIn:4503596762",
   "LinkedIn:4503597012",
   "LinkedIn:4503600538",
   "LinkedIn:4503600582",
@@ -3667,7 +3671,10 @@
   "LinkedIn:4503752019",
   "LinkedIn:4503799775",
   "LinkedIn:4503801009",
+  "LinkedIn:4503801178",
+  "LinkedIn:4503802967",
   "LinkedIn:4503804240",
+  "LinkedIn:4503805539",
   "LinkedIn:4503807440",
   "LinkedIn:4503810011",
   "LinkedIn:4503901728",
@@ -3788,6 +3795,7 @@
   "LinkedIn:4504648711",
   "LinkedIn:4504654098",
   "LinkedIn:4504658245",
+  "LinkedIn:4504661585",
   "LinkedIn:4504687221",
   "LinkedIn:4504801752",
   "LinkedIn:4504807074",
@@ -3861,6 +3869,8 @@
   "LinkedIn:4505928638",
   "LinkedIn:4505936417",
   "LinkedIn:4505937462",
+  "LinkedIn:4505944162",
+  "LinkedIn:4505952064",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -5352,34 +5362,12 @@
   "Yael Group:26304"
  ],
  "fails": {
-  "Red Hat": 783,
-  "Infinidat": 1
+  "Red Hat": 784,
+  "PTC": 1,
+  "Intel": 1,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "IAI - Israel Aerospace Industries",
-   "title": "Hardware Systems Engineer",
-   "location": "Ashdod, South District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4499963045/"
-  },
-  {
-   "company": "Elad Software Systems",
-   "title": "Systems Analyst (1008656)",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4501926557/"
-  },
-  {
-   "company": "Cisco",
-   "title": "DFT Intern- ETR- Israel",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4501792960/"
-  },
-  {
-   "company": "abra",
-   "title": "Embedded Software Engineer",
-   "location": "Karmiel, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4499959493/"
-  },
   {
    "company": "Shavit Software",
    "title": "Android & Flutter Developer",
@@ -6593,6 +6581,34 @@
    "location": "Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4505904682/",
    "student": false
+  },
+  {
+   "company": "Tesnet Group Ltd",
+   "title": "Quality Assurance Tester #9088",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505952064/",
+   "student": false
+  },
+  {
+   "company": "Global1SIM",
+   "title": "Full Stack Developer",
+   "location": "Kiryat Ono, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503802967/",
+   "student": false
+  },
+  {
+   "company": "Ottopia Defense",
+   "title": "Software Engineer - Core Platform",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505944162/",
+   "student": false
+  },
+  {
+   "company": "IAI - Israel Aerospace Industries",
+   "title": "Training Systems Engineer",
+   "location": "Ashdod, South District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503595049/",
+   "student": false
   }
  ],
  "subs": [
@@ -6606,7 +6622,9 @@
  "tg_offset": 188715566,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "Infinidat": 1798032679.5045602
+  "PTC": 1798033596.8339102,
+  "Intel": 1798033627.6452658,
+  "Marvell": 1798033797.34878
  },
  "fail_alerted": {
   "Red Hat": 1798002223.011905
