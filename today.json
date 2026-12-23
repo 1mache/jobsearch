@@ -44,6 +44,39 @@
    "via": "LinkedIn",
    "student": false,
    "desc": "EngRadar / Checkpointsoftwaretechnologies2 Software Developer Intern Checkpointsoftwaretechnologies2 Checkpointsoftwaretechnologies2 is the employer — EngRadar is a job radar, not a recruiter. We track this posting from their own careers page and send you straight there; we never handle applications or CVs. Tel Aviv-Yafo, , Israel Full-time Posted today Apply directly → Description We are looking for a motivated Intern Software Developer to join our team and gain hands-on experience working on real-world Cyber Solution . This is an excellent opportunity for Magshimim graduate who are passionate about technology and eager to learn from experienced engineers in a fast-paced environment. Major Responsibilities Participate in development, and testing of software solutions Collaborate with experienced developers and team leaders Handle Customer proivate HotFix versions include Custom Enhancement projects. Handle integration of known issues into the next CP Releases Learn modern development tools, frameworks, and best practices Software Developer/Computer Science High School graduate Basic knowledge of one or more programming languages (e.g., Java, C++, Python, C#, JavaScript) Strong problem-solving skills and eagerness to learn Team player with good communication skills Posted by Checkpointsoftwaretechnologies2 on their own careers page — you apply directly, no recruiter in between. View original / apply → More at Checkpointsoftwaretechnologies2 C Customer Success Manager Checkpointsoftwaretechnologies2 Taipei, , Taiwan 18d ago C Treasury Analyst Checkpointsoftwaretechnologies2 Bengaluru, KA, India 18d ago C Major Account Manager, Healthcare Checkpointsoftwaretechnologies2 Remote Minneapolis, MN, United States 19d ago C Area Manager, Federal Sales Checkpointsoftwaretechnologies2 Remote Rockville, MD, United States 19d ago Apply directly → Browse Full-Stack Jobs"
+  },
+  {
+   "key": "LinkedIn:4504658245",
+   "company": "Intuit",
+   "title": "BackEnd Engineer intern - Trust & Safety",
+   "location": "Petah Tikva, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504658245/",
+   "posted": "2026-12-23",
+   "via": "LinkedIn",
+   "student": false,
+   "desc": "Overview Intuit builds financial software such as TurboTax, QuickBooks, Credit Karma and Mailchimp, used by about 50 million consumers and small businesses. Our team works on Trust & Safety: keeping those products safe from fraud and abuse. CSTL (Customer Safety Trust Level) is a score that estimates how far we can trust each customer. Machine learning models update it continuously from how the customer behaves and transacts. Other systems use the score to decide how to treat that customer. A trusted customer gets a smooth experience, and when something looks risky, the system can add extra checks. The goal is to stop fraud without slowing down honest customers. Our internship program lasts for a year. You'll work full-time during the summer and semester breaks, and part-time (at least 2.5 days a week) during the semester. You'll have vacations during exam prep weeks. Responsibilities Work on back-end services in Java and Spring Boot, REST APIs, AWS, Docker and Kubernetes. Work with scores that come from machine learning models. Use AI coding tools in your daily work. Qualifications BA student in Computer Science or a related field 1 year remaining to graduation Hands-on Java assignments focusing on individual, end-to-end projects and independent open-source contributions (e.g., sharing GitHub repositories and extra coding initiatives). Top-performing, highly talented candidates (A++ players) from strong universities. Strong passion for software development demonstrated through open-source projects and impressive extracurricular technical work. Active engagement with AI tools (e.g., Codex, Claude), including demonstrating strong AI-assisted software development writing skills Intuit provides a competitive compensation package with a strong pay for performance rewards approach. This position may be eligible for a cash bonus, equity rewards and benefits, in accordance with our applicable plans and programs (see more about our compensation and benefits at Intuit®: Careers | Benefits). Pay offered is based on factors such as job-related knowledge, skills, experience, and work location. To drive ongoing fair pay for employees, Intuit conducts regular comparisons across categories of ethnicity and gender."
+  },
+  {
+   "key": "LinkedIn:4504648711",
+   "company": "Intuit",
+   "title": "AI Science Intern",
+   "location": "Petah Tikva, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504648711/",
+   "posted": "2026-12-23",
+   "via": "LinkedIn",
+   "student": false,
+   "desc": "Overview Come Join Intuit as an AI Scientist Intern, Trust and Safety! A successful internship will result in a positive, measurable impact on one or more products in the company, by stopping sophisticated fraud and protecting our customers. Our internship program lasts for a year. You'll work full-time during the summer and semester breaks, and part-time (at least 2.5 days a week) during the semester. You'll have vacations during exam prep weeks. Responsibilities Research, build, and evaluate machine learning models, from classic methods (gradient-boosted trees, anomaly detection, graph-based approaches) to tabular foundation models (e.g., TabPFN), to detect sophisticated and evolving fraud on huge, imbalanced datasets Benchmark classic and foundation-model approaches on real Trust and Safety problems. Cover accuracy, calibration, robustness to adversarial adaptation, latency, and explainability Turn model findings into actionable insights and production-ready improvements for fraud detection Learn the fraud and Trust and Safety domain to guide your research Learn the technologies, programming languages, and methodologies your project needs Qualifications Qualifications: MSc or PhD student in Computer Science, Statistics, Applied Math, Electrical Engineering, or a related field 1 year remaining to graduation Strong foundation in machine learning and experience with Python (scikit-learn, XGBoost/LightGBM, PyTorch, or similar) or R Strong passion for learning and ability to adapt quickly to new methods, including foundation models for tabular data Experienced in writing up research projects for academic papers or reports Resourceful, motivated, and organized Advantages Experience with tabular foundation models, in-context learning, or transfer learning on structured data Experience with fraud, anomaly detection, risk, or other security-domain problems Experience with imbalanced learning, graph ML, or adversarial robustness SQL or other query languages Intuit provides a competitive compensation package with a strong pay for performance rewards approach. This position may be eligible for a cash bonus, equity rewards and benefits, in accordance with our applicable plans and programs (see more about our compensation and benefits at Intuit®: Careers | Benefits). Pay offered is based on factors such as job-related knowledge, skills, experience, and work location. To drive ongoing fair pay for employees, Intuit conducts regular comparisons across categories of ethnicity and gender."
+  },
+  {
+   "key": "LinkedIn:4505623480",
+   "company": "JobsSeek",
+   "title": "Algorithm Engineer",
+   "location": "Beer Yaakov, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505623480/",
+   "posted": "2026-12-23",
+   "via": "LinkedIn",
+   "student": false,
+   "desc": ""
   }
  ],
  "other_jobs": []

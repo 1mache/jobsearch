@@ -3760,6 +3760,8 @@
   "LinkedIn:4504597545",
   "LinkedIn:4504598461",
   "LinkedIn:4504612294",
+  "LinkedIn:4504648711",
+  "LinkedIn:4504658245",
   "LinkedIn:4504801752",
   "LinkedIn:4504807074",
   "LinkedIn:4504808256",
@@ -3813,6 +3815,7 @@
   "LinkedIn:4505468225",
   "LinkedIn:4505608643",
   "LinkedIn:4505611982",
+  "LinkedIn:4505623480",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -5294,31 +5297,10 @@
   "Yael Group:26304"
  ],
  "fails": {
-  "Red Hat": 755,
-  "PTC": 1,
-  "Intel": 1,
-  "LinkedIn": 1,
-  "Marvell": 1
+  "Red Hat": 756,
+  "PTC": 2
  },
  "matches": [
-  {
-   "company": "Connecteam",
-   "title": "Full Stack Engineer",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4501763837/"
-  },
-  {
-   "company": "Pacaya HR Experts",
-   "title": "C# / Windows Software Engineer | Where Software Meets Machines \u2699\ufe0f",
-   "location": "Yoqneam Illit, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4500915427/"
-  },
-  {
-   "company": "Cato Networks",
-   "title": "SW Engineer",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4499906264/"
-  },
   {
    "company": "Mobile Group Ltd.",
    "title": "Verification Validation Engineer",
@@ -6523,6 +6505,27 @@
    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4505611982/",
    "student": false
+  },
+  {
+   "company": "Intuit",
+   "title": "BackEnd Engineer intern - Trust & Safety",
+   "location": "Petah Tikva, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504658245/",
+   "student": false
+  },
+  {
+   "company": "Intuit",
+   "title": "AI Science Intern",
+   "location": "Petah Tikva, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504648711/",
+   "student": false
+  },
+  {
+   "company": "JobsSeek",
+   "title": "Algorithm Engineer",
+   "location": "Beer Yaakov, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505623480/",
+   "student": false
   }
  ],
  "subs": [],
@@ -6532,10 +6535,7 @@
  "tg_offset": 188715559,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "PTC": 1798007502.0660522,
-  "Intel": 1798007533.4100478,
-  "LinkedIn": 1798007595.887044,
-  "Marvell": 1798007631.4909177
+  "PTC": 1798007502.0660522
  },
  "fail_alerted": {
   "Red Hat": 1798002223.011905
