@@ -1502,6 +1502,7 @@
   "LinkedIn:4487820107",
   "LinkedIn:4487837939",
   "LinkedIn:4487859733",
+  "LinkedIn:4487860647",
   "LinkedIn:4487875153",
   "LinkedIn:4487888951",
   "LinkedIn:4487897611",
@@ -2394,6 +2395,7 @@
   "LinkedIn:4495180008",
   "LinkedIn:4495180085",
   "LinkedIn:4495182498",
+  "LinkedIn:4495185708",
   "LinkedIn:4495186352",
   "LinkedIn:4495186353",
   "LinkedIn:4495190011",
@@ -3680,6 +3682,7 @@
   "LinkedIn:4503807440",
   "LinkedIn:4503810011",
   "LinkedIn:4503812932",
+  "LinkedIn:4503817778",
   "LinkedIn:4503818007",
   "LinkedIn:4503819301",
   "LinkedIn:4503825206",
@@ -3804,9 +3807,12 @@
   "LinkedIn:4504654098",
   "LinkedIn:4504658245",
   "LinkedIn:4504661585",
+  "LinkedIn:4504669858",
   "LinkedIn:4504677714",
   "LinkedIn:4504678849",
   "LinkedIn:4504687221",
+  "LinkedIn:4504696633",
+  "LinkedIn:4504696851",
   "LinkedIn:4504801752",
   "LinkedIn:4504807074",
   "LinkedIn:4504808256",
@@ -3826,6 +3832,7 @@
   "LinkedIn:4504830547",
   "LinkedIn:4504869231",
   "LinkedIn:4504904059",
+  "LinkedIn:4504907237",
   "LinkedIn:4505106260",
   "LinkedIn:4505118139",
   "LinkedIn:4505127787",
@@ -3855,6 +3862,7 @@
   "LinkedIn:4505411555",
   "LinkedIn:4505432006",
   "LinkedIn:4505433926",
+  "LinkedIn:4505435524",
   "LinkedIn:4505449301",
   "LinkedIn:4505453599",
   "LinkedIn:4505454592",
@@ -3874,6 +3882,7 @@
   "LinkedIn:4505914553",
   "LinkedIn:4505917215",
   "LinkedIn:4505918261",
+  "LinkedIn:4505919469",
   "LinkedIn:4505920238",
   "LinkedIn:4505925885",
   "LinkedIn:4505926230",
@@ -5387,27 +5396,13 @@
   "Yael Group:26316"
  ],
  "fails": {
-  "Red Hat": 798
+  "Red Hat": 799,
+  "PTC": 1,
+  "Intel": 1,
+  "Matrix": 1,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Sojo Industries",
-   "title": "AI Backend Engineer (Agents & LLMs)",
-   "location": "Ramat Gan, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4500965646/"
-  },
-  {
-   "company": "Recruitx",
-   "title": "Signal Processing Software Engineer JB-5556",
-   "location": "Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4501784876/"
-  },
-  {
-   "company": "Nvidia",
-   "title": "Physical Design Backend Engineer",
-   "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893394437052"
-  },
   {
    "company": "Alma Lasers",
    "title": "Junior Android SW Engineer",
@@ -6633,6 +6628,27 @@
    "location": "Emek Hefer Regional Council, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4505940073/",
    "student": false
+  },
+  {
+   "company": "Mobileye",
+   "title": "Junior Release Integrator",
+   "location": "Jerusalem District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504696633/",
+   "student": false
+  },
+  {
+   "company": "PepsiCo",
+   "title": "\u05e1\u05d8\u05d5\u05d3\u05e0\u05d8/\u05d9\u05ea \u05dc\u05d4\u05e0\u05d3\u05e1\u05ea \u05d0\u05d5\u05d8\u05d5\u05de\u05e6\u05d9\u05d4",
+   "location": "Rahat, South District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4495185708/",
+   "student": true
+  },
+  {
+   "company": "Alta | AI GTM System of Actions",
+   "title": "AI Engineer",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503817778/",
+   "student": false
   }
  ],
  "subs": [
@@ -6645,7 +6661,11 @@
  "admin_off": false,
  "tg_offset": 188715566,
  "fail_since": {
-  "Red Hat": 1797342445.87123
+  "Red Hat": 1797342445.87123,
+  "PTC": 1798047101.2264943,
+  "Intel": 1798047132.2746832,
+  "Matrix": 1798047335.3623347,
+  "Marvell": 1798047367.3720965
  },
  "fail_alerted": {
   "Red Hat": 1798002223.011905
