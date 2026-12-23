@@ -957,6 +957,7 @@
   "LinkedIn:4470983510",
   "LinkedIn:4471082777",
   "LinkedIn:4471093163",
+  "LinkedIn:4471097298",
   "LinkedIn:4471168415",
   "LinkedIn:4471168416",
   "LinkedIn:4471285407",
@@ -1586,6 +1587,7 @@
   "LinkedIn:4488862646",
   "LinkedIn:4488866520",
   "LinkedIn:4488867956",
+  "LinkedIn:4488868407",
   "LinkedIn:4488869273",
   "LinkedIn:4488871300",
   "LinkedIn:4488874179",
@@ -3606,12 +3608,17 @@
   "LinkedIn:4503525080",
   "LinkedIn:4503537381",
   "LinkedIn:4503542091",
+  "LinkedIn:4503542203",
   "LinkedIn:4503544036",
   "LinkedIn:4503551429",
   "LinkedIn:4503565966",
   "LinkedIn:4503571980",
+  "LinkedIn:4503572886",
   "LinkedIn:4503581763",
+  "LinkedIn:4503585987",
   "LinkedIn:4503588348",
+  "LinkedIn:4503592400",
+  "LinkedIn:4503595248",
   "LinkedIn:4503596001",
   "LinkedIn:4503600538",
   "LinkedIn:4503600582",
@@ -3653,6 +3660,7 @@
   "LinkedIn:4503745713",
   "LinkedIn:4503752019",
   "LinkedIn:4503799775",
+  "LinkedIn:4503810011",
   "LinkedIn:4503901728",
   "LinkedIn:4503912354",
   "LinkedIn:4503936830",
@@ -3710,6 +3718,7 @@
   "LinkedIn:4504451838",
   "LinkedIn:4504455555",
   "LinkedIn:4504456654",
+  "LinkedIn:4504461774",
   "LinkedIn:4504485425",
   "LinkedIn:4504491158",
   "LinkedIn:4504501628",
@@ -3767,6 +3776,7 @@
   "LinkedIn:4504598461",
   "LinkedIn:4504612294",
   "LinkedIn:4504648711",
+  "LinkedIn:4504654098",
   "LinkedIn:4504658245",
   "LinkedIn:4504801752",
   "LinkedIn:4504807074",
@@ -3823,11 +3833,17 @@
   "LinkedIn:4505608643",
   "LinkedIn:4505611982",
   "LinkedIn:4505623480",
+  "LinkedIn:4505635113",
   "LinkedIn:4505903864",
   "LinkedIn:4505907681",
   "LinkedIn:4505913332",
+  "LinkedIn:4505914553",
   "LinkedIn:4505917215",
   "LinkedIn:4505918261",
+  "LinkedIn:4505920238",
+  "LinkedIn:4505926230",
+  "LinkedIn:4505928638",
+  "LinkedIn:4505936417",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -5318,15 +5334,11 @@
   "Yael Group:26304"
  ],
  "fails": {
-  "Red Hat": 775
+  "Red Hat": 776,
+  "PTC": 1,
+  "Intel": 1
  },
  "matches": [
-  {
-   "company": "Palo Alto Networks",
-   "title": "Security Researcher Intern (Dark Phoenix-Idira Labs)",
-   "location": "Petach Tikva, Israel",
-   "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/security-researcher-intern-dark-phoenix-idira-labs/47263/104587720224"
-  },
   {
    "company": "Matrix",
    "title": "QA & Integration Engineer",
@@ -6553,6 +6565,13 @@
    "location": "Israel, Yokneam",
    "url": "https://jobs.nvidia.com/careers/job/893399513907",
    "student": true
+  },
+  {
+   "company": "ManpowerGroup",
+   "title": "Embedded Software Engineer",
+   "location": "South District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505926230/",
+   "student": false
   }
  ],
  "subs": [
@@ -6565,7 +6584,9 @@
  "admin_off": false,
  "tg_offset": 188715566,
  "fail_since": {
-  "Red Hat": 1797342445.87123
+  "Red Hat": 1797342445.87123,
+  "PTC": 1798026385.4910898,
+  "Intel": 1798026416.168886
  },
  "fail_alerted": {
   "Red Hat": 1798002223.011905
