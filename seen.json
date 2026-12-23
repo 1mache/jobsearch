@@ -5408,11 +5408,11 @@
   "Yael Group:26316"
  ],
  "fails": {
-  "Red Hat": 823,
-  "PTC": 1,
-  "Infinidat": 1,
-  "Intel": 1,
-  "Yael Group": 1
+  "Red Hat": 824,
+  "PTC": 2,
+  "Infinidat": 2,
+  "Intel": 2,
+  "Yael Group": 2
  },
  "matches": [
   {
