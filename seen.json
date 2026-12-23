@@ -2277,6 +2277,7 @@
   "LinkedIn:4494630947",
   "LinkedIn:4494633815",
   "LinkedIn:4494643334",
+  "LinkedIn:4494644633",
   "LinkedIn:4494646871",
   "LinkedIn:4494649814",
   "LinkedIn:4494650155",
@@ -5298,21 +5299,12 @@
   "Yael Group:26304"
  ],
  "fails": {
-  "Red Hat": 758,
-  "LinkedIn": 2,
-  "Infinidat": 1,
-  "Intel": 1,
-  "Yael Group": 1,
-  "DOU": 1,
-  "Marvell": 1
+  "Red Hat": 759,
+  "Intel": 2,
+  "Marvell": 2,
+  "PTC": 1
  },
  "matches": [
-  {
-   "company": "Mobile Group Ltd.",
-   "title": "Verification Validation Engineer",
-   "location": "North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4500927110/"
-  },
   {
    "company": "Parallel Wireless",
    "title": "Junior System Integration Engineer",
@@ -6532,6 +6524,13 @@
    "location": "Beer Yaakov, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4505623480/",
    "student": false
+  },
+  {
+   "company": "Extreme",
+   "title": "Integration Specialist - Salesforce & DevOps",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4494644633/",
+   "student": false
   }
  ],
  "subs": [],
@@ -6541,12 +6540,9 @@
  "tg_offset": 188715559,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "LinkedIn": 1798009385.9996295,
-  "Infinidat": 1798010198.210128,
   "Intel": 1798010239.0169563,
-  "Yael Group": 1798010269.8204112,
-  "DOU": 1798010300.0420063,
-  "Marvell": 1798010334.3645046
+  "Marvell": 1798010334.3645046,
+  "PTC": 1798011102.0425124
  },
  "fail_alerted": {
   "Red Hat": 1798002223.011905
