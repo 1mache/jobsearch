@@ -5122,6 +5122,7 @@
   "Palo Alto Networks:104967007680",
   "Palo Alto Networks:104967029008",
   "Palo Alto Networks:104967030048",
+  "Palo Alto Networks:104974675344",
   "Palo Alto Networks:96174867392",
   "Palo Alto Networks:96174868064",
   "Palo Alto Networks:96174876144",
@@ -5397,11 +5398,10 @@
   "Yael Group:26316"
  ],
  "fails": {
-  "Red Hat": 804,
-  "Marvell": 4,
-  "PTC": 1,
-  "Infinidat": 1,
-  "Yael Group": 1
+  "Red Hat": 805,
+  "PTC": 2,
+  "Infinidat": 2,
+  "Yael Group": 2
  },
  "matches": [
   {
@@ -6663,7 +6663,6 @@
  "tg_offset": 188715566,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "Marvell": 1798048127.0317478,
   "PTC": 1798050755.1111355,
   "Infinidat": 1798050755.6844459,
   "Yael Group": 1798050789.6335442
