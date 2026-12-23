@@ -4907,6 +4907,7 @@
   "PTC:JR113338",
   "PTC:JR113340",
   "PTC:JR113343-1",
+  "PTC:JR113376",
   "Palo Alto Networks:100013077312",
   "Palo Alto Networks:100140866976",
   "Palo Alto Networks:100140867104",
@@ -5297,9 +5298,13 @@
   "Yael Group:26304"
  ],
  "fails": {
-  "Red Hat": 757,
-  "PTC": 3,
-  "LinkedIn": 1
+  "Red Hat": 758,
+  "LinkedIn": 2,
+  "Infinidat": 1,
+  "Intel": 1,
+  "Yael Group": 1,
+  "DOU": 1,
+  "Marvell": 1
  },
  "matches": [
   {
@@ -6536,8 +6541,12 @@
  "tg_offset": 188715559,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "PTC": 1798007502.0660522,
-  "LinkedIn": 1798009385.9996295
+  "LinkedIn": 1798009385.9996295,
+  "Infinidat": 1798010198.210128,
+  "Intel": 1798010239.0169563,
+  "Yael Group": 1798010269.8204112,
+  "DOU": 1798010300.0420063,
+  "Marvell": 1798010334.3645046
  },
  "fail_alerted": {
   "Red Hat": 1798002223.011905
