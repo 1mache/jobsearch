@@ -3905,6 +3905,7 @@
   "Marvell:2605534",
   "Marvell:2605729-1",
   "Marvell:2605818-1",
+  "Marvell:2605831",
   "Marvell:2605832",
   "Matrix:%d7%90%d7%97%d7%a8%d7%90%d7%99%d7%aa-%d7%a8%d7%a9%d7%aa%d7%95%d7%aa-%d7%9e%d7%97%d7%a9%d7%95%d7%91-%d7%95%d7%a1%d7%99%d7%a1%d7%98%d7%9d",
   "Matrix:%d7%90%d7%99%d7%a9%d7%90%d7%a9%d7%aa-%d7%a1%d7%99%d7%a1%d7%98%d7%9d-%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%9e%d7%9e%d7%a9%d7%9c%d7%aa%d7%99-%d7%91%d7%99%d7%a8%d7%95%d7%a9%d7%9c%d7%99%d7%9d",
@@ -5386,12 +5387,7 @@
   "Yael Group:26316"
  ],
  "fails": {
-  "Red Hat": 797,
-  "Intel": 3,
-  "Marvell": 2,
-  "PTC": 1,
-  "Infinidat": 1,
-  "Yael Group": 1
+  "Red Hat": 798
  },
  "matches": [
   {
@@ -6649,12 +6645,7 @@
  "admin_off": false,
  "tg_offset": 188715566,
  "fail_since": {
-  "Red Hat": 1797342445.87123,
-  "Intel": 1798043566.3829513,
-  "Marvell": 1798044554.3925507,
-  "PTC": 1798045335.2672045,
-  "Infinidat": 1798045335.82931,
-  "Yael Group": 1798045367.5884104
+  "Red Hat": 1797342445.87123
  },
  "fail_alerted": {
   "Red Hat": 1798002223.011905
