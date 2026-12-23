@@ -143,6 +143,39 @@
    "via": "",
    "student": false,
    "desc": "You will join Mobileye’s Release Integration team. The team owns the Release lifecycle, includes scheduling, coordinating and management of the ADAS & AV SW releases. You will be responsible for developing integration scripts and tools, implementing and managing release processes for code through development, integration, and test environments, collaborating with all participants in Algo/Software Development, Product Management, and Projects. Measure and monitor progress to ensure releases are delivered on time and within quality, and meet or exceed expectations. Develop scripts and automation tools used to build, integrate and deploy software releases to various platforms. Work with Integration Engineers to understand the impact of branching and code merges. Communicate all key project plans, commitments, and changes. Continuously Release Reporting, Communicate release details and schedules. Manage risks and resolve issues that affect release scope, schedule, and quality. Constantly work towards making improvements in the release process. Maintains a release repository and manages key information such as build and release procedures, dependencies, and notification lists. Research new software development, configuration management methodologies, and technologies and analyze their application to the company's needs. Knowledge of Python and C++ - Must. Hands-on experience with Jira and/or GitLab and/or Jenkins - an advantage. Experience in SW development - an advantage. Excellent communication and management skills. Fluent in English and Hebrew. First 6 months: 4 days/week at the Jerusalem office – mandatory .Afterwards, attendance at the Jerusalem office at least once a week is required."
+  },
+  {
+   "key": "LinkedIn:4503807440",
+   "company": "IAI - Israel Aerospace Industries",
+   "title": "V&V Engineer",
+   "location": "Yehud Monosson, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503807440/",
+   "posted": "2026-12-23",
+   "via": "LinkedIn",
+   "student": false,
+   "desc": ""
+  },
+  {
+   "key": "LinkedIn:4505925885",
+   "company": "Ottopia Defense",
+   "title": "Robotics Simulation Engineer",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505925885/",
+   "posted": "2026-12-22",
+   "via": "LinkedIn",
+   "student": false,
+   "desc": "About Ottopia Defense We're building the intelligence powering the Unmanned Ground Force. Ottopia Defense, an Ondas company, is an AI-native Deep Tech company revolutionizing ground defense through software, hardware, robotics, and autonomy. Our technologies span autonomous navigation, resilient teleoperation, intelligent mission command, and human-machine collaboration, transforming fleets and robots into a coordinated, intelligent force. We combine the ambition, agility, and ownership of a startup with the resources and global reach of public US company. We hire AI-native people only: exceptional builders who embrace AI as a fundamental part of how they think, create, and solve problems. People who thrive on bold challenges, move fast, and are driven to build technology that changes the world. About The Role Ottopia Defense is looking for a Robotics Simulation & Validation Engineer to build the infrastructure that allows autonomous systems to be developed, tested, and validated at scale. The goal is to bridge the gap between algorithms, simulation, real robotic platforms, and field testing. You will help build an environment where failures observed in the field can be reproduced, autonomy changes can be evaluated automatically, and thousands of mission scenarios can be tested before deployment. Responsibilities Build and maintain simulation environments for robotic platforms. Model vehicles, sensors, terrain, obstacles, communications, and environmental conditions. Integrate production autonomy software directly into simulation. Develop Software-in-the-Loop and Hardware-in-the-Loop environments. Build reusable mission and scenario libraries. Develop automated validation for autonomous missions. Build regression testing for localization, planning, perception, control, and mission execution. Reproduce real-world field failures in simulation. Define and implement quantitative mission-success metrics. Support synthetic sensor and perception data generation. Integrate simulation and validation into CI pipelines. Work closely with autonomy, perception, platform, and integration engineers. Requirements: Requirements Strong software engineering background. Strong Python and/or C++ skills. Experience with robotics simulation or physical-system simulation. Understanding of robotic systems, sensors, and vehicle dynamics. Experience building automated test or validation infrastructure. Strong debugging and system-level problem-solving skills. Advantage NVIDIA Isaac Sim. Gazebo / Ignition. CARLA. Unity or Unreal-based simulation. ROS2. Docker and CI infrastructure. Synthetic data generation. SIL / HIL testing. Experience validating autonomous systems."
+  },
+  {
+   "key": "LinkedIn:4505904682",
+   "company": "RAD",
+   "title": "Safety Lab Engineer #1325",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505904682/",
+   "posted": "2026-12-23",
+   "via": "LinkedIn",
+   "student": false,
+   "desc": "We are looking for a motivated and detail-oriented Safety Laboratory Technician to join our laboratory team. The successful candidate will perform safety testing of company products in accordance with international safety standards. Comprehensive professional training will be provided as part of the role. Key Responsibilities • Perform safety testing of company products in accordance with international safety standards. • Operate laboratory test and measurement equipment. • Set up, execute, and document safety test procedures. • Prepare clear and accurate test reports. • Maintain laboratory equipment and ensure compliance with laboratory procedures. • Work closely with engineering and regulatory teams to support product certification activities What We Offer • Comprehensive professional training as part of the onboarding process. • Opportunity to gain hands-on experience in product safety testing and international regulatory compliance. • A collaborative and professional work environment with opportunities for professional growth. Job Requirements • Technician or Practical Engineer diploma in Electronics, or equivalent technical background. • Strong technical aptitude and understanding of electronic systems. • Experience working with electronic test and measurement equipment, such as: o Oscilloscopes o Digital Multimeters (DMM/DVM) o Power supplies o Electronic loads o Signal/function generators o Power analyzers and other laboratory instruments • Ability to read and interpret electrical schematics. • Proficiency in working in a computerized environment. • Good command of written and spoken English. • Strong attention to detail, organizational skills, and a proactive approach to problem-solving. • Familiarity with international product safety standards, such as IEC 62368-1 and UL Safety Standards - advantage. • Previous experience in a testing or compliance laboratory is an advantage."
   }
  ],
  "other_jobs": [

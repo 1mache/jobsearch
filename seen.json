@@ -409,6 +409,7 @@
   "LinkedIn:3948705957",
   "LinkedIn:3951420920",
   "LinkedIn:4020355994",
+  "LinkedIn:4098519682",
   "LinkedIn:4204803730",
   "LinkedIn:4214607399",
   "LinkedIn:4235862358",
@@ -518,6 +519,7 @@
   "LinkedIn:4415508476",
   "LinkedIn:4415735565",
   "LinkedIn:4416223252",
+  "LinkedIn:4416339523",
   "LinkedIn:4416630977",
   "LinkedIn:4417053910",
   "LinkedIn:4417141620",
@@ -3614,12 +3616,15 @@
   "LinkedIn:4503565966",
   "LinkedIn:4503571980",
   "LinkedIn:4503572886",
+  "LinkedIn:4503580892",
   "LinkedIn:4503581763",
   "LinkedIn:4503585987",
   "LinkedIn:4503588348",
   "LinkedIn:4503592400",
   "LinkedIn:4503595248",
+  "LinkedIn:4503595338",
   "LinkedIn:4503596001",
+  "LinkedIn:4503597012",
   "LinkedIn:4503600538",
   "LinkedIn:4503600582",
   "LinkedIn:4503600758",
@@ -3660,6 +3665,9 @@
   "LinkedIn:4503745713",
   "LinkedIn:4503752019",
   "LinkedIn:4503799775",
+  "LinkedIn:4503801009",
+  "LinkedIn:4503804240",
+  "LinkedIn:4503807440",
   "LinkedIn:4503810011",
   "LinkedIn:4503901728",
   "LinkedIn:4503912354",
@@ -3721,6 +3729,7 @@
   "LinkedIn:4504461774",
   "LinkedIn:4504485425",
   "LinkedIn:4504491158",
+  "LinkedIn:4504496649",
   "LinkedIn:4504501628",
   "LinkedIn:4504504823",
   "LinkedIn:4504505298",
@@ -3778,6 +3787,7 @@
   "LinkedIn:4504648711",
   "LinkedIn:4504654098",
   "LinkedIn:4504658245",
+  "LinkedIn:4504687221",
   "LinkedIn:4504801752",
   "LinkedIn:4504807074",
   "LinkedIn:4504808256",
@@ -3828,22 +3838,28 @@
   "LinkedIn:4505449301",
   "LinkedIn:4505453599",
   "LinkedIn:4505454592",
+  "LinkedIn:4505462612",
   "LinkedIn:4505468225",
   "LinkedIn:4505484541",
+  "LinkedIn:4505491365",
+  "LinkedIn:4505497201",
   "LinkedIn:4505608643",
   "LinkedIn:4505611982",
   "LinkedIn:4505623480",
   "LinkedIn:4505635113",
   "LinkedIn:4505903864",
+  "LinkedIn:4505904682",
   "LinkedIn:4505907681",
   "LinkedIn:4505913332",
   "LinkedIn:4505914553",
   "LinkedIn:4505917215",
   "LinkedIn:4505918261",
   "LinkedIn:4505920238",
+  "LinkedIn:4505925885",
   "LinkedIn:4505926230",
   "LinkedIn:4505928638",
   "LinkedIn:4505936417",
+  "LinkedIn:4505937462",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -5335,29 +5351,9 @@
   "Yael Group:26304"
  ],
  "fails": {
-  "Red Hat": 779,
-  "PTC": 4,
-  "Marvell": 3
+  "Red Hat": 780
  },
  "matches": [
-  {
-   "company": "QualityAI",
-   "title": "24477 - Manual QA Tester",
-   "location": "Rishon LeZion, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4501946423/"
-  },
-  {
-   "company": "RealSense",
-   "title": "Junior Product Quality and Reliability Engineer",
-   "location": "Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4501784364/"
-  },
-  {
-   "company": "iTalent - Hire Smarter",
-   "title": "Application Development Engineer",
-   "location": "Migdal HaEmeq, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4499951872/"
-  },
   {
    "company": "IAI - Israel Aerospace Industries",
    "title": "Hardware Systems Engineer",
@@ -6574,6 +6570,27 @@
    "location": "Jerusalem, Israel",
    "url": "https://jobs.eu.lever.co/mobileye/3c50dbb9-0832-4fb6-8f35-0b8a618c11db",
    "student": false
+  },
+  {
+   "company": "IAI - Israel Aerospace Industries",
+   "title": "V&V Engineer",
+   "location": "Yehud Monosson, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503807440/",
+   "student": false
+  },
+  {
+   "company": "Ottopia Defense",
+   "title": "Robotics Simulation Engineer",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505925885/",
+   "student": false
+  },
+  {
+   "company": "RAD",
+   "title": "Safety Lab Engineer #1325",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505904682/",
+   "student": false
   }
  ],
  "subs": [
@@ -6586,9 +6603,7 @@
  "admin_off": false,
  "tg_offset": 188715566,
  "fail_since": {
-  "Red Hat": 1797342445.87123,
-  "PTC": 1798026385.4910898,
-  "Marvell": 1798027433.6861548
+  "Red Hat": 1797342445.87123
  },
  "fail_alerted": {
   "Red Hat": 1798002223.011905
