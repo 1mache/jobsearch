@@ -3817,6 +3817,8 @@
   "LinkedIn:4505608643",
   "LinkedIn:4505611982",
   "LinkedIn:4505623480",
+  "LinkedIn:4505907681",
+  "LinkedIn:4505917215",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -3835,6 +3837,7 @@
   "Marvell:2605442",
   "Marvell:2605534",
   "Marvell:2605729-1",
+  "Marvell:2605818-1",
   "Marvell:2605832",
   "Matrix:%d7%90%d7%97%d7%a8%d7%90%d7%99%d7%aa-%d7%a8%d7%a9%d7%aa%d7%95%d7%aa-%d7%9e%d7%97%d7%a9%d7%95%d7%91-%d7%95%d7%a1%d7%99%d7%a1%d7%98%d7%9d",
   "Matrix:%d7%90%d7%99%d7%a9%d7%90%d7%a9%d7%aa-%d7%a1%d7%99%d7%a1%d7%98%d7%9d-%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%9e%d7%9e%d7%a9%d7%9c%d7%aa%d7%99-%d7%91%d7%99%d7%a8%d7%95%d7%a9%d7%9c%d7%99%d7%9d",
@@ -4731,6 +4734,7 @@
   "Nvidia:893399060502",
   "Nvidia:893399060509",
   "Nvidia:893399076138",
+  "Nvidia:893399081518",
   "Nvidia:893399094814",
   "Nvidia:893399128193",
   "Nvidia:893399128209",
@@ -5299,30 +5303,10 @@
   "Yael Group:26304"
  ],
  "fails": {
-  "Red Hat": 761,
-  "Marvell": 4,
-  "Infinidat": 1,
-  "Yael Group": 1
+  "Red Hat": 762,
+  "Intel": 1
  },
  "matches": [
-  {
-   "company": "Parallel Wireless",
-   "title": "Junior System Integration Engineer",
-   "location": "Kfar Saba, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4485193834/"
-  },
-  {
-   "company": "Nogamy",
-   "title": "System Analyst Core Systems",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4501782017/"
-  },
-  {
-   "company": "IAI - Israel Aerospace Industries",
-   "title": "Component Engineer",
-   "location": "Ashdod, South District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4499909143/"
-  },
   {
    "company": "Matrix",
    "title": "\u05dc\u05d0\u05e8\u05d2\u05d5\u05df \u05d1\u05de\u05e8\u05db\u05d6 \u05d3\u05e8\u05d5\u05e9/\u05d4 \u05de\u05d9\u05d9\u05e9\u05dd/\u05ea AI",
@@ -6531,6 +6515,27 @@
    "location": "Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4494644633/",
    "student": false
+  },
+  {
+   "company": "Nvidia",
+   "title": "Security and Networking Research Student, Data Science and AI",
+   "location": "Israel, Tel Aviv; Israel, Raanana; Israel, Beer Sheva; Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893399081518",
+   "student": true
+  },
+  {
+   "company": "InfinityLabs R&D",
+   "title": "Junior Software Engineer - Defense Technology Career Path",
+   "location": "South District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505917215/",
+   "student": false
+  },
+  {
+   "company": "InfinityLabs R&D",
+   "title": "Junior Software Engineer - Career Path for Natural Sciences Graduates",
+   "location": "Ramat Gan, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505907681/",
+   "student": false
   }
  ],
  "subs": [],
@@ -6540,9 +6545,7 @@
  "tg_offset": 188715559,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "Marvell": 1798010334.3645046,
-  "Infinidat": 1798012899.988968,
-  "Yael Group": 1798012932.4578245
+  "Intel": 1798013856.361449
  },
  "fail_alerted": {
   "Red Hat": 1798002223.011905
