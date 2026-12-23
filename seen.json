@@ -3759,6 +3759,7 @@
   "LinkedIn:4504588120",
   "LinkedIn:4504597545",
   "LinkedIn:4504598461",
+  "LinkedIn:4504612294",
   "LinkedIn:4504801752",
   "LinkedIn:4504807074",
   "LinkedIn:4504808256",
@@ -3806,8 +3807,11 @@
   "LinkedIn:4505411555",
   "LinkedIn:4505432006",
   "LinkedIn:4505433926",
+  "LinkedIn:4505449301",
+  "LinkedIn:4505453599",
   "LinkedIn:4505454592",
   "LinkedIn:4505468225",
+  "LinkedIn:4505608643",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -5288,28 +5292,14 @@
   "Yael Group:26304"
  ],
  "fails": {
-  "Red Hat": 741,
-  "Marvell": 1
+  "Red Hat": 742,
+  "Marvell": 2,
+  "PTC": 1,
+  "Infinidat": 1,
+  "Intel": 1,
+  "Yael Group": 1
  },
  "matches": [
-  {
-   "company": "INGIMA",
-   "title": "QA Engineer \u2013 Web & Mobile (5516)",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4501771397/"
-  },
-  {
-   "company": "Manpower Israel",
-   "title": "Pharmaceutical Production Supervisor",
-   "location": "Petah Tikva, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4501754924/"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "Pre-Silicon Verification Engineer - Hod Hasharon",
-   "location": "Hod HaSharon, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4449107626/"
-  },
   {
    "company": "SQLink Group",
    "title": "DevSecOps Engineer",
@@ -6510,6 +6500,27 @@
    "location": "Israel, Kiryat-Gat / Israel",
    "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Yield-Data-Analysis-Engineer_JR0290319-1",
    "student": false
+  },
+  {
+   "company": "Final",
+   "title": "Junior Storage & Virtualization Engineer",
+   "location": "Ramat HaSharon, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505608643/",
+   "student": false
+  },
+  {
+   "company": "Intel",
+   "title": "Yield Data Analysis Engineer",
+   "location": "Kiryat Gat, South District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504612294/",
+   "student": false
+  },
+  {
+   "company": "SafeBreach",
+   "title": "Backend Software Engineer - Cloud & AI Agent Team",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505453599/",
+   "student": false
   }
  ],
  "subs": [],
@@ -6519,7 +6530,11 @@
  "tg_offset": 188715559,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "Marvell": 1797995829.638914
+  "Marvell": 1797995829.638914,
+  "PTC": 1797996317.353706,
+  "Infinidat": 1797996328.0464566,
+  "Intel": 1797996358.177059,
+  "Yael Group": 1797996360.3247983
  },
  "fail_alerted": {
   "Red Hat": 1797871673.1843226
