@@ -3823,7 +3823,9 @@
   "LinkedIn:4505608643",
   "LinkedIn:4505611982",
   "LinkedIn:4505623480",
+  "LinkedIn:4505903864",
   "LinkedIn:4505907681",
+  "LinkedIn:4505913332",
   "LinkedIn:4505917215",
   "LinkedIn:4505918261",
   "Marvell:2603477",
@@ -5310,16 +5312,11 @@
   "Yael Group:26304"
  ],
  "fails": {
-  "Red Hat": 765,
-  "Marvell": 1
+  "Red Hat": 766,
+  "PTC": 1,
+  "Intel": 1
  },
  "matches": [
-  {
-   "company": "Matrix",
-   "title": "\u05dc\u05d0\u05e8\u05d2\u05d5\u05df \u05d1\u05de\u05e8\u05db\u05d6 \u05d3\u05e8\u05d5\u05e9/\u05d4 \u05de\u05d9\u05d9\u05e9\u05dd/\u05ea AI",
-   "location": "Israel",
-   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%91%d7%9e%d7%a8%d7%9b%d7%96-%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%99%d7%99%d7%a9%d7%9d%d7%aa-ai/"
-  },
   {
    "company": "Mobileye",
    "title": "Junior DFT Engineer",
@@ -6543,6 +6540,13 @@
    "location": "Ramat Gan, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4505907681/",
    "student": false
+  },
+  {
+   "company": "INGIMA",
+   "title": "QA Engineer \u2013 Web & Mobile (5516)",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505903864/",
+   "student": false
   }
  ],
  "subs": [],
@@ -6552,7 +6556,8 @@
  "tg_offset": 188715559,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "Marvell": 1798016639.7946525
+  "PTC": 1798017385.6578233,
+  "Intel": 1798017416.471679
  },
  "fail_alerted": {
   "Red Hat": 1798002223.011905
