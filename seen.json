@@ -314,6 +314,7 @@
   "Elbit Systems:21287",
   "Elbit Systems:21292",
   "Elbit Systems:21294",
+  "Elbit Systems:21298",
   "Elbit Systems:21299",
   "Elbit Systems:21310",
   "Elbit Systems:21312",
@@ -2991,6 +2992,7 @@
   "LinkedIn:4498949738",
   "LinkedIn:4498950661",
   "LinkedIn:4498953731",
+  "LinkedIn:4498953767",
   "LinkedIn:4498953857",
   "LinkedIn:4498954063",
   "LinkedIn:4498955534",
@@ -3736,6 +3738,7 @@
   "LinkedIn:4504169195",
   "LinkedIn:4504172140",
   "LinkedIn:4504185055",
+  "LinkedIn:4504203400",
   "LinkedIn:4504207035",
   "LinkedIn:4504337366",
   "LinkedIn:4504337820",
@@ -5463,15 +5466,12 @@
   "Yael Group:26316"
  ],
  "fails": {
-  "Red Hat": 868
+  "Red Hat": 869,
+  "PTC": 1,
+  "Intel": 1,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Matrix",
-   "title": "System Analyst",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4499955854/"
-  },
   {
    "company": "Rafael Advanced Defense Systems",
    "title": "\u05de\u05e4\u05ea\u05d7.\u05ea \u05ea\u05d5\u05db\u05e0\u05d4 \u05d5\u05d0\u05dc\u05d2\u05d5\u05e8\u05d9\u05ea\u05de\u05d9\u05dd \u05dc\u05e8\u05d0\u05d9\u05d9\u05d4 \u05d5\u05d2\u05e8\u05e4\u05d9\u05e7\u05d4 \u05de\u05de\u05d5\u05d7\u05e9\u05d1\u05ea",
@@ -6724,6 +6724,14 @@
    "location": "Lod, Center District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4505957562/",
    "student": false
+  },
+  {
+   "company": "QualityAI",
+   "title": "24531 - Junior Deployment Engineer",
+   "location": "Netanya, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4498953767/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -6738,7 +6746,10 @@
  "dou_off": false,
  "tg_offset": 188715569,
  "fail_since": {
-  "Red Hat": 1797342445.87123
+  "Red Hat": 1797342445.87123,
+  "PTC": 1798109186.0533323,
+  "Intel": 1798109216.8095384,
+  "Marvell": 1798109286.6773727
  },
  "fail_alerted": {
   "Red Hat": 1798002223.011905
