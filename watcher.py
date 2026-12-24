@@ -10,6 +10,8 @@ Usage:
 State (seen jobs, failure counts, recent matches, subscribers, per-chat settings) lives in seen.json.
 Each chat toggles its own feed by sending "student" (default off) or "junior" (default on).
 Site failure alerts go only to the owner (TELEGRAM_CHAT_ID), who toggles them by sending "admin" (default on).
+The CHUD ALERT header is also owner-only, toggled by sending "chud" (default on).
+DOU jobs go only to the owner, toggled by sending "dou" (default on).
 today.json holds every job sent to the owner today (Israel date) with its full description, for an agent to review;
 the first run of each new day wipes it. Its "other_jobs" are today's jobs the owner didn't want (e.g. student jobs);
 together they are what a new subscriber gets as a catch-up.
@@ -435,7 +437,9 @@ def telegram(msg, chat=None):
 
 
 def wants(chat, j, state):
-    """True if `chat` should get job `j`: student jobs are opt-in, all others opt-out."""
+    """True if `chat` should get job `j`: student jobs are opt-in, all others opt-out. DOU jobs: owner only."""
+    if j.get("via") == "DOU" and (chat != os.environ["TELEGRAM_CHAT_ID"] or state["dou_off"]):
+        return False
     return chat in state["student_on"] if j.get("student") else chat not in state["junior_off"]
 
 
@@ -450,7 +454,7 @@ def broadcast(j, state):
     """Send job `j` to the owner and every subscriber who wants it; drop subscribers who blocked the bot."""
     msg, owner = alert_text(j), os.environ["TELEGRAM_CHAT_ID"]
     if wants(owner, j, state):
-        telegram(msg)
+        telegram(alert_text(j, chud_on(owner, state)))
     for c in list(state["subs"]):
         if not wants(c, j, state):
             continue
@@ -462,9 +466,14 @@ def broadcast(j, state):
                 unsubscribe(c, state)
 
 
-def alert_text(j):
-    """The Telegram message for one matching job."""
-    alert = "‼‼CHUD ALERT‼‼\n" if is_chud(j) else ""
+def chud_on(chat, state):
+    """True if `chat` gets the CHUD ALERT header: the owner only, unless they switched it off."""
+    return chat == os.environ["TELEGRAM_CHAT_ID"] and not state["chud_off"]
+
+
+def alert_text(j, chud=False):
+    """The Telegram message for one matching job. `chud`: put the loud header on jobs that qualify."""
+    alert = "‼‼CHUD ALERT‼‼\n" if chud and is_chud(j) else ""
     flag = "🇺🇦 " if j.get("via") == "DOU" else ""
     kind = "🎓 Student" if j.get("student") else "🧪 QA" if is_qa(j) else "🆕"
     src = f"🔗 via {j['via']}" if j.get("via") else "🏢 via company careers site"
@@ -472,10 +481,10 @@ def alert_text(j):
     return f"{alert}{flag}{kind} {j['company']}: {j['title']}\n📍 {j['location']}\n{src}\n{j['url']}{posted}"
 
 
-def catch_up(chat, jobs):
-    """Send `jobs` as one digest, split between jobs when it would pass Telegram's message limit."""
+def catch_up(chat, jobs, chud=False):
+    """Send `jobs` as one digest (`chud`: see alert_text), split between jobs when it would pass Telegram's message limit."""
     msgs = [f"📅 Today's jobs so far ({len(jobs)}):"]
-    for t in map(alert_text, jobs):
+    for t in (alert_text(j, chud) for j in jobs):
         if len(msgs[-1]) + len(t) > 3800:
             msgs.append(t)
         else:
@@ -528,7 +537,7 @@ def admin_text(state):
 def answer_commands(state, cfg):
     """Handle messages sent since the last run (replies arrive with the next scheduled run).
     Anyone who messages the bot subscribes to job alerts; /stop unsubscribes.
-    The words student / junior (any case and whitespace) toggle that chat's feed; admin works for the owner only.
+    The words student / junior (any case and whitespace) toggle that chat's feed; admin, chud and dou work for the owner only.
     New subscribers also get today's jobs so far, and turning student on sends today's student jobs."""
     token, owner = os.environ["TELEGRAM_TOKEN"], os.environ["TELEGRAM_CHAT_ID"]
     behind = {}  # chat -> True: owed all of today's jobs, False: only the student ones
@@ -566,12 +575,19 @@ def answer_commands(state, cfg):
                 answer = admin_text(state)
             elif cmd == "/settings":                  
                 answer = settings_text(chat, state)   
+            elif word == "chud" and chat == owner:
+                state["chud_off"] = not state["chud_off"]
+                answer = f"‼ Chud alert: {'OFF' if state['chud_off'] else 'ON'}\nSend chud to switch."
+            elif word == "dou" and chat == owner:
+                state["dou_off"] = not state["dou_off"]
+                answer = f"🇺🇦 DOU jobs: {'OFF' if state['dou_off'] else 'ON'}\nSend dou to switch."
             elif cmd == "/sites":
                 answer = sites_report(state, cfg, chat == owner)
             elif cmd == "/seen":
                 answer = seen_report(state, chat)
             else:
-                extra = "admin - turn site failure messages on/off" if chat == owner else "/stop - unsubscribe"
+                extra = ("admin - turn site failure messages on/off\nchud - turn chud alert on/off\n"
+                         "dou - turn DOU jobs on/off" if chat == owner else "/stop - unsubscribe")
                 answer = f"Commands:\n{HELP}\n{extra}\n{WAIT}"
         try:
             telegram(answer, chat)
@@ -581,7 +597,8 @@ def answer_commands(state, cfg):
     for chat, everything in behind.items():  # after all messages, so "/start" then "student" gives one digest
         jobs = daily.get("jobs", []) + daily.get("other_jobs", [])
         try:
-            catch_up(chat, [j for j in jobs if wants(chat, j, state) and (everything or j.get("student"))])
+            catch_up(chat, [j for j in jobs if wants(chat, j, state) and (everything or j.get("student"))],
+                     chud_on(chat, state))
         except OSError as e:
             print(f"Catch-up for {chat} failed ({e!r})")
 
@@ -593,9 +610,10 @@ def new_state(saved):
     seen: job keys already checked. fails: site name -> failed runs in a row. matches: recent hits for /seen.
     subs: subscriber chat ids. tg_offset: next Telegram update id, so old messages aren't answered twice.
     student_on / junior_off: chat ids that switched that feed from its default. admin_off: owner muted failure alerts.
+    chud_off / dou_off: owner switched off the CHUD ALERT header / DOU jobs.
     fail_since / fail_alerted: site name -> unix time of first failure in the streak / last failure alert."""
     return {"seen": [], "fails": {}, "matches": [], "subs": [], "student_on": [], "junior_off": [], "admin_off": False,
-            "tg_offset": 0, "fail_since": {}, "fail_alerted": {}, **saved}
+            "chud_off": False, "dou_off": False, "tg_offset": 0, "fail_since": {}, "fail_alerted": {}, **saved}
 
 
 def save_daily(sent, path=None, today=None, other=()):
@@ -646,7 +664,8 @@ def check_site(site, state, seen, f, dry):
     for j in hits:
         j["student"] = is_student(j)
         print(f"   + {j['title']} | {j['location']} | {j['url']}")
-    state["matches"] += [{k: j[k] for k in ("company", "title", "location", "url", "student")} for j in hits]
+    state["matches"] += [{**{k: j[k] for k in ("company", "title", "location", "url", "student")},
+                          "via": j.get("via", "")} for j in hits]
     seen.update(j["key"] for j in new)  # non-matching jobs too, so they are never rechecked
     return hits
 
@@ -857,6 +876,26 @@ def selftest_chats():
         sent.clear()
         catch_up("3", [{**dev, "title": f"T{i}", "url": "u" * 300} for i in range(30)])
         assert len(sent) > 1 and all(len(m) <= 4000 for _, m in sent) and sum(m.count("C: T") for _, m in sent) == 30
+        # chud header: owner only, and only while chud is on
+        cpp = {**dev, "title": "C++ Dev"}
+        loud = lambda: (got(cpp), {c for c, m in sent if "CHUD" in m})[1]
+        assert "2" in state["subs"] and loud() == {"1"}
+        say("2", "chud")  # friend can't touch it
+        assert loud() == {"1"}
+        assert "OFF" in say("1", " Chud ") and got(cpp) == {("1", "C++ Dev"), ("2", "C++ Dev")} and loud() == set()
+        assert "ON" in say("1", "chud") and loud() == {"1"}
+        # DOU jobs: owner only, and only while dou is on; same for /seen and catch-ups
+        dou = {**base, "title": "Kyiv Dev", "via": "DOU"}
+        assert got(dev, dou) == {("1", "Dev"), ("2", "Dev"), ("1", "Kyiv Dev")}
+        say("2", "dou")  # friend can't touch it
+        state["matches"].append(dou)
+        assert "Kyiv" in say("1", "/seen") and "Kyiv" not in say("2", "/seen")
+        save_daily([dou])
+        say("4", "hi")
+        assert titles("4") == ["Dev"] and not any("Kyiv" in m for _, m in sent)
+        say("4", "/stop")
+        assert "OFF" in say("1", "DOU") and got(dev, dou) == {("1", "Dev"), ("2", "Dev")}
+        assert "ON" in say("1", "dou") and got(dou) == {("1", "Kyiv Dev")}
         # failures: owner only, and only while admin is on
         def fail():
             raise RuntimeError("429")
