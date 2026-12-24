@@ -3768,10 +3768,12 @@
   "LinkedIn:4504207035",
   "LinkedIn:4504207303",
   "LinkedIn:4504207991",
+  "LinkedIn:4504210931",
   "LinkedIn:4504213393",
   "LinkedIn:4504214009",
   "LinkedIn:4504215601",
   "LinkedIn:4504217471",
+  "LinkedIn:4504219610",
   "LinkedIn:4504222151",
   "LinkedIn:4504337366",
   "LinkedIn:4504337820",
@@ -5533,16 +5535,10 @@
   "Yael Group:26327"
  ],
  "fails": {
-  "Red Hat": 893,
-  "PTC": 5
+  "Red Hat": 894,
+  "Intel": 1
  },
  "matches": [
-  {
-   "company": "NVIDIA",
-   "title": "Software Storage Developer",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4501436352/"
-  },
   {
    "company": "NVIDIA",
    "title": "Software Storage Developer",
@@ -6823,6 +6819,14 @@
    "url": "https://www.linkedin.com/jobs/view/4489935772/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "New Finance",
+   "title": "Junior Software Engineer",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504210931/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -6838,7 +6842,7 @@
  "tg_offset": 188715569,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "PTC": 1798127192.9143262
+  "Intel": 1798131722.5144188
  },
  "fail_alerted": {
   "Red Hat": 1798002223.011905
