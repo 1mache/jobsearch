@@ -4048,6 +4048,7 @@
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%a4%d7%aa%d7%97%d7%aa-sap-abap-backend-s4hana",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%a0%d7%90%d7%9e%d7%a0%d7%94-%d7%9e%d7%97%d7%a9%d7%95%d7%91-%d7%9e%d7%a2%d7%a8%d7%9b%d7%aa-sap",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%a0%d7%a6%d7%99%d7%92%d7%aa-help-desk-hd",
+  "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%a8%d7%90%d7%a9%d7%aa-%d7%a6%d7%95%d7%95%d7%aa-%d7%a4%d7%99%d7%aa%d7%95%d7%97-%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-%d7%9c%d7%99%d7%91%d7%94",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%a8%d7%9b%d7%96%d7%aa-%d7%91%d7%a7%d7%a8%d7%95%d7%aa-%d7%95%d7%aa%d7%a9%d7%9c%d7%95%d7%9e%d7%99%d7%9d",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%a8%d7%9b%d7%96%d7%aa-%d7%a4%d7%a8%d7%95%d7%99%d7%a7%d7%98%d7%99-sap-mm-%d7%a8%d7%9b%d7%a9-%d7%9e%d7%9c%d7%90%d7%99-%d7%95%d7%9c%d7%95%d7%92%d7%99%d7%a1%d7%98%d7",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%aa%d7%95%d7%9e%d7%9a%d7%aa-%d7%95%d7%9e%d7%98%d7%9e%d7%99%d7%a2%d7%94-%d7%9e%d7%a2%d7%a8%d7%9b%d7%aa-sap",
@@ -5482,17 +5483,10 @@
   "Yael Group:26316"
  ],
  "fails": {
-  "Red Hat": 875,
-  "PTC": 2,
-  "Intel": 2
+  "Red Hat": 876,
+  "PTC": 3
  },
  "matches": [
-  {
-   "company": "Elbit Systems Israel",
-   "title": "\u05de\u05d1\u05e7\u05e8.\u05ea \u05d0\u05d9\u05db\u05d5\u05ea \u05dc\u05dc\u05d0 \u05e0\u05d9\u05e1\u05d9\u05d5\u05df",
-   "location": "Ramat HaSharon, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4500708453/"
-  },
   {
    "company": "Meala Foodtech",
    "title": "Laboratory Technician",
@@ -6755,6 +6749,14 @@
    "url": "https://www.linkedin.com/jobs/view/4480511724/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "Matrix",
+   "title": "\u05d3\u05e8\u05d5\u05e9/\u05d4 \u05e8\u05d0\u05e9/\u05ea \u05e6\u05d5\u05d5\u05ea \u05e4\u05d9\u05ea\u05d5\u05d7 \u05de\u05e2\u05e8\u05db\u05d5\u05ea \u05dc\u05d9\u05d1\u05d4",
+   "location": "Israel",
+   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%a8%d7%90%d7%a9%d7%aa-%d7%a6%d7%95%d7%95%d7%aa-%d7%a4%d7%99%d7%aa%d7%95%d7%97-%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-%d7%9c%d7%99%d7%91%d7%94/",
+   "student": false,
+   "via": ""
   }
  ],
  "subs": [
@@ -6770,8 +6772,7 @@
  "tg_offset": 188715569,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "PTC": 1798113727.251848,
-  "Intel": 1798113758.1039686
+  "PTC": 1798113727.251848
  },
  "fail_alerted": {
   "Red Hat": 1798002223.011905
