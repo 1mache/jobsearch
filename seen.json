@@ -325,6 +325,8 @@
   "Elbit Systems:21335",
   "Elbit Systems:21336",
   "Elbit Systems:21351",
+  "Elbit Systems:21357",
+  "Elbit Systems:21358",
   "Infinidat:17.476",
   "Infinidat:17.D69",
   "Infinidat:32.D60",
@@ -3888,6 +3890,7 @@
   "LinkedIn:4505611982",
   "LinkedIn:4505623480",
   "LinkedIn:4505635113",
+  "LinkedIn:4505696996",
   "LinkedIn:4505903864",
   "LinkedIn:4505904682",
   "LinkedIn:4505907681",
@@ -5427,17 +5430,12 @@
   "Yael Group:26316"
  ],
  "fails": {
-  "Red Hat": 856,
-  "Marvell": 2,
-  "Intel": 1
+  "Red Hat": 857,
+  "Intel": 2,
+  "Infinidat": 1,
+  "Yael Group": 1
  },
  "matches": [
-  {
-   "company": "Yael Group",
-   "title": "\u05de\u05e4\u05ea\u05d7/\u05ea \u05ea\u05d5\u05db\u05e0\u05d4 bi",
-   "location": "Israel",
-   "url": "https://yaelgroup.com/jobs/order/26254/"
-  },
   {
    "company": "Smart QA",
    "title": "Quality Inspector",
@@ -6683,6 +6681,13 @@
    "location": "Migdal HaEmek, North District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4503579773/",
    "student": false
+  },
+  {
+   "company": "InfinityLabs R&D",
+   "title": "Applied AI & Data Science - Entry Level (Quantitative STEM)",
+   "location": "Ramat Gan, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505696996/",
+   "student": false
   }
  ],
  "subs": [
@@ -6696,8 +6701,9 @@
  "tg_offset": 188715566,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "Marvell": 1798096751.1755571,
-  "Intel": 1798097482.5035884
+  "Intel": 1798097482.5035884,
+  "Infinidat": 1798098402.4606147,
+  "Yael Group": 1798098494.6226
  },
  "fail_alerted": {
   "Red Hat": 1798002223.011905
