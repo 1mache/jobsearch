@@ -4870,6 +4870,7 @@
   "Nvidia:893399525509",
   "Nvidia:893399525600",
   "Nvidia:893399544145",
+  "Nvidia:893399557441",
   "PTC:JR110649",
   "PTC:JR111720",
   "PTC:JR111744",
@@ -5408,15 +5409,9 @@
   "Yael Group:26316"
  ],
  "fails": {
-  "Red Hat": 826
+  "Red Hat": 827
  },
  "matches": [
-  {
-   "company": "Alma Lasers",
-   "title": "Junior Android SW Engineer",
-   "location": "Caesarea, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4501958431/"
-  },
   {
    "company": "Intel",
    "title": "Manufacturing Technician for Intel Kiryat Gat",
@@ -6656,6 +6651,13 @@
    "title": "AI Engineer",
    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4503817778/",
+   "student": false
+  },
+  {
+   "company": "Nvidia",
+   "title": "System Software Engineer",
+   "location": "Israel, Yokneam",
+   "url": "https://jobs.nvidia.com/careers/job/893399557441",
    "student": false
   }
  ],
