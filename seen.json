@@ -3623,11 +3623,13 @@
   "LinkedIn:4503565966",
   "LinkedIn:4503571980",
   "LinkedIn:4503572886",
+  "LinkedIn:4503579773",
   "LinkedIn:4503580892",
   "LinkedIn:4503581763",
   "LinkedIn:4503585987",
   "LinkedIn:4503588348",
   "LinkedIn:4503592400",
+  "LinkedIn:4503592804",
   "LinkedIn:4503594911",
   "LinkedIn:4503595049",
   "LinkedIn:4503595248",
@@ -3680,6 +3682,7 @@
   "LinkedIn:4503801178",
   "LinkedIn:4503802967",
   "LinkedIn:4503804240",
+  "LinkedIn:4503804830",
   "LinkedIn:4503805539",
   "LinkedIn:4503807440",
   "LinkedIn:4503810011",
@@ -3690,6 +3693,7 @@
   "LinkedIn:4503820873",
   "LinkedIn:4503825206",
   "LinkedIn:4503833080",
+  "LinkedIn:4503834095",
   "LinkedIn:4503901728",
   "LinkedIn:4503912354",
   "LinkedIn:4503936830",
@@ -3837,8 +3841,11 @@
   "LinkedIn:4504830547",
   "LinkedIn:4504869231",
   "LinkedIn:4504904059",
+  "LinkedIn:4504905178",
   "LinkedIn:4504907237",
   "LinkedIn:4504915141",
+  "LinkedIn:4504919157",
+  "LinkedIn:4504970657",
   "LinkedIn:4505106260",
   "LinkedIn:4505118139",
   "LinkedIn:4505127787",
@@ -3886,8 +3893,10 @@
   "LinkedIn:4505907681",
   "LinkedIn:4505913332",
   "LinkedIn:4505914553",
+  "LinkedIn:4505915926",
   "LinkedIn:4505917215",
   "LinkedIn:4505918261",
+  "LinkedIn:4505919381",
   "LinkedIn:4505919469",
   "LinkedIn:4505920238",
   "LinkedIn:4505925885",
@@ -3897,17 +3906,23 @@
   "LinkedIn:4505937462",
   "LinkedIn:4505940073",
   "LinkedIn:4505944162",
+  "LinkedIn:4505947379",
+  "LinkedIn:4505949360",
   "LinkedIn:4505952064",
   "LinkedIn:4505952846",
   "LinkedIn:4505953919",
   "LinkedIn:4505954653",
   "LinkedIn:4505955453",
   "LinkedIn:4505960488",
+  "LinkedIn:4505961696",
   "LinkedIn:4505992306",
   "LinkedIn:4505994285",
+  "LinkedIn:4505995180",
   "LinkedIn:4505996123",
   "LinkedIn:4506130187",
   "LinkedIn:4506132126",
+  "LinkedIn:4506137842",
+  "LinkedIn:4506144100",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -5412,33 +5427,11 @@
   "Yael Group:26316"
  ],
  "fails": {
-  "Red Hat": 854
+  "Red Hat": 855,
+  "PTC": 1,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Intel",
-   "title": "Manufacturing Technician for Intel Kiryat Gat",
-   "location": "Israel, Kiryat-Gat / Israel",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Manufacturing-Technician-for-Intel-Kiryat-Gat_JR0290070"
-  },
-  {
-   "company": "Nvidia",
-   "title": "Software Storage Developer",
-   "location": "Israel, Raanana; Israel, Tel Aviv",
-   "url": "https://jobs.nvidia.com/careers/job/893399277830"
-  },
-  {
-   "company": "Nvidia",
-   "title": "DFT ATPG Engineer",
-   "location": "Israel, Yokneam; Israel, Tel Aviv",
-   "url": "https://jobs.nvidia.com/careers/job/893399277887"
-  },
-  {
-   "company": "Yael Korentec Technologies",
-   "title": "Linux Kernel & BSP Developer",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4501986035/"
-  },
   {
    "company": "Yael Group",
    "title": "\u05de\u05e4\u05ea\u05d7/\u05ea \u05ea\u05d5\u05db\u05e0\u05d4 bi",
@@ -6662,6 +6655,34 @@
    "location": "Israel, Yokneam",
    "url": "https://jobs.nvidia.com/careers/job/893399557441",
    "student": false
+  },
+  {
+   "company": "INGIMA",
+   "title": "QA Engineer \u2013 Web & Mobile (5516)",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4506137842/",
+   "student": false
+  },
+  {
+   "company": "Medtronic",
+   "title": "Calibration Technician and Quality Control Inspector",
+   "location": "Jerusalem District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505961696/",
+   "student": false
+  },
+  {
+   "company": "Rapid Medical",
+   "title": "\u05d8\u05db\u05e0\u05d0\u05d9/\u05ea \u05d9\u05e6\u05d5\u05e8",
+   "location": "Yoqneam Illit, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505995180/",
+   "student": false
+  },
+  {
+   "company": "CI Semi",
+   "title": "Practical Mechanical Engineer",
+   "location": "Migdal HaEmek, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503579773/",
+   "student": false
   }
  ],
  "subs": [
@@ -6674,7 +6695,9 @@
  "admin_off": false,
  "tg_offset": 188715566,
  "fail_since": {
-  "Red Hat": 1797342445.87123
+  "Red Hat": 1797342445.87123,
+  "PTC": 1798096582.9550612,
+  "Marvell": 1798096751.1755571
  },
  "fail_alerted": {
   "Red Hat": 1798002223.011905
