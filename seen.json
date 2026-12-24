@@ -963,6 +963,7 @@
   "LinkedIn:4470495033",
   "LinkedIn:4470926030",
   "LinkedIn:4470930006",
+  "LinkedIn:4470943762",
   "LinkedIn:4470972108",
   "LinkedIn:4470983510",
   "LinkedIn:4471082777",
@@ -1131,6 +1132,7 @@
   "LinkedIn:4478696542",
   "LinkedIn:4478763967",
   "LinkedIn:4478788963",
+  "LinkedIn:4478790565",
   "LinkedIn:4478817543",
   "LinkedIn:4478821479",
   "LinkedIn:4478864068",
@@ -2728,6 +2730,7 @@
   "LinkedIn:4496906648",
   "LinkedIn:4496912543",
   "LinkedIn:4496917541",
+  "LinkedIn:4496921422",
   "LinkedIn:4496924165",
   "LinkedIn:4496930689",
   "LinkedIn:4496933509",
@@ -2849,6 +2852,7 @@
   "LinkedIn:4497798638",
   "LinkedIn:4497836397",
   "LinkedIn:4497844433",
+  "LinkedIn:4497845716",
   "LinkedIn:4497855210",
   "LinkedIn:4497884742",
   "LinkedIn:4497886811",
@@ -3634,6 +3638,7 @@
   "LinkedIn:4503588348",
   "LinkedIn:4503592400",
   "LinkedIn:4503592804",
+  "LinkedIn:4503594880",
   "LinkedIn:4503594911",
   "LinkedIn:4503595049",
   "LinkedIn:4503595248",
@@ -3698,6 +3703,8 @@
   "LinkedIn:4503825206",
   "LinkedIn:4503833080",
   "LinkedIn:4503834095",
+  "LinkedIn:4503843530",
+  "LinkedIn:4503883724",
   "LinkedIn:4503885807",
   "LinkedIn:4503901728",
   "LinkedIn:4503912354",
@@ -3825,7 +3832,9 @@
   "LinkedIn:4504677714",
   "LinkedIn:4504678849",
   "LinkedIn:4504687221",
+  "LinkedIn:4504692697",
   "LinkedIn:4504696633",
+  "LinkedIn:4504696701",
   "LinkedIn:4504696851",
   "LinkedIn:4504801752",
   "LinkedIn:4504807074",
@@ -3849,9 +3858,13 @@
   "LinkedIn:4504905178",
   "LinkedIn:4504907237",
   "LinkedIn:4504915141",
+  "LinkedIn:4504918695",
   "LinkedIn:4504919157",
+  "LinkedIn:4504925386",
   "LinkedIn:4504970657",
   "LinkedIn:4504970791",
+  "LinkedIn:4504973698",
+  "LinkedIn:4504987242",
   "LinkedIn:4505106260",
   "LinkedIn:4505118139",
   "LinkedIn:4505127787",
@@ -3914,14 +3927,19 @@
   "LinkedIn:4505940073",
   "LinkedIn:4505944162",
   "LinkedIn:4505947379",
+  "LinkedIn:4505947760",
   "LinkedIn:4505949360",
   "LinkedIn:4505952064",
   "LinkedIn:4505952846",
   "LinkedIn:4505953919",
   "LinkedIn:4505954653",
   "LinkedIn:4505955453",
+  "LinkedIn:4505957562",
+  "LinkedIn:4505957696",
   "LinkedIn:4505960488",
   "LinkedIn:4505961696",
+  "LinkedIn:4505966742",
+  "LinkedIn:4505975075",
   "LinkedIn:4505992306",
   "LinkedIn:4505994285",
   "LinkedIn:4505995180",
@@ -5441,42 +5459,6 @@
  },
  "matches": [
   {
-   "company": "Smart QA",
-   "title": "Quality Inspector",
-   "location": "Modiin-Maccabim-Reut, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4499984617/"
-  },
-  {
-   "company": "Vishay Intertechnology, Inc.",
-   "title": "Operator QC In-line Inspection",
-   "location": "Migdal HaEmek, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4501934862/"
-  },
-  {
-   "company": "KLA",
-   "title": "Process Engineer (Temporary Position)",
-   "location": "Migdal HaEmeq, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4458838556/"
-  },
-  {
-   "company": "Elbit Systems Israel",
-   "title": "\u05e8\u05d0\u05e9.\u05ea \u05e6\u05d5\u05d5\u05ea \u05d8\u05db\u05e0\u05d0\u05d9 \u05d1\u05d3\u05e1",
-   "location": "Karmiel, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4499956900/"
-  },
-  {
-   "company": "KLA",
-   "title": "Final Integration Engineer",
-   "location": "Migdal HaEmeq, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4500308685/"
-  },
-  {
-   "company": "WAXMAN GROUP",
-   "title": "SUPERVISOR FOR THE DELIVERY TEAM",
-   "location": "Bnei Brak, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4502230777/"
-  },
-  {
    "company": "Matrix",
    "title": "System Analyst",
    "location": "Tel Aviv District, Israel",
@@ -6691,6 +6673,48 @@
    "title": "Applied AI & Data Science - Entry Level (Quantitative STEM)",
    "location": "Ramat Gan, Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4505696996/",
+   "student": false
+  },
+  {
+   "company": "Nuvei",
+   "title": "OCC Monitoring Analyst",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496921422/",
+   "student": false
+  },
+  {
+   "company": "Altshuler Shaham",
+   "title": "QA Engineer & Production Support 198801",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504973698/",
+   "student": false
+  },
+  {
+   "company": "Philip Morris International",
+   "title": "Data Scientist",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4497845716/",
+   "student": false
+  },
+  {
+   "company": "HTC Global Services",
+   "title": "Pega Developer",
+   "location": "Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504692697/",
+   "student": false
+  },
+  {
+   "company": "Global-e",
+   "title": "Fraud Analyst - Student position",
+   "location": "Petah Tikva, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505957696/",
+   "student": true
+  },
+  {
+   "company": "LYA Engineering Hydraulics & Pneumatics Ltd.",
+   "title": "Automation & Control Engineer \u2013 Siemens PLC / HMI.",
+   "location": "Lod, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505957562/",
    "student": false
   }
  ],
