@@ -2659,6 +2659,7 @@
   "LinkedIn:4496440236",
   "LinkedIn:4496441787",
   "LinkedIn:4496442117",
+  "LinkedIn:4496443659",
   "LinkedIn:4496447599",
   "LinkedIn:4496447745",
   "LinkedIn:4496450543",
@@ -3712,8 +3713,10 @@
   "LinkedIn:4503825206",
   "LinkedIn:4503833080",
   "LinkedIn:4503834095",
+  "LinkedIn:4503836115",
   "LinkedIn:4503843530",
   "LinkedIn:4503872677",
+  "LinkedIn:4503883679",
   "LinkedIn:4503883724",
   "LinkedIn:4503885807",
   "LinkedIn:4503886684",
@@ -3896,6 +3899,7 @@
   "LinkedIn:4504974912",
   "LinkedIn:4504987242",
   "LinkedIn:4504987946",
+  "LinkedIn:4504989483",
   "LinkedIn:4504991359",
   "LinkedIn:4504999406",
   "LinkedIn:4505106260",
@@ -3919,6 +3923,7 @@
   "LinkedIn:4505189964",
   "LinkedIn:4505193118",
   "LinkedIn:4505193932",
+  "LinkedIn:4505203336",
   "LinkedIn:4505400094",
   "LinkedIn:4505409565",
   "LinkedIn:4505409697",
@@ -3985,6 +3990,7 @@
   "LinkedIn:4506139916",
   "LinkedIn:4506142854",
   "LinkedIn:4506144100",
+  "LinkedIn:4506145937",
   "LinkedIn:4506151636",
   "LinkedIn:4506152653",
   "LinkedIn:4506153321",
@@ -3994,11 +4000,15 @@
   "LinkedIn:4506166445",
   "LinkedIn:4506169841",
   "LinkedIn:4506170354",
+  "LinkedIn:4506173801",
   "LinkedIn:4506174214",
+  "LinkedIn:4506174984",
   "LinkedIn:4506175624",
   "LinkedIn:4506176752",
+  "LinkedIn:4506177077",
   "LinkedIn:4506179011",
   "LinkedIn:4506180136",
+  "LinkedIn:4506183358",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -5508,18 +5518,14 @@
   "Yael Group:26327"
  ],
  "fails": {
-  "Red Hat": 889,
-  "PTC": 1,
-  "Infinidat": 1,
-  "Yael Group": 1
+  "Red Hat": 890,
+  "PTC": 2,
+  "Infinidat": 2,
+  "Yael Group": 2,
+  "Intel": 1,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Gotfriends",
-   "title": "AI Engineer",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4500392370/"
-  },
   {
    "company": "BeeComm",
    "title": "Junior Full Stack Developer",
@@ -6792,6 +6798,14 @@
    "url": "https://www.linkedin.com/jobs/view/4504999406/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "Wix",
+   "title": "Experienced AI Engineer - Marketing AI Transformation",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4506177077/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -6809,7 +6823,9 @@
   "Red Hat": 1797342445.87123,
   "PTC": 1798127192.9143262,
   "Infinidat": 1798127193.2679067,
-  "Yael Group": 1798127225.5169578
+  "Yael Group": 1798127225.5169578,
+  "Intel": 1798128170.2072356,
+  "Marvell": 1798128337.3862138
  },
  "fail_alerted": {
   "Red Hat": 1798002223.011905
