@@ -486,6 +486,7 @@
   "LinkedIn:4395487160",
   "LinkedIn:4395487172",
   "LinkedIn:4395489214",
+  "LinkedIn:4395489437",
   "LinkedIn:4395490122",
   "LinkedIn:4395490401",
   "LinkedIn:4395491108",
@@ -510,6 +511,7 @@
   "LinkedIn:4406741530",
   "LinkedIn:4406752504",
   "LinkedIn:4406755476",
+  "LinkedIn:4406757501",
   "LinkedIn:4406762510",
   "LinkedIn:4406764072",
   "LinkedIn:4406926160",
@@ -1725,6 +1727,7 @@
   "LinkedIn:4489915993",
   "LinkedIn:4489916564",
   "LinkedIn:4489928066",
+  "LinkedIn:4489935772",
   "LinkedIn:4489940405",
   "LinkedIn:4489943210",
   "LinkedIn:4489954940",
@@ -2739,6 +2742,7 @@
   "LinkedIn:4496921422",
   "LinkedIn:4496921949",
   "LinkedIn:4496924165",
+  "LinkedIn:4496925787",
   "LinkedIn:4496930689",
   "LinkedIn:4496933509",
   "LinkedIn:4496937566",
@@ -2759,6 +2763,7 @@
   "LinkedIn:4497119388",
   "LinkedIn:4497122651",
   "LinkedIn:4497125145",
+  "LinkedIn:4497134431",
   "LinkedIn:4497137794",
   "LinkedIn:4497150275",
   "LinkedIn:4497153188",
@@ -3237,6 +3242,7 @@
   "LinkedIn:4500717044",
   "LinkedIn:4500719579",
   "LinkedIn:4500727895",
+  "LinkedIn:4500728128",
   "LinkedIn:4500728168",
   "LinkedIn:4500731158",
   "LinkedIn:4500737559",
@@ -3389,6 +3395,7 @@
   "LinkedIn:4501985087",
   "LinkedIn:4501986035",
   "LinkedIn:4502003807",
+  "LinkedIn:4502012459",
   "LinkedIn:4502016633",
   "LinkedIn:4502021443",
   "LinkedIn:4502028879",
@@ -3760,6 +3767,7 @@
   "LinkedIn:4504205275",
   "LinkedIn:4504207035",
   "LinkedIn:4504207303",
+  "LinkedIn:4504207991",
   "LinkedIn:4504213393",
   "LinkedIn:4504214009",
   "LinkedIn:4504215601",
@@ -3926,6 +3934,7 @@
   "LinkedIn:4505193118",
   "LinkedIn:4505193932",
   "LinkedIn:4505203336",
+  "LinkedIn:4505211032",
   "LinkedIn:4505400094",
   "LinkedIn:4505409565",
   "LinkedIn:4505409697",
@@ -3999,7 +4008,10 @@
   "LinkedIn:4506155655",
   "LinkedIn:4506160312",
   "LinkedIn:4506164021",
+  "LinkedIn:4506164542",
+  "LinkedIn:4506165887",
   "LinkedIn:4506166445",
+  "LinkedIn:4506167720",
   "LinkedIn:4506169841",
   "LinkedIn:4506170354",
   "LinkedIn:4506173801",
@@ -5521,32 +5533,10 @@
   "Yael Group:26327"
  ],
  "fails": {
-  "Red Hat": 892,
-  "PTC": 4,
-  "Infinidat": 4,
-  "Yael Group": 4,
-  "Intel": 1,
-  "Marvell": 1
+  "Red Hat": 893,
+  "PTC": 5
  },
  "matches": [
-  {
-   "company": "BeeComm",
-   "title": "Junior Full Stack Developer",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4500708015/"
-  },
-  {
-   "company": "Zesty",
-   "title": "Platform Engineer",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4481405125/"
-  },
-  {
-   "company": "Civan Lasers",
-   "title": "Production Quality Engineer",
-   "location": "West Jerusalem, Jerusalem District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4500727895/"
-  },
   {
    "company": "NVIDIA",
    "title": "Software Storage Developer",
@@ -6809,6 +6799,30 @@
    "url": "https://www.linkedin.com/jobs/view/4506177077/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "The Vault",
+   "title": "Junior Full Stack Developer",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504207991/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "Mobileye",
+   "title": "Deep Learning Algorithm Engineer \u2013 Sensing Group (Temporary Position)",
+   "location": "Ramat Gan, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496925787/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "GitLab",
+   "title": "Threat Research Engineer, Security Factory: Threat Research",
+   "location": "Israel",
+   "url": "https://www.linkedin.com/jobs/view/4489935772/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -6824,11 +6838,7 @@
  "tg_offset": 188715569,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "PTC": 1798127192.9143262,
-  "Infinidat": 1798127193.2679067,
-  "Yael Group": 1798127225.5169578,
-  "Intel": 1798129950.3374393,
-  "Marvell": 1798130010.0002806
+  "PTC": 1798127192.9143262
  },
  "fail_alerted": {
   "Red Hat": 1798002223.011905
