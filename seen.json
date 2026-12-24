@@ -2732,6 +2732,7 @@
   "LinkedIn:4496890055",
   "LinkedIn:4496894830",
   "LinkedIn:4496906648",
+  "LinkedIn:4496911190",
   "LinkedIn:4496912543",
   "LinkedIn:4496917541",
   "LinkedIn:4496921422",
@@ -3975,6 +3976,7 @@
   "LinkedIn:4506164021",
   "LinkedIn:4506166445",
   "LinkedIn:4506170354",
+  "LinkedIn:4506175624",
   "LinkedIn:4506179011",
   "LinkedIn:4506180136",
   "Marvell:2603477",
@@ -5483,18 +5485,12 @@
   "Yael Group:26316"
  ],
  "fails": {
-  "Red Hat": 878,
-  "Intel": 2,
-  "Infinidat": 1,
-  "Yael Group": 1
+  "Red Hat": 879,
+  "Intel": 3,
+  "PTC": 1,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Meala Foodtech",
-   "title": "Laboratory Technician",
-   "location": "Haifa, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4500389886/"
-  },
   {
    "company": "Nisha Pro",
    "title": "AI Evaluation Specialist",
@@ -6759,6 +6755,14 @@
    "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%a8%d7%90%d7%a9%d7%aa-%d7%a6%d7%95%d7%95%d7%aa-%d7%a4%d7%99%d7%aa%d7%95%d7%97-%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-%d7%9c%d7%99%d7%91%d7%94/",
    "student": false,
    "via": ""
+  },
+  {
+   "company": "Via",
+   "title": "Technical Support Specialist",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496911190/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -6775,8 +6779,8 @@
  "fail_since": {
   "Red Hat": 1797342445.87123,
   "Intel": 1798116449.0127075,
-  "Infinidat": 1798117340.5724149,
-  "Yael Group": 1798117371.8460963
+  "PTC": 1798118213.6920233,
+  "Marvell": 1798118354.3029208
  },
  "fail_alerted": {
   "Red Hat": 1798002223.011905
