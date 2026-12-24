@@ -1106,6 +1106,7 @@
   "LinkedIn:4477994463",
   "LinkedIn:4477998233",
   "LinkedIn:4478039114",
+  "LinkedIn:4478091937",
   "LinkedIn:4478094694",
   "LinkedIn:4478097851",
   "LinkedIn:4478170996",
@@ -1184,6 +1185,7 @@
   "LinkedIn:4480247899",
   "LinkedIn:4480470160",
   "LinkedIn:4480500976",
+  "LinkedIn:4480511724",
   "LinkedIn:4480523017",
   "LinkedIn:4480610534",
   "LinkedIn:4480715258",
@@ -2198,6 +2200,7 @@
   "LinkedIn:4494277461",
   "LinkedIn:4494277785",
   "LinkedIn:4494278837",
+  "LinkedIn:4494278933",
   "LinkedIn:4494278975",
   "LinkedIn:4494279542",
   "LinkedIn:4494279629",
@@ -2732,6 +2735,7 @@
   "LinkedIn:4496912543",
   "LinkedIn:4496917541",
   "LinkedIn:4496921422",
+  "LinkedIn:4496921949",
   "LinkedIn:4496924165",
   "LinkedIn:4496930689",
   "LinkedIn:4496933509",
@@ -2747,6 +2751,7 @@
   "LinkedIn:4497023971",
   "LinkedIn:4497110788",
   "LinkedIn:4497110789",
+  "LinkedIn:4497112922",
   "LinkedIn:4497113779",
   "LinkedIn:4497115648",
   "LinkedIn:4497119388",
@@ -3598,6 +3603,7 @@
   "LinkedIn:4503451880",
   "LinkedIn:4503457227",
   "LinkedIn:4503463530",
+  "LinkedIn:4503464395",
   "LinkedIn:4503467102",
   "LinkedIn:4503472461",
   "LinkedIn:4503473264",
@@ -3710,6 +3716,9 @@
   "LinkedIn:4503885807",
   "LinkedIn:4503886684",
   "LinkedIn:4503888732",
+  "LinkedIn:4503898718",
+  "LinkedIn:4503899445",
+  "LinkedIn:4503899483",
   "LinkedIn:4503901728",
   "LinkedIn:4503912354",
   "LinkedIn:4503936830",
@@ -3738,6 +3747,7 @@
   "LinkedIn:4504169195",
   "LinkedIn:4504172140",
   "LinkedIn:4504185055",
+  "LinkedIn:4504201074",
   "LinkedIn:4504203400",
   "LinkedIn:4504207035",
   "LinkedIn:4504337366",
@@ -3961,7 +3971,12 @@
   "LinkedIn:4506144100",
   "LinkedIn:4506152653",
   "LinkedIn:4506153321",
+  "LinkedIn:4506160312",
   "LinkedIn:4506164021",
+  "LinkedIn:4506166445",
+  "LinkedIn:4506170354",
+  "LinkedIn:4506179011",
+  "LinkedIn:4506180136",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -5467,37 +5482,11 @@
   "Yael Group:26316"
  ],
  "fails": {
-  "Red Hat": 874,
-  "Marvell": 4,
-  "PTC": 1,
-  "Intel": 1,
-  "LinkedIn": 1
+  "Red Hat": 875,
+  "PTC": 2,
+  "Intel": 2
  },
  "matches": [
-  {
-   "company": "Rafael Advanced Defense Systems",
-   "title": "\u05de\u05e4\u05ea\u05d7.\u05ea \u05ea\u05d5\u05db\u05e0\u05d4 \u05d5\u05d0\u05dc\u05d2\u05d5\u05e8\u05d9\u05ea\u05de\u05d9\u05dd \u05dc\u05e8\u05d0\u05d9\u05d9\u05d4 \u05d5\u05d2\u05e8\u05e4\u05d9\u05e7\u05d4 \u05de\u05de\u05d5\u05d7\u05e9\u05d1\u05ea",
-   "location": "West Jerusalem, Jerusalem District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4502622534/"
-  },
-  {
-   "company": "SAP",
-   "title": "HR Service Consultant",
-   "location": "Ra'anana, Israel",
-   "url": "https://jobs.sap.com/en/jobs/744000167101090/hr-service-consultant/"
-  },
-  {
-   "company": "INGIMA",
-   "title": "QA Engineer \u2013 Web & Mobile (5516)",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4502622796/"
-  },
-  {
-   "company": "Yael Group",
-   "title": "Manual & Automation QA Engineer (26223)",
-   "location": "West Jerusalem, Jerusalem District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4500702647/"
-  },
   {
    "company": "Elbit Systems Israel",
    "title": "\u05de\u05d1\u05e7\u05e8.\u05ea \u05d0\u05d9\u05db\u05d5\u05ea \u05dc\u05dc\u05d0 \u05e0\u05d9\u05e1\u05d9\u05d5\u05df",
@@ -6734,6 +6723,38 @@
    "url": "https://www.linkedin.com/jobs/view/4498953767/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "Helfy",
+   "title": "Junior AI Full Stack Developer",
+   "location": "Herzliya, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4506179011/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "Mobileye",
+   "title": "Deep Learning Algorithm Engineer \u2013 Sensing Group (Temporary Position)",
+   "location": "Jerusalem District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496921949/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "\u05de\u05e8\u05d8\u05e0\u05e1 | Mertens \u2013 \u05de\u05e7\u05d1\u05d5\u05e6\u05ea \u05de\u05dc\u05dd \u05ea\u05d9\u05dd",
+   "title": "Information Systems Specialist (38558)",
+   "location": "North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4506180136/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "Fundamental",
+   "title": "ML Researcher (remote)",
+   "location": "Israel",
+   "url": "https://www.linkedin.com/jobs/view/4480511724/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -6749,10 +6770,8 @@
  "tg_offset": 188715569,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "Marvell": 1798111114.4846408,
   "PTC": 1798113727.251848,
-  "Intel": 1798113758.1039686,
-  "LinkedIn": 1798113820.996776
+  "Intel": 1798113758.1039686
  },
  "fail_alerted": {
   "Red Hat": 1798002223.011905
