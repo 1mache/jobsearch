@@ -525,6 +525,7 @@
   "LinkedIn:4412577031",
   "LinkedIn:4412914318",
   "LinkedIn:4414406149",
+  "LinkedIn:4414708438",
   "LinkedIn:4414943776",
   "LinkedIn:4415508476",
   "LinkedIn:4415735565",
@@ -3775,6 +3776,7 @@
   "LinkedIn:4504217471",
   "LinkedIn:4504219610",
   "LinkedIn:4504220686",
+  "LinkedIn:4504220817",
   "LinkedIn:4504222151",
   "LinkedIn:4504225354",
   "LinkedIn:4504337366",
@@ -5541,18 +5543,11 @@
   "Yael Group:26327"
  ],
  "fails": {
-  "Red Hat": 906,
-  "Intel": 10,
-  "PTC": 9,
-  "Marvell": 4
+  "Red Hat": 907,
+  "Intel": 11,
+  "PTC": 10
  },
  "matches": [
-  {
-   "company": "Lenovo",
-   "title": "AI Engineer - AI for Security Team",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4477907387/"
-  },
   {
    "company": "Goldjobs \u05de\u05d1\u05d9\u05e0\u05d9\u05dd \u05d1\u05d0\u05e0\u05e9\u05d9\u05dd",
    "title": "Quality Engineer",
@@ -6841,6 +6836,14 @@
    "url": "https://www.linkedin.com/jobs/view/4504225354/",
    "student": true,
    "via": "LinkedIn"
+  },
+  {
+   "company": "Quantum360 - Human Tech Integration & Organizational Acceleration",
+   "title": "AI Developer | Project-Based Freelance",
+   "location": "Zikhron Yaakov, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504220817/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -6857,11 +6860,11 @@
  "fail_since": {
   "Red Hat": 1797342445.87123,
   "Intel": 1798134386.8386798,
-  "PTC": 1798135346.6591606,
-  "Marvell": 1798139913.0358837
+  "PTC": 1798135346.6591606
  },
  "fail_alerted": {
   "Red Hat": 1798132649.0089264,
-  "Intel": 1798141635.8286288
+  "Intel": 1798141635.8286288,
+  "PTC": 1798143385.5066233
  }
 }
