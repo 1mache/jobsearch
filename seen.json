@@ -5462,7 +5462,7 @@
   "Yael Group:26316"
  ],
  "fails": {
-  "Red Hat": 865
+  "Red Hat": 866
  },
  "matches": [
   {
@@ -6734,8 +6734,8 @@
  "junior_off": [],
  "admin_off": false,
  "chud_off": false,
- "dou_off": false,
- "tg_offset": 188715567,
+ "dou_off": true,
+ "tg_offset": 188715568,
  "fail_since": {
   "Red Hat": 1797342445.87123
  },
