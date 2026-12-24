@@ -3713,10 +3713,13 @@
   "LinkedIn:4503833080",
   "LinkedIn:4503834095",
   "LinkedIn:4503843530",
+  "LinkedIn:4503872677",
   "LinkedIn:4503883724",
   "LinkedIn:4503885807",
   "LinkedIn:4503886684",
   "LinkedIn:4503888732",
+  "LinkedIn:4503895684",
+  "LinkedIn:4503895805",
   "LinkedIn:4503898718",
   "LinkedIn:4503899445",
   "LinkedIn:4503899483",
@@ -3749,8 +3752,14 @@
   "LinkedIn:4504172140",
   "LinkedIn:4504185055",
   "LinkedIn:4504201074",
+  "LinkedIn:4504201996",
   "LinkedIn:4504203400",
+  "LinkedIn:4504205275",
   "LinkedIn:4504207035",
+  "LinkedIn:4504207303",
+  "LinkedIn:4504213393",
+  "LinkedIn:4504214009",
+  "LinkedIn:4504222151",
   "LinkedIn:4504337366",
   "LinkedIn:4504337820",
   "LinkedIn:4504349040",
@@ -3884,7 +3893,11 @@
   "LinkedIn:4504970791",
   "LinkedIn:4504971772",
   "LinkedIn:4504973698",
+  "LinkedIn:4504974912",
   "LinkedIn:4504987242",
+  "LinkedIn:4504987946",
+  "LinkedIn:4504991359",
+  "LinkedIn:4504999406",
   "LinkedIn:4505106260",
   "LinkedIn:4505118139",
   "LinkedIn:4505127787",
@@ -3969,15 +3982,21 @@
   "LinkedIn:4506130187",
   "LinkedIn:4506132126",
   "LinkedIn:4506137842",
+  "LinkedIn:4506139916",
+  "LinkedIn:4506142854",
   "LinkedIn:4506144100",
+  "LinkedIn:4506151636",
   "LinkedIn:4506152653",
   "LinkedIn:4506153321",
+  "LinkedIn:4506155655",
   "LinkedIn:4506160312",
   "LinkedIn:4506164021",
   "LinkedIn:4506166445",
   "LinkedIn:4506169841",
   "LinkedIn:4506170354",
+  "LinkedIn:4506174214",
   "LinkedIn:4506175624",
+  "LinkedIn:4506176752",
   "LinkedIn:4506179011",
   "LinkedIn:4506180136",
   "Marvell:2603477",
@@ -5489,29 +5508,9 @@
   "Yael Group:26327"
  ],
  "fails": {
-  "Red Hat": 887,
-  "PTC": 1,
-  "Marvell": 1
+  "Red Hat": 888
  },
  "matches": [
-  {
-   "company": "Nisha Pro",
-   "title": "AI Evaluation Specialist",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4500717044/"
-  },
-  {
-   "company": "Claroty for Healthcare",
-   "title": "AI Platform- Backend Software Engineer",
-   "location": "Israel",
-   "url": "https://www.linkedin.com/jobs/view/4500331924/"
-  },
-  {
-   "company": "Zenity Engineering",
-   "title": "Software Engineer - Device Agent",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4500335929/"
-  },
   {
    "company": "Gotfriends",
    "title": "AI Engineer",
@@ -6766,6 +6765,30 @@
    "url": "https://www.linkedin.com/jobs/view/4496911190/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "GI View",
+   "title": "Quality Assurance / Quality Control Specialist",
+   "location": "Ramat Gan, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503895684/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "Kobi Hirsch",
+   "title": "\u05de\u05d4\u05e0\u05d3\u05e1/\u05ea \u05d1\u05e7\u05e8\u05ea \u05d0\u05d9\u05db\u05d5\u05ea",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503872677/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "Chargeflow",
+   "title": "Software Engineer (AI-Native)",
+   "location": "Modiin-Maccabim-Reut, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504999406/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -6780,9 +6803,7 @@
  "dou_off": false,
  "tg_offset": 188715569,
  "fail_since": {
-  "Red Hat": 1797342445.87123,
-  "PTC": 1798125385.4405248,
-  "Marvell": 1798125502.2247643
+  "Red Hat": 1797342445.87123
  },
  "fail_alerted": {
   "Red Hat": 1798002223.011905
