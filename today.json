@@ -286,6 +286,28 @@
    "via": "LinkedIn",
    "student": false,
    "desc": "🚀 Junior Full-Stack Developer? Come grow with us! We’re a new fintech & AI startup, building an innovative product from scratch and we’re looking for a junior developer who’s curious, motivated, and ready to get their hands dirty across the stack. You’ll work with cutting-edge technologies in frontend (React), backend (Python/Flask), and databases (PostgreSQL, AWS, and more). It’s a great opportunity to learn fast, take real ownership, and be part of building something big from day one. What we’re looking for: 💻 Experience with Python – required ⚙️ Experience with Flask / React – advantage 🗄️ Familiarity with PostgreSQL – advantage ☁️ Familiarity with AWS – advantage 🎓 Must be a B.Sc. graduate (full-time position) 📍 Offices in Haifa and Tel Aviv (hybrid positions) 📩 Send your CV + transcript to natan@newfinance.ai #hiring #fullstack #python #react #fintech #AI"
+  },
+  {
+   "key": "LinkedIn:4506309251",
+   "company": "Utron",
+   "title": "QA & Integration Engineer, Automation (603)",
+   "location": "Hevel Modiin Regional Council, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4506309251/",
+   "posted": "2026-12-24",
+   "via": "LinkedIn",
+   "student": false,
+   "desc": "Hevel Modi'in Industrial Park, Israel Utron is a publicly traded Israeli technology company specializing in the design, development, and deployment of automated warehouses and automated parking solutions in Israel and worldwide. At Utron, testing doesn’t stop at the screen. It continues to the conveyors, robots, and cranes at the customer site. Key Responsibilities Review system specifications and provide professional feedback from the design stage Plan and write test plans and test cases Perform functional, regression, and End-to-End testing in the office and at customer sites Test interfaces between our software (MFC / WCS), customer WMS systems, and PLC controllers Identify, document, and track defects in Jira, working closely with R&D and control engineering teams Extensive on-site work: commissioning, integration, acceptance testing (ATP), and go-live support Requirements QA course graduate or relevant technical training Understanding of QA methodologies and the ability to write clear, structured test documentation Knowledge of databases and SQL Good English (reading technical documentation) Strong technical orientation and curiosity about complex systems Independent, responsible, and solution-oriented mindset Willingness to work extensively at customer sites, full-time, with overtime when required Flexibility for dynamic, intensive work, occasionally during non-standard hours Valid driver’s license Advantages Experience in software testing Using AI tools to streamline testing: writing test cases, log analysis, queries Familiarity with system interfaces (API / WMS) Background in automation, logistics, or industrial control systems (PLC) Experience with Jira"
+  },
+  {
+   "key": "LinkedIn:4506310144",
+   "company": "Annapurna Labs",
+   "title": "Customer Quality Engineering Specialist, HW Quality and Relibility",
+   "location": "Haifa, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4506310144/",
+   "posted": "2026-12-24",
+   "via": "LinkedIn",
+   "student": false,
+   "desc": "Description Annapurna Labs, as part of Amazon, is looking for a Customer Quality Engineering Specialist. Key job responsibilities RMA management and administration (RMA filing, record keeping, routing; failure analysis progress monitoring; disposition control; reporting; shipments control & tracking). Communication with customers and fab reps. Tracking RMA statistics and KPIs. Identifying improvement opportunities and implementing improvement actions. Contributing to RMA tracking and stats/KPI analysis, including tooling. Writing and maintaining clear, detailed technical documentation in English. Basic Qualifications Confident user of modern computing technology, including networking concepts, collaboration software, and emerging AI tools. Able to quickly learn and adopt new digital tools with minimal guidance. Fluent English. Preferred Qualifications B.Sc. degree. Prior experience working in customer quality engineering, technical support, or other customer-facing technical roles. Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner. Company - Annapurna Labs Ltd. Job ID: A10636644"
   }
  ],
  "other_jobs": [
@@ -299,6 +321,17 @@
    "via": "LinkedIn",
    "student": true,
    "desc": "Global-e (Nasdaq: GLBE) is the world’s leading platform for global direct-to-consumer e-commerce, enabling brands and retailers to seamlessly sell worldwide, delivering localized experiences across markets. Trusted by some of the world’s most recognized brands including Adidas, Alo Yoga, Logitech, Hugo Boss, Marc Jacobs, and Victoria’s Secret, we operate on a massive global scale through dynamic teams across North America, EMEA, and APAC. Our technology-based end-to-end solution combines advanced localization capabilities, streamlined global operations and extensive big-data analytics, covering everything merchants need to scale worldwide. We’re a fast-moving, highly collaborative company where innovation, creativity, ownership, and impact are part of everyday work. This is a student position – working in shifts with high flexibility (both from the office and from home) Responsibilities: Conduct risk assessments and manual reviews for online e-commerce transactions Build, design and improve fraud prevention strategies and mechanisms Identify and analyze fraudulent patterns and anomalies via data analysis Requirements: Student with at least 2 years remaining until graduation – Must Work availability of at least 3 shifts a week (including nights, weekends and Holidays) - Must Experience with Excel and SQL - Must High proficiency in English- Must Python (pandas) - Advantage Critical thinker with great attention to details Ability to work independently in a fast-paced environment"
+  },
+  {
+   "key": "LinkedIn:4504225354",
+   "company": "Elbit Systems Israel",
+   "title": "Quality Engineering Student",
+   "location": "Karmiel, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504225354/",
+   "posted": "2026-12-24",
+   "via": "LinkedIn",
+   "student": true,
+   "desc": "We are looking for For our company site in Karmiel, Aerospace Division is looking for a Quality Engineering Student Join production lines that manufacture a wide range of products and platforms for the aerospace industry, and become part of a Quality Engineering team leading quality processes, from failure investigations to leading audits with customers and authorities from Israel and around the world. This is an opportunity to gain hands-on experience in an advanced defense industry environment, influence product quality, and grow professionally alongside experienced engineers In this role you will Handle quality events in production lines and provide ongoing support for day-to-day activities Lead failure investigations and root cause and corrective action processes (RCCA) Handle non-conforming materials (NC) במסגרת MRB committees Lead and perform internal and external audits and prepare for customer and authority reviews from Israel and abroad Provide support for internal and external customer complaints Work closely with engineering, production, and customer interfaces Requirements Student pursuing a B.Sc. degree in Industrial Engineering and Management or Quality Assurance and Reliability, with at least two years remaining until graduation Availability to work at least 4 days a week Experience working in a manufacturing plant producing electronic or opto-mechanical products - Advantage Experience in the quality field within industry - Advantage High level of English, reading, writing, and speaking Assertiveness, ability to lead cross-functional processes, and strong service orientation Only relevant applications will be answered* #Karmiel"
   }
  ]
 }

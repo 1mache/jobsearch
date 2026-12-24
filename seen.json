@@ -3776,6 +3776,7 @@
   "LinkedIn:4504219610",
   "LinkedIn:4504220686",
   "LinkedIn:4504222151",
+  "LinkedIn:4504225354",
   "LinkedIn:4504337366",
   "LinkedIn:4504337820",
   "LinkedIn:4504349040",
@@ -4027,6 +4028,8 @@
   "LinkedIn:4506180136",
   "LinkedIn:4506183358",
   "LinkedIn:4506193057",
+  "LinkedIn:4506309251",
+  "LinkedIn:4506310144",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -5258,6 +5261,7 @@
   "Palo Alto Networks:104967029008",
   "Palo Alto Networks:104967030048",
   "Palo Alto Networks:104974675344",
+  "Palo Alto Networks:105016746144",
   "Palo Alto Networks:96174867392",
   "Palo Alto Networks:96174868064",
   "Palo Alto Networks:96174876144",
@@ -5536,29 +5540,12 @@
   "Yael Group:26327"
  ],
  "fails": {
-  "Red Hat": 900,
-  "Intel": 4,
-  "PTC": 3
+  "Red Hat": 901,
+  "Intel": 5,
+  "PTC": 4,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "NVIDIA",
-   "title": "Software Storage Developer",
-   "location": "Raanana, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4501444046/"
-  },
-  {
-   "company": "MONTICELLOAM, LLC",
-   "title": "Software Engineer, Data",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4501829199/"
-  },
-  {
-   "company": "Google",
-   "title": "Software Engineer III, Technical Infrastructure",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4501479720/"
-  },
   {
    "company": "Lenovo",
    "title": "AI Engineer - AI for Security Team",
@@ -6829,6 +6816,30 @@
    "url": "https://www.linkedin.com/jobs/view/4504210931/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "Utron",
+   "title": "QA & Integration Engineer, Automation (603)",
+   "location": "Hevel Modiin Regional Council, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4506309251/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "Annapurna Labs",
+   "title": "Customer Quality Engineering Specialist, HW Quality and Relibility",
+   "location": "Haifa, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4506310144/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "Elbit Systems Israel",
+   "title": "Quality Engineering Student",
+   "location": "Karmiel, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504225354/",
+   "student": true,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -6845,7 +6856,8 @@
  "fail_since": {
   "Red Hat": 1797342445.87123,
   "Intel": 1798134386.8386798,
-  "PTC": 1798135346.6591606
+  "PTC": 1798135346.6591606,
+  "Marvell": 1798138116.499712
  },
  "fail_alerted": {
   "Red Hat": 1798132649.0089264
