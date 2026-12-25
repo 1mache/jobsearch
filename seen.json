@@ -3797,6 +3797,7 @@
   "LinkedIn:4504222151",
   "LinkedIn:4504225354",
   "LinkedIn:4504232418",
+  "LinkedIn:4504266703",
   "LinkedIn:4504337366",
   "LinkedIn:4504337820",
   "LinkedIn:4504349040",
@@ -5572,17 +5573,12 @@
   "Yael Group:26327"
  ],
  "fails": {
-  "Red Hat": 1000,
-  "PTC": 3,
-  "Marvell": 3
+  "Red Hat": 1001,
+  "PTC": 4,
+  "Marvell": 4,
+  "Intel": 1
  },
  "matches": [
-  {
-   "company": "QualityAI",
-   "title": "24735 - SAP Tester",
-   "location": "Lod, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4503229117/"
-  },
   {
    "company": "Netafim",
    "title": "QC Support Technician",
@@ -6893,6 +6889,14 @@
    "url": "https://www.linkedin.com/jobs/view/4498150660/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "Applied Materials - Israel",
+   "title": "New Product Mfg Engineer",
+   "location": "Rehovot, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504266703/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -6909,7 +6913,8 @@
  "fail_since": {
   "Red Hat": 1797342445.87123,
   "PTC": 1798221726.5010517,
-  "Marvell": 1798221881.971115
+  "Marvell": 1798221881.971115,
+  "Intel": 1798224424.687117
  },
  "fail_alerted": {
   "Red Hat": 1798132649.0089264
