@@ -1529,6 +1529,7 @@
   "LinkedIn:4488188909",
   "LinkedIn:4488202570",
   "LinkedIn:4488208900",
+  "LinkedIn:4488209435",
   "LinkedIn:4488212360",
   "LinkedIn:4488219051",
   "LinkedIn:4488222651",
@@ -1628,6 +1629,7 @@
   "LinkedIn:4489089876",
   "LinkedIn:4489090461",
   "LinkedIn:4489092419",
+  "LinkedIn:4489092776",
   "LinkedIn:4489096637",
   "LinkedIn:4489098524",
   "LinkedIn:4489115578",
@@ -2468,6 +2470,7 @@
   "LinkedIn:4495473584",
   "LinkedIn:4495476021",
   "LinkedIn:4495482387",
+  "LinkedIn:4495485181",
   "LinkedIn:4495485534",
   "LinkedIn:4495486744",
   "LinkedIn:4495490784",
@@ -2526,6 +2529,7 @@
   "LinkedIn:4495700127",
   "LinkedIn:4495703069",
   "LinkedIn:4495706008",
+  "LinkedIn:4495710194",
   "LinkedIn:4495716218",
   "LinkedIn:4495721011",
   "LinkedIn:4495728103",
@@ -2946,7 +2950,10 @@
   "LinkedIn:4498207170",
   "LinkedIn:4498245960",
   "LinkedIn:4498250485",
+  "LinkedIn:4498251442",
   "LinkedIn:4498276504",
+  "LinkedIn:4498278367",
+  "LinkedIn:4498280068",
   "LinkedIn:4498288657",
   "LinkedIn:4498306139",
   "LinkedIn:4498324615",
@@ -3776,6 +3783,7 @@
   "LinkedIn:4504217471",
   "LinkedIn:4504219610",
   "LinkedIn:4504220686",
+  "LinkedIn:4504220703",
   "LinkedIn:4504220817",
   "LinkedIn:4504222151",
   "LinkedIn:4504225354",
@@ -3922,6 +3930,7 @@
   "LinkedIn:4505106260",
   "LinkedIn:4505118139",
   "LinkedIn:4505127787",
+  "LinkedIn:4505146352",
   "LinkedIn:4505147901",
   "LinkedIn:4505147905",
   "LinkedIn:4505150888",
@@ -3956,6 +3965,7 @@
   "LinkedIn:4505454592",
   "LinkedIn:4505462612",
   "LinkedIn:4505468225",
+  "LinkedIn:4505474038",
   "LinkedIn:4505484541",
   "LinkedIn:4505491365",
   "LinkedIn:4505497201",
@@ -4032,10 +4042,15 @@
   "LinkedIn:4506183358",
   "LinkedIn:4506189995",
   "LinkedIn:4506193057",
+  "LinkedIn:4506301597",
+  "LinkedIn:4506307285",
   "LinkedIn:4506309251",
   "LinkedIn:4506310144",
+  "LinkedIn:4506321160",
   "LinkedIn:4506332612",
   "LinkedIn:4506342652",
+  "LinkedIn:4506346075",
+  "LinkedIn:4506352796",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -5546,48 +5561,11 @@
   "Yael Group:26327"
  ],
  "fails": {
-  "Red Hat": 989,
-  "PTC": 2,
-  "Intel": 1,
-  "Marvell": 1
+  "Red Hat": 990,
+  "Intel": 2,
+  "Marvell": 2
  },
  "matches": [
-  {
-   "company": "Nova Ltd.",
-   "title": "Product Engineer",
-   "location": "Rehovot, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4493015231/"
-  },
-  {
-   "company": "Rafael Advanced Defense Systems",
-   "title": "Reliability Systems Engineer",
-   "location": "Kiryat Bialik, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4503050657/"
-  },
-  {
-   "company": "Texas Instruments Europe",
-   "title": "WiFi System Test Intern",
-   "location": "Raanana, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4501496735/"
-  },
-  {
-   "company": "Yael Korentec Technologies",
-   "title": "Integration Engineer \u2013 Signal Processing & Defense Systems",
-   "location": "Holon, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4502739805/"
-  },
-  {
-   "company": "Altair Semiconductor",
-   "title": "System Engineer - Communications & Navigation",
-   "location": "Hod HaSharon, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4502724958/"
-  },
-  {
-   "company": "Trigo",
-   "title": "Technical Production Engineer (Junior)",
-   "location": "Ramat Gan, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4501899221/"
-  },
   {
    "company": "INGIMA",
    "title": "QA Engineer \u2013 Web & Mobile (5516)",
@@ -6852,6 +6830,54 @@
    "url": "https://www.linkedin.com/jobs/view/4506332612/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "ServiceNow",
+   "title": "Associate Software Development Engineer Intern",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4506352796/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "WalkMe",
+   "title": "Digital Adoption Solutions Engineer",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4498280068/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "Alignerr",
+   "title": "Technical Project Builder \u2013 AI-Assisted Development",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505146352/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "Semperis",
+   "title": "Product Support Engineer",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4495710194/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "etoro",
+   "title": "Trading System Specialist",
+   "location": "Ramat Gan, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4489092776/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "Yael Korentec Technologies",
+   "title": "AI Solutions & Integration Specialist",
+   "location": "Yehud Monosson, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505474038/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -6867,7 +6893,6 @@
  "tg_offset": 188715569,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "PTC": 1798213583.4857826,
   "Intel": 1798214546.5194232,
   "Marvell": 1798214655.6316063
  },
