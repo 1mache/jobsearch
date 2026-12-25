@@ -3779,6 +3779,7 @@
   "LinkedIn:4504220817",
   "LinkedIn:4504222151",
   "LinkedIn:4504225354",
+  "LinkedIn:4504232418",
   "LinkedIn:4504337366",
   "LinkedIn:4504337820",
   "LinkedIn:4504349040",
@@ -4033,6 +4034,7 @@
   "LinkedIn:4506193057",
   "LinkedIn:4506309251",
   "LinkedIn:4506310144",
+  "LinkedIn:4506342652",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -5543,18 +5545,9 @@
   "Yael Group:26327"
  ],
  "fails": {
-  "Red Hat": 970,
-  "PTC": 2,
-  "Infinidat": 1,
-  "Yael Group": 1
+  "Red Hat": 971
  },
  "matches": [
-  {
-   "company": "Goldjobs \u05de\u05d1\u05d9\u05e0\u05d9\u05dd \u05d1\u05d0\u05e0\u05e9\u05d9\u05dd",
-   "title": "Quality Engineer",
-   "location": "Or Akiva, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4501153140/"
-  },
   {
    "company": "Annapurna Labs",
    "title": "Product Engineer",
@@ -6845,6 +6838,14 @@
    "url": "https://www.linkedin.com/jobs/view/4504220817/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "Synopsys Inc",
+   "title": "Application Engineering Internship",
+   "location": "Raanana, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4506342652/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -6859,10 +6860,7 @@
  "dou_off": false,
  "tg_offset": 188715569,
  "fail_since": {
-  "Red Hat": 1797342445.87123,
-  "PTC": 1798196511.899455,
-  "Infinidat": 1798197437.4786222,
-  "Yael Group": 1798197450.5630333
+  "Red Hat": 1797342445.87123
  },
  "fail_alerted": {
   "Red Hat": 1798132649.0089264
