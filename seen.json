@@ -868,6 +868,7 @@
   "LinkedIn:4463511690",
   "LinkedIn:4463514263",
   "LinkedIn:4463561905",
+  "LinkedIn:4463565849",
   "LinkedIn:4463664522",
   "LinkedIn:4463816763",
   "LinkedIn:4463858253",
@@ -965,6 +966,7 @@
   "LinkedIn:4470464828",
   "LinkedIn:4470485589",
   "LinkedIn:4470495033",
+  "LinkedIn:4470897432",
   "LinkedIn:4470926030",
   "LinkedIn:4470930006",
   "LinkedIn:4470943762",
@@ -1535,6 +1537,7 @@
   "LinkedIn:4488222651",
   "LinkedIn:4488228212",
   "LinkedIn:4488230837",
+  "LinkedIn:4488233643",
   "LinkedIn:4488237739",
   "LinkedIn:4488242826",
   "LinkedIn:4488243447",
@@ -1570,6 +1573,7 @@
   "LinkedIn:4488657808",
   "LinkedIn:4488662607",
   "LinkedIn:4488663545",
+  "LinkedIn:4488670397",
   "LinkedIn:4488676704",
   "LinkedIn:4488680378",
   "LinkedIn:4488687848",
@@ -1630,6 +1634,7 @@
   "LinkedIn:4489090461",
   "LinkedIn:4489092419",
   "LinkedIn:4489092776",
+  "LinkedIn:4489096139",
   "LinkedIn:4489096637",
   "LinkedIn:4489098524",
   "LinkedIn:4489115578",
@@ -2766,8 +2771,11 @@
   "LinkedIn:4497113779",
   "LinkedIn:4497115648",
   "LinkedIn:4497119388",
+  "LinkedIn:4497119538",
+  "LinkedIn:4497122453",
   "LinkedIn:4497122651",
   "LinkedIn:4497125145",
+  "LinkedIn:4497126189",
   "LinkedIn:4497134431",
   "LinkedIn:4497137794",
   "LinkedIn:4497150275",
@@ -2927,6 +2935,7 @@
   "LinkedIn:4498146916",
   "LinkedIn:4498148109",
   "LinkedIn:4498149799",
+  "LinkedIn:4498150660",
   "LinkedIn:4498158436",
   "LinkedIn:4498159513",
   "LinkedIn:4498163484",
@@ -3951,6 +3960,7 @@
   "LinkedIn:4505193932",
   "LinkedIn:4505203336",
   "LinkedIn:4505211032",
+  "LinkedIn:4505225876",
   "LinkedIn:4505400094",
   "LinkedIn:4505409565",
   "LinkedIn:4505409697",
@@ -4050,6 +4060,7 @@
   "LinkedIn:4506332612",
   "LinkedIn:4506342652",
   "LinkedIn:4506346075",
+  "LinkedIn:4506349616",
   "LinkedIn:4506352796",
   "Marvell:2603477",
   "Marvell:2604465",
@@ -5561,22 +5572,14 @@
   "Yael Group:26327"
  ],
  "fails": {
-  "Red Hat": 997,
-  "Intel": 6
+  "Red Hat": 998,
+  "Intel": 7,
+  "PTC": 1,
+  "Infinidat": 1,
+  "Yael Group": 1,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "INGIMA",
-   "title": "QA Engineer \u2013 Web & Mobile (5516)",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4503096117/"
-  },
-  {
-   "company": "Teva Pharmaceuticals",
-   "title": "Sterile Products Quality Assurance",
-   "location": "Kfar Saba, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4503205779/"
-  },
   {
    "company": "QualityAI",
    "title": "24735 - SAP Tester",
@@ -6877,6 +6880,22 @@
    "url": "https://www.linkedin.com/jobs/view/4505474038/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "NVIDIA",
+   "title": "System Software Engineer",
+   "location": "Yokneam Ilit, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505225876/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "Retym, Inc",
+   "title": "DFT Engineer",
+   "location": "Ramat Gan, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4498150660/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -6892,7 +6911,11 @@
  "tg_offset": 188715569,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "Intel": 1798216334.5792534
+  "Intel": 1798216334.5792534,
+  "PTC": 1798221726.5010517,
+  "Infinidat": 1798221727.1150467,
+  "Yael Group": 1798221789.4021738,
+  "Marvell": 1798221881.971115
  },
  "fail_alerted": {
   "Red Hat": 1798132649.0089264
