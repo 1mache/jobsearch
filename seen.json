@@ -1323,10 +1323,12 @@
   "LinkedIn:4484383440",
   "LinkedIn:4484384409",
   "LinkedIn:4484385383",
+  "LinkedIn:4484387288",
   "LinkedIn:4484387327",
   "LinkedIn:4484388313",
   "LinkedIn:4484390236",
   "LinkedIn:4484390239",
+  "LinkedIn:4484392187",
   "LinkedIn:4484392207",
   "LinkedIn:4484439409",
   "LinkedIn:4484441528",
@@ -5606,18 +5608,10 @@
   "Yael Group:26327"
  ],
  "fails": {
-  "Red Hat": 1093,
-  "Intel": 7,
-  "PTC": 3,
-  "Marvell": 1
+  "Red Hat": 1094,
+  "PTC": 4
  },
  "matches": [
-  {
-   "company": "Google",
-   "title": "Emulation Verification Engineer, Google Cloud",
-   "location": "Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4502138246/"
-  },
   {
    "company": "Qualcomm",
    "title": "FY27 Intern - RF & Digital HW Intern - Kfar Netter",
@@ -6936,6 +6930,14 @@
    "url": "https://www.linkedin.com/jobs/view/4506391834/",
    "student": true,
    "via": "LinkedIn"
+  },
+  {
+   "company": "Applied Materials - Israel",
+   "title": "Algorithm Research Engineer",
+   "location": "Rehovot, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4484392187/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -6951,9 +6953,7 @@
  "tg_offset": 188715569,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "Intel": 1798300950.600488,
-  "PTC": 1798304514.2659085,
-  "Marvell": 1798306433.2699425
+  "PTC": 1798304514.2659085
  },
  "fail_alerted": {
   "Red Hat": 1798263122.608858
