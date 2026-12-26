@@ -4104,6 +4104,7 @@
   "LinkedIn:4506391277",
   "LinkedIn:4506391834",
   "LinkedIn:4506393731",
+  "LinkedIn:4506612615",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -5614,17 +5615,12 @@
   "Yael Group:26327"
  ],
  "fails": {
-  "Red Hat": 1107,
-  "Infinidat": 2,
-  "Intel": 2
+  "Red Hat": 1108,
+  "Intel": 3,
+  "PTC": 1,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Qualcomm",
-   "title": "FY27 Intern - RF & Digital HW Intern - Kfar Netter",
-   "location": "Kfar Netter, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4502164065/"
-  },
   {
    "company": "Nvidia",
    "title": "Physical Design Backend Engineer",
@@ -6945,6 +6941,14 @@
    "url": "https://www.linkedin.com/jobs/view/4484392187/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "Kela Technologies",
+   "title": "Field Test & Integration Engineer",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4506612615/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -6960,8 +6964,9 @@
  "tg_offset": 188715569,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "Infinidat": 1798317998.3916605,
-  "Intel": 1798318028.5302951
+  "Intel": 1798318028.5302951,
+  "PTC": 1798319812.5511308,
+  "Marvell": 1798319959.7263048
  },
  "fail_alerted": {
   "Red Hat": 1798263122.608858
