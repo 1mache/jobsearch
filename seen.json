@@ -4080,7 +4080,11 @@
   "LinkedIn:4506346075",
   "LinkedIn:4506349616",
   "LinkedIn:4506352796",
+  "LinkedIn:4506358928",
   "LinkedIn:4506360751",
+  "LinkedIn:4506373449",
+  "LinkedIn:4506376973",
+  "LinkedIn:4506389330",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -5591,17 +5595,10 @@
   "Yael Group:26327"
  ],
  "fails": {
-  "Red Hat": 1044,
-  "PTC": 3,
-  "Intel": 2
+  "Red Hat": 1045,
+  "Intel": 3
  },
  "matches": [
-  {
-   "company": "GE HealthCare",
-   "title": "V&V Intern",
-   "location": "Haifa, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4503212606/"
-  },
   {
    "company": "Logica-IT",
    "title": "NPI / Process Engineer 22334",
@@ -6916,6 +6913,14 @@
    "url": "https://www.linkedin.com/jobs/view/4504269065/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "Questar Auto Technologies",
+   "title": "Global Support & Customer Success Representative",
+   "location": "Herzliya, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4506373449/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -6931,10 +6936,9 @@
  "tg_offset": 188715569,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "PTC": 1798260382.2014542,
   "Intel": 1798261344.0319307
  },
  "fail_alerted": {
-  "Red Hat": 1798132649.0089264
+  "Red Hat": 1798263122.608858
  }
 }
