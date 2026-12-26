@@ -461,6 +461,7 @@
   "LinkedIn:4377757429",
   "LinkedIn:4377852936",
   "LinkedIn:4377852943",
+  "LinkedIn:4377857870",
   "LinkedIn:4377874010",
   "LinkedIn:4378001180",
   "LinkedIn:4383679990",
@@ -4090,6 +4091,8 @@
   "LinkedIn:4506376973",
   "LinkedIn:4506389330",
   "LinkedIn:4506391277",
+  "LinkedIn:4506391834",
+  "LinkedIn:4506393731",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -5600,18 +5603,14 @@
   "Yael Group:26327"
  ],
  "fails": {
-  "Red Hat": 1075,
-  "Intel": 3,
-  "PTC": 1,
-  "Infinidat": 1
+  "Red Hat": 1076,
+  "Intel": 4,
+  "PTC": 2,
+  "Infinidat": 2,
+  "Yael Group": 1,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Logica-IT",
-   "title": "NPI / Process Engineer 22334",
-   "location": "North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4501180439/"
-  },
   {
    "company": "Google",
    "title": "Emulation Verification Engineer, Google Cloud",
@@ -6928,6 +6927,14 @@
    "url": "https://www.linkedin.com/jobs/view/4506373449/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "GrowWithYouu",
+   "title": "Student Internship",
+   "location": "Haifa, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4506391834/",
+   "student": true,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -6945,7 +6952,9 @@
   "Red Hat": 1797342445.87123,
   "Intel": 1798288349.318623,
   "PTC": 1798290126.0538802,
-  "Infinidat": 1798290126.5111556
+  "Infinidat": 1798290126.5111556,
+  "Yael Group": 1798291045.4697204,
+  "Marvell": 1798291130.9413314
  },
  "fail_alerted": {
   "Red Hat": 1798263122.608858
