@@ -77,7 +77,30 @@
    "via": "LinkedIn",
    "student": false,
    "desc": ""
+  },
+  {
+   "key": "LinkedIn:4504734346",
+   "company": "Log-On Software",
+   "title": "NATURAL Developer | Mainframe Systems",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504734346/",
+   "posted": "2026-12-27",
+   "via": "LinkedIn",
+   "student": false,
+   "desc": "NATURAL Developer | Mainframe Systems Join a leading organization to develop, maintain, and enhance complex enterprise core systems within a Mainframe environment, with a focus on NATURAL development. Responsibilities Develop and enhance Mainframe applications and batch processes. Analyze and maintain existing code and troubleshoot production issues. Work with databases and system integrations. Collaborate with development teams to improve enterprise core systems. Requirements Hands-on Mainframe development experience – mandatory. Knowledge of at least one of the following: NATURAL, COBOL, JCL, or DB2. Ability to analyze, understand, and maintain existing code. Experience working with complex enterprise or core systems."
   }
  ],
- "other_jobs": []
+ "other_jobs": [
+  {
+   "key": "LinkedIn:4504744060",
+   "company": "Log-On Software",
+   "title": "NOC Operator | Student Position",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504744060/",
+   "posted": "2026-12-27",
+   "via": "LinkedIn",
+   "student": true,
+   "desc": "NOC Operator | Student Position Looking to launch your technology career while pursuing your studies? Join a leading organization and gain practical experience in enterprise IT operations, system monitoring, and technical troubleshooting. Responsibilities Monitor enterprise IT systems and infrastructure. Identify technical incidents and perform initial troubleshooting. Document, track, and escalate incidents. Work with monitoring tools and collaborate with technical teams. Requirements First- or second-year student with at least two years remaining until graduation. Currently studying Computer Science, Information Systems, Software Engineering, Industrial Engineering and Management, Business Administration with an Information Systems specialization, or a technological Practical Engineering program. Strong technical aptitude and ability to learn quickly. Personal responsibility and strong teamwork skills. An excellent opportunity to gain hands-on technology experience while completing your studies."
+  }
+ ]
 }

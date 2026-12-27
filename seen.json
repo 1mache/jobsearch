@@ -611,6 +611,7 @@
   "LinkedIn:4435865479",
   "LinkedIn:4436034431",
   "LinkedIn:4436042009",
+  "LinkedIn:4436275159",
   "LinkedIn:4436594862",
   "LinkedIn:4436594863",
   "LinkedIn:4436598962",
@@ -664,6 +665,7 @@
   "LinkedIn:4443175475",
   "LinkedIn:4443232683",
   "LinkedIn:4443256915",
+  "LinkedIn:4443261806",
   "LinkedIn:4443342578",
   "LinkedIn:4443438593",
   "LinkedIn:4443516367",
@@ -3829,6 +3831,7 @@
   "LinkedIn:4504214009",
   "LinkedIn:4504215601",
   "LinkedIn:4504217471",
+  "LinkedIn:4504218084",
   "LinkedIn:4504219610",
   "LinkedIn:4504220686",
   "LinkedIn:4504220703",
@@ -3943,6 +3946,7 @@
   "LinkedIn:4504696701",
   "LinkedIn:4504696851",
   "LinkedIn:4504702684",
+  "LinkedIn:4504717969",
   "LinkedIn:4504719858",
   "LinkedIn:4504720125",
   "LinkedIn:4504720849",
@@ -3951,9 +3955,13 @@
   "LinkedIn:4504729384",
   "LinkedIn:4504730432",
   "LinkedIn:4504732335",
+  "LinkedIn:4504732357",
   "LinkedIn:4504733396",
+  "LinkedIn:4504734346",
   "LinkedIn:4504735136",
   "LinkedIn:4504736097",
+  "LinkedIn:4504738189",
+  "LinkedIn:4504744060",
   "LinkedIn:4504801752",
   "LinkedIn:4504807074",
   "LinkedIn:4504808256",
@@ -4041,6 +4049,7 @@
   "LinkedIn:4505502934",
   "LinkedIn:4505505873",
   "LinkedIn:4505505875",
+  "LinkedIn:4505510649",
   "LinkedIn:4505512505",
   "LinkedIn:4505518237",
   "LinkedIn:4505519273",
@@ -4094,6 +4103,7 @@
   "LinkedIn:4506142854",
   "LinkedIn:4506144100",
   "LinkedIn:4506145937",
+  "LinkedIn:4506149242",
   "LinkedIn:4506151636",
   "LinkedIn:4506152653",
   "LinkedIn:4506153321",
@@ -4142,11 +4152,14 @@
   "LinkedIn:4506623662",
   "LinkedIn:4506624901",
   "LinkedIn:4506627642",
+  "LinkedIn:4506629571",
   "LinkedIn:4506629679",
   "LinkedIn:4506630555",
   "LinkedIn:4506633271",
+  "LinkedIn:4506638430",
   "LinkedIn:4506641100",
   "LinkedIn:4506641179",
+  "LinkedIn:4506650046",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -5659,21 +5672,12 @@
   "Yael Group:26327"
  ],
  "fails": {
-  "Red Hat": 1164
+  "Red Hat": 1165,
+  "PTC": 1,
+  "Intel": 1,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Appsforce",
-   "title": "Software Engineer",
-   "location": "Netanya, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4501665431/"
-  },
-  {
-   "company": "Huskeys",
-   "title": "Software Engineer (All Levels)",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4501100194/"
-  },
   {
    "company": "entrypoint",
    "title": "Junior Software Developer-5725",
@@ -7004,6 +7008,22 @@
    "url": "https://www.linkedin.com/jobs/view/4505512505/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "Log-On Software",
+   "title": "NATURAL Developer | Mainframe Systems",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504734346/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "Log-On Software",
+   "title": "NOC Operator | Student Position",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504744060/",
+   "student": true,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -7018,7 +7038,10 @@
  "dou_off": false,
  "tg_offset": 188715569,
  "fail_since": {
-  "Red Hat": 1797342445.87123
+  "Red Hat": 1797342445.87123,
+  "PTC": 1798368378.785467,
+  "Intel": 1798368409.4821904,
+  "Marvell": 1798368613.2565038
  },
  "fail_alerted": {
   "Red Hat": 1798263122.608858
