@@ -333,6 +333,7 @@
   "Elbit Systems:21358",
   "Elbit Systems:21364",
   "Elbit Systems:21368",
+  "Elbit Systems:21372",
   "Infinidat:17.476",
   "Infinidat:17.D69",
   "Infinidat:32.D60",
@@ -3959,10 +3960,12 @@
   "LinkedIn:4504720849",
   "LinkedIn:4504723969",
   "LinkedIn:4504724703",
+  "LinkedIn:4504725948",
   "LinkedIn:4504726376",
   "LinkedIn:4504726483",
   "LinkedIn:4504726613",
   "LinkedIn:4504729384",
+  "LinkedIn:4504729532",
   "LinkedIn:4504729605",
   "LinkedIn:4504730432",
   "LinkedIn:4504732335",
@@ -3982,11 +3985,13 @@
   "LinkedIn:4504740232",
   "LinkedIn:4504740297",
   "LinkedIn:4504740333",
+  "LinkedIn:4504740461",
   "LinkedIn:4504741233",
   "LinkedIn:4504741515",
   "LinkedIn:4504743309",
   "LinkedIn:4504743512",
   "LinkedIn:4504744060",
+  "LinkedIn:4504745268",
   "LinkedIn:4504746114",
   "LinkedIn:4504747082",
   "LinkedIn:4504748086",
@@ -4197,6 +4202,7 @@
   "LinkedIn:4506637560",
   "LinkedIn:4506637977",
   "LinkedIn:4506638430",
+  "LinkedIn:4506638828",
   "LinkedIn:4506641100",
   "LinkedIn:4506641179",
   "LinkedIn:4506642872",
@@ -4212,6 +4218,8 @@
   "LinkedIn:4506650046",
   "LinkedIn:4506650086",
   "LinkedIn:4506650239",
+  "LinkedIn:4506650845",
+  "LinkedIn:4506652511",
   "LinkedIn:4506655006",
   "LinkedIn:4506656243",
   "Marvell:2603477",
@@ -5730,15 +5738,12 @@
   "Yael Group:26331"
  ],
  "fails": {
-  "Red Hat": 1199
+  "Red Hat": 1200,
+  "PTC": 1,
+  "Intel": 1,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Snatch UP Jobs",
-   "title": "AI Engineer",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4502453137/"
-  },
   {
    "company": "Annapurna Labs",
    "title": "Cloud Software Engineer, Annapurna Labs",
@@ -7113,6 +7118,14 @@
    "url": "https://www.linkedin.com/jobs/view/4504743512/",
    "student": true,
    "via": "LinkedIn"
+  },
+  {
+   "company": "Talent Integration",
+   "title": "Back End Developer",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504745268/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -7127,7 +7140,10 @@
  "dou_off": false,
  "tg_offset": 188715569,
  "fail_since": {
-  "Red Hat": 1797342445.87123
+  "Red Hat": 1797342445.87123,
+  "PTC": 1798398985.2200124,
+  "Intel": 1798399015.9157097,
+  "Marvell": 1798399130.261941
  },
  "fail_alerted": {
   "Red Hat": 1798392767.4570823
