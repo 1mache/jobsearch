@@ -4327,6 +4327,7 @@
   "Matrix:%d7%9e%d7%a4%d7%aa%d7%97%d7%aa-devops2",
   "Matrix:%d7%9e%d7%a4%d7%aa%d7%97%d7%aa-full-stack-net-angular-%d7%9c%d7%9e%d7%a9%d7%a8%d7%93-%d7%9e%d7%9e%d7%a9%d7%9c%d7%aa%d7%99-%d7%91%d7%99%d7%a8%d7%95%d7%a9%d7%9c%d7%99%d7%9d",
   "Matrix:%d7%9e%d7%a4%d7%aa%d7%97%d7%aa-java-%d7%92%d7%95%d7%a0%d7%99%d7%95%d7%a8-%d7%9c%d7%97%d7%91%d7%a8%d7%94-%d7%a4%d7%99%d7%a0%d7%a0%d7%a1%d7%99%d7%aa-%d7%92%d7%93%d7%95%d7%9c%d7%94",
+  "Matrix:%d7%9e%d7%a4%d7%aa%d7%97%d7%aa-sap-abap-%d7%91%d7%9b%d7%99%d7%a8%d7%94",
   "Matrix:%d7%9e%d7%a4%d7%aa%d7%97-%d7%a4%d7%99%d7%aa%d7%95%d7%97-pbi-%d7%91%d7%97%d7%99%d7%a4%d7%94",
   "Matrix:%d7%9e%d7%a9%d7%a8%d7%aa-%d7%9e%d7%aa%d7%99%d7%99%d7%92%d7%99%d7%9d-%d7%91%d7%99%d7%97%d7%99%d7%93%d7%94-%d7%9e%d7%95%d7%91%d7%99%d7%9c%d7%94",
   "Matrix:%d7%9e%d7%a9%d7%a8%d7%aa-data-architect",
@@ -5693,10 +5694,7 @@
   "Yael Group:26327"
  ],
  "fails": {
-  "Red Hat": 1172,
-  "Infinidat": 1,
-  "Yael Group": 1,
-  "Marvell": 1
+  "Red Hat": 1173
  },
  "matches": [
   {
@@ -7071,10 +7069,7 @@
  "dou_off": false,
  "tg_offset": 188715569,
  "fail_since": {
-  "Red Hat": 1797342445.87123,
-  "Infinidat": 1798374698.8144422,
-  "Yael Group": 1798374700.6539378,
-  "Marvell": 1798374783.9896817
+  "Red Hat": 1797342445.87123
  },
  "fail_alerted": {
   "Red Hat": 1798263122.608858
