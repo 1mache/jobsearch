@@ -352,6 +352,7 @@
   "Infinidat:C5.57B",
   "Infinidat:C5.57D",
   "Infinidat:C5.57E",
+  "Infinidat:C6.771",
   "Infinidat:C6.D60",
   "Infinidat:C6.D61",
   "Infinidat:D9.374",
@@ -1547,6 +1548,7 @@
   "LinkedIn:4487875153",
   "LinkedIn:4487888951",
   "LinkedIn:4487897611",
+  "LinkedIn:4487901282",
   "LinkedIn:4487907726",
   "LinkedIn:4487911457",
   "LinkedIn:4487914474",
@@ -3950,6 +3952,7 @@
   "LinkedIn:4504719858",
   "LinkedIn:4504720125",
   "LinkedIn:4504720849",
+  "LinkedIn:4504723969",
   "LinkedIn:4504724703",
   "LinkedIn:4504726376",
   "LinkedIn:4504729384",
@@ -3957,12 +3960,22 @@
   "LinkedIn:4504730432",
   "LinkedIn:4504732335",
   "LinkedIn:4504732357",
+  "LinkedIn:4504733327",
   "LinkedIn:4504733396",
   "LinkedIn:4504734346",
   "LinkedIn:4504735136",
+  "LinkedIn:4504735429",
+  "LinkedIn:4504735440",
   "LinkedIn:4504736097",
+  "LinkedIn:4504736381",
   "LinkedIn:4504738189",
+  "LinkedIn:4504739074",
+  "LinkedIn:4504740222",
+  "LinkedIn:4504740232",
+  "LinkedIn:4504740333",
+  "LinkedIn:4504741233",
   "LinkedIn:4504744060",
+  "LinkedIn:4504746114",
   "LinkedIn:4504801752",
   "LinkedIn:4504807074",
   "LinkedIn:4504808256",
@@ -4050,10 +4063,12 @@
   "LinkedIn:4505502934",
   "LinkedIn:4505505873",
   "LinkedIn:4505505875",
+  "LinkedIn:4505509871",
   "LinkedIn:4505510649",
   "LinkedIn:4505512505",
   "LinkedIn:4505518237",
   "LinkedIn:4505519273",
+  "LinkedIn:4505527115",
   "LinkedIn:4505608643",
   "LinkedIn:4505611982",
   "LinkedIn:4505623480",
@@ -4157,9 +4172,13 @@
   "LinkedIn:4506629679",
   "LinkedIn:4506630555",
   "LinkedIn:4506633271",
+  "LinkedIn:4506637560",
   "LinkedIn:4506638430",
   "LinkedIn:4506641100",
   "LinkedIn:4506641179",
+  "LinkedIn:4506643488",
+  "LinkedIn:4506644442",
+  "LinkedIn:4506649141",
   "LinkedIn:4506650046",
   "Marvell:2603477",
   "Marvell:2604465",
@@ -5673,47 +5692,11 @@
   "Yael Group:26327"
  ],
  "fails": {
-  "Red Hat": 1169,
-  "Infinidat": 3,
-  "Yael Group": 1
+  "Red Hat": 1170,
+  "Intel": 1,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "entrypoint",
-   "title": "Junior Software Developer-5725",
-   "location": "Or Yehuda, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4502132207/"
-  },
-  {
-   "company": "Stealth Startup",
-   "title": "Founding Low-Level Engineer",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4502119688/"
-  },
-  {
-   "company": "DRS RADA Technologies",
-   "title": "Final Testing Technician- EMD",
-   "location": "Beit Shean, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4503474845/"
-  },
-  {
-   "company": "RWS",
-   "title": "Search Engine Evaluator - Hebrew (Israel)",
-   "location": "Petah Tikva, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4502173959/"
-  },
-  {
-   "company": "Manpower TBO Israel",
-   "title": "NPI Engineer - Mechanical & Manufacturing",
-   "location": "Rosh HaAyin, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4503463530/"
-  },
-  {
-   "company": "Nova Ltd.",
-   "title": "Integration Engineer",
-   "location": "Rehovot, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4442614060/"
-  },
   {
    "company": "Vishay Intertechnology, Inc.",
    "title": "Engineer Process Engineering",
@@ -7024,6 +7007,54 @@
    "url": "https://www.linkedin.com/jobs/view/4504744060/",
    "student": true,
    "via": "LinkedIn"
+  },
+  {
+   "company": "Elbit Systems Israel",
+   "title": "Student Software Engineer - C2 Systems",
+   "location": "Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504735440/",
+   "student": true,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "boost",
+   "title": "Associate Implementation Consultant",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504741233/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "Elbit Systems Israel",
+   "title": "Operations Research Student Position",
+   "location": "Netanya, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504723969/",
+   "student": true,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "Experis Israel",
+   "title": "Systems Integrator - 246675",
+   "location": "Shoham, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504740232/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "Asio Technologies",
+   "title": "Field Application Specialist- Drone System",
+   "location": "Kfar Saba, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4487901282/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "Sentra",
+   "title": "DevOps & Deployment",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504746114/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -7039,8 +7070,8 @@
  "tg_offset": 188715569,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "Infinidat": 1798370200.4617753,
-  "Yael Group": 1798372005.2603045
+  "Intel": 1798372990.703922,
+  "Marvell": 1798373188.387979
  },
  "fail_alerted": {
   "Red Hat": 1798263122.608858
