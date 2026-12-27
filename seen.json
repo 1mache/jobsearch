@@ -3789,6 +3789,7 @@
   "LinkedIn:4503836115",
   "LinkedIn:4503843530",
   "LinkedIn:4503872677",
+  "LinkedIn:4503878776",
   "LinkedIn:4503883679",
   "LinkedIn:4503883724",
   "LinkedIn:4503885807",
@@ -5742,15 +5743,12 @@
   "Yael Group:26331"
  ],
  "fails": {
-  "Red Hat": 1209
+  "Red Hat": 1210,
+  "PTC": 1,
+  "Intel": 1,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Annapurna Labs",
-   "title": "Cloud Software Engineer, Annapurna Labs",
-   "location": "Haifa, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4503912354/"
-  },
   {
    "company": "M.D. Mechanical Devices Ltd.",
    "title": "Software Developer \u2013 AI & Business Automation (Russian-Speaking)",
@@ -7127,6 +7125,14 @@
    "url": "https://www.linkedin.com/jobs/view/4504745268/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "Signalz",
+   "title": "Junior Web Developer",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4503878776/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -7141,7 +7147,10 @@
  "dou_off": false,
  "tg_offset": 188715569,
  "fail_since": {
-  "Red Hat": 1797342445.87123
+  "Red Hat": 1797342445.87123,
+  "PTC": 1798407114.7375586,
+  "Intel": 1798407149.6873689,
+  "Marvell": 1798407235.154131
  },
  "fail_alerted": {
   "Red Hat": 1798392767.4570823
