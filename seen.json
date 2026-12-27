@@ -4067,6 +4067,7 @@
   "LinkedIn:4505509871",
   "LinkedIn:4505510649",
   "LinkedIn:4505510945",
+  "LinkedIn:4505510955",
   "LinkedIn:4505512505",
   "LinkedIn:4505518237",
   "LinkedIn:4505519273",
@@ -5696,8 +5697,9 @@
   "Yael Group:26327"
  ],
  "fails": {
-  "Red Hat": 1176,
-  "Intel": 2
+  "Red Hat": 1177,
+  "PTC": 1,
+  "Marvell": 1
  },
  "matches": [
   {
@@ -7075,7 +7077,8 @@
  "tg_offset": 188715569,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "Intel": 1798377414.1338904
+  "PTC": 1798379212.2769663,
+  "Marvell": 1798379339.8422372
  },
  "fail_alerted": {
   "Red Hat": 1798263122.608858
