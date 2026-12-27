@@ -4186,6 +4186,7 @@
   "LinkedIn:4506638430",
   "LinkedIn:4506641100",
   "LinkedIn:4506641179",
+  "LinkedIn:4506642872",
   "LinkedIn:4506643488",
   "LinkedIn:4506643519",
   "LinkedIn:4506644442",
@@ -5710,18 +5711,12 @@
   "Yael Group:26331"
  ],
  "fails": {
-  "Red Hat": 1187,
-  "PTC": 2,
-  "Intel": 1,
-  "Marvell": 1
+  "Red Hat": 1188,
+  "PTC": 3,
+  "Intel": 2,
+  "Marvell": 2
  },
  "matches": [
-  {
-   "company": "Exodigo",
-   "title": "Embedded Software Engineer",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4503479878/"
-  },
   {
    "company": "Nvidia",
    "title": "IC Foundry Engineer",
@@ -7085,6 +7080,14 @@
    "location": "Tel Aviv District, Israel",
    "url": "https://www.linkedin.com/jobs/view/4504748086/",
    "student": true,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "QualityAI",
+   "title": "24815 - Test Automation and Software development",
+   "location": "Yokneam Ilit, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4506642872/",
+   "student": false,
    "via": "LinkedIn"
   }
  ],
