@@ -3945,8 +3945,12 @@
   "LinkedIn:4504719858",
   "LinkedIn:4504720125",
   "LinkedIn:4504720849",
+  "LinkedIn:4504724703",
   "LinkedIn:4504726376",
   "LinkedIn:4504729384",
+  "LinkedIn:4504730432",
+  "LinkedIn:4504732335",
+  "LinkedIn:4504733396",
   "LinkedIn:4504735136",
   "LinkedIn:4504736097",
   "LinkedIn:4504801752",
@@ -4036,7 +4040,9 @@
   "LinkedIn:4505502934",
   "LinkedIn:4505505873",
   "LinkedIn:4505505875",
+  "LinkedIn:4505512505",
   "LinkedIn:4505518237",
+  "LinkedIn:4505519273",
   "LinkedIn:4505608643",
   "LinkedIn:4505611982",
   "LinkedIn:4505623480",
@@ -5652,24 +5658,11 @@
   "Yael Group:26327"
  ],
  "fails": {
-  "Red Hat": 1161,
-  "Marvell": 7,
-  "PTC": 5,
-  "Intel": 2
+  "Red Hat": 1162,
+  "Marvell": 8,
+  "PTC": 6
  },
  "matches": [
-  {
-   "company": "Nvidia",
-   "title": "System Software Engineer",
-   "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893399372662"
-  },
-  {
-   "company": "Cisco",
-   "title": "Junior Software Engineer - ETR- Israel",
-   "location": "Caesarea, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4494437503/"
-  },
   {
    "company": "Appsforce",
    "title": "Software Engineer",
@@ -6996,6 +6989,22 @@
    "url": "https://elbitsystemscareer.com/jobs/?keyword=7896",
    "student": false,
    "via": ""
+  },
+  {
+   "company": "Gotfriends",
+   "title": "Python Developer",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504730432/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "Riskified",
+   "title": "Software Engineer- ML Platform",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505512505/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -7012,8 +7021,7 @@
  "fail_since": {
   "Red Hat": 1797342445.87123,
   "Marvell": 1798360425.629051,
-  "PTC": 1798361182.088164,
-  "Intel": 1798363929.5769432
+  "PTC": 1798361182.088164
  },
  "fail_alerted": {
   "Red Hat": 1798263122.608858
