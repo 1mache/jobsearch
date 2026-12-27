@@ -166,6 +166,7 @@
   "Elbit Systems:20299",
   "Elbit Systems:20338",
   "Elbit Systems:20359",
+  "Elbit Systems:20436",
   "Elbit Systems:20440",
   "Elbit Systems:20441",
   "Elbit Systems:20453",
@@ -4807,6 +4808,8 @@
   "Next Insurance:47776434880",
   "Next Insurance:47828219200",
   "Next Insurance:47836702848",
+  "Next Insurance:48045776448",
+  "Next Insurance:48045776640",
   "Nvidia:893378852867",
   "Nvidia:893382576389",
   "Nvidia:893383731678",
@@ -5625,11 +5628,9 @@
   "Yael Group:26327"
  ],
  "fails": {
-  "Red Hat": 1148,
-  "Intel": 5,
-  "PTC": 1,
-  "Infinidat": 1,
-  "Yael Group": 1
+  "Red Hat": 1149,
+  "PTC": 2,
+  "Marvell": 1
  },
  "matches": [
   {
@@ -6975,10 +6976,8 @@
  "tg_offset": 188715569,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "Intel": 1798350412.6637216,
   "PTC": 1798353991.9346616,
-  "Infinidat": 1798353992.5070693,
-  "Yael Group": 1798354023.9199214
+  "Marvell": 1798354978.4351723
  },
  "fail_alerted": {
   "Red Hat": 1798263122.608858
