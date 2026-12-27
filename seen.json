@@ -4187,6 +4187,7 @@
   "LinkedIn:4506641100",
   "LinkedIn:4506641179",
   "LinkedIn:4506642872",
+  "LinkedIn:4506642906",
   "LinkedIn:4506643488",
   "LinkedIn:4506643519",
   "LinkedIn:4506644442",
@@ -5711,18 +5712,10 @@
   "Yael Group:26331"
  ],
  "fails": {
-  "Red Hat": 1188,
-  "PTC": 3,
-  "Intel": 2,
-  "Marvell": 2
+  "Red Hat": 1189,
+  "PTC": 4
  },
  "matches": [
-  {
-   "company": "Nvidia",
-   "title": "IC Foundry Engineer",
-   "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893399382999"
-  },
   {
    "company": "QualityAI",
    "title": "24444 - Junior Manual QA Engineer",
@@ -7089,6 +7082,14 @@
    "url": "https://www.linkedin.com/jobs/view/4506642872/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "Medtronic",
+   "title": "Algorithm Test Engineer \u2013 Student Position",
+   "location": "Haifa, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4506642906/",
+   "student": true,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -7104,9 +7105,7 @@
  "tg_offset": 188715569,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "PTC": 1798386383.9289649,
-  "Intel": 1798387349.209149,
-  "Marvell": 1798387464.0638933
+  "PTC": 1798386383.9289649
  },
  "fail_alerted": {
   "Red Hat": 1798263122.608858
