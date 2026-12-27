@@ -2557,6 +2557,7 @@
   "LinkedIn:4495602927",
   "LinkedIn:4495604951",
   "LinkedIn:4495605637",
+  "LinkedIn:4495607361",
   "LinkedIn:4495607836",
   "LinkedIn:4495610660",
   "LinkedIn:4495611508",
@@ -3397,6 +3398,7 @@
   "LinkedIn:4501675286",
   "LinkedIn:4501676876",
   "LinkedIn:4501684963",
+  "LinkedIn:4501686973",
   "LinkedIn:4501687174",
   "LinkedIn:4501709580",
   "LinkedIn:4501736411",
@@ -3788,6 +3790,7 @@
   "LinkedIn:4503885807",
   "LinkedIn:4503886684",
   "LinkedIn:4503888732",
+  "LinkedIn:4503889940",
   "LinkedIn:4503895684",
   "LinkedIn:4503895805",
   "LinkedIn:4503898718",
@@ -3955,11 +3958,13 @@
   "LinkedIn:4504723969",
   "LinkedIn:4504724703",
   "LinkedIn:4504726376",
+  "LinkedIn:4504726613",
   "LinkedIn:4504729384",
   "LinkedIn:4504729605",
   "LinkedIn:4504730432",
   "LinkedIn:4504732335",
   "LinkedIn:4504732357",
+  "LinkedIn:4504732503",
   "LinkedIn:4504733327",
   "LinkedIn:4504733396",
   "LinkedIn:4504734346",
@@ -3974,9 +3979,11 @@
   "LinkedIn:4504740232",
   "LinkedIn:4504740333",
   "LinkedIn:4504741233",
+  "LinkedIn:4504743309",
   "LinkedIn:4504744060",
   "LinkedIn:4504746114",
   "LinkedIn:4504747082",
+  "LinkedIn:4504748086",
   "LinkedIn:4504801752",
   "LinkedIn:4504807074",
   "LinkedIn:4504808256",
@@ -4182,8 +4189,11 @@
   "LinkedIn:4506643488",
   "LinkedIn:4506643519",
   "LinkedIn:4506644442",
+  "LinkedIn:4506645525",
   "LinkedIn:4506649141",
   "LinkedIn:4506650046",
+  "LinkedIn:4506650239",
+  "LinkedIn:4506655006",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -5695,46 +5705,18 @@
   "Yael Group:26316",
   "Yael Group:26318",
   "Yael Group:26321",
-  "Yael Group:26327"
+  "Yael Group:26327",
+  "Yael Group:26329",
+  "Yael Group:26331"
  ],
  "fails": {
-  "Red Hat": 1181,
-  "Marvell": 5,
-  "PTC": 2,
-  "Infinidat": 1,
-  "Yael Group": 1
+  "Red Hat": 1182,
+  "Marvell": 6,
+  "PTC": 3,
+  "Infinidat": 2,
+  "Intel": 1
  },
  "matches": [
-  {
-   "company": "NitraEdge",
-   "title": "Production Operator, PVD Coating",
-   "location": "Kiryat Bialik, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4501609295/"
-  },
-  {
-   "company": "Matrix",
-   "title": "\u05ea\u05d5\u05de\u05da/\u05ea \u05de\u05e2\u05e8\u05db\u05d5\u05ea SAP",
-   "location": "Israel",
-   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%aa%d7%95%d7%9e%d7%9a%d7%aa-%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-sap/"
-  },
-  {
-   "company": "Compie Technologies",
-   "title": "Android Developer",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4503480819/"
-  },
-  {
-   "company": "GE HealthCare",
-   "title": "AI Algorithm Developer",
-   "location": "Haifa, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4503217564/"
-  },
-  {
-   "company": "Asio Technologies",
-   "title": "C# / WPF Software Engineer",
-   "location": "Kfar Saba, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4503499481/"
-  },
   {
    "company": "Exodigo",
    "title": "Embedded Software Engineer",
@@ -7065,6 +7047,46 @@
    "url": "https://www.linkedin.com/jobs/view/4504747082/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "uTest",
+   "title": "QA Engineer (AI Agents & Orchestration)",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504743309/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "CodeValue",
+   "title": "Automation Engineer (.NET / C#)",
+   "location": "Herzliya, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4506645525/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "Experis Israel",
+   "title": "Systems Engineer - 246608",
+   "location": "Yehud Monosson, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4501686973/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "MADSEC",
+   "title": "Penetration Tester",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504726613/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "boost",
+   "title": "Associate Implementation Consultant - Student Position (Part-Time)",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504748086/",
+   "student": true,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -7083,7 +7105,7 @@
   "Marvell": 1798379339.8422372,
   "PTC": 1798381906.362693,
   "Infinidat": 1798382799.5202682,
-  "Yael Group": 1798382861.1637843
+  "Intel": 1798383750.6455789
  },
  "fail_alerted": {
   "Red Hat": 1798263122.608858

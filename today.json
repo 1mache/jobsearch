@@ -143,6 +143,50 @@
    "via": "LinkedIn",
    "student": false,
    "desc": ""
+  },
+  {
+   "key": "LinkedIn:4506645525",
+   "company": "CodeValue",
+   "title": "Automation Engineer (.NET / C#)",
+   "location": "Herzliya, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4506645525/",
+   "posted": "2026-12-27",
+   "via": "LinkedIn",
+   "student": false,
+   "desc": "At CodeValue, we are looking for an experienced Automation Engineer to join a project focused on maintaining, modernizing, and migrating legacy Windows Desktop automation infrastructure. The role combines hands-on C#/.NET development, test automation, and Windows Desktop UI automation, with a focus on transitioning from legacy technologies to modern automation frameworks. The ideal candidate has strong technical and troubleshooting skills, experience working with existing systems, and the ability to independently investigate, maintain, and improve complex automation solutions. Responsibilities Develop, debug, refactor, and maintain existing C#/.NET solutions. Design, implement, and maintain automated testing frameworks and regression tests. Develop and maintain Windows Desktop UI automation solutions. Support the migration of legacy UI automation technologies to modern frameworks, including FlaUI. Maintain and improve automation framework architecture and gradually replace legacy components. Work with Azure DevOps CI/CD pipelines, including build, deployment, and test automation processes. Develop PowerShell scripts and troubleshoot Windows environments. Work with VMware vSphere environments, including virtual machine operations and automation. Investigate technical issues, implement solutions, validate results, and document changes. Requirements: Proven hands-on experience in C#/.NET development, including debugging, refactoring, and maintaining existing applications. Experience in Test Automation, including test design, test data management, assertions, setup/cleanup, and regression testing. Hands-on experience with Windows Desktop UI Automation. Familiarity with CodedUI and Microsoft AutomationElement. Experience with FlaUI or other Windows Desktop automation frameworks. Experience working with Azure DevOps, including CI/CD pipelines, builds, and deployments. Familiarity with Git and/or TFVC. Experience working with Windows environments and PowerShell scripting. Strong troubleshooting and problem-solving skills. Ability to work independently, learn unfamiliar systems, and take ownership of technical tasks. Advantages Experience migrating legacy automation frameworks and replacing outdated technologies. Experience designing and maintaining automation frameworks. Hands-on experience with VMware vSphere, including snapshots, templates, cloning, and recovery. Knowledge of Windows services, permissions, networking, and environment troubleshooting. Experience working with legacy enterprise applications."
+  },
+  {
+   "key": "LinkedIn:4501686973",
+   "company": "Experis Israel",
+   "title": "Systems Engineer - 246608",
+   "location": "Yehud Monosson, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4501686973/",
+   "posted": "2026-12-27",
+   "via": "LinkedIn",
+   "student": false,
+   "desc": "A defense company is seeking a Systems Engineer to join its Satellite Systems Engineering team, with a focus on avionics and electronics systems. The role involves a broad system-level perspective of satellite systems, defining requirements and interfaces between hardware and software systems, supporting development, integration, manufacturing, and testing processes, and addressing engineering challenges throughout the system lifecycle. Location: Yehud Responsibilities: Join the satellite systems engineering team, with a focus on avionics systems and the onboard computer. Specify and define system requirements and interfaces between subsystems. Support development, assembly, manufacturing, and integration processes. Define system-level tests and verify compliance with system requirements. Investigate failures and engineering incidents, perform root cause analysis, and develop solutions. Work with hardware development, software development, integration, and manufacturing teams. Job Requirements: Bachelor's degree in Electrical and Electronics Engineering. Previous experience in hardware development and electronic board design (Board Design). In-depth familiarity with electronic systems development processes. Understanding of hardware and software interfaces. Ability to analyze and investigate complex failures. System-level perspective and ability to work in a multidisciplinary environment. Experience in systems engineering of electronic assemblies or subsystems – an advantage. Familiarity with avionics systems or space systems – an advantage."
+  },
+  {
+   "key": "LinkedIn:4504743309",
+   "company": "uTest",
+   "title": "QA Engineer (AI Agents & Orchestration)",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504743309/",
+   "posted": "2026-12-27",
+   "via": "LinkedIn",
+   "student": false,
+   "desc": "Applause is the world leader in crowdtesting and digital quality. Through uTest, the world’s largest community of testing professionals powered by Applause, we connect top-tier technology enterprises with exceptional QA talent for high-impact roles worldwide. We are currently recruiting an experienced, AI-first QA Engineer for a full-time, long-term role with a leading global payments and e-commerce company! In this role, you will seamlessly integrate into the client’s internal core QA team in Tel Aviv and lead the integration of advanced AI workflows into day-to-day testing. Role Details & Schedule: Type: Full-time, long-term position. Schedule: Full-time (09:00–18:00, Sunday–Thursday). Location: On-site at the client’s offices in Tel Aviv (approx. 4 days a week, with potential hybrid flexibility down the line). Full-time employment with a monthly salary under Applause payroll. Who Are We Looking For? We are looking for a hands-on, independent QA Engineer who goes far beyond basic prompting or generating test plans with AI . You should have real-world experience building AI agents, orchestrating multi-agent workflows, and extracting actionable insights from data to actively drive product quality and improve the end-user experience. Requirements: Proven experience working with diverse AI tools as a core part of day-to-day QA workflows, specifically building AI agents and agent orchestrators, extracting actionable insights from data, and utilizing them in testing (not just basic prompting or test-plan generation). Proven, substantial hands-on experience testing complex mobile and web applications. Proven experience testing multi-tenant or highly configurable platforms. Ability to analyze specs/PRDs early to spot missing scenarios, edge cases, and logic gaps before code is written. Experience designing and executing E2E coverage, progression, and regression strategies focused on high-risk business flows. Testing across all component states (Loading, Empty, Error, Success), cross-device/browser responsiveness, and localization. Evaluating user experience (not just code behavior), flagging friction or confusing flows, and partnering closely with Product and Design teams. Native/fluent Hebrew and high-level English, with clear written and verbal communication skills and a strong sense of ownership. Experience in the Gaming domain is a strong advantage! Please note that a Google account is required to complete the application form. Due to high volume, only qualified candidates will be contacted."
+  },
+  {
+   "key": "LinkedIn:4504726613",
+   "company": "MADSEC",
+   "title": "Penetration Tester",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504726613/",
+   "posted": "2026-12-27",
+   "via": "LinkedIn",
+   "student": false,
+   "desc": ""
   }
  ],
  "other_jobs": [
@@ -178,6 +222,17 @@
    "via": "LinkedIn",
    "student": true,
    "desc": "For our C4I and Cyber Division site in Netanya, we are looking for a Student Performance Researcher to join a team specializing in the analysis, research, and performance evaluation of complex defense systems If research, analytical thinking, and solving complex operational challenges speak to you, and you are looking for an opportunity to influence critical decision-making processes through meaningful technological work — your place is with us :In this role you will Define research questions relevant to operational challenges and technical systems Analyze and investigate complex research problems related to the performance of advanced systems Develop and adapt research and simulation tools tailored to specific research objectives Conduct end-to-end performance research independently and as part of a multidisciplinary team, while generating actionable insights Present research findings and conclusions to internal and external stakeholders :Requirements Student pursuing a degree in Engineering or an Exact Sciences discipline Graduate studies (M.Sc. / Ph.D.) - advantage Experience with data analysis tools and/or development environments Experience in performance research within the defense sector - advantage Military background as an IDF officer, particularly in combat roles - advantage Strong teamwork, collaboration, and presentation skills High level of English proficiency Only relevant applications will be answered* #Netanya"
+  },
+  {
+   "key": "LinkedIn:4504748086",
+   "company": "boost",
+   "title": "Associate Implementation Consultant - Student Position (Part-Time)",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504748086/",
+   "posted": "2026-12-27",
+   "via": "LinkedIn",
+   "student": true,
+   "desc": "Associate Implementation Consultant - Student Position (Part-Time) About Boost boost is an AI operations services partner, building AI-powered solutions and workflows to solve real business challenges. We are a monday.com Platinum Partner, recognized as EMEA Professional Services Partner of the Year in 2024 and 2025, and an official Anthropic Partner. We operate globally, with offices in London, New York, Tel Aviv and Dubai. The Role We're looking for a motivated student to join our Implementation team and work with clients across the US. This is an opportunity to gain hands-on experience in technology consulting, business processes and AI-powered solutions while completing your degree. No prior experience is required. You'll start with comprehensive training, work alongside experienced consultants and gradually take ownership of real client projects. The position is part-time, based in our Tel Aviv office, with working hours aligned with US business hours. What You'll Do Participate in client discovery sessions, learning to understand business needs and translate them into technology solutions. Build and implement custom solutions on monday.com, including workflows, automations, integrations and dashboards. Use AI tools such as Claude as part of your daily work. Support projects from planning and implementation through testing, rollout and client handover. Work closely with experienced consultants and team leads, gaining hands-on experience with international clients and gradually developing professional independence. We're Looking For A current student in Industrial Engineering and Management, Economics, Information Systems, Data Science or a similar field, with at least two years remaining until graduation. Availability to work a minimum of 27 hours per week from our Tel Aviv office, primarily during afternoon and evening hours, aligned with US business hours. Strong analytical thinking and problem-solving skills. Curiosity and enthusiasm for AI and technology. Strong communication skills and a willingness to learn. Professional proficiency in English. Nice to Have Hands-on experience with monday.com or similar platforms, including through academic projects. Familiarity with Excel, Google Sheets, SQL, basic scripting, Make, Zapier or APIs. Experience building automations or workflows through academic or personal projects."
   }
  ]
 }
