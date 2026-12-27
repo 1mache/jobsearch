@@ -3976,6 +3976,7 @@
   "LinkedIn:4504741233",
   "LinkedIn:4504744060",
   "LinkedIn:4504746114",
+  "LinkedIn:4504747082",
   "LinkedIn:4504801752",
   "LinkedIn:4504807074",
   "LinkedIn:4504808256",
@@ -4065,6 +4066,7 @@
   "LinkedIn:4505505875",
   "LinkedIn:4505509871",
   "LinkedIn:4505510649",
+  "LinkedIn:4505510945",
   "LinkedIn:4505512505",
   "LinkedIn:4505518237",
   "LinkedIn:4505519273",
@@ -5694,15 +5696,12 @@
   "Yael Group:26327"
  ],
  "fails": {
-  "Red Hat": 1174
+  "Red Hat": 1175,
+  "PTC": 1,
+  "Intel": 1,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Vishay Intertechnology, Inc.",
-   "title": "Engineer Process Engineering",
-   "location": "Migdal HaEmek, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4503451880/"
-  },
   {
    "company": "NitraEdge",
    "title": "Production Operator, PVD Coating",
@@ -7055,6 +7054,14 @@
    "url": "https://www.linkedin.com/jobs/view/4504746114/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "Log-On Software",
+   "title": "SecOps Engineer",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504747082/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -7069,7 +7076,10 @@
  "dou_off": false,
  "tg_offset": 188715569,
  "fail_since": {
-  "Red Hat": 1797342445.87123
+  "Red Hat": 1797342445.87123,
+  "PTC": 1798377383.304963,
+  "Intel": 1798377414.1338904,
+  "Marvell": 1798377530.112238
  },
  "fail_alerted": {
   "Red Hat": 1798263122.608858
