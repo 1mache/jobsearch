@@ -1,5 +1,50 @@
 {
  "date": "2026-12-27",
- "jobs": [],
+ "jobs": [
+  {
+   "key": "LinkedIn:4505505873",
+   "company": "Pacaya HR Experts",
+   "title": "Full Stack Engineer | Where Cybersecurity Meets AI-Powered Development 🚀",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505505873/",
+   "posted": "2026-12-27",
+   "via": "LinkedIn",
+   "student": false,
+   "desc": "An innovative cybersecurity company developing a platform for connected and physical systems is looking for a Full Stack Engineer with strong frontend capabilities to join its development team. The platform supports both cloud-based and on-premises environments, including air-gapped deployments. This is an opportunity to join a small, fast-moving team, take end-to-end ownership of core product features, and directly influence the product's functionality and user experience. 💻 What You'll Be Doing Develop core product features across the entire stack, from data models and APIs to user-facing interfaces. Build sophisticated, data-intensive interfaces, including graphs, hierarchical data visualizations, and security investigation and triage workflows. Optimize product performance and usability when working with large-scale datasets and millions of records. Collaborate closely with security researchers, product teams, and design partners to translate security findings into effective user workflows. Integrate AI coding agents into your daily development processes. 🎯 What You Bring Several years of hands-on full stack development experience, with strong frontend capabilities and recent experience in both frontend and backend development. Proven experience developing core product features within a large cybersecurity platform. Experience building complex user interfaces for security professionals, including graphs, attack paths, alert search, investigation, or triage workflows at scale. Strong ownership mindset, with the ability to deliver features end to end and thrive in a small, dynamic team. Daily hands-on experience with AI coding agents, such as Claude Code or Cursor. Relevant military background in IDF Unit 8200 or 81."
+  },
+  {
+   "key": "LinkedIn:4506641179",
+   "company": "INGIMA",
+   "title": "SIEM/SOAR Specialist (5540)",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4506641179/",
+   "posted": "2026-12-27",
+   "via": "LinkedIn",
+   "student": false,
+   "desc": ""
+  },
+  {
+   "key": "LinkedIn:4505296626",
+   "company": "mouse",
+   "title": "Chief Technology Officer",
+   "location": "West Jerusalem, Jerusalem District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505296626/",
+   "posted": "2026-12-26",
+   "via": "LinkedIn",
+   "student": false,
+   "desc": "We're looking for a Technical Co-Founder (not an employee) in Tel Aviv to build Mouse. — a fast, private, no-limit personal AI setup for people tired of hitting weekly limits and burning cash on cloud tools. We already have 164 people on the waitlist, 146 survey responses, and 100K+ weekly LinkedIn views. You'll own the entire technical stack from day one: reliable AI agent harnesses (tool calling, MCP, evals), local and hybrid LLM inference (llama.cpp, vLLM, Ollama, smart routing, token efficiency), and packaging Linux / mini-PC / macOS setups into a clean, zero-terminal product. No degree, cover letter, or corporate CV required — just send a link to something real you built (GitHub, demo, or side project). Real co-founder equity and full technical ownership from day one."
+  },
+  {
+   "key": "LinkedIn:4506629679",
+   "company": "INGIMA",
+   "title": "QA Engineer – Web & Mobile (5516)",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4506629679/",
+   "posted": "2026-12-27",
+   "via": "LinkedIn",
+   "student": false,
+   "desc": "A leading organization is looking for an experienced QA Engineer to join a professional team working on complex Web, Mobile and Engineering systems . Key Responsibilities Perform manual testing across Web, Mobile and Digital environments . Perform Functional, UI, Regression, sanity, and End-to-End testing . Write test scenarios and perform interface, GUI, acceptance and configuration testing . Work extensively with SQL , including complex queries and Joins. Perform IVR testing and interface testing. Work with Jira and SoapUI . Test complex engineering systems and interfaces. Requirements Proven experience as a QA Engineer / Software Tester – required. Strong hands-on experience with SQL – required. Experience testing engineering systems – required. Experience with Web and Mobile testing . Experience with interface and End-to-End testing. Experience with Jira – an advantage. Experience with SoapUI – an advantage. Basic Automation experience – a strong advantage. Strong analytical and problem-solving skills, attention to detail and professional stability. We are looking for a serious, committed QA professional interested in a long-term position ."
+  }
+ ],
  "other_jobs": []
 }

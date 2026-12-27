@@ -611,6 +611,7 @@
   "LinkedIn:4436042009",
   "LinkedIn:4436594862",
   "LinkedIn:4436594863",
+  "LinkedIn:4436598962",
   "LinkedIn:4436937664",
   "LinkedIn:4437062220",
   "LinkedIn:4437106090",
@@ -664,6 +665,7 @@
   "LinkedIn:4443342578",
   "LinkedIn:4443438593",
   "LinkedIn:4443516367",
+  "LinkedIn:4443693726",
   "LinkedIn:4443860816",
   "LinkedIn:4443914457",
   "LinkedIn:4444147286",
@@ -1033,6 +1035,7 @@
   "LinkedIn:4473742358",
   "LinkedIn:4473769865",
   "LinkedIn:4473807573",
+  "LinkedIn:4473940672",
   "LinkedIn:4474069818",
   "LinkedIn:4474256617",
   "LinkedIn:4474505261",
@@ -1241,6 +1244,7 @@
   "LinkedIn:4482137307",
   "LinkedIn:4482144603",
   "LinkedIn:4482152132",
+  "LinkedIn:4482155302",
   "LinkedIn:4482156021",
   "LinkedIn:4482200919",
   "LinkedIn:4482443329",
@@ -1253,6 +1257,7 @@
   "LinkedIn:4482685708",
   "LinkedIn:4482686589",
   "LinkedIn:4482703094",
+  "LinkedIn:4482764927",
   "LinkedIn:4482782054",
   "LinkedIn:4482908489",
   "LinkedIn:4483010948",
@@ -1581,6 +1586,7 @@
   "LinkedIn:4488533465",
   "LinkedIn:4488537043",
   "LinkedIn:4488538502",
+  "LinkedIn:4488541210",
   "LinkedIn:4488541211",
   "LinkedIn:4488546115",
   "LinkedIn:4488549093",
@@ -1841,6 +1847,7 @@
   "LinkedIn:4490695312",
   "LinkedIn:4490723990",
   "LinkedIn:4490734606",
+  "LinkedIn:4490746101",
   "LinkedIn:4490833965",
   "LinkedIn:4490861707",
   "LinkedIn:4490867485",
@@ -2037,6 +2044,7 @@
   "LinkedIn:4492425187",
   "LinkedIn:4492425703",
   "LinkedIn:4492431372",
+  "LinkedIn:4492433870",
   "LinkedIn:4492435878",
   "LinkedIn:4492441568",
   "LinkedIn:4492442558",
@@ -3932,7 +3940,10 @@
   "LinkedIn:4504696701",
   "LinkedIn:4504696851",
   "LinkedIn:4504702684",
+  "LinkedIn:4504720125",
+  "LinkedIn:4504720849",
   "LinkedIn:4504726376",
+  "LinkedIn:4504729384",
   "LinkedIn:4504735136",
   "LinkedIn:4504736097",
   "LinkedIn:4504801752",
@@ -3998,6 +4009,7 @@
   "LinkedIn:4505211032",
   "LinkedIn:4505225876",
   "LinkedIn:4505293790",
+  "LinkedIn:4505296626",
   "LinkedIn:4505299809",
   "LinkedIn:4505400094",
   "LinkedIn:4505409565",
@@ -4017,6 +4029,9 @@
   "LinkedIn:4505484541",
   "LinkedIn:4505491365",
   "LinkedIn:4505497201",
+  "LinkedIn:4505502934",
+  "LinkedIn:4505505873",
+  "LinkedIn:4505505875",
   "LinkedIn:4505518237",
   "LinkedIn:4505608643",
   "LinkedIn:4505611982",
@@ -4114,8 +4129,12 @@
   "LinkedIn:4506393731",
   "LinkedIn:4506612615",
   "LinkedIn:4506623662",
+  "LinkedIn:4506624901",
+  "LinkedIn:4506627642",
+  "LinkedIn:4506629679",
   "LinkedIn:4506633271",
   "LinkedIn:4506641100",
+  "LinkedIn:4506641179",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -5628,35 +5647,11 @@
   "Yael Group:26327"
  ],
  "fails": {
-  "Red Hat": 1150,
-  "PTC": 3,
-  "Intel": 1
+  "Red Hat": 1151,
+  "PTC": 4,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Nvidia",
-   "title": "Physical Design Backend Engineer",
-   "location": "Israel, Tel Aviv",
-   "url": "https://jobs.nvidia.com/careers/job/893399364667"
-  },
-  {
-   "company": "Marvell",
-   "title": "Deputy Regional Mgr",
-   "location": "Petah-Tikva / Israel",
-   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Petah-Tikva/Deputy-Regional-Mgr_2605729-1"
-  },
-  {
-   "company": "Nvidia",
-   "title": "Product Hardware Engineer",
-   "location": "Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893399370765"
-  },
-  {
-   "company": "INGIMA",
-   "title": "QA Engineer \u2013 Web & Mobile (5516)",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4503447590/"
-  },
   {
    "company": "BATM Networks",
    "title": "Lab & Integration Engineer (Networking)",
@@ -6961,6 +6956,38 @@
    "url": "https://www.linkedin.com/jobs/view/4506612615/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "Pacaya HR Experts",
+   "title": "Full Stack Engineer | Where Cybersecurity Meets AI-Powered Development \ud83d\ude80",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505505873/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "INGIMA",
+   "title": "SIEM/SOAR Specialist (5540)",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4506641179/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "mouse",
+   "title": "Chief Technology Officer",
+   "location": "West Jerusalem, Jerusalem District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505296626/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "INGIMA",
+   "title": "QA Engineer \u2013 Web & Mobile (5516)",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4506629679/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -6977,7 +7004,7 @@
  "fail_since": {
   "Red Hat": 1797342445.87123,
   "PTC": 1798353991.9346616,
-  "Intel": 1798355824.8271146
+  "Marvell": 1798356934.3460877
  },
  "fail_alerted": {
   "Red Hat": 1798263122.608858
