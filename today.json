@@ -198,6 +198,28 @@
    "via": "LinkedIn",
    "student": false,
    "desc": "QualityAI is the leading AI-first quality engineering company. We deliver end-to-end quality management services across the business and technology life cycle for enterprise customers who need certainty at Go-Live. We build and test services and products using AI, working across data, models, platforms, devices, and infrastructure to ensure those systems perform as expected at scale We’re looking for a Test Automation and Software development for a super-challenging project at one of Israel's leading security companies. This is a Full-Time position at Yokneam We are looking for a Software QA Manual Tester to join a development and integration team working on TOMAT systems. The role involves close collaboration with the software development team and active participation in field experiments, within a challenging and technology-driven environment. Create detailed, comprehensive, and well-structured test plans and test cases Estimate, prioritize, plan, and coordinate testing activities Identify, record, document thoroughly, and track bugs Perform thorough regression testing when bugs are resolved Develop and apply testing processes for new and existing products to meet client needs Liaise with internal teams (e.g., developers and product managers) to identify system requirements Monitor debugging process resultsTesting ballistic calculations Testing algorithmic and SW of ballistics apps Requirements Technical sense and background – must Good English Skills – must Python - must C# & C++ - an advantage Practical SW engineering – an advantage. Artillery experience – an advantage QA course graduate - an advantage JIRA & Confluence knowledge - an advantage Ability to perform work in a team Excellent team collaboration and communication skills Ability to multitask and work under pressure Fast learner with the ability to work independently A problem solver with a 'can do' attitude Why should you join us? Grow your career in a stable, innovative environment Collaborate closely with clients to deliver smart, high-quality solutions Make an impact in a dynamic, learning-driven environment Be part of a human, value-driven organization that cares"
+  },
+  {
+   "key": "LinkedIn:4504741515",
+   "company": "Real Time Group - Software Solutions",
+   "title": "C/C++ Software Developer - Simulation Systems",
+   "location": "Yehud Monosson, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504741515/",
+   "posted": "2026-12-27",
+   "via": "LinkedIn",
+   "student": false,
+   "desc": ""
+  },
+  {
+   "key": "LinkedIn:4506634867",
+   "company": "Recruitx",
+   "title": "Signal Processing Software Engineer JB-5556",
+   "location": "North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4506634867/",
+   "posted": "2026-12-27",
+   "via": "LinkedIn",
+   "student": false,
+   "desc": "We are an innovative startup focused on undersea applications, including sensing and autonomous underwater vehicles (AUVs). We build next-generation underwater systems that combine advanced sensing, signal processing, and real-world field testing to redefine how the world perceives and operates in the undersea domain. We are a small, focused team working from the ground up on a proven, IP-protected concept, tackling complex and fascinating technological challenges across acoustics, optics, mechanics, and software. We are looking for a Software Engineer to join our acoustic sensing project and help build the software that turns raw acoustic sensor data into reliable, actionable information, from data acquisition all the way to real-time processing and visualization. This is a hands-on role at the core of the acoustic sensing software stack. You will design and build software against data captured in the lab, then take it out to real pool and sea trials to see how it holds up against the unpredictability of the ocean, tuning, debugging, and hardening the system as you go. You will work closely with the signal-processing and hardware teams to make sure the software you write is not just correct on paper, but genuinely reliable in the field. What You'll Do: • Develop and maintain software for acquiring, processing, and visualizing acoustic sensor data in real time. • Build data pipelines that turn raw, high-throughput sensor streams into clean, structured data the signal-processing team can act on. • Develop and test software against recorded and simulated data first, then refine and validate it through pool and field trials. • Calibrate, monitor, and troubleshoot software in real time during sea trials, diagnosing issues as they surface. • Work closely with the signal-processing and hardware teams on full-system integration, making sure software, sensors, and algorithms come together cleanly. • Document testing results, findings, and design decisions clearly, so the whole team can build on your work. Requirements: • Senior experience in developing software for sensor systems, data acquisition, or real-time processing pipelines – Required • Proficiency with Python and/or C++ on Linux – Required • Experience handling high-throughput or streaming data (e.g., time-series or multi-channel sensor data) – Required • Basic understanding of signal processing concepts (sampling, filtering, spectral analysis) – Required • Experience with Git or a similar version control system – Required • Willingness to work on-site to support field and sea testing – Required • Experience with acoustic, sonar, or other underwater sensing systems – Advantage • Experience with real-time or embedded software systems – Advantage • Familiarity with data visualization or monitoring/dashboarding tools – Advantage"
   }
  ],
  "other_jobs": [

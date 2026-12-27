@@ -521,6 +521,7 @@
   "LinkedIn:4406764072",
   "LinkedIn:4406926160",
   "LinkedIn:4407113489",
+  "LinkedIn:4407715414",
   "LinkedIn:4407722335",
   "LinkedIn:4407784808",
   "LinkedIn:4409715936",
@@ -3958,6 +3959,7 @@
   "LinkedIn:4504723969",
   "LinkedIn:4504724703",
   "LinkedIn:4504726376",
+  "LinkedIn:4504726483",
   "LinkedIn:4504726613",
   "LinkedIn:4504729384",
   "LinkedIn:4504729605",
@@ -3977,8 +3979,10 @@
   "LinkedIn:4504739074",
   "LinkedIn:4504740222",
   "LinkedIn:4504740232",
+  "LinkedIn:4504740297",
   "LinkedIn:4504740333",
   "LinkedIn:4504741233",
+  "LinkedIn:4504741515",
   "LinkedIn:4504743309",
   "LinkedIn:4504744060",
   "LinkedIn:4504746114",
@@ -4075,10 +4079,14 @@
   "LinkedIn:4505510649",
   "LinkedIn:4505510945",
   "LinkedIn:4505510955",
+  "LinkedIn:4505511987",
   "LinkedIn:4505512505",
+  "LinkedIn:4505514876",
   "LinkedIn:4505518237",
   "LinkedIn:4505519273",
+  "LinkedIn:4505525249",
   "LinkedIn:4505527115",
+  "LinkedIn:4505533164",
   "LinkedIn:4505608643",
   "LinkedIn:4505611982",
   "LinkedIn:4505623480",
@@ -4182,7 +4190,9 @@
   "LinkedIn:4506629679",
   "LinkedIn:4506630555",
   "LinkedIn:4506633271",
+  "LinkedIn:4506634867",
   "LinkedIn:4506637560",
+  "LinkedIn:4506637977",
   "LinkedIn:4506638430",
   "LinkedIn:4506641100",
   "LinkedIn:4506641179",
@@ -4191,9 +4201,12 @@
   "LinkedIn:4506643488",
   "LinkedIn:4506643519",
   "LinkedIn:4506644442",
+  "LinkedIn:4506644543",
+  "LinkedIn:4506645284",
   "LinkedIn:4506645525",
   "LinkedIn:4506649141",
   "LinkedIn:4506650046",
+  "LinkedIn:4506650086",
   "LinkedIn:4506650239",
   "LinkedIn:4506655006",
   "Marvell:2603477",
@@ -5712,22 +5725,12 @@
   "Yael Group:26331"
  ],
  "fails": {
-  "Red Hat": 1191,
-  "PTC": 6
+  "Red Hat": 1192,
+  "PTC": 7,
+  "Intel": 1,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "QualityAI",
-   "title": "24444 - Junior Manual QA Engineer",
-   "location": "Sderot, South District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4503735077/"
-  },
-  {
-   "company": "Ceva, Inc.",
-   "title": "Communication Software Engineer",
-   "location": "Raanana, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4503745713/"
-  },
   {
    "company": "Ceva, Inc.",
    "title": "Communication Software Engineer",
@@ -7090,6 +7093,22 @@
    "url": "https://www.linkedin.com/jobs/view/4506642906/",
    "student": true,
    "via": "LinkedIn"
+  },
+  {
+   "company": "Real Time Group - Software Solutions",
+   "title": "C/C++ Software Developer - Simulation Systems",
+   "location": "Yehud Monosson, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504741515/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "Recruitx",
+   "title": "Signal Processing Software Engineer JB-5556",
+   "location": "North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4506634867/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -7105,7 +7124,9 @@
  "tg_offset": 188715569,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "PTC": 1798386383.9289649
+  "PTC": 1798386383.9289649,
+  "Intel": 1798391818.130612,
+  "Marvell": 1798392067.618668
  },
  "fail_alerted": {
   "Red Hat": 1798263122.608858
