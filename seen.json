@@ -331,6 +331,7 @@
   "Elbit Systems:21357",
   "Elbit Systems:21358",
   "Elbit Systems:21364",
+  "Elbit Systems:21368",
   "Infinidat:17.476",
   "Infinidat:17.D69",
   "Infinidat:32.D60",
@@ -5647,17 +5648,12 @@
   "Yael Group:26327"
  ],
  "fails": {
-  "Red Hat": 1151,
-  "PTC": 4,
-  "Marvell": 1
+  "Red Hat": 1152,
+  "PTC": 5,
+  "Marvell": 2,
+  "LinkedIn": 1
  },
  "matches": [
-  {
-   "company": "BATM Networks",
-   "title": "Lab & Integration Engineer (Networking)",
-   "location": "Hod HaSharon, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4502355344/"
-  },
   {
    "company": "Nvidia",
    "title": "System Software Engineer",
@@ -6988,6 +6984,14 @@
    "url": "https://www.linkedin.com/jobs/view/4506629679/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "Elbit Systems",
+   "title": "System Engineer",
+   "location": "North, Israel",
+   "url": "https://elbitsystemscareer.com/jobs/?keyword=7896",
+   "student": false,
+   "via": ""
   }
  ],
  "subs": [
@@ -7004,7 +7008,8 @@
  "fail_since": {
   "Red Hat": 1797342445.87123,
   "PTC": 1798353991.9346616,
-  "Marvell": 1798356934.3460877
+  "Marvell": 1798356934.3460877,
+  "LinkedIn": 1798357648.9633105
  },
  "fail_alerted": {
   "Red Hat": 1798263122.608858
