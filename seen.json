@@ -696,6 +696,7 @@
   "LinkedIn:4446854679",
   "LinkedIn:4447375709",
   "LinkedIn:4447399257",
+  "LinkedIn:4447406375",
   "LinkedIn:4447647823",
   "LinkedIn:4447894244",
   "LinkedIn:4448163339",
@@ -3984,6 +3985,7 @@
   "LinkedIn:4504741233",
   "LinkedIn:4504741515",
   "LinkedIn:4504743309",
+  "LinkedIn:4504743512",
   "LinkedIn:4504744060",
   "LinkedIn:4504746114",
   "LinkedIn:4504747082",
@@ -4082,6 +4084,7 @@
   "LinkedIn:4505511987",
   "LinkedIn:4505512505",
   "LinkedIn:4505514876",
+  "LinkedIn:4505516967",
   "LinkedIn:4505518237",
   "LinkedIn:4505519273",
   "LinkedIn:4505525249",
@@ -4210,6 +4213,7 @@
   "LinkedIn:4506650086",
   "LinkedIn:4506650239",
   "LinkedIn:4506655006",
+  "LinkedIn:4506656243",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -5726,18 +5730,10 @@
   "Yael Group:26331"
  ],
  "fails": {
-  "Red Hat": 1196,
-  "Intel": 5,
-  "Infinidat": 2,
-  "Yael Group": 2
+  "Red Hat": 1197,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Ceva, Inc.",
-   "title": "Communication Software Engineer",
-   "location": "Raanana, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4503799775/"
-  },
   {
    "company": "Snatch UP Jobs",
    "title": "AI Engineer",
@@ -7110,6 +7106,14 @@
    "url": "https://www.linkedin.com/jobs/view/4506634867/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "Edwards Lifesciences",
+   "title": "Machine Learning Student, (MSc Students)",
+   "location": "Caesarea, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504743512/",
+   "student": true,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -7125,9 +7129,7 @@
  "tg_offset": 188715569,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "Intel": 1798391818.130612,
-  "Infinidat": 1798394534.905967,
-  "Yael Group": 1798394597.2582383
+  "Marvell": 1798396387.2432501
  },
  "fail_alerted": {
   "Red Hat": 1798392767.4570823
