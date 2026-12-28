@@ -5313,6 +5313,7 @@
   "Nvidia:893399598567",
   "Nvidia:893399598617",
   "Nvidia:893399598618",
+  "Nvidia:893399615277",
   "PTC:JR110649",
   "PTC:JR111720",
   "PTC:JR111744",
@@ -5869,10 +5870,10 @@
   "Yael Group:26346"
  ],
  "fails": {
-  "Red Hat": 1298,
-  "Intel": 7,
-  "PTC": 6,
-  "Marvell": 4
+  "Red Hat": 1299,
+  "PTC": 7,
+  "Marvell": 5,
+  "Infinidat": 1
  },
  "matches": [
   {
@@ -7316,9 +7317,9 @@
  "tg_offset": 188715569,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "Intel": 1798479999.144335,
   "PTC": 1798480919.5980535,
-  "Marvell": 1798482880.497756
+  "Marvell": 1798482880.497756,
+  "Infinidat": 1798486325.3643405
  },
  "fail_alerted": {
   "Red Hat": 1798392767.4570823
