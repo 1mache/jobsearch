@@ -3994,12 +3994,16 @@
   "LinkedIn:4504741515",
   "LinkedIn:4504743309",
   "LinkedIn:4504743512",
+  "LinkedIn:4504743648",
   "LinkedIn:4504744060",
   "LinkedIn:4504745268",
   "LinkedIn:4504746114",
   "LinkedIn:4504747082",
   "LinkedIn:4504748086",
   "LinkedIn:4504758004",
+  "LinkedIn:4504767824",
+  "LinkedIn:4504768138",
+  "LinkedIn:4504771877",
   "LinkedIn:4504801752",
   "LinkedIn:4504807074",
   "LinkedIn:4504808256",
@@ -4102,6 +4106,7 @@
   "LinkedIn:4505533164",
   "LinkedIn:4505542100",
   "LinkedIn:4505557359",
+  "LinkedIn:4505558200",
   "LinkedIn:4505608643",
   "LinkedIn:4505611982",
   "LinkedIn:4505623480",
@@ -4231,6 +4236,8 @@
   "LinkedIn:4506655006",
   "LinkedIn:4506656243",
   "LinkedIn:4506661497",
+  "LinkedIn:4506664307",
+  "LinkedIn:4506669271",
   "LinkedIn:4506688222",
   "Marvell:2603477",
   "Marvell:2604465",
@@ -5756,16 +5763,11 @@
   "Yael Group:26333"
  ],
  "fails": {
-  "Red Hat": 1253,
-  "Marvell": 1
+  "Red Hat": 1254,
+  "PTC": 1,
+  "Intel": 1
  },
  "matches": [
-  {
-   "company": "Pi-Cardia",
-   "title": "Manufacturing Technician",
-   "location": "Rehovot, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4491827179/"
-  },
   {
    "company": "NVIDIA",
    "title": "Product Hardware Engineer",
@@ -7150,6 +7152,14 @@
    "url": "https://www.linkedin.com/jobs/view/4504758004/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "Bioplan",
+   "title": "Quality Assurance GMP Associate",
+   "location": "Caesarea, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504771877/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -7165,7 +7175,8 @@
  "tg_offset": 188715569,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "Marvell": 1798444999.2525275
+  "PTC": 1798445786.2798357,
+  "Intel": 1798445817.2753346
  },
  "fail_alerted": {
   "Red Hat": 1798392767.4570823
