@@ -1797,6 +1797,7 @@
   "LinkedIn:4490218812",
   "LinkedIn:4490219570",
   "LinkedIn:4490224560",
+  "LinkedIn:4490228120",
   "LinkedIn:4490230154",
   "LinkedIn:4490234396",
   "LinkedIn:4490262690",
@@ -3997,6 +3998,7 @@
   "LinkedIn:4504746114",
   "LinkedIn:4504747082",
   "LinkedIn:4504748086",
+  "LinkedIn:4504758004",
   "LinkedIn:4504801752",
   "LinkedIn:4504807074",
   "LinkedIn:4504808256",
@@ -4097,6 +4099,8 @@
   "LinkedIn:4505525249",
   "LinkedIn:4505527115",
   "LinkedIn:4505533164",
+  "LinkedIn:4505542100",
+  "LinkedIn:4505557359",
   "LinkedIn:4505608643",
   "LinkedIn:4505611982",
   "LinkedIn:4505623480",
@@ -4222,9 +4226,11 @@
   "LinkedIn:4506650239",
   "LinkedIn:4506650845",
   "LinkedIn:4506652511",
+  "LinkedIn:4506654232",
   "LinkedIn:4506655006",
   "LinkedIn:4506656243",
   "LinkedIn:4506661497",
+  "LinkedIn:4506688222",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -5749,20 +5755,12 @@
   "Yael Group:26333"
  ],
  "fails": {
-  "Red Hat": 1248,
-  "Marvell": 4,
-  "PTC": 2,
-  "Intel": 2,
-  "Infinidat": 1,
-  "Yael Group": 1
+  "Red Hat": 1249,
+  "Marvell": 5,
+  "PTC": 3,
+  "Intel": 3
  },
  "matches": [
-  {
-   "company": "NVIDIA",
-   "title": "System Software Engineer",
-   "location": "Yokneam Ilit, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4503939665/"
-  },
   {
    "company": "Pi-Cardia",
    "title": "Manufacturing Technician",
@@ -7145,6 +7143,14 @@
    "url": "https://jobs.nvidia.com/careers/job/893399598617",
    "student": false,
    "via": ""
+  },
+  {
+   "company": "Patronix security",
+   "title": "\u05de\u05d4\u05e0\u05d3\u05e1/\u05ea \u05e1\u05d9\u05d9\u05d1\u05e8 / \u05ea\u05d5\u05db\u05e0\u05d4 | \u05e8\u05e7\u05e2 \u05de\u05d9\u05d7\u05d9\u05d3\u05d5\u05ea \u05d8\u05db\u05e0\u05d5\u05dc\u05d5\u05d2\u05d9\u05d5\u05ea \u05de\u05d5\u05d1\u05d7\u05e8\u05d5\u05ea (8200/81/9900/\u05de\u05e6\u05d5\"\u05d1/\u05de\u05de\u05e8\"\u05dd/\u05dc\u05d5\u05d8\"\u05dd)",
+   "location": "Ramat Yishai, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504758004/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -7162,9 +7168,7 @@
   "Red Hat": 1797342445.87123,
   "Marvell": 1798437874.5798273,
   "PTC": 1798439504.1611621,
-  "Intel": 1798439534.8541512,
-  "Infinidat": 1798440407.746743,
-  "Yael Group": 1798440469.1552196
+  "Intel": 1798439534.8541512
  },
  "fail_alerted": {
   "Red Hat": 1798392767.4570823
