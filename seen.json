@@ -4011,6 +4011,8 @@
   "LinkedIn:4504771009",
   "LinkedIn:4504771877",
   "LinkedIn:4504774704",
+  "LinkedIn:4504778567",
+  "LinkedIn:4504782753",
   "LinkedIn:4504784611",
   "LinkedIn:4504792275",
   "LinkedIn:4504795052",
@@ -4121,6 +4123,7 @@
   "LinkedIn:4505542100",
   "LinkedIn:4505557359",
   "LinkedIn:4505558200",
+  "LinkedIn:4505563509",
   "LinkedIn:4505608643",
   "LinkedIn:4505611982",
   "LinkedIn:4505623480",
@@ -4259,7 +4262,14 @@
   "LinkedIn:4506675958",
   "LinkedIn:4506677859",
   "LinkedIn:4506679741",
+  "LinkedIn:4506680844",
+  "LinkedIn:4506681675",
+  "LinkedIn:4506681927",
+  "LinkedIn:4506683511",
+  "LinkedIn:4506683864",
   "LinkedIn:4506688222",
+  "LinkedIn:4506699202",
+  "LinkedIn:4506803023",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -5791,28 +5801,11 @@
   "Yael Group:26333"
  ],
  "fails": {
-  "Red Hat": 1262,
-  "Marvell": 1
+  "Red Hat": 1263,
+  "Marvell": 2,
+  "PTC": 1
  },
  "matches": [
-  {
-   "company": "LILT AI",
-   "title": "AI Training Contributor - Hebrew - Remote",
-   "location": "Israel",
-   "url": "https://www.linkedin.com/jobs/view/4503341712/"
-  },
-  {
-   "company": "Maeven Property Pty. Ltd.",
-   "title": "Software Specialist",
-   "location": "Israel",
-   "url": "https://www.linkedin.com/jobs/view/4503313528/"
-  },
-  {
-   "company": "Siemens EDA (Siemens Digital Industries Software)",
-   "title": "DFT Application Support Engineer (Tessent)",
-   "location": "Gedera, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4460051054/"
-  },
   {
    "company": "BizTalent",
    "title": "ATE Software Engineer",
@@ -7193,6 +7186,30 @@
    "url": "https://www.linkedin.com/jobs/view/4506675958/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "Bagira",
+   "title": "Integration Specialist",
+   "location": "Modiin-Maccabim-Reut, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4506683864/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "Cygnostic",
+   "title": "Application Security Engineer",
+   "location": "Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504778567/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "Wix",
+   "title": "xEngineer (Backend-oriented) for Enterprise",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4506803023/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -7208,7 +7225,8 @@
  "tg_offset": 188715569,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "Marvell": 1798453112.456386
+  "Marvell": 1798453112.456386,
+  "PTC": 1798453904.896885
  },
  "fail_alerted": {
   "Red Hat": 1798392767.4570823
