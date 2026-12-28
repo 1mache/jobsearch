@@ -228,6 +228,7 @@
   "Elbit Systems:20931",
   "Elbit Systems:20933",
   "Elbit Systems:20947",
+  "Elbit Systems:20970",
   "Elbit Systems:20974",
   "Elbit Systems:20976",
   "Elbit Systems:20978",
@@ -4011,6 +4012,7 @@
   "LinkedIn:4504771877",
   "LinkedIn:4504774704",
   "LinkedIn:4504784611",
+  "LinkedIn:4504792275",
   "LinkedIn:4504795052",
   "LinkedIn:4504795121",
   "LinkedIn:4504801752",
@@ -4942,6 +4944,7 @@
   "NICE:5087444101",
   "NICE:5087547101",
   "NICE:5088401101",
+  "NICE:5089450101",
   "Next Insurance:41330317312",
   "Next Insurance:41890451264",
   "Next Insurance:41890451712",
@@ -5591,6 +5594,7 @@
   "Parallel Wireless:d30be600-d1cd-4579-9875-ac70c72a4426",
   "Parallel Wireless:d47fdbd3-a0d5-45a8-94a0-19d2a640e3ae",
   "Parallel Wireless:d4b5b089-ed08-4eae-b967-99e96f78e03a",
+  "Parallel Wireless:d5501fb2-78a5-412e-bb2d-b81e797864bc",
   "Parallel Wireless:d654396e-ad14-4391-9c94-dccfcde4a846",
   "Parallel Wireless:d7aa019c-1a8b-49dd-8a3d-d5f801198dc9",
   "Parallel Wireless:dac43bb5-0fec-4bab-b005-5b9b59b29ef7",
@@ -5786,8 +5790,9 @@
   "Yael Group:26333"
  ],
  "fails": {
-  "Red Hat": 1259,
-  "PTC": 3
+  "Red Hat": 1260,
+  "PTC": 4,
+  "Intel": 1
  },
  "matches": [
   {
@@ -7203,7 +7208,8 @@
  "tg_offset": 188715569,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "PTC": 1798448550.801436
+  "PTC": 1798448550.801436,
+  "Intel": 1798451216.9953804
  },
  "fail_alerted": {
   "Red Hat": 1798392767.4570823
