@@ -937,6 +937,7 @@
   "LinkedIn:4466253596",
   "LinkedIn:4466273468",
   "LinkedIn:4466280471",
+  "LinkedIn:4466428500",
   "LinkedIn:4466533015",
   "LinkedIn:4466539338",
   "LinkedIn:4466593472",
@@ -1597,6 +1598,7 @@
   "LinkedIn:4488508173",
   "LinkedIn:4488513016",
   "LinkedIn:4488513673",
+  "LinkedIn:4488528573",
   "LinkedIn:4488528775",
   "LinkedIn:4488533465",
   "LinkedIn:4488537043",
@@ -1694,6 +1696,7 @@
   "LinkedIn:4489296311",
   "LinkedIn:4489304138",
   "LinkedIn:4489361000",
+  "LinkedIn:4489374986",
   "LinkedIn:4489378530",
   "LinkedIn:4489378976",
   "LinkedIn:4489380156",
@@ -4015,6 +4018,7 @@
   "LinkedIn:4504771009",
   "LinkedIn:4504771877",
   "LinkedIn:4504774704",
+  "LinkedIn:4504776667",
   "LinkedIn:4504778567",
   "LinkedIn:4504780743",
   "LinkedIn:4504782753",
@@ -4025,6 +4029,7 @@
   "LinkedIn:4504795052",
   "LinkedIn:4504795121",
   "LinkedIn:4504796585",
+  "LinkedIn:4504797656",
   "LinkedIn:4504798656",
   "LinkedIn:4504801752",
   "LinkedIn:4504807074",
@@ -4064,12 +4069,16 @@
   "LinkedIn:4504991359",
   "LinkedIn:4504999406",
   "LinkedIn:4505001595",
+  "LinkedIn:4505003139",
   "LinkedIn:4505003461",
   "LinkedIn:4505004142",
   "LinkedIn:4505005733",
+  "LinkedIn:4505005788",
   "LinkedIn:4505006249",
+  "LinkedIn:4505010993",
   "LinkedIn:4505011015",
   "LinkedIn:4505012203",
+  "LinkedIn:4505012455",
   "LinkedIn:4505014601",
   "LinkedIn:4505021253",
   "LinkedIn:4505022428",
@@ -4144,8 +4153,10 @@
   "LinkedIn:4505558200",
   "LinkedIn:4505563509",
   "LinkedIn:4505579490",
+  "LinkedIn:4505579736",
   "LinkedIn:4505581598",
   "LinkedIn:4505586365",
+  "LinkedIn:4505589142",
   "LinkedIn:4505608643",
   "LinkedIn:4505611982",
   "LinkedIn:4505623480",
@@ -4312,7 +4323,11 @@
   "LinkedIn:4506814461",
   "LinkedIn:4506817627",
   "LinkedIn:4506823318",
+  "LinkedIn:4506825006",
   "LinkedIn:4506835374",
+  "LinkedIn:4506838143",
+  "LinkedIn:4506846490",
+  "LinkedIn:4506855011",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -5853,35 +5868,12 @@
   "Yael Group:26346"
  ],
  "fails": {
-  "Red Hat": 1294,
-  "Intel": 3,
-  "PTC": 2
+  "Red Hat": 1295,
+  "Intel": 4,
+  "PTC": 3,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "INGIMA",
-   "title": "Azure Infrastructure Engineer \u2013 AI & Automation (5524)",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4504505298/"
-  },
-  {
-   "company": "Compie Technologies",
-   "title": "Combox Implementer",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4504399467/"
-  },
-  {
-   "company": "iTalent - Hire Smarter",
-   "title": "Data Scientist",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4502812734/"
-  },
-  {
-   "company": "Phibro Middle East & Europe",
-   "title": "Quality Assurance Specialist- R&D and Pilot Manufacturing",
-   "location": "Beit Shemesh, Jerusalem District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4503390955/"
-  },
   {
    "company": "INGIMA",
    "title": "QA Engineer \u2013 Web & Mobile (5516)",
@@ -7276,6 +7268,38 @@
    "url": "https://www.linkedin.com/jobs/view/4463961947/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "Elbit Systems Israel",
+   "title": "R&D Student",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4504776667/",
+   "student": true,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "Olive",
+   "title": "Data Scientist",
+   "location": "Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505589142/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "KLA",
+   "title": "Configuration Analyst",
+   "location": "Migdal HaEmeq, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4489374986/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "ValueTech LTD",
+   "title": "SATCOM Systems Engineer",
+   "location": "Ashdod, South District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4506825006/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -7292,7 +7316,8 @@
  "fail_since": {
   "Red Hat": 1797342445.87123,
   "Intel": 1798479999.144335,
-  "PTC": 1798480919.5980535
+  "PTC": 1798480919.5980535,
+  "Marvell": 1798482880.497756
  },
  "fail_alerted": {
   "Red Hat": 1798392767.4570823
