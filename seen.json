@@ -5199,6 +5199,8 @@
   "Nvidia:893399544145",
   "Nvidia:893399557441",
   "Nvidia:893399598567",
+  "Nvidia:893399598617",
+  "Nvidia:893399598618",
   "PTC:JR110649",
   "PTC:JR111720",
   "PTC:JR111744",
@@ -5746,15 +5748,14 @@
   "Yael Group:26333"
  ],
  "fails": {
-  "Red Hat": 1237
+  "Red Hat": 1238,
+  "PTC": 1,
+  "Infinidat": 1,
+  "Intel": 1,
+  "Yael Group": 1,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "QualityAI",
-   "title": "24591 - Manual Testing- Communication Systems",
-   "location": "Netanya, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4503728303/"
-  },
   {
    "company": "NVIDIA",
    "title": "System Software Engineer",
@@ -7135,6 +7136,14 @@
    "url": "https://www.linkedin.com/jobs/view/4506661497/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "Nvidia",
+   "title": "Software Networking Engineer",
+   "location": "Israel, Yokneam; Israel, Tel Aviv",
+   "url": "https://jobs.nvidia.com/careers/job/893399598617",
+   "student": false,
+   "via": ""
   }
  ],
  "subs": [
@@ -7149,7 +7158,12 @@
  "dou_off": false,
  "tg_offset": 188715569,
  "fail_since": {
-  "Red Hat": 1797342445.87123
+  "Red Hat": 1797342445.87123,
+  "PTC": 1798432319.03086,
+  "Infinidat": 1798432323.5615053,
+  "Intel": 1798432353.704732,
+  "Yael Group": 1798432385.1870606,
+  "Marvell": 1798432457.3874516
  },
  "fail_alerted": {
   "Red Hat": 1798392767.4570823
