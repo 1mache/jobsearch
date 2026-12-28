@@ -571,6 +571,7 @@
   "LinkedIn:4426796089",
   "LinkedIn:4427167688",
   "LinkedIn:4427787014",
+  "LinkedIn:4428424073",
   "LinkedIn:4428466976",
   "LinkedIn:4428613419",
   "LinkedIn:4428732095",
@@ -3983,6 +3984,7 @@
   "LinkedIn:4504735440",
   "LinkedIn:4504736097",
   "LinkedIn:4504736381",
+  "LinkedIn:4504736614",
   "LinkedIn:4504738189",
   "LinkedIn:4504739074",
   "LinkedIn:4504740222",
@@ -4003,7 +4005,10 @@
   "LinkedIn:4504758004",
   "LinkedIn:4504767824",
   "LinkedIn:4504768138",
+  "LinkedIn:4504771009",
   "LinkedIn:4504771877",
+  "LinkedIn:4504774704",
+  "LinkedIn:4504795052",
   "LinkedIn:4504801752",
   "LinkedIn:4504807074",
   "LinkedIn:4504808256",
@@ -4101,8 +4106,10 @@
   "LinkedIn:4505516967",
   "LinkedIn:4505518237",
   "LinkedIn:4505519273",
+  "LinkedIn:4505523712",
   "LinkedIn:4505525249",
   "LinkedIn:4505527115",
+  "LinkedIn:4505529430",
   "LinkedIn:4505533164",
   "LinkedIn:4505542100",
   "LinkedIn:4505557359",
@@ -4223,6 +4230,7 @@
   "LinkedIn:4506643519",
   "LinkedIn:4506644442",
   "LinkedIn:4506644543",
+  "LinkedIn:4506644784",
   "LinkedIn:4506645284",
   "LinkedIn:4506645525",
   "LinkedIn:4506649141",
@@ -4235,9 +4243,13 @@
   "LinkedIn:4506654232",
   "LinkedIn:4506655006",
   "LinkedIn:4506656243",
+  "LinkedIn:4506661063",
   "LinkedIn:4506661497",
   "LinkedIn:4506664307",
   "LinkedIn:4506669271",
+  "LinkedIn:4506675958",
+  "LinkedIn:4506677859",
+  "LinkedIn:4506679741",
   "LinkedIn:4506688222",
   "Marvell:2603477",
   "Marvell:2604465",
@@ -4262,7 +4274,9 @@
   "Marvell:2605832",
   "Matrix:%d7%90%d7%97%d7%a8%d7%90%d7%99%d7%aa-%d7%a8%d7%a9%d7%aa%d7%95%d7%aa-%d7%9e%d7%97%d7%a9%d7%95%d7%91-%d7%95%d7%a1%d7%99%d7%a1%d7%98%d7%9d",
   "Matrix:%d7%90%d7%99%d7%a9%d7%90%d7%a9%d7%aa-%d7%a1%d7%99%d7%a1%d7%98%d7%9d-%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%9e%d7%9e%d7%a9%d7%9c%d7%aa%d7%99-%d7%91%d7%99%d7%a8%d7%95%d7%a9%d7%9c%d7%99%d7%9d",
+  "Matrix:%d7%90%d7%99%d7%a9%d7%90%d7%a9%d7%aa-%d7%aa%d7%a9%d7%aa%d7%99%d7%95%d7%aa-sap-basis-%d7%91%d7%9b%d7%99%d7%a8%d7%94-%d7%a8%d7%9e%d7%94-%d7%92",
   "Matrix:%d7%90%d7%99%d7%a9%d7%90%d7%a9%d7%aa-%d7%aa%d7%a9%d7%aa%d7%99%d7%95%d7%aa-sap-basis-%d7%a8%d7%9e%d7%94-%d7%90",
+  "Matrix:%d7%90%d7%99%d7%a9%d7%90%d7%a9%d7%aa-%d7%aa%d7%a9%d7%aa%d7%99%d7%95%d7%aa-sap-basis-%d7%a8%d7%9e%d7%94-%d7%91",
   "Matrix:%d7%90%d7%99%d7%a9-%d7%aa%d7%a7%d7%a9%d7%95%d7%a8%d7%aa",
   "Matrix:%d7%90%d7%a8%d7%9b%d7%99%d7%98%d7%a7%d7%98%d7%99%d7%aa-%d7%a4%d7%aa%d7%a8%d7%95%d7%a0%d7%95%d7%aa-%e2%80%93-%d7%93%d7%95%d7%9e%d7%99%d7%99%d7%9f-%d7%a4%d7%99%d7%a0%d7%a0%d7%a1%d7%99-%d7%9c%d7%90%d7",
   "Matrix:%d7%90%d7%a8%d7%9b%d7%99%d7%98%d7%a7%d7%98%d7%99%d7%aa-%d7%aa%d7%a9%d7%aa%d7%99%d7%95%d7%aa-%d7%aa%d7%a7%d7%a9%d7%95%d7%a8%d7%aa-%d7%95%d7%a4%d7%aa%d7%a8%d7%95%d7%a0%d7%95%d7%aa-%d7%a2%d7%a0%d7%9f",
@@ -4911,6 +4925,7 @@
   "NICE:5082917101",
   "NICE:5083185101",
   "NICE:5083273101",
+  "NICE:5084362101",
   "NICE:5085002101",
   "NICE:5085044101",
   "NICE:5085966101",
@@ -5764,23 +5779,11 @@
   "Yael Group:26333"
  ],
  "fails": {
-  "Red Hat": 1257,
-  "PTC": 1,
-  "Intel": 1
+  "Red Hat": 1258,
+  "PTC": 2,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "NVIDIA",
-   "title": "IC Foundry Engineer",
-   "location": "Yokneam Ilit, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4503949322/"
-  },
-  {
-   "company": "Global App Testing",
-   "title": "QA Tester (Remote): Test Real Apps, Flexible Hours",
-   "location": "Israel",
-   "url": "https://www.linkedin.com/jobs/view/4502582398/"
-  },
   {
    "company": "LILT AI",
    "title": "AI Training Contributor - Hebrew - Remote",
@@ -7163,6 +7166,22 @@
    "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%90%d7%99%d7%a9%d7%90%d7%a9%d7%aa-%d7%aa%d7%a9%d7%aa%d7%99%d7%95%d7%aa-sap-basis-%d7%a8%d7%9e%d7%94-%d7%90/",
    "student": false,
    "via": ""
+  },
+  {
+   "company": "INGIMA",
+   "title": "QA Engineer \u2013 Web & Mobile (5516)",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4506679741/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "Nogamy",
+   "title": "System Analyst Core Systems",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4506675958/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -7179,7 +7198,7 @@
  "fail_since": {
   "Red Hat": 1797342445.87123,
   "PTC": 1798448550.801436,
-  "Intel": 1798448582.0006313
+  "Marvell": 1798449565.231672
  },
  "fail_alerted": {
   "Red Hat": 1798392767.4570823
