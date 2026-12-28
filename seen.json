@@ -4014,12 +4014,15 @@
   "LinkedIn:4504771877",
   "LinkedIn:4504774704",
   "LinkedIn:4504778567",
+  "LinkedIn:4504780743",
   "LinkedIn:4504782753",
   "LinkedIn:4504784611",
   "LinkedIn:4504787684",
+  "LinkedIn:4504789501",
   "LinkedIn:4504792275",
   "LinkedIn:4504795052",
   "LinkedIn:4504795121",
+  "LinkedIn:4504796585",
   "LinkedIn:4504798656",
   "LinkedIn:4504801752",
   "LinkedIn:4504807074",
@@ -4062,6 +4065,8 @@
   "LinkedIn:4505003461",
   "LinkedIn:4505004142",
   "LinkedIn:4505006249",
+  "LinkedIn:4505011015",
+  "LinkedIn:4505012203",
   "LinkedIn:4505106260",
   "LinkedIn:4505118139",
   "LinkedIn:4505127787",
@@ -4268,6 +4273,7 @@
   "LinkedIn:4506661063",
   "LinkedIn:4506661497",
   "LinkedIn:4506664307",
+  "LinkedIn:4506665212",
   "LinkedIn:4506669271",
   "LinkedIn:4506675958",
   "LinkedIn:4506677859",
@@ -4285,10 +4291,16 @@
   "LinkedIn:4506694917",
   "LinkedIn:4506699202",
   "LinkedIn:4506800190",
+  "LinkedIn:4506802160",
   "LinkedIn:4506802753",
   "LinkedIn:4506803023",
+  "LinkedIn:4506803384",
   "LinkedIn:4506804015",
+  "LinkedIn:4506805358",
+  "LinkedIn:4506806552",
+  "LinkedIn:4506811243",
   "LinkedIn:4506814358",
+  "LinkedIn:4506814461",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -5822,38 +5834,16 @@
   "Yael Group:26327",
   "Yael Group:26329",
   "Yael Group:26331",
-  "Yael Group:26333"
+  "Yael Group:26332",
+  "Yael Group:26333",
+  "Yael Group:26342",
+  "Yael Group:26344",
+  "Yael Group:26346"
  ],
  "fails": {
-  "Red Hat": 1280,
-  "PTC": 5,
-  "Marvell": 5
+  "Red Hat": 1281
  },
  "matches": [
-  {
-   "company": "BizTalent",
-   "title": "ATE Software Engineer",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4504386837/"
-  },
-  {
-   "company": "Yair Electronics",
-   "title": "AI & Business Automation Developer",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4502802295/"
-  },
-  {
-   "company": "Amazon",
-   "title": "Embedded Software Engineer, SRD Annapurna Labs",
-   "location": "IL, Haifa",
-   "url": "https://www.amazon.jobs/en/jobs/10633977/embedded-software-engineer-srd-annapurna-labs"
-  },
-  {
-   "company": "Connecteam",
-   "title": "Junior Platform Engineer",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4504501628/"
-  },
   {
    "company": "Thinkz",
    "title": "Junior Full-Stack Engineer",
@@ -7234,6 +7224,38 @@
    "url": "https://www.linkedin.com/jobs/view/4506803023/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "Yael Group",
+   "title": "\u05de\u05e4\u05ea\u05d7/\u05ea \u05ea\u05d5\u05db\u05e0\u05d4 \u05de\u05e0\u05d5\u05e1\u05d4",
+   "location": "Israel",
+   "url": "https://yaelgroup.com/jobs/order/26346/",
+   "student": false,
+   "via": ""
+  },
+  {
+   "company": "Yael Group",
+   "title": "\u05de\u05e4\u05ea\u05d7/\u05ea full stack (\u05d1\u05e1\u05d1\u05d9\u05d1\u05ea .net \u05d5-angular)",
+   "location": "Israel",
+   "url": "https://yaelgroup.com/jobs/order/26342/",
+   "student": false,
+   "via": ""
+  },
+  {
+   "company": "SolarEdge Technologies",
+   "title": "ATE HW Engineer",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4506803384/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "DRS RADA Technologies",
+   "title": "PWA Technician",
+   "location": "Beit Shean, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4506665212/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -7248,9 +7270,7 @@
  "dou_off": false,
  "tg_offset": 188715569,
  "fail_since": {
-  "Red Hat": 1797342445.87123,
-  "PTC": 1798465585.3805988,
-  "Marvell": 1798465707.6926837
+  "Red Hat": 1797342445.87123
  },
  "fail_alerted": {
   "Red Hat": 1798392767.4570823
