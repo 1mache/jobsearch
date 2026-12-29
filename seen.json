@@ -4089,6 +4089,8 @@
   "LinkedIn:4505027794",
   "LinkedIn:4505034018",
   "LinkedIn:4505037337",
+  "LinkedIn:4505043165",
+  "LinkedIn:4505071160",
   "LinkedIn:4505106260",
   "LinkedIn:4505118139",
   "LinkedIn:4505127787",
@@ -4177,7 +4179,14 @@
   "LinkedIn:4505822544",
   "LinkedIn:4505837816",
   "LinkedIn:4505838805",
+  "LinkedIn:4505845960",
   "LinkedIn:4505850486",
+  "LinkedIn:4505855370",
+  "LinkedIn:4505855458",
+  "LinkedIn:4505855466",
+  "LinkedIn:4505863484",
+  "LinkedIn:4505874118",
+  "LinkedIn:4505879043",
   "LinkedIn:4505903864",
   "LinkedIn:4505904682",
   "LinkedIn:4505907681",
@@ -4350,6 +4359,11 @@
   "LinkedIn:4506859891",
   "LinkedIn:4506867441",
   "LinkedIn:4506878064",
+  "LinkedIn:4507000965",
+  "LinkedIn:4507001684",
+  "LinkedIn:4507003611",
+  "LinkedIn:4507006963",
+  "LinkedIn:4507012796",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -5896,50 +5910,10 @@
   "Yael Group:26346"
  ],
  "fails": {
-  "Red Hat": 1350,
-  "Intel": 5,
-  "Marvell": 2,
-  "PTC": 1,
-  "Infinidat": 1,
-  "Yael Group": 1
+  "Red Hat": 1351,
+  "PTC": 2
  },
  "matches": [
-  {
-   "company": "Tadbik",
-   "title": "Product Development Technologist \u2013 Flexible Packaging",
-   "location": "Negba, South District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4502822342/"
-  },
-  {
-   "company": "Gotfriends",
-   "title": "System Engineer",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4502818609/"
-  },
-  {
-   "company": "abra",
-   "title": "Embedded Rust Engineer (Bare-Metal Firmware)",
-   "location": "Israel",
-   "url": "https://www.linkedin.com/jobs/view/4502818641/"
-  },
-  {
-   "company": "Nvidia",
-   "title": "Advanced Software Development Engineer",
-   "location": "Israel, Yokneam; Israel, Tel Aviv",
-   "url": "https://jobs.nvidia.com/careers/job/893398051337"
-  },
-  {
-   "company": "Ethosia",
-   "title": "Embedded C Software Engineer (2-4 yrs exp)",
-   "location": "Raanana, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4502823340/"
-  },
-  {
-   "company": "Gotfriends",
-   "title": "GO Developer",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4502814919/"
-  },
   {
    "company": "Peer Pharm Ltd",
    "title": "Quality Assurance Specialist",
@@ -7332,6 +7306,54 @@
    "url": "https://www.linkedin.com/jobs/view/4505587950/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "INGIMA",
+   "title": "QA Engineer \u2013 Web & Mobile (5516)",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4507012796/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "Ness Technologies | \u05e0\u05e1 \u05d8\u05db\u05e0\u05d5\u05dc\u05d5\u05d2\u05d9\u05d5\u05ea",
+   "title": "Hardware Testing Lab Operator",
+   "location": "Haifa, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4507000965/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "Omnisys",
+   "title": "System Engineer",
+   "location": "Rosh HaAyin, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505855370/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "HiBob",
+   "title": "Junior Forward Deployed Engineer, Applied AI",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4507006963/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "Apeiro Motion",
+   "title": "Algorithm Engineer",
+   "location": "Petah Tikva, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505879043/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "Tata Consultancy Services",
+   "title": "Tier 1 SOC Analyst",
+   "location": "West Jerusalem, Jerusalem District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505863484/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -7347,11 +7369,7 @@
  "tg_offset": 188715569,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "Intel": 1798529558.7920783,
-  "Marvell": 1798532304.335955,
-  "PTC": 1798533110.40113,
-  "Infinidat": 1798533113.2783327,
-  "Yael Group": 1798533174.6939118
+  "PTC": 1798533110.40113
  },
  "fail_alerted": {
   "Red Hat": 1798523260.0146964
