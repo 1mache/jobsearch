@@ -1758,6 +1758,7 @@
   "LinkedIn:4489718528",
   "LinkedIn:4489721920",
   "LinkedIn:4489723842",
+  "LinkedIn:4489728925",
   "LinkedIn:4489729434",
   "LinkedIn:4489734523",
   "LinkedIn:4489738803",
@@ -4105,11 +4106,17 @@
   "LinkedIn:4505071160",
   "LinkedIn:4505073504",
   "LinkedIn:4505074623",
+  "LinkedIn:4505074868",
   "LinkedIn:4505076810",
+  "LinkedIn:4505079550",
+  "LinkedIn:4505079899",
   "LinkedIn:4505080202",
   "LinkedIn:4505080554",
+  "LinkedIn:4505081688",
   "LinkedIn:4505085249",
   "LinkedIn:4505086557",
+  "LinkedIn:4505087139",
+  "LinkedIn:4505091132",
   "LinkedIn:4505106260",
   "LinkedIn:4505118139",
   "LinkedIn:4505127787",
@@ -4208,10 +4215,12 @@
   "LinkedIn:4505865468",
   "LinkedIn:4505868586",
   "LinkedIn:4505870235",
+  "LinkedIn:4505871526",
   "LinkedIn:4505874118",
   "LinkedIn:4505875603",
   "LinkedIn:4505879043",
   "LinkedIn:4505883129",
+  "LinkedIn:4505889073",
   "LinkedIn:4505903864",
   "LinkedIn:4505904682",
   "LinkedIn:4505907681",
@@ -4400,7 +4409,10 @@
   "LinkedIn:4507026743",
   "LinkedIn:4507028110",
   "LinkedIn:4507032579",
+  "LinkedIn:4507034488",
+  "LinkedIn:4507036560",
   "LinkedIn:4507038448",
+  "LinkedIn:4507043246",
   "LinkedIn:4507044085",
   "LinkedIn:4507045346",
   "Marvell:2603477",
@@ -5951,17 +5963,11 @@
   "Yael Group:26346"
  ],
  "fails": {
-  "Red Hat": 1370,
-  "PTC": 1,
-  "LinkedIn": 1
+  "Red Hat": 1371,
+  "PTC": 2,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Dialog",
-   "title": "Control Engineer",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4502864325/"
-  },
   {
    "company": "Elbit Systems",
    "title": "NPI Engineer",
@@ -7418,6 +7424,14 @@
    "url": "https://www.linkedin.com/jobs/view/4505076810/",
    "student": true,
    "via": "LinkedIn"
+  },
+  {
+   "company": "\u05de. \u05d1\u05e8\u05d6\u05d9\u05dc\u05d9 \u05e4\u05ea\u05e8\u05d5\u05e0\u05d5\u05ea \u05d4\u05e0\u05d3\u05e1\u05d4 \u05d5\u05d9\u05d9\u05e6\u05d5\u05e8 \u05de\u05db\u05dc\u05d5\u05dc\u05d9\u05dd \u05de\u05db\u05d0\u05e0\u05d9\u05dd",
+   "title": "Quality Assurance Consultant",
+   "location": "Ashkelon, South District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505081688/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -7434,7 +7448,7 @@
  "fail_since": {
   "Red Hat": 1797342445.87123,
   "PTC": 1798551107.9867926,
-  "LinkedIn": 1798551173.0109925
+  "Marvell": 1798552178.7674775
  },
  "fail_alerted": {
   "Red Hat": 1798523260.0146964
