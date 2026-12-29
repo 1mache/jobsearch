@@ -4118,6 +4118,7 @@
   "LinkedIn:4505086557",
   "LinkedIn:4505087139",
   "LinkedIn:4505091132",
+  "LinkedIn:4505098038",
   "LinkedIn:4505106260",
   "LinkedIn:4505118139",
   "LinkedIn:4505127787",
@@ -4146,6 +4147,8 @@
   "LinkedIn:4505293790",
   "LinkedIn:4505296626",
   "LinkedIn:4505299809",
+  "LinkedIn:4505301421",
+  "LinkedIn:4505312012",
   "LinkedIn:4505400094",
   "LinkedIn:4505400847",
   "LinkedIn:4505409565",
@@ -4294,6 +4297,7 @@
   "LinkedIn:4506192801",
   "LinkedIn:4506193057",
   "LinkedIn:4506198234",
+  "LinkedIn:4506208914",
   "LinkedIn:4506215061",
   "LinkedIn:4506301597",
   "LinkedIn:4506307285",
@@ -4415,8 +4419,10 @@
   "LinkedIn:4507038448",
   "LinkedIn:4507043246",
   "LinkedIn:4507044085",
+  "LinkedIn:4507045056",
   "LinkedIn:4507045346",
   "LinkedIn:4507053498",
+  "LinkedIn:4507055700",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -5969,18 +5975,14 @@
   "Yael Group:26348"
  ],
  "fails": {
-  "Red Hat": 1381,
-  "PTC": 12,
-  "Intel": 2,
-  "Marvell": 2
+  "Red Hat": 1382,
+  "PTC": 13,
+  "Intel": 3,
+  "Marvell": 3,
+  "Infinidat": 1,
+  "Yael Group": 1
  },
  "matches": [
-  {
-   "company": "INGIMA",
-   "title": "QA Engineer \u2013 Web & Mobile (5516)",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4504572670/"
-  },
   {
    "company": "Intel",
    "title": "Gas Engineer - Kiryat Gat",
@@ -7441,6 +7443,14 @@
    "url": "https://www.linkedin.com/jobs/view/4507053498/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "Experis",
+   "title": "Backend Software Engineer - 247017",
+   "location": "Yehud Monosson, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505301421/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -7458,7 +7468,9 @@
   "Red Hat": 1797342445.87123,
   "PTC": 1798551107.9867926,
   "Intel": 1798559993.003704,
-  "Marvell": 1798560088.6198702
+  "Marvell": 1798560088.6198702,
+  "Infinidat": 1798561922.508768,
+  "Yael Group": 1798561985.317778
  },
  "fail_alerted": {
   "Red Hat": 1798523260.0146964,
