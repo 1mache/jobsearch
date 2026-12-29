@@ -339,6 +339,7 @@
   "Elbit Systems:21373",
   "Infinidat:17.476",
   "Infinidat:17.D69",
+  "Infinidat:22.D6F",
   "Infinidat:32.D60",
   "Infinidat:32.D63",
   "Infinidat:4C.D6A",
@@ -5929,8 +5930,8 @@
   "Yael Group:26346"
  ],
  "fails": {
-  "Red Hat": 1363,
-  "Marvell": 1
+  "Red Hat": 1364,
+  "Marvell": 2
  },
  "matches": [
   {
