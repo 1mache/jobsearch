@@ -4095,6 +4095,7 @@
   "LinkedIn:4505068522",
   "LinkedIn:4505068634",
   "LinkedIn:4505071160",
+  "LinkedIn:4505073504",
   "LinkedIn:4505106260",
   "LinkedIn:4505118139",
   "LinkedIn:4505127787",
@@ -5921,17 +5922,10 @@
   "Yael Group:26346"
  ],
  "fails": {
-  "Red Hat": 1355,
-  "Marvell": 4,
-  "PTC": 1
+  "Red Hat": 1356,
+  "PTC": 2
  },
  "matches": [
-  {
-   "company": "Kela Technologies",
-   "title": "3D Algorithm Developer",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4504507542/"
-  },
   {
    "company": "NoTraffic",
    "title": "Junior AI Builder",
@@ -7374,6 +7368,14 @@
    "url": "https://www.linkedin.com/jobs/view/4505870235/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "GMP Manufacturing Company",
+   "title": "Quality Assurance Specialist",
+   "location": "Rehovot, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505073504/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -7389,7 +7391,6 @@
  "tg_offset": 188715569,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "Marvell": 1798534965.9811678,
   "PTC": 1798537595.890841
  },
  "fail_alerted": {
