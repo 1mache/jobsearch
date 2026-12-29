@@ -4090,6 +4090,7 @@
   "LinkedIn:4505034018",
   "LinkedIn:4505037337",
   "LinkedIn:4505043165",
+  "LinkedIn:4505068522",
   "LinkedIn:4505071160",
   "LinkedIn:4505106260",
   "LinkedIn:4505118139",
@@ -4363,6 +4364,7 @@
   "LinkedIn:4507001684",
   "LinkedIn:4507003611",
   "LinkedIn:4507006963",
+  "LinkedIn:4507008894",
   "LinkedIn:4507012796",
   "Marvell:2603477",
   "Marvell:2604465",
@@ -5910,16 +5912,10 @@
   "Yael Group:26346"
  ],
  "fails": {
-  "Red Hat": 1351,
-  "PTC": 2
+  "Red Hat": 1352,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Peer Pharm Ltd",
-   "title": "Quality Assurance Specialist",
-   "location": "Kiryat Gat, South District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4504523007/"
-  },
   {
    "company": "Teva Pharmaceuticals",
    "title": "QC Laboratory Planner",
@@ -7354,6 +7350,14 @@
    "url": "https://www.linkedin.com/jobs/view/4505863484/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "HiBob",
+   "title": "Junior Software Engineer, Applied AI",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4507008894/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -7369,7 +7373,7 @@
  "tg_offset": 188715569,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "PTC": 1798533110.40113
+  "Marvell": 1798534965.9811678
  },
  "fail_alerted": {
   "Red Hat": 1798523260.0146964
