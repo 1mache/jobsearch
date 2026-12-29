@@ -4174,6 +4174,7 @@
   "LinkedIn:4505805195",
   "LinkedIn:4505805473",
   "LinkedIn:4505820161",
+  "LinkedIn:4505822544",
   "LinkedIn:4505903864",
   "LinkedIn:4505904682",
   "LinkedIn:4505907681",
@@ -5888,10 +5889,10 @@
   "Yael Group:26346"
  ],
  "fails": {
-  "Red Hat": 1316,
-  "Intel": 5,
-  "PTC": 2,
-  "Marvell": 2
+  "Red Hat": 1317,
+  "Intel": 6,
+  "PTC": 3,
+  "Marvell": 3
  },
  "matches": [
   {
