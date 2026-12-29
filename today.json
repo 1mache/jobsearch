@@ -121,6 +121,50 @@
    "via": "LinkedIn",
    "student": false,
    "desc": "שם התפקיד: עובדת הבטחת איכות (QA) תיאור התפקיד: ביצוע פעילויות הבטחת איכות במפעל יצרני ברחובות, תוך שילוב עבודה בשטח ובמשרד. תחומי אחריות: ביצוע בקרות איכות בתהליכי ייצור ואריזה. בדיקת תיעוד ורשומות ייצור. טיפול בחריגות, תלונות לקוחות ופעולות מתקנות (CAPA). ביצוע מבדקים פנימיים ומעקב אחר יישום נהלים. עבודה מול מחלקות הייצור, המעבדה והלוגיסטיקה. מעקב אחר עמידה בדרישות איכות ורגולציה. דרישות התפקיד: ניסיון קודם בתפקיד QA במפעל יצרני – חובה. היכרות עם תהליכי ייצור ובקרת איכות. יכולת עבודה עצמאית, סדר ודיוק. תואר אקדמי או הסמכה בתחום האיכות – יתרון. יחסי אנוש טובים ויכולת עבודה מול ממשקים מרובים."
+  },
+  {
+   "key": "LinkedIn:4507045346",
+   "company": "RAD",
+   "title": "Embedded Engineer (Entry Level) #1363",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4507045346/",
+   "posted": "2026-12-29",
+   "via": "LinkedIn",
+   "student": false,
+   "desc": "About the company: RAD is a global leader for telecom access solutions. As an industry pioneer for over 40 years, RAD reliably supplies communications service providers and critical infrastructure operators in over 150 countries with best-of-breed EADs/NIDs, industrial IoT, 5G xHaul, and Operational WAN solutions. RAD co-innovates networking solutions with customers, offering always-on connectivity from anywhere, along with data-driven, AI-powered actionable insights at a glance. Responsibilities Develop embedded software in C and C++ for networking and communication systems. Work in Linux and VxWorks (RTOS) environments. Design, implement and test software components across the full development cycle. Debug and troubleshoot issues at the system level. Work closely with hardware, QA and other development teams. Requirements B.Sc. or M.Sc. in Electronics Engineering, Electrical Engineering or Computer Engineering. 0-4 years of software development experience in C/C++. Hands-on familiarity with Linux environments. Understanding of software design, debugging and troubleshooting. Basic familiarity with networking concepts and protocols. Understanding of embedded systems fundamentals. Fast learner with strong technical curiosity and problem-solving skills. Self-driven, motivated, and able to work both independently and as part of a team. Advantages Experience with RTOS, especially VxWorks Experience with embedded Linux systems (kernel space is a plus) Hands-on experience with low-level hardware protocols Knowledge of L2/L3 protocols and TDM networks Python experience Location: Ramat Hachayal, Tel Aviv. Hybrid option once a week."
+  },
+  {
+   "key": "LinkedIn:4505865468",
+   "company": "Tata Consultancy Services",
+   "title": "SOC Tier 1 Analyst",
+   "location": "Petah Tikva, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505865468/",
+   "posted": "2026-12-29",
+   "via": "LinkedIn",
+   "student": false,
+   "desc": "About the Role Tata Consultancy Services (TCS) Israel is looking for a motivated SOC Tier 1 Analyst to join our Cyber Security Operations Center supporting a leading enterprise client. This is an excellent opportunity for cybersecurity professionals looking to develop their skills in threat monitoring, incident detection, and security operations within a dynamic 24/7 environment. Key Responsibilities Monitor security events and alerts across multiple security platforms. Investigate and triage security incidents and escalate according to established procedures. Analyze logs from SIEM, EDR/XDR, network security, and endpoint security solutions. Identify suspicious activities, potential threats, and security vulnerabilities. Document incidents, findings, and response actions accurately. Support incident response activities and follow operational playbooks. Collaborate with senior analysts and security teams to ensure timely resolution of security events. Participate in shift-based operations, including nights, weekends, and holidays as required. Requirements 0-2 years of experience in Cyber Security, SOC, NOC, Help Desk, or IT Operations. Basic understanding of cybersecurity concepts, threats, and attack vectors. Familiarity with SIEM platforms such as Splunk, Sentinel, QRadar, ArcSight, or similar. Knowledge of networking fundamentals (TCP/IP, DNS, HTTP, VPN). Strong analytical and problem-solving skills. Ability to work effectively in a fast-paced 24/7 operational environment. Good communication skills in Hebrew and English. Advantages Cybersecurity training or relevant certifications (Security+, CEH, CCNA, CySA+, etc.). Experience with Linux and Windows operating systems. Exposure to EDR/XDR solutions and incident response processes. Military cybersecurity or intelligence background. Familiarity with scripting or automation tools. What We Offer Opportunity to work with leading cybersecurity technologies. Professional growth and certification support. Exposure to enterprise-scale security operations. Collaborative and multicultural work environment. Career development within a global technology organization. Location 📍 Petah Tikva, Israel (On-Site) Employment Type Full-Time | Shift-Based Position bout TCS Tata Consultancy Services (TCS) is a global leader in IT services, consulting, and business solutions. Operating in over 55 countries, TCS partners with some of the world's largest organizations to drive innovation and digital transformation."
+  },
+  {
+   "key": "LinkedIn:4507021631",
+   "company": "IEC - Israel Electric Corporation חברת החשמל לישראל בע\"מ",
+   "title": "GIS Data Specialist",
+   "location": "Haifa, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4507021631/",
+   "posted": "2026-12-29",
+   "via": "LinkedIn",
+   "student": false,
+   "desc": "הצוות עוסק בעדכון, טיוב ובקרת נתוני רשת החשמל דרוש/ה עובד/ת להשתלבות בתפקיד מקצועי המשלב מערכות GIS, מפות, סכימות ונתונים חשמליים. תיאור המשרה עדכון מפות וסכימות חשמליות השלמה וטיוב נתונים חשמליים ומספריים ביצוע בדיקות והשוואות נתונים ביצוע תהליכי עדכון נתונים רב-שלביים קישור בין נתונים גרפיים לנתונים טבלאיים בניית מודלים למערכת זמן אמת עבודה עם שכבות מידע ומערכות GIS"
+  },
+  {
+   "key": "LinkedIn:4505013662",
+   "company": "Skyers",
+   "title": "Junior Account Operations Manager",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505013662/",
+   "posted": "2026-12-29",
+   "via": "LinkedIn",
+   "student": false,
+   "desc": "Partner Operations Coordinator A growing performance marketing and digital media company is looking for a bright, tech-savvy, and highly motivated Partner Operations Coordinator. This is an exciting opportunity to join a dynamic environment in a role that combines technology, business operations, and direct communication with business partners. About the role Manage the end-to-end technical and operational onboarding of new business partners, from deal closure to go-live. Set up, configure, and launch new brands across the company's internal platforms and systems. Maintain ongoing communication with business partners and provide operational support. Collaborate with internal teams to ensure smooth onboarding and successful brand launches. Identify operational and technical issues and proactively drive solutions. Requirements Strong analytical and problem-solving skills. Excellent technical orientation and fast learning abilities. Excellent interpersonal and communication skills. High attention to detail and strong organizational abilities. Ability to multitask and work independently in a fast-paced environment. Proactive approach and a strong sense of ownership. High level of English. Previous experience in Technical Operations, Partner Operations, Customer Success, or the digital marketing industry – an advantage. Bachelor's degree in Industrial Engineering and Management or a related field – an advantage. We're looking for curious, driven individuals who enjoy working with both technology and people and are eager to grow within the digital media industry."
   }
  ],
  "other_jobs": [
@@ -145,6 +189,17 @@
    "via": "LinkedIn",
    "student": true,
    "desc": "We are looking for For our Aerospace division site in Haifa, we are looking for a Software Engineer Student to join a leading avionics software team and take part in the development of advanced airborne systems at the forefront of technology This is an opportunity to gain hands-on experience during your studies, influence real operational products, and work on meaningful defense-related projects in a professional, innovative, and multidisciplinary environment Join us and take part in shaping next-generation airborne solutions while working alongside highly experienced engineering teams In this role you will Develop embedded software solutions for advanced avionics and airborne systems in Real-Time environments with multi-core CPUs Develop software for mission computers, smart displays, and advanced avionics applications Participate in the full development lifecycle, including system definition, design, development, testing, and integration Work closely with hardware, system, and software teams on multidisciplinary integration activities Take an active part in implementation and integration of new capabilities in operational environments and customer sites Work with innovative technologies, including AI-based capabilities integrated into embedded systems Gain hands-on experience with complex real-world systems used in operational platforms Requirements Student pursuing a B.Sc. in Computer Science / Software Engineering / Computer Engineering with at least 1.5 years remaining until graduation Experience or knowledge in C/C++ development Familiarity with Real-Time Embedded systems - Advantage Strong learning ability, curiosity, creativity, and motivation to learn and innovate Excellent teamwork, interpersonal communication, and problem-solving skills Only relevant applications will be answered* #Haifa"
+  },
+  {
+   "key": "LinkedIn:4505076810",
+   "company": "Edwards Lifesciences",
+   "title": "Medical Imaging & Data Processing Student",
+   "location": "Caesarea, Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505076810/",
+   "posted": "2026-12-29",
+   "via": "LinkedIn",
+   "student": true,
+   "desc": "Make a meaningful difference to patients around the world. Our University Programs are designed to help early-career professionals contribute to solutions that transform patient lives. We also believe in investing in the future of our talented people across the globe, including early career professionals seeking to explore and establish themselves within the medical device industry. We’ll provide you with the opportunity to thrive in a dynamic environment where you can make innovative contributions. As a R&D Student, you’ll find motivation and inspiration in a culture that emphasizes passion for patients as you discover your own strengths. This role is intended for a motivated student interested in hands‑on work with medical imaging, data and 3D models. The students will support key workflows involving CT file measurements, data management, model creation, and validation of automated tools. The position requires accuracy, independent learning, critical thinking, and the ability to work both independently and as part of a team. How you will make an impact: Perform accurate manual CT measurements across multiple file formats and large datasets, and validate automated measurement tools Generate and manage high‑quality 3D models using dedicated software, including handling STL files and supporting future automation validation Organize, track, and manage large volumes of CT data and models, ensuring data integrity, accessibility, and efficient storage usage Compare manual measurements and generated models against 3mencio reports to verify accuracy and support cross‑validation efforts What you’ll need (Required): BSc Biomedical Engineering student (3rd year, 2–3 semesters remaining) Available to work 3 days per week Highly detail‑oriented with strong accuracy in repetitive and structured tasks Able to learn new software tools independently Strong sense of ownership and responsibility Critical thinker with the ability to identify errors and inconsistencies Organized, reliable, and capable of managing multiple tasks Good communication skills and ability to work effectively in a team Basic technical English and understanding of technical documentation"
   }
  ]
 }
