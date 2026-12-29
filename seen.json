@@ -337,6 +337,7 @@
   "Elbit Systems:21368",
   "Elbit Systems:21372",
   "Elbit Systems:21373",
+  "Elbit Systems:21379",
   "Infinidat:17.476",
   "Infinidat:17.D69",
   "Infinidat:22.D6F",
@@ -5930,8 +5931,10 @@
   "Yael Group:26346"
  ],
  "fails": {
-  "Red Hat": 1364,
-  "Marvell": 2
+  "Red Hat": 1365,
+  "Infinidat": 1,
+  "Intel": 1,
+  "Yael Group": 1
  },
  "matches": [
   {
@@ -7401,7 +7404,9 @@
  "tg_offset": 188715569,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "Marvell": 1798544812.9998505
+  "Infinidat": 1798546575.4884138,
+  "Intel": 1798546605.6128097,
+  "Yael Group": 1798546607.8766227
  },
  "fail_alerted": {
   "Red Hat": 1798523260.0146964
