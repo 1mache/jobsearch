@@ -2743,6 +2743,7 @@
   "LinkedIn:4496472593",
   "LinkedIn:4496475504",
   "LinkedIn:4496477373",
+  "LinkedIn:4496478348",
   "LinkedIn:4496481144",
   "LinkedIn:4496485182",
   "LinkedIn:4496486072",
@@ -4090,7 +4091,9 @@
   "LinkedIn:4505034018",
   "LinkedIn:4505037337",
   "LinkedIn:4505043165",
+  "LinkedIn:4505064919",
   "LinkedIn:4505068522",
+  "LinkedIn:4505068634",
   "LinkedIn:4505071160",
   "LinkedIn:4505106260",
   "LinkedIn:4505118139",
@@ -4185,7 +4188,9 @@
   "LinkedIn:4505855370",
   "LinkedIn:4505855458",
   "LinkedIn:4505855466",
+  "LinkedIn:4505861700",
   "LinkedIn:4505863484",
+  "LinkedIn:4505870235",
   "LinkedIn:4505874118",
   "LinkedIn:4505879043",
   "LinkedIn:4505903864",
@@ -4365,7 +4370,10 @@
   "LinkedIn:4507003611",
   "LinkedIn:4507006963",
   "LinkedIn:4507008894",
+  "LinkedIn:4507008910",
   "LinkedIn:4507012796",
+  "LinkedIn:4507021358",
+  "LinkedIn:4507023157",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -5626,6 +5634,7 @@
   "Palo Alto Networks:105167060800",
   "Palo Alto Networks:105167061472",
   "Palo Alto Networks:105174686864",
+  "Palo Alto Networks:105197678640",
   "Palo Alto Networks:96174867392",
   "Palo Alto Networks:96174868064",
   "Palo Alto Networks:96174876144",
@@ -5912,30 +5921,11 @@
   "Yael Group:26346"
  ],
  "fails": {
-  "Red Hat": 1354,
-  "Marvell": 3,
-  "Infinidat": 1,
-  "Yael Group": 1
+  "Red Hat": 1355,
+  "Marvell": 4,
+  "PTC": 1
  },
  "matches": [
-  {
-   "company": "Teva Pharmaceuticals",
-   "title": "QC Laboratory Planner",
-   "location": "Kfar Saba, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4504507955/"
-  },
-  {
-   "company": "UVeye",
-   "title": "R&D Integration Engineer",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4504509790/"
-  },
-  {
-   "company": "Dialog",
-   "title": "Software Engineer",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4502868017/"
-  },
   {
    "company": "Kela Technologies",
    "title": "3D Algorithm Developer",
@@ -7360,6 +7350,30 @@
    "url": "https://www.linkedin.com/jobs/view/4507008894/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "Elbit Systems Israel",
+   "title": "System Engineering Student \u2013 Algorithms Team",
+   "location": "Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4496478348/",
+   "student": true,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "Tesnet Group Ltd",
+   "title": "Junior QA #7529",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4507021358/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "Tata Consultancy Services",
+   "title": "Tier 1 SOC Analyst",
+   "location": "West Jerusalem, Jerusalem District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505870235/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -7376,8 +7390,7 @@
  "fail_since": {
   "Red Hat": 1797342445.87123,
   "Marvell": 1798534965.9811678,
-  "Infinidat": 1798536691.1991625,
-  "Yael Group": 1798536704.521915
+  "PTC": 1798537595.890841
  },
  "fail_alerted": {
   "Red Hat": 1798523260.0146964
