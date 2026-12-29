@@ -4416,6 +4416,7 @@
   "LinkedIn:4507043246",
   "LinkedIn:4507044085",
   "LinkedIn:4507045346",
+  "LinkedIn:4507053498",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -5968,19 +5969,11 @@
   "Yael Group:26348"
  ],
  "fails": {
-  "Red Hat": 1377,
-  "PTC": 8,
-  "Intel": 3,
-  "Marvell": 3,
-  "Infinidat": 2
+  "Red Hat": 1378,
+  "PTC": 9,
+  "Marvell": 4
  },
  "matches": [
-  {
-   "company": "Elbit Systems",
-   "title": "NPI Engineer",
-   "location": "North, Israel",
-   "url": "https://elbitsystemscareer.com/jobs/?keyword=6990"
-  },
   {
    "company": "INGIMA",
    "title": "QA Engineer \u2013 Web & Mobile (5516)",
@@ -7439,6 +7432,14 @@
    "url": "https://www.linkedin.com/jobs/view/4505081688/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "Commtact Ltd.",
+   "title": "System Verification and Automation Engineer",
+   "location": "Modiin-Maccabim-Reut, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4507053498/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -7455,11 +7456,10 @@
  "fail_since": {
   "Red Hat": 1797342445.87123,
   "PTC": 1798551107.9867926,
-  "Intel": 1798555615.3740108,
-  "Marvell": 1798555711.130785,
-  "Infinidat": 1798556524.7911153
+  "Marvell": 1798555711.130785
  },
  "fail_alerted": {
-  "Red Hat": 1798523260.0146964
+  "Red Hat": 1798523260.0146964,
+  "PTC": 1798558308.3298652
  }
 }
