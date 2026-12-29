@@ -1670,6 +1670,7 @@
   "LinkedIn:4488913470",
   "LinkedIn:4488926068",
   "LinkedIn:4488948189",
+  "LinkedIn:4488993268",
   "LinkedIn:4488998056",
   "LinkedIn:4489016307",
   "LinkedIn:4489018265",
@@ -3039,6 +3040,7 @@
   "LinkedIn:4498497332",
   "LinkedIn:4498501144",
   "LinkedIn:4498562494",
+  "LinkedIn:4498678031",
   "LinkedIn:4498679754",
   "LinkedIn:4498690664",
   "LinkedIn:4498693482",
@@ -4299,6 +4301,7 @@
   "LinkedIn:4506198234",
   "LinkedIn:4506208914",
   "LinkedIn:4506215061",
+  "LinkedIn:4506235469",
   "LinkedIn:4506301597",
   "LinkedIn:4506307285",
   "LinkedIn:4506309251",
@@ -4417,11 +4420,13 @@
   "LinkedIn:4507034488",
   "LinkedIn:4507036560",
   "LinkedIn:4507038448",
+  "LinkedIn:4507041747",
   "LinkedIn:4507043246",
   "LinkedIn:4507044085",
   "LinkedIn:4507045056",
   "LinkedIn:4507045346",
   "LinkedIn:4507053498",
+  "LinkedIn:4507054942",
   "LinkedIn:4507055700",
   "Marvell:2603477",
   "Marvell:2604465",
@@ -5975,28 +5980,10 @@
   "Yael Group:26348"
  ],
  "fails": {
-  "Red Hat": 1384,
-  "LinkedIn": 2
+  "Red Hat": 1385,
+  "Intel": 1
  },
  "matches": [
-  {
-   "company": "Intel",
-   "title": "Gas Engineer - Kiryat Gat",
-   "location": "Israel, Kiryat-Gat / Israel",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Gas-Engineer---Kiryat-Gat_JR0290244"
-  },
-  {
-   "company": "Yael Korentec Technologies",
-   "title": "Supplier Quality Engineer",
-   "location": "Beer Yaakov, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4504562805/"
-  },
-  {
-   "company": "Maof - \u05de\u05e2\u05d5\u05e3",
-   "title": "Electrical & Electronics Testing and Quality Control Technician",
-   "location": "Binyamina - Givat Ada, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4504573622/"
-  },
   {
    "company": "Elbit Systems Israel",
    "title": "NPI Engineer",
@@ -7447,6 +7434,30 @@
    "url": "https://www.linkedin.com/jobs/view/4505301421/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "Arm",
+   "title": "DirectX Intern Developer",
+   "location": "Raanana, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4498678031/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "WalkMe",
+   "title": "Technical Solution Engineer",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4488993268/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "ISCAR ISRAEL",
+   "title": "Information Systems Specialist",
+   "location": "Migdal Tefen, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4507041747/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -7462,7 +7473,7 @@
  "tg_offset": 188715569,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "LinkedIn": 1798562878.8536227
+  "Intel": 1798564633.7096324
  },
  "fail_alerted": {
   "Red Hat": 1798523260.0146964
