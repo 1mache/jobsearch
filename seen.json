@@ -4429,6 +4429,7 @@
   "LinkedIn:4507053498",
   "LinkedIn:4507054942",
   "LinkedIn:4507055700",
+  "LinkedIn:4507083256",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -5981,19 +5982,11 @@
   "Yael Group:26348"
  ],
  "fails": {
-  "Red Hat": 1388,
-  "Intel": 4,
-  "PTC": 1,
-  "LinkedIn": 1,
-  "Marvell": 1
+  "Red Hat": 1389,
+  "Intel": 5,
+  "PTC": 2
  },
  "matches": [
-  {
-   "company": "Elbit Systems Israel",
-   "title": "NPI Engineer",
-   "location": "Karmiel, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4502888105/"
-  },
   {
    "company": "Sentrycs | Counter-Drone Solutions Adapting at the Speed of Threats",
    "title": "Field Specialist",
@@ -7462,6 +7455,14 @@
    "url": "https://www.linkedin.com/jobs/view/4507041747/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "SciPlay",
+   "title": "QA Engineer Feature Pod",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4507083256/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -7478,9 +7479,7 @@
  "fail_since": {
   "Red Hat": 1797342445.87123,
   "Intel": 1798564633.7096324,
-  "PTC": 1798567320.7899933,
-  "LinkedIn": 1798567414.8208122,
-  "Marvell": 1798567451.6137393
+  "PTC": 1798567320.7899933
  },
  "fail_alerted": {
   "Red Hat": 1798523260.0146964
