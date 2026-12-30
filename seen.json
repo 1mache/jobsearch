@@ -3123,6 +3123,7 @@
   "LinkedIn:4498988157",
   "LinkedIn:4498989513",
   "LinkedIn:4498991453",
+  "LinkedIn:4499037367",
   "LinkedIn:4499050109",
   "LinkedIn:4499160917",
   "LinkedIn:4499176762",
@@ -6083,18 +6084,11 @@
   "Yael Group:26366"
  ],
  "fails": {
-  "Red Hat": 1475,
-  "PTC": 1,
-  "Intel": 1,
-  "Marvell": 1
+  "Red Hat": 1476,
+  "PTC": 2,
+  "Marvell": 2
  },
  "matches": [
-  {
-   "company": "SQLink Group",
-   "title": "Electronics Lab Operator",
-   "location": "North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4503183157/"
-  },
   {
    "company": "QualityAI",
    "title": "24279 - Junior Oracle Logistics Implementation Specialist",
@@ -7623,6 +7617,14 @@
    "url": "https://www.linkedin.com/jobs/view/4489787727/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "Medison Pharma",
+   "title": "Jr ERP Implementer (NetSuite), Business Technology",
+   "location": "Petah Tikva, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4499037367/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -7639,7 +7641,6 @@
  "fail_since": {
   "Red Hat": 1797342445.87123,
   "PTC": 1798644707.75571,
-  "Intel": 1798644738.6573236,
   "Marvell": 1798644803.3195245
  },
  "fail_alerted": {
