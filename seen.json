@@ -4323,6 +4323,7 @@
   "LinkedIn:4506391277",
   "LinkedIn:4506391834",
   "LinkedIn:4506393731",
+  "LinkedIn:4506508002",
   "LinkedIn:4506612615",
   "LinkedIn:4506623662",
   "LinkedIn:4506624901",
@@ -4431,6 +4432,7 @@
   "LinkedIn:4507054942",
   "LinkedIn:4507055700",
   "LinkedIn:4507083256",
+  "LinkedIn:4507086862",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -5985,15 +5987,12 @@
   "Yael Group:26348"
  ],
  "fails": {
-  "Red Hat": 1434
+  "Red Hat": 1435,
+  "PTC": 1,
+  "Infinidat": 1,
+  "Intel": 1
  },
  "matches": [
-  {
-   "company": "Sentrycs | Counter-Drone Solutions Adapting at the Speed of Threats",
-   "title": "Field Specialist",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4504576040/"
-  },
   {
    "company": "IAI - Israel Aerospace Industries",
    "title": "\u05de\u05d4\u05e0\u05d3\u05e1/\u05ea \u05e9\u05d9\u05dc\u05d5\u05d1\u05d9\u05dd",
@@ -7464,6 +7463,14 @@
    "url": "https://www.linkedin.com/jobs/view/4507083256/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "Siemens Digital Industries Software",
+   "title": "Software Developer Student",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4506508002/",
+   "student": true,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -7478,7 +7485,10 @@
  "dou_off": false,
  "tg_offset": 188715569,
  "fail_since": {
-  "Red Hat": 1797342445.87123
+  "Red Hat": 1797342445.87123,
+  "PTC": 1798608740.7368853,
+  "Infinidat": 1798608741.580137,
+  "Intel": 1798608771.833558
  },
  "fail_alerted": {
   "Red Hat": 1798523260.0146964

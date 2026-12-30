@@ -1,5 +1,17 @@
 {
  "date": "2026-12-30",
  "jobs": [],
- "other_jobs": []
+ "other_jobs": [
+  {
+   "key": "LinkedIn:4506508002",
+   "company": "Siemens Digital Industries Software",
+   "title": "Software Developer Student",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4506508002/",
+   "posted": "2026-12-30",
+   "via": "LinkedIn",
+   "student": true,
+   "desc": "Based: Airport City - Israel. Part-Time. You have at least three semesters remaining. Company Overview Siemens Digital Industries Software is a leading provider of solutions for the design, simulation, and manufacture of products across many different industries. Formula 1 cars, skyscrapers, ships, space exploration vehicles, and many of the objects we see in our daily lives are being conceived and manufactured using our Product Lifecycle Management (PLM) software. Position Overview Siemens Simulation develops state-of-the-art software that is used by organizations worldwide and enables the building of innovative products using automation and robotics. We are looking for a highly motivated, creative, and energetic Software Developer Student with excellent communication skills to join our team in Airport City and work in collaboration with our international teams and organizations. To know more about our solution: AGV Simulation: Achieve a flexible and dynamic environment with Process Simulate Key Responsibilities You will work with the latest 3D robotic simulation technologies, helping our customers around the world develop the next generation of products. This is your opportunity to learn industry best practices, work with experienced engineers, and make a meaningful impact on a product used globally. Qualifications Currently pursuing a B.Sc. in Computer Science or equivalent, with at least 3 semesters remaining. Strong proficiency in C++ or C# with demonstrated academic or project experience. Experience with both is a plus. Fluent in English (reading, writing, speaking). Independent, creative, and self-motivated approach to learning and problem-solving. Passion for software engineering and continuous learning. Preferred Knowledge of robotics, simulation, CAD systems, and 3D graphics. Why Us? At Siemens Software, flexibility is how we work—hybrid by default, built on trust and autonomy. Together, 30,000 people across more than 200 countries build technology that shapes the real world. You'll grow through real projects, strong technical peers, and global mobility, backed by the scale and benefits of an industrial software leader. We're committed to equality and inclusion, and we hire based on merit, skills, and impact. Bring your curiosity and creativity and help us shape tomorrow! Compensation The hourly rate for this position is ILS 90 per hour for students pursuing a bachelor's degree or equivalent experience during their first year of employment with Siemens. Starting from their second year of employment, students pursuing a bachelor's degree will receive ILS 100 per hour. Students pursuing a master's degree or equivalent experience will receive ILS 100 per hour. Siemens offers health and wellness benefits to employees; you can access the benefits available in your country via the link: benefits Our Commitment to Equity and Inclusion We value your unique identity and perspective. We are fully committed to providing equitable opportunities and building a workplace that reflects the diversity of society, while ensuring that we attract the best talent based on qualifications, skills, and experiences. We welcome you to bring your authentic self and transform the everyday with us. Siemens Software. Transform the Everyday"
+  }
+ ]
 }
