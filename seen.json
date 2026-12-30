@@ -4159,6 +4159,7 @@
   "LinkedIn:4505344610",
   "LinkedIn:4505345879",
   "LinkedIn:4505345899",
+  "LinkedIn:4505350886",
   "LinkedIn:4505351445",
   "LinkedIn:4505356531",
   "LinkedIn:4505363168",
@@ -4334,6 +4335,7 @@
   "LinkedIn:4506393731",
   "LinkedIn:4506505962",
   "LinkedIn:4506508002",
+  "LinkedIn:4506529011",
   "LinkedIn:4506612615",
   "LinkedIn:4506623662",
   "LinkedIn:4506624901",
@@ -6013,17 +6015,11 @@
   "Yael Group:26348"
  ],
  "fails": {
-  "Red Hat": 1456,
-  "Intel": 1,
-  "Marvell": 1
+  "Red Hat": 1457,
+  "Marvell": 2,
+  "PTC": 1
  },
  "matches": [
-  {
-   "company": "Huskeys",
-   "title": "Software Engineer",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4502828271/"
-  },
   {
    "company": "Annapurna Labs",
    "title": "Embedded Software Engineer, SRD Annapurna Labs",
@@ -7504,6 +7500,14 @@
    "url": "https://www.linkedin.com/jobs/view/4505356531/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "Allpha Innovation",
+   "title": "Quality Assurance Engineer",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4506529011/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -7519,8 +7523,8 @@
  "tg_offset": 188715569,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "Intel": 1798627619.3872244,
-  "Marvell": 1798627764.3780591
+  "Marvell": 1798627764.3780591,
+  "PTC": 1798628521.6880548
  },
  "fail_alerted": {
   "Red Hat": 1798523260.0146964
