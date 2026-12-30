@@ -2645,6 +2645,7 @@
   "LinkedIn:4496081563",
   "LinkedIn:4496082241",
   "LinkedIn:4496082482",
+  "LinkedIn:4496084421",
   "LinkedIn:4496086250",
   "LinkedIn:4496086601",
   "LinkedIn:4496087129",
@@ -4156,6 +4157,11 @@
   "LinkedIn:4505301421",
   "LinkedIn:4505312012",
   "LinkedIn:4505344610",
+  "LinkedIn:4505345879",
+  "LinkedIn:4505345899",
+  "LinkedIn:4505351445",
+  "LinkedIn:4505356531",
+  "LinkedIn:4505363168",
   "LinkedIn:4505400094",
   "LinkedIn:4505400847",
   "LinkedIn:4505409565",
@@ -4436,11 +4442,14 @@
   "LinkedIn:4507055700",
   "LinkedIn:4507070625",
   "LinkedIn:4507074477",
+  "LinkedIn:4507081229",
   "LinkedIn:4507083256",
   "LinkedIn:4507084252",
   "LinkedIn:4507086862",
   "LinkedIn:4507087007",
   "LinkedIn:4507089492",
+  "LinkedIn:4507349777",
+  "LinkedIn:4507360284",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -5999,31 +6008,9 @@
   "Yael Group:26348"
  ],
  "fails": {
-  "Red Hat": 1452,
-  "PTC": 1,
-  "Infinidat": 1,
-  "Intel": 1,
-  "Yael Group": 1
+  "Red Hat": 1453
  },
  "matches": [
-  {
-   "company": "L'Or\u00e9al",
-   "title": "\u05de\u05d5\u05d1\u05d9\u05dc.\u05ea \u05ea\u05d4\u05dc\u05d9\u05db\u05d9 \u05ea\u05e4\u05e2\u05d5\u05dc \u05d5\u05e7\u05d9\u05d9\u05de\u05d5\u05ea \u05d1\u05de\u05e8\u05dc\u05d5\"\u05d2",
-   "location": "Israel",
-   "url": "https://www.linkedin.com/jobs/view/4503685058/"
-  },
-  {
-   "company": "Matrix",
-   "title": "\u05d3\u05e8\u05d5\u05e9/\u05d4 \u05d8\u05db\u05e0\u05d0\u05d9/\u05ea PC \u05d5\u05ea\u05e7\u05e9\u05d5\u05e8\u05ea \u05e9\u05d8\u05d7",
-   "location": "Israel",
-   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%98%d7%9b%d7%a0%d7%90%d7%99%d7%aa-pc-%d7%95%d7%aa%d7%a7%d7%a9%d7%95%d7%a8%d7%aa-%d7%a9%d7%98%d7%97/"
-  },
-  {
-   "company": "Marvell",
-   "title": "AI engineer intern",
-   "location": "Petah-Tikva / Israel",
-   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Petah-Tikva/AI-engineer-intern_2605266"
-  },
   {
    "company": "Huskeys",
    "title": "Software Engineer",
@@ -7486,6 +7473,30 @@
    "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-delivery-excellence/",
    "student": false,
    "via": ""
+  },
+  {
+   "company": "INGIMA",
+   "title": "QA Engineer \u2013 Web & Mobile (5516)",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4507349777/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "Ness Technologies | \u05e0\u05e1 \u05d8\u05db\u05e0\u05d5\u05dc\u05d5\u05d2\u05d9\u05d5\u05ea",
+   "title": "Android QA Automation Engineer",
+   "location": "Herzliya, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4507360284/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "Nisha - \u05e0\u05d9\u05e9\u05d4",
+   "title": "System Validation Engineer",
+   "location": "Rehovot, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505356531/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -7500,11 +7511,7 @@
  "dou_off": false,
  "tg_offset": 188715569,
  "fail_since": {
-  "Red Hat": 1797342445.87123,
-  "PTC": 1798624003.5328689,
-  "Infinidat": 1798624004.0782464,
-  "Intel": 1798624034.191181,
-  "Yael Group": 1798624066.0698292
+  "Red Hat": 1797342445.87123
  },
  "fail_alerted": {
   "Red Hat": 1798523260.0146964
