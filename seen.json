@@ -1289,6 +1289,7 @@
   "LinkedIn:4483136503",
   "LinkedIn:4483140291",
   "LinkedIn:4483205089",
+  "LinkedIn:4483213993",
   "LinkedIn:4483230612",
   "LinkedIn:4483270674",
   "LinkedIn:4483365929",
@@ -1902,6 +1903,7 @@
   "LinkedIn:4491131795",
   "LinkedIn:4491136368",
   "LinkedIn:4491146177",
+  "LinkedIn:4491146225",
   "LinkedIn:4491152911",
   "LinkedIn:4491153452",
   "LinkedIn:4491154784",
@@ -2871,6 +2873,7 @@
   "LinkedIn:4497417658",
   "LinkedIn:4497417944",
   "LinkedIn:4497418667",
+  "LinkedIn:4497422697",
   "LinkedIn:4497422901",
   "LinkedIn:4497425119",
   "LinkedIn:4497427565",
@@ -4124,6 +4127,7 @@
   "LinkedIn:4505087139",
   "LinkedIn:4505088951",
   "LinkedIn:4505091132",
+  "LinkedIn:4505091655",
   "LinkedIn:4505098038",
   "LinkedIn:4505099747",
   "LinkedIn:4505106260",
@@ -4156,13 +4160,20 @@
   "LinkedIn:4505299809",
   "LinkedIn:4505301421",
   "LinkedIn:4505312012",
+  "LinkedIn:4505316129",
+  "LinkedIn:4505336034",
+  "LinkedIn:4505343862",
   "LinkedIn:4505344610",
+  "LinkedIn:4505344911",
   "LinkedIn:4505345879",
   "LinkedIn:4505345899",
   "LinkedIn:4505350886",
   "LinkedIn:4505351445",
+  "LinkedIn:4505356526",
   "LinkedIn:4505356531",
   "LinkedIn:4505363168",
+  "LinkedIn:4505366294",
+  "LinkedIn:4505368114",
   "LinkedIn:4505400094",
   "LinkedIn:4505400847",
   "LinkedIn:4505409565",
@@ -4333,8 +4344,10 @@
   "LinkedIn:4506391277",
   "LinkedIn:4506391834",
   "LinkedIn:4506393731",
+  "LinkedIn:4506502502",
   "LinkedIn:4506505962",
   "LinkedIn:4506508002",
+  "LinkedIn:4506513630",
   "LinkedIn:4506529011",
   "LinkedIn:4506612615",
   "LinkedIn:4506623662",
@@ -4445,16 +4458,23 @@
   "LinkedIn:4507055700",
   "LinkedIn:4507070625",
   "LinkedIn:4507074477",
+  "LinkedIn:4507078896",
   "LinkedIn:4507081229",
   "LinkedIn:4507083256",
   "LinkedIn:4507084252",
   "LinkedIn:4507086862",
   "LinkedIn:4507087007",
+  "LinkedIn:4507089303",
   "LinkedIn:4507089492",
+  "LinkedIn:4507336515",
+  "LinkedIn:4507345813",
   "LinkedIn:4507349777",
   "LinkedIn:4507349894",
+  "LinkedIn:4507352504",
+  "LinkedIn:4507353653",
   "LinkedIn:4507360233",
   "LinkedIn:4507360284",
+  "LinkedIn:4507366006",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -5451,6 +5471,7 @@
   "Nvidia:893399598567",
   "Nvidia:893399598617",
   "Nvidia:893399598618",
+  "Nvidia:893399598625",
   "Nvidia:893399615277",
   "Nvidia:893399617714",
   "Nvidia:893399617995",
@@ -6015,77 +6036,13 @@
   "Yael Group:26348"
  ],
  "fails": {
-  "Red Hat": 1459,
-  "Marvell": 4,
-  "PTC": 3
+  "Red Hat": 1460,
+  "PTC": 4,
+  "Infinidat": 1,
+  "Intel": 1,
+  "Yael Group": 1
  },
  "matches": [
-  {
-   "company": "Annapurna Labs",
-   "title": "Embedded Software Engineer, SRD Annapurna Labs",
-   "location": "Haifa, Haifa District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4504518922/"
-  },
-  {
-   "company": "MKS Inc.",
-   "title": "Quality Engineer - \u05de\u05d5\u05d1\u05d9\u05dc/\u05ea \u05d0\u05d9\u05db\u05d5\u05ea \u05e7\u05d1\u05dc\u05e0\u05d9 \u05de\u05e9\u05e0\u05d4",
-   "location": "Karmiel, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4503111245/"
-  },
-  {
-   "company": "SQLink Group",
-   "title": "Supplier Quality Engineer",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4502887558/"
-  },
-  {
-   "company": "Illumina",
-   "title": "Sr Software Engineer",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4504830494/"
-  },
-  {
-   "company": "Overwolf",
-   "title": "QA & Automation Specialist",
-   "location": "Ramat Gan, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4504869231/"
-  },
-  {
-   "company": "Yael Group",
-   "title": "AI Agent Developer(25922)",
-   "location": "Rishon LeZion, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4503127074/"
-  },
-  {
-   "company": "Vistral",
-   "title": "AI QA Engineer",
-   "location": "Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4504531018/"
-  },
-  {
-   "company": "INGIMA",
-   "title": "QA Engineer \u2013 Web & Mobile (5516)",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4505152469/"
-  },
-  {
-   "company": "Applied Materials - Israel",
-   "title": "Supplier Quality Engineer",
-   "location": "Rehovot, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4503105887/"
-  },
-  {
-   "company": "Altair Semiconductor",
-   "title": "Silicon Test & Product Engineer",
-   "location": "Hod HaSharon, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4504807074/"
-  },
-  {
-   "company": "Rafael Advanced Defense Systems",
-   "title": "Test Engineer",
-   "location": "North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4504808256/"
-  },
   {
    "company": "SQLink Group",
    "title": "ATE Test Engineer",
@@ -7508,6 +7465,94 @@
    "url": "https://www.linkedin.com/jobs/view/4506529011/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "Google",
+   "title": "Junior CAD Engineer, University Graduate, Google Cloud",
+   "location": "Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4483213993/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "A.B Link Consulting",
+   "title": "Software Developer \u2013 AI ,  Data & System Integration",
+   "location": "Lod, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505316129/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "ScaleOps",
+   "title": "Data Engineer",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4491146225/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "DoiT",
+   "title": "Associate Forward Deployed Engineer - Delivery",
+   "location": "Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505336034/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "Alignerr",
+   "title": "Software Engineer - Project Creation",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4507336515/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "HoneyBook",
+   "title": "Platform Engineer - Agents (Stencil)",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4497422697/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "IAI - Israel Aerospace Industries",
+   "title": "CAD Application Engineer (Support)",
+   "location": "Lod, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505356526/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "SAS ISRAEL",
+   "title": "Information System Analyst (Hands-On)",
+   "location": "Ramla, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4507366006/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "Bynet Data Communications",
+   "title": "DevOps Engineer (10342)",
+   "location": "North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505091655/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "SuperPlay",
+   "title": "UI UX Designer",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4507089303/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "Systematics",
+   "title": "\u05e9\u05d2\u05e8\u05d9\u05e8/\u05ea \u05e1\u05d8\u05d5\u05d3\u05e0\u05d8\u05d9\u05dd \u05d8\u05db\u05e0\u05d5\u05dc\u05d5\u05d2\u05d9/\u05ea  \u05d0\u05d5\u05e0\u05d9\u05d1\u05e8\u05e1\u05d9\u05d8\u05ea \u05ea\u05dc \u05d0\u05d1\u05d9\u05d1 \u00a0\u00a0Student Ambassador",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4506502502/",
+   "student": true,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -7523,8 +7568,10 @@
  "tg_offset": 188715569,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "Marvell": 1798627764.3780591,
-  "PTC": 1798628521.6880548
+  "PTC": 1798628521.6880548,
+  "Infinidat": 1798631204.3282228,
+  "Intel": 1798631234.4641354,
+  "Yael Group": 1798631237.0564485
  },
  "fail_alerted": {
   "Red Hat": 1798523260.0146964
