@@ -4472,6 +4472,7 @@
   "LinkedIn:4507349894",
   "LinkedIn:4507352504",
   "LinkedIn:4507353653",
+  "LinkedIn:4507359959",
   "LinkedIn:4507360233",
   "LinkedIn:4507360284",
   "LinkedIn:4507366006",
@@ -6036,19 +6037,12 @@
   "Yael Group:26348"
  ],
  "fails": {
-  "Red Hat": 1460,
-  "PTC": 4,
-  "Infinidat": 1,
-  "Intel": 1,
-  "Yael Group": 1
+  "Red Hat": 1461,
+  "PTC": 5,
+  "Infinidat": 2,
+  "Yael Group": 2
  },
  "matches": [
-  {
-   "company": "SQLink Group",
-   "title": "ATE Test Engineer",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4502893171/"
-  },
   {
    "company": "Gotfriends",
    "title": "Electronics Testing & Integration",
@@ -7553,6 +7547,14 @@
    "url": "https://www.linkedin.com/jobs/view/4506502502/",
    "student": true,
    "via": "LinkedIn"
+  },
+  {
+   "company": "Robotic Imaging, Inc.",
+   "title": "Revit API Engineer, Scan-to-BIM",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4507359959/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -7570,7 +7572,6 @@
   "Red Hat": 1797342445.87123,
   "PTC": 1798628521.6880548,
   "Infinidat": 1798631204.3282228,
-  "Intel": 1798631234.4641354,
   "Yael Group": 1798631237.0564485
  },
  "fail_alerted": {
