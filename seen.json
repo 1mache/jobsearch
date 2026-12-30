@@ -4553,6 +4553,7 @@
   "Matrix:%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%a8%d7%90%d7%a9-%d7%a6%d7%95%d7%95%d7%aa-%d7%a4%d7%99%d7%aa%d7%95%d7%97-%d7%93%d7%99%d7%92%d7",
   "Matrix:%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-ai-agent-maker-ai-engineer",
   "Matrix:%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-ai-engineer-fde-forward-deployed-engineer",
+  "Matrix:%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-delivery-excellence",
   "Matrix:%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-network-operations-control-technician",
   "Matrix:%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-operational-excellence",
   "Matrix:%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%a4%d7%99%d7%a0%d7%a0%d7%a1%d7%99-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%99%d7%99%d7%a9%d7%9d%d7%aa-m365",
@@ -5996,19 +5997,13 @@
   "Yael Group:26348"
  ],
  "fails": {
-  "Red Hat": 1443,
-  "LinkedIn": 2,
-  "Marvell": 2,
-  "PTC": 1,
-  "Intel": 1
+  "Red Hat": 1444,
+  "PTC": 2,
+  "Intel": 2,
+  "Infinidat": 1,
+  "Yael Group": 1
  },
  "matches": [
-  {
-   "company": "IAI - Israel Aerospace Industries",
-   "title": "\u05de\u05d4\u05e0\u05d3\u05e1/\u05ea \u05e9\u05d9\u05dc\u05d5\u05d1\u05d9\u05dd",
-   "location": "Ashdod, South District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4503678238/"
-  },
   {
    "company": "L'Or\u00e9al",
    "title": "\u05de\u05d5\u05d1\u05d9\u05dc.\u05ea \u05ea\u05d4\u05dc\u05d9\u05db\u05d9 \u05ea\u05e4\u05e2\u05d5\u05dc \u05d5\u05e7\u05d9\u05d9\u05de\u05d5\u05ea \u05d1\u05de\u05e8\u05dc\u05d5\"\u05d2",
@@ -7481,6 +7476,14 @@
    "url": "https://www.linkedin.com/jobs/view/4506508002/",
    "student": true,
    "via": "LinkedIn"
+  },
+  {
+   "company": "Matrix",
+   "title": "\u05dc\u05d0\u05e8\u05d2\u05d5\u05df \u05de\u05d5\u05d1\u05d9\u05dc \u05d3\u05e8\u05d5\u05e9/\u05d4 Delivery Excellence",
+   "location": "Israel",
+   "url": "https://www.matrix.co.il/jobs/\u05de\u05e9\u05e8\u05d4/%d7%9c%d7%90%d7%a8%d7%92%d7%95%d7%9f-%d7%9e%d7%95%d7%91%d7%99%d7%9c-%d7%93%d7%a8%d7%95%d7%a9%d7%94-delivery-excellence/",
+   "student": false,
+   "via": ""
   }
  ],
  "subs": [
@@ -7496,10 +7499,10 @@
  "tg_offset": 188715569,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "LinkedIn": 1798615016.7068057,
-  "Marvell": 1798615050.6487272,
   "PTC": 1798615905.7485118,
-  "Intel": 1798615936.9393635
+  "Intel": 1798615936.9393635,
+  "Infinidat": 1798616796.2458918,
+  "Yael Group": 1798616838.5491989
  },
  "fail_alerted": {
   "Red Hat": 1798523260.0146964
