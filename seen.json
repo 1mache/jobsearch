@@ -81,6 +81,7 @@
   "Amazon:10622283",
   "Amazon:10633977",
   "Amazon:10637709",
+  "Amazon:10638358",
   "Amazon:3038930",
   "Amazon:3138774",
   "Amazon:3147697",
@@ -6068,29 +6069,19 @@
   "Yael Group:26342",
   "Yael Group:26344",
   "Yael Group:26346",
-  "Yael Group:26348"
+  "Yael Group:26348",
+  "Yael Group:26354",
+  "Yael Group:26355",
+  "Yael Group:26362",
+  "Yael Group:26365",
+  "Yael Group:26366"
  ],
  "fails": {
-  "Red Hat": 1470,
-  "PTC": 8,
-  "Intel": 5,
-  "Marvell": 3,
-  "Infinidat": 1,
-  "LinkedIn": 1
+  "Red Hat": 1471,
+  "PTC": 9,
+  "Marvell": 4
  },
  "matches": [
-  {
-   "company": "Mobileye",
-   "title": "Deep Learning Algorithm Developer - M.Sc. Graduate",
-   "location": "Jerusalem District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4495921856/"
-  },
-  {
-   "company": "Yael Korentec Technologies",
-   "title": "Metrology Engineer",
-   "location": "Yehud Monosson, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4505189964/"
-  },
   {
    "company": "SENSICA",
    "title": "App & Clinical Product Coordinator",
@@ -7607,6 +7598,22 @@
    "url": "https://www.linkedin.com/jobs/view/4505358436/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "Yael Group",
+   "title": "\u05de\u05e4\u05ea\u05d7/\u05ea devops",
+   "location": "Israel",
+   "url": "https://yaelgroup.com/jobs/order/26355/",
+   "student": false,
+   "via": ""
+  },
+  {
+   "company": "Yael Group",
+   "title": "\u05de\u05e4\u05ea\u05d7/\u05ea \u05ea\u05d5\u05db\u05e0\u05d4",
+   "location": "Israel",
+   "url": "https://yaelgroup.com/jobs/order/26354/",
+   "student": false,
+   "via": ""
   }
  ],
  "subs": [
@@ -7623,12 +7630,10 @@
  "fail_since": {
   "Red Hat": 1797342445.87123,
   "PTC": 1798633908.5893927,
-  "Intel": 1798636618.3396823,
-  "Marvell": 1798638517.620272,
-  "Infinidat": 1798640196.510342,
-  "LinkedIn": 1798640269.0184875
+  "Marvell": 1798638517.620272
  },
  "fail_alerted": {
-  "Red Hat": 1798523260.0146964
+  "Red Hat": 1798523260.0146964,
+  "PTC": 1798641116.7728364
  }
 }
