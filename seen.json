@@ -4172,19 +4172,25 @@
   "LinkedIn:4505344911",
   "LinkedIn:4505345879",
   "LinkedIn:4505345899",
+  "LinkedIn:4505350569",
   "LinkedIn:4505350886",
   "LinkedIn:4505351445",
   "LinkedIn:4505351577",
+  "LinkedIn:4505352551",
   "LinkedIn:4505356526",
   "LinkedIn:4505356531",
+  "LinkedIn:4505358436",
   "LinkedIn:4505361280",
   "LinkedIn:4505362766",
   "LinkedIn:4505363168",
   "LinkedIn:4505363655",
   "LinkedIn:4505366294",
   "LinkedIn:4505368114",
+  "LinkedIn:4505373112",
   "LinkedIn:4505375082",
   "LinkedIn:4505376026",
+  "LinkedIn:4505378486",
+  "LinkedIn:4505384195",
   "LinkedIn:4505400094",
   "LinkedIn:4505400847",
   "LinkedIn:4505409565",
@@ -4338,6 +4344,7 @@
   "LinkedIn:4506235469",
   "LinkedIn:4506292332",
   "LinkedIn:4506296099",
+  "LinkedIn:4506296544",
   "LinkedIn:4506301597",
   "LinkedIn:4506307285",
   "LinkedIn:4506309251",
@@ -4362,8 +4369,13 @@
   "LinkedIn:4506507896",
   "LinkedIn:4506508002",
   "LinkedIn:4506513630",
+  "LinkedIn:4506519172",
+  "LinkedIn:4506521690",
   "LinkedIn:4506522500",
+  "LinkedIn:4506524489",
   "LinkedIn:4506529011",
+  "LinkedIn:4506530522",
+  "LinkedIn:4506531384",
   "LinkedIn:4506534088",
   "LinkedIn:4506612615",
   "LinkedIn:4506623662",
@@ -4483,6 +4495,7 @@
   "LinkedIn:4507089303",
   "LinkedIn:4507089492",
   "LinkedIn:4507336515",
+  "LinkedIn:4507341904",
   "LinkedIn:4507345813",
   "LinkedIn:4507349777",
   "LinkedIn:4507349894",
@@ -4494,6 +4507,7 @@
   "LinkedIn:4507360284",
   "LinkedIn:4507366006",
   "LinkedIn:4507372382",
+  "LinkedIn:4507373305",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -6056,25 +6070,12 @@
   "Yael Group:26348"
  ],
  "fails": {
-  "Red Hat": 1468,
-  "PTC": 6,
-  "Intel": 3,
-  "LinkedIn": 1,
-  "Marvell": 1
+  "Red Hat": 1469,
+  "PTC": 7,
+  "Intel": 4,
+  "Marvell": 2
  },
  "matches": [
-  {
-   "company": "Tower Semiconductor",
-   "title": "Test Engineer",
-   "location": "Migdal HaEmek, North District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4469681110/"
-  },
-  {
-   "company": "Elad Software Systems",
-   "title": "AI Forward Deployed Engineer (1008689)",
-   "location": "Rehovot, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4505162529/"
-  },
   {
    "company": "Mobileye",
    "title": "Deep Learning Algorithm Developer - M.Sc. Graduate",
@@ -7587,6 +7588,22 @@
    "url": "https://www.linkedin.com/jobs/view/4506292332/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "Modial Energy",
+   "title": "Software Engineer",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505378486/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "SQLink Group",
+   "title": "AI Engineer",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505358436/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -7604,7 +7621,6 @@
   "Red Hat": 1797342445.87123,
   "PTC": 1798633908.5893927,
   "Intel": 1798636618.3396823,
-  "LinkedIn": 1798638480.9326432,
   "Marvell": 1798638517.620272
  },
  "fail_alerted": {
