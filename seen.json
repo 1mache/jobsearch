@@ -707,6 +707,7 @@
   "LinkedIn:4447375709",
   "LinkedIn:4447399257",
   "LinkedIn:4447406375",
+  "LinkedIn:4447407346",
   "LinkedIn:4447647823",
   "LinkedIn:4447894244",
   "LinkedIn:4448163339",
@@ -1778,6 +1779,7 @@
   "LinkedIn:4489775783",
   "LinkedIn:4489778764",
   "LinkedIn:4489779557",
+  "LinkedIn:4489787727",
   "LinkedIn:4489790213",
   "LinkedIn:4489808231",
   "LinkedIn:4489817023",
@@ -4189,7 +4191,9 @@
   "LinkedIn:4505368114",
   "LinkedIn:4505373112",
   "LinkedIn:4505375082",
+  "LinkedIn:4505375534",
   "LinkedIn:4505376026",
+  "LinkedIn:4505376573",
   "LinkedIn:4505378486",
   "LinkedIn:4505384195",
   "LinkedIn:4505400094",
@@ -6079,17 +6083,9 @@
   "Yael Group:26366"
  ],
  "fails": {
-  "Red Hat": 1473,
-  "PTC": 11,
-  "Intel": 1
+  "Red Hat": 1474
  },
  "matches": [
-  {
-   "company": "SENSICA",
-   "title": "App & Clinical Product Coordinator",
-   "location": "Netanya, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4505193932/"
-  },
   {
    "company": "SQLink Group",
    "title": "Electronics Lab Operator",
@@ -7616,6 +7612,14 @@
    "url": "https://yaelgroup.com/jobs/order/26354/",
    "student": false,
    "via": ""
+  },
+  {
+   "company": "Mobileye",
+   "title": "Machine Learning Algorithm Engineer | Learned-Policy Group",
+   "location": "Jerusalem District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4489787727/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -7630,12 +7634,9 @@
  "dou_off": false,
  "tg_offset": 188715569,
  "fail_since": {
-  "Red Hat": 1797342445.87123,
-  "PTC": 1798633908.5893927,
-  "Intel": 1798642949.2967613
+  "Red Hat": 1797342445.87123
  },
  "fail_alerted": {
-  "Red Hat": 1798523260.0146964,
-  "PTC": 1798641116.7728364
+  "Red Hat": 1798523260.0146964
  }
 }
