@@ -6093,10 +6093,10 @@
   "Yael Group:26366"
  ],
  "fails": {
-  "Red Hat": 1494,
-  "PTC": 4,
-  "Intel": 1,
-  "Marvell": 1
+  "Red Hat": 1495,
+  "PTC": 5,
+  "Intel": 2,
+  "Marvell": 2
  },
  "matches": [
   {
