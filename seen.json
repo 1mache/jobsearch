@@ -339,6 +339,7 @@
   "Elbit Systems:21373",
   "Elbit Systems:21379",
   "Elbit Systems:21383",
+  "Elbit Systems:21387",
   "Infinidat:17.476",
   "Infinidat:17.D69",
   "Infinidat:22.D6F",
@@ -6055,9 +6056,9 @@
   "Yael Group:26348"
  ],
  "fails": {
-  "Red Hat": 1466,
-  "PTC": 4,
-  "Intel": 1
+  "Red Hat": 1467,
+  "PTC": 5,
+  "Intel": 2
  },
  "matches": [
   {
