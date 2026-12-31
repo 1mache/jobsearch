@@ -55,6 +55,50 @@
    "via": "LinkedIn",
    "student": false,
    "desc": "חיים תוכן? חושבים קריאטיב? יודעים גם לגרום לזה לקרות? זה בדיוק התפקיד בשבילכם. ל ישראל היום דרוש/ה יוצר/ת חוויות תוכן אינטראקטיביות תפקיד שמשלב קריאטיב, דאטה וחוויית משתמש – עם הרבה מקום ליוזמה, יצירה והשפעה אמיתית על איך אנשים צורכים תוכן. מה עושים אצלנו? • יוצרים חידונים, משחקונים ותכנים אינטראקטיביים על בסיס יומי • מפתחים פרויקטים מיוחדים שמתרגמים דאטה לחוויה ויזואלית מעניינת • מובילים מהלכים סביב אירועים גדולים ורגעים תרבותיים • עובדים מקצה לקצה – מרעיון ועד עלייה לאוויר מי אתם? • חושבים קריאטיב אבל גם ביצועיסטים בנשמה • יודעים לקחת רעיון ולהפוך אותו למשהו חי, אינטראקטיבי ובעל אימפקט • עצמאיים, יוזמים ואוהבים לזוז מהר • עם אוריינטציה דיגיטלית וטכנולוגית יתרון אם יש לכם: • ניסיון בתוכן אינטראקטיבי / פרויקטים מיוחדים • היכרות עם כלים כמו Figma, After Effects או כלי no-code • הבנה בעולמות מדיה, טראפיק ומעורבות משתמשים"
+  },
+  {
+   "key": "LinkedIn:4507570848",
+   "company": "Sysnet part of Amanet Tec",
+   "title": "דרוש/ה מפתח/ת Full Stack",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4507570848/",
+   "posted": "2026-12-31",
+   "via": "LinkedIn",
+   "student": false,
+   "desc": ""
+  },
+  {
+   "key": "Amazon:10640152",
+   "company": "Amazon",
+   "title": "Software Development Engineer, AWS ElastiCache, ElastiCache",
+   "location": "IL, Tel Aviv",
+   "url": "https://www.amazon.jobs/en/jobs/10640152/software-development-engineer-aws-elasticache-elasticache",
+   "posted": "December 31, 2026",
+   "via": "",
+   "student": false,
+   "desc": "** Are you passionate about building a large-scale, distributed, highly available, and reliable in-memory database? We are building in-memory services, powered by open-source, and optimized for sub millisecond latency at scale. Come and join us to define the future of NoSQL at AWS. ** As a Software Engineer in our NoSQL and in-memory computing platform team, you will lead the software development of large-scale, distributed in-memory storage platform with sub-millisecond latency. You will leverage open source technologies like Valkey, Memcached, and Amazon proprietary technologies. This includes data plane extremely fast and high throughput development, low level optimizations, asynchronous messaging, event-based technologies, real-time failure detection system, horizontal and vertical scaling, auto-remediation, high availability, fault tolerance, storage technologies, snapshoting, and disaster recovery. In this role, you will have oversight of all things technical, own significant portions of the product, and serve as a mentor for other engineers in their areas of work. As the key member of the engineering team, you will have a significant influence on our overall strategy by helping define the product features, drive system architecture, and spearhead best practices. You will work to enable a quality product and set the groundwork for success in the next phase of the product and beyond. A commitment to teamwork, hustle, and strong communication skills (to both business and technical partners) are absolute requirements. Creating a reliable, scalable, and high-performance service requires exceptional technical expertise, a sound understanding of the fundamentals of Computer Science, and practical experience building large-scale distributed systems. You should be someone who enjoys working on complex system software, is customer-centric, and feels strongly about building good software as well as making that software achieve its operational goals. Come work with the folks who are not only building a highly-available and scalable in-memory distributed service but also influencing the direction of No SQL systems throughout the industry. Amazon is an Equal Opportunity-Affirmative Action Employer – Minority / Female / Disability / Veteran / Gender Identity / Sexual Orientation / Age - Experience contributing to the architecture and design (architecture, design patterns, reliability and scaling) of new and current systems - Experience in debugging, profiling, and implementing software engineering best practices in large-scale systems - Experience in professional, non-internship software development - Experience programming with at least one modern language such as Java, C++, or C# including object-oriented design - Experience building complex software systems that have been successfully delivered to customers"
+  },
+  {
+   "key": "LinkedIn:4507568778",
+   "company": "INGIMA",
+   "title": "QA Engineer – Web & Mobile (5516)",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4507568778/",
+   "posted": "2026-12-31",
+   "via": "LinkedIn",
+   "student": false,
+   "desc": ""
+  },
+  {
+   "key": "LinkedIn:4505080222",
+   "company": "Odem Scientific Applications Ltd",
+   "title": "Quality Engineer",
+   "location": "Ness Ziona, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505080222/",
+   "posted": "2026-12-31",
+   "via": "LinkedIn",
+   "student": false,
+   "desc": ""
   }
  ],
  "other_jobs": [

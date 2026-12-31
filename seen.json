@@ -82,6 +82,7 @@
   "Amazon:10633977",
   "Amazon:10637709",
   "Amazon:10638358",
+  "Amazon:10640152",
   "Amazon:3038930",
   "Amazon:3138774",
   "Amazon:3147697",
@@ -341,6 +342,7 @@
   "Elbit Systems:21379",
   "Elbit Systems:21383",
   "Elbit Systems:21387",
+  "Elbit Systems:21392",
   "Infinidat:17.476",
   "Infinidat:17.D69",
   "Infinidat:22.D6F",
@@ -4127,6 +4129,7 @@
   "LinkedIn:4505079550",
   "LinkedIn:4505079899",
   "LinkedIn:4505080202",
+  "LinkedIn:4505080222",
   "LinkedIn:4505080554",
   "LinkedIn:4505081688",
   "LinkedIn:4505083018",
@@ -4535,6 +4538,8 @@
   "LinkedIn:4507398881",
   "LinkedIn:4507525742",
   "LinkedIn:4507560355",
+  "LinkedIn:4507568778",
+  "LinkedIn:4507570848",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -6113,41 +6118,12 @@
   "Yael Group:26369"
  ],
  "fails": {
-  "Red Hat": 1547,
-  "Intel": 6,
-  "PTC": 2,
-  "LinkedIn": 2,
-  "Marvell": 1
+  "Red Hat": 1548,
+  "Intel": 7,
+  "PTC": 3,
+  "Marvell": 2
  },
  "matches": [
-  {
-   "company": "abra",
-   "title": "Financial Application Specialist",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4503182266/",
-   "student": false
-  },
-  {
-   "company": "Alignerr",
-   "title": "Software Engineer - Project Creation",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4505127787/",
-   "student": false
-  },
-  {
-   "company": "Mobileye",
-   "title": "NOC Service Analyst (Student Position)",
-   "location": "Jerusalem District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4504433946/",
-   "student": true
-  },
-  {
-   "company": "Ben-Gurion University of the Negev",
-   "title": "Graduate Student",
-   "location": "Be'er Sheva, South District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4502883867/",
-   "student": true
-  },
   {
    "company": "Confidential",
    "title": "NOC Analyst | Student Position",
@@ -7665,6 +7641,38 @@
    "url": "https://www.linkedin.com/jobs/view/4507373544/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "Sysnet part of Amanet Tec",
+   "title": "\u05d3\u05e8\u05d5\u05e9/\u05d4 \u05de\u05e4\u05ea\u05d7/\u05ea Full Stack",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4507570848/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "INGIMA",
+   "title": "QA Engineer \u2013 Web & Mobile (5516)",
+   "location": "Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4507568778/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "Odem Scientific Applications Ltd",
+   "title": "Quality Engineer",
+   "location": "Ness Ziona, Center District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4505080222/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer, AWS ElastiCache, ElastiCache",
+   "location": "IL, Tel Aviv",
+   "url": "https://www.amazon.jobs/en/jobs/10640152/software-development-engineer-aws-elasticache-elasticache",
+   "student": false,
+   "via": ""
   }
  ],
  "subs": [
@@ -7682,7 +7690,6 @@
   "Red Hat": 1797342445.87123,
   "Intel": 1798703198.5168972,
   "PTC": 1798706819.594247,
-  "LinkedIn": 1798706853.758852,
   "Marvell": 1798707853.176316
  },
  "fail_alerted": {
