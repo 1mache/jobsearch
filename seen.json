@@ -4598,6 +4598,7 @@
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%91%d7%95%d7%93%d7%a7%d7%aa-%d7%aa%d7%95%d7%9b%d7%a0%d7%94-qa",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%93%d7%99%d7%a8%d7%a7%d7%98%d7%95%d7%a8%d7%99%d7%aa-%d7%a0%d7%99%d7%94%d7%95%d7%9c-%d7%9e%d7%95%d7%a6%d7%a8-%d7%a2%d7%9d-%d7%a0%d7%99%d7%a1%d7%99%d7%95%d7%9f-%d7",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%98%d7%9b%d7%a0%d7%90%d7%99%d7%aa-%d7%9e%d7%97%d7%a9%d7%91%d7%99%d7%9d",
+  "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%98%d7%9b%d7%a0%d7%90%d7%99%d7%aa-%d7%9e%d7%97%d7%a9%d7%91%d7%99%d7%9d-%d7%95%d7%a9%d7%98%d7%97",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%98%d7%9b%d7%a0%d7%90%d7%99%d7%aa-pc-%d7%95%d7%aa%d7%a7%d7%a9%d7%95%d7%a8%d7%aa-%d7%a9%d7%98%d7%97",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%93%d7%a8%d7%99%d7%9a%d7%94-%d7%95%d7%9e%d7%98%d7%9e%d7%99%d7%a2%d7%aa-sap-%c2%a0-%d7%99%d7%a8%d7%95%d7%a9%d7%9c%d7%99%d7%9d",
   "Matrix:%d7%93%d7%a8%d7%95%d7%a9%d7%94-%d7%9e%d7%95%d7%9e%d7%97%d7%94%d7%99%d7%aa-microsoft-365-%d7%95-power-platform",
@@ -6127,9 +6128,11 @@
   "Yael Group:26369"
  ],
  "fails": {
-  "Red Hat": 1569,
-  "LinkedIn": 1,
-  "Marvell": 1
+  "Red Hat": 1570,
+  "PTC": 1,
+  "Infinidat": 1,
+  "Intel": 1,
+  "Yael Group": 1
  },
  "matches": [
   {
@@ -7696,8 +7699,10 @@
  "tg_offset": 188715569,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "LinkedIn": 1798728421.8434186,
-  "Marvell": 1798728460.3563213
+  "PTC": 1798729335.563635,
+  "Infinidat": 1798729336.0953147,
+  "Intel": 1798729366.2339559,
+  "Yael Group": 1798729398.1903875
  },
  "fail_alerted": {
   "Red Hat": 1798653701.0402565
