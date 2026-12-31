@@ -454,6 +454,7 @@
   "LinkedIn:4364576271",
   "LinkedIn:4365751301",
   "LinkedIn:4369678841",
+  "LinkedIn:4370144330",
   "LinkedIn:4370514688",
   "LinkedIn:4372533717",
   "LinkedIn:4373808142",
@@ -2010,6 +2011,7 @@
   "LinkedIn:4491926879",
   "LinkedIn:4491955897",
   "LinkedIn:4492001992",
+  "LinkedIn:4492002420",
   "LinkedIn:4492011100",
   "LinkedIn:4492012701",
   "LinkedIn:4492016783",
@@ -3653,6 +3655,7 @@
   "LinkedIn:4503102681",
   "LinkedIn:4503105887",
   "LinkedIn:4503107513",
+  "LinkedIn:4503108909",
   "LinkedIn:4503109199",
   "LinkedIn:4503111245",
   "LinkedIn:4503111417",
@@ -4184,6 +4187,7 @@
   "LinkedIn:4505356526",
   "LinkedIn:4505356531",
   "LinkedIn:4505358436",
+  "LinkedIn:4505358836",
   "LinkedIn:4505361280",
   "LinkedIn:4505362766",
   "LinkedIn:4505363168",
@@ -4387,6 +4391,10 @@
   "LinkedIn:4506534088",
   "LinkedIn:4506534769",
   "LinkedIn:4506536529",
+  "LinkedIn:4506544989",
+  "LinkedIn:4506554138",
+  "LinkedIn:4506588995",
+  "LinkedIn:4506590886",
   "LinkedIn:4506612615",
   "LinkedIn:4506623662",
   "LinkedIn:4506624901",
@@ -4512,15 +4520,21 @@
   "LinkedIn:4507352504",
   "LinkedIn:4507352717",
   "LinkedIn:4507353653",
+  "LinkedIn:4507356688",
   "LinkedIn:4507359959",
   "LinkedIn:4507360233",
   "LinkedIn:4507360284",
   "LinkedIn:4507366006",
+  "LinkedIn:4507368816",
+  "LinkedIn:4507372277",
   "LinkedIn:4507372382",
   "LinkedIn:4507373305",
+  "LinkedIn:4507373544",
   "LinkedIn:4507386730",
   "LinkedIn:4507394240",
   "LinkedIn:4507398881",
+  "LinkedIn:4507525742",
+  "LinkedIn:4507560355",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -5360,6 +5374,7 @@
   "Nvidia:893398420277",
   "Nvidia:893398423181",
   "Nvidia:893398429028",
+  "Nvidia:893398445679",
   "Nvidia:893398445730",
   "Nvidia:893398503732",
   "Nvidia:893398503737",
@@ -6098,52 +6113,11 @@
   "Yael Group:26369"
  ],
  "fails": {
-  "Red Hat": 1540,
-  "LinkedIn": 7,
-  "Intel": 1
+  "Red Hat": 1541,
+  "PTC": 1,
+  "Marvell": 1
  },
  "matches": [
-  {
-   "company": "Yael Group",
-   "title": "Junior Data Engineering & AI Developer \u2013 BI & Reporting (26296)",
-   "location": "West Jerusalem, Jerusalem District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4503189292/"
-  },
-  {
-   "company": "Mobileye",
-   "title": "Algorithm Developer Student",
-   "location": "Jerusalem, Israel",
-   "url": "https://jobs.eu.lever.co/mobileye/0ea9583a-7cee-48d2-91b7-efaa08725de2",
-   "student": true
-  },
-  {
-   "company": "Check Point Software",
-   "title": "Software Developer Intern",
-   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4505410502/",
-   "student": false
-  },
-  {
-   "company": "Marvell Technology",
-   "title": "AI engineer intern",
-   "location": "Petah Tikva, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4503112421/",
-   "student": false
-  },
-  {
-   "company": "Altera",
-   "title": "Digital Design Verification Engineer",
-   "location": "Jerusalem District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4505147901/",
-   "student": false
-  },
-  {
-   "company": "IBM",
-   "title": "LLM Adapters for Agentic Workflows- MSC/PHD Student Position- Research Lab",
-   "location": "Be'er Sheva, South District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4503102681/",
-   "student": true
-  },
   {
    "company": "abra",
    "title": "Financial Application Specialist",
@@ -7641,6 +7615,54 @@
    "url": "https://www.linkedin.com/jobs/view/4506534769/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "NVIDIA",
+   "title": "Software Networking Engineer",
+   "location": "Yokneam Ilit, North District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4506588995/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "Menahel4U",
+   "title": "ERP Implementation Specialists - Menahel4U",
+   "location": "Ramat HaSharon, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4506544989/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "Forter",
+   "title": "Decision Analyst",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4507560355/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "UVeye",
+   "title": "R&D Integration Engineer",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4507368816/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "Upwind Security",
+   "title": "Technical Writer (Student Position)",
+   "location": "Ramat Gan, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4507525742/",
+   "student": true,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "Israel Hayom \u05d9\u05e9\u05e8\u05d0\u05dc \u05d4\u05d9\u05d5\u05dd",
+   "title": "\u05d9\u05d5\u05e6\u05e8/\u05ea \u05d7\u05d5\u05d5\u05d9\u05d5\u05ea \u05ea\u05d5\u05db\u05df \u05d0\u05d9\u05e0\u05d8\u05e8\u05d0\u05e7\u05d8\u05d9\u05d1\u05d9\u05d5\u05ea",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4507373544/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -7656,8 +7678,8 @@
  "tg_offset": 188715569,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "LinkedIn": 1798696075.733238,
-  "Intel": 1798701395.1520836
+  "PTC": 1798702308.5980422,
+  "Marvell": 1798702431.0586812
  },
  "fail_alerted": {
   "Red Hat": 1798653701.0402565
