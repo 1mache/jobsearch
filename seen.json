@@ -4697,6 +4697,7 @@
   "Matrix:%d7%9e%d7%a0%d7%94%d7%9c%d7%aa-%d7%97%d7%95%d7%96%d7%99%d7%9d",
   "Matrix:%d7%9e%d7%a0%d7%94%d7%9c%d7%aa-%d7%99%d7%99%d7%a9%d7%95%d7%9e%d7%99%d7%9d-%d7%a2%d7%a1%d7%a7%d7%99%d7%99%d7%9d-crm",
   "Matrix:%d7%9e%d7%a0%d7%94%d7%9c%d7%aa-%d7%9e%d7%95%d7%a6%d7%a8-ai-%d7%9c%d7%97%d7%91%d7%a8%d7%aa-%d7%91%d7%99%d7%98%d7%95%d7%97-%d7%9e%d7%95%d7%91%d7%99%d7%9c%d7%94-%d7%91%d7%a4%d7%aa",
+  "Matrix:%d7%9e%d7%a0%d7%94%d7%9c%d7%aa-%d7%a4%d7%a8%d7%95%d7%99%d7%a7%d7%98%d7%99%d7%9d-%d7%91%d7%9b%d7%99%d7%a8%d7%94-delivery-manager-%d7%9c%d7%9e%d7%a9%d7%a8%d7%93-%d7%9e%d7%9e%d7%a9%d7%9c%d7%aa%d7%99-",
   "Matrix:%d7%9e%d7%a4%d7%aa%d7%97%d7%aa-%d7%9e%d7%a2%d7%a8%d7%9b%d7%95%d7%aa-cobol5642",
   "Matrix:%d7%9e%d7%a4%d7%aa%d7%97%d7%aa-%d7%aa%d7%95%d7%9b%d7%a0%d7%94-as400",
   "Matrix:%d7%9e%d7%a4%d7%aa%d7%97%d7%aa-backend-%d7%9e%d7%a0%d7%95%d7%a1%d7%94-%d7%9c%d7%a1%d7%91%d7%99%d7%91%d7%aa-sap-s4hana",
@@ -6124,11 +6125,9 @@
   "Yael Group:26369"
  ],
  "fails": {
-  "Red Hat": 1567,
-  "PTC": 1,
-  "Intel": 1,
-  "LinkedIn": 1,
-  "Marvell": 1
+  "Red Hat": 1568,
+  "PTC": 2,
+  "Intel": 2
  },
  "matches": [
   {
@@ -7696,9 +7695,7 @@
  "fail_since": {
   "Red Hat": 1797342445.87123,
   "PTC": 1798726581.0865095,
-  "Intel": 1798726611.6861353,
-  "LinkedIn": 1798726643.9245737,
-  "Marvell": 1798726680.1309097
+  "Intel": 1798726611.6861353
  },
  "fail_alerted": {
   "Red Hat": 1798653701.0402565
