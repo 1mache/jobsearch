@@ -1,5 +1,17 @@
 {
  "date": "2027-01-01",
- "jobs": [],
+ "jobs": [
+  {
+   "key": "LinkedIn:4507828587",
+   "company": "Amazon Web Services (AWS)",
+   "title": "Software Development Engineer, AWS ElastiCache, ElastiCache",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4507828587/",
+   "posted": "2026-12-31",
+   "via": "LinkedIn",
+   "student": false,
+   "desc": ""
+  }
+ ],
  "other_jobs": []
 }

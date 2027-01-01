@@ -4601,6 +4601,7 @@
   "LinkedIn:4507801809",
   "LinkedIn:4507802536",
   "LinkedIn:4507811409",
+  "LinkedIn:4507828587",
   "LinkedIn:4507831199",
   "Marvell:2603477",
   "Marvell:2604465",
@@ -6188,19 +6189,14 @@
   "Yael Group:26369"
  ],
  "fails": {
-  "Red Hat": 1664,
-  "LinkedIn": 5,
-  "PTC": 1,
-  "Marvell": 1
+  "Red Hat": 1665,
+  "PTC": 2,
+  "Marvell": 2,
+  "Infinidat": 1,
+  "Yael Group": 1,
+  "DOU": 1
  },
  "matches": [
-  {
-   "company": "Intuit",
-   "title": "BackEnd Engineer intern - Trust & Safety",
-   "location": "Petah Tikva, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4504658245/",
-   "student": false
-  },
   {
    "company": "Intuit",
    "title": "AI Science Intern",
@@ -7757,6 +7753,14 @@
    "url": "https://www.linkedin.com/jobs/view/4507336537/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "Amazon Web Services (AWS)",
+   "title": "Software Development Engineer, AWS ElastiCache, ElastiCache",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4507828587/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -7772,9 +7776,11 @@
  "tg_offset": 188715569,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "LinkedIn": 1798808582.5816784,
   "PTC": 1798812111.065029,
-  "Marvell": 1798812240.9257405
+  "Marvell": 1798812240.9257405,
+  "Infinidat": 1798813002.1119697,
+  "Yael Group": 1798813034.0214028,
+  "DOU": 1798813098.7302184
  },
  "fail_alerted": {
   "Red Hat": 1798783363.4131124
