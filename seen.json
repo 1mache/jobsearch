@@ -544,6 +544,7 @@
   "LinkedIn:4412562592",
   "LinkedIn:4412577031",
   "LinkedIn:4412914318",
+  "LinkedIn:4413032277",
   "LinkedIn:4414406149",
   "LinkedIn:4414708438",
   "LinkedIn:4414943776",
@@ -567,6 +568,7 @@
   "LinkedIn:4422066404",
   "LinkedIn:4422278143",
   "LinkedIn:4422723139",
+  "LinkedIn:4422817922",
   "LinkedIn:4422832805",
   "LinkedIn:4423145834",
   "LinkedIn:4424338339",
@@ -619,6 +621,7 @@
   "LinkedIn:4434267778",
   "LinkedIn:4434281404",
   "LinkedIn:4434458797",
+  "LinkedIn:4434467887",
   "LinkedIn:4434565973",
   "LinkedIn:4434581238",
   "LinkedIn:4434594178",
@@ -1078,6 +1081,7 @@
   "LinkedIn:4474960458",
   "LinkedIn:4474967219",
   "LinkedIn:4475137363",
+  "LinkedIn:4475139321",
   "LinkedIn:4475139324",
   "LinkedIn:4475375451",
   "LinkedIn:4475390320",
@@ -1085,6 +1089,7 @@
   "LinkedIn:4475427912",
   "LinkedIn:4475450035",
   "LinkedIn:4475479183",
+  "LinkedIn:4475499407",
   "LinkedIn:4475524315",
   "LinkedIn:4475527124",
   "LinkedIn:4475544472",
@@ -1107,6 +1112,7 @@
   "LinkedIn:4476296224",
   "LinkedIn:4476330183",
   "LinkedIn:4476345064",
+  "LinkedIn:4476382922",
   "LinkedIn:4476418627",
   "LinkedIn:4476460325",
   "LinkedIn:4476461344",
@@ -1287,6 +1293,7 @@
   "LinkedIn:4482519979",
   "LinkedIn:4482541294",
   "LinkedIn:4482680853",
+  "LinkedIn:4482685707",
   "LinkedIn:4482685708",
   "LinkedIn:4482686589",
   "LinkedIn:4482703094",
@@ -1320,6 +1327,7 @@
   "LinkedIn:4483539100",
   "LinkedIn:4483558122",
   "LinkedIn:4483563599",
+  "LinkedIn:4483572885",
   "LinkedIn:4483591388",
   "LinkedIn:4483595126",
   "LinkedIn:4483597291",
@@ -1329,18 +1337,22 @@
   "LinkedIn:4483827147",
   "LinkedIn:4483833120",
   "LinkedIn:4483854698",
+  "LinkedIn:4483867096",
   "LinkedIn:4483867097",
   "LinkedIn:4483868031",
   "LinkedIn:4483869585",
   "LinkedIn:4483870227",
   "LinkedIn:4483878116",
   "LinkedIn:4483879179",
+  "LinkedIn:4483881163",
   "LinkedIn:4483898372",
   "LinkedIn:4483990163",
   "LinkedIn:4483995888",
   "LinkedIn:4483996037",
   "LinkedIn:4484103998",
   "LinkedIn:4484145814",
+  "LinkedIn:4484145815",
+  "LinkedIn:4484157427",
   "LinkedIn:4484161283",
   "LinkedIn:4484163187",
   "LinkedIn:4484314482",
@@ -3078,6 +3090,7 @@
   "LinkedIn:4498719250",
   "LinkedIn:4498722487",
   "LinkedIn:4498725127",
+  "LinkedIn:4498732428",
   "LinkedIn:4498737784",
   "LinkedIn:4498738322",
   "LinkedIn:4498738536",
@@ -3204,10 +3217,12 @@
   "LinkedIn:4499598398",
   "LinkedIn:4499599488",
   "LinkedIn:4499612063",
+  "LinkedIn:4499642720",
   "LinkedIn:4499687220",
   "LinkedIn:4499691679",
   "LinkedIn:4499693282",
   "LinkedIn:4499694981",
+  "LinkedIn:4499696999",
   "LinkedIn:4499697460",
   "LinkedIn:4499701759",
   "LinkedIn:4499701801",
@@ -4293,6 +4308,7 @@
   "LinkedIn:4505759037",
   "LinkedIn:4505760008",
   "LinkedIn:4505761268",
+  "LinkedIn:4505787593",
   "LinkedIn:4505802879",
   "LinkedIn:4505805195",
   "LinkedIn:4505805473",
@@ -4563,6 +4579,7 @@
   "LinkedIn:4507087007",
   "LinkedIn:4507089303",
   "LinkedIn:4507089492",
+  "LinkedIn:4507102405",
   "LinkedIn:4507336515",
   "LinkedIn:4507336537",
   "LinkedIn:4507341904",
@@ -4604,6 +4621,8 @@
   "LinkedIn:4507811409",
   "LinkedIn:4507828587",
   "LinkedIn:4507831199",
+  "LinkedIn:4507890491",
+  "LinkedIn:4507892783",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -6190,33 +6209,10 @@
   "Yael Group:26369"
  ],
  "fails": {
-  "Red Hat": 1712,
-  "PTC": 1,
-  "Intel": 1,
-  "LinkedIn": 1
+  "Red Hat": 1713,
+  "Intel": 2
  },
  "matches": [
-  {
-   "company": "Intuit",
-   "title": "AI Science Intern",
-   "location": "Petah Tikva, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4504648711/",
-   "student": false
-  },
-  {
-   "company": "JobsSeek",
-   "title": "Algorithm Engineer",
-   "location": "Beer Yaakov, Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4505623480/",
-   "student": false
-  },
-  {
-   "company": "Extreme",
-   "title": "Integration Specialist - Salesforce & DevOps",
-   "location": "Center District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4494644633/",
-   "student": false
-  },
   {
    "company": "Nvidia",
    "title": "Security and Networking Research Student, Data Science and AI",
@@ -7760,6 +7756,30 @@
    "url": "https://www.linkedin.com/jobs/view/4507828587/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "Crossing Hurdles",
+   "title": "Translator (Russian) | $180/hr | Remote",
+   "location": "Israel",
+   "url": "https://www.linkedin.com/jobs/view/4483881163/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "Elbit Systems Israel",
+   "title": "\u05e1\u05d8\u05d5\u05d3\u05e0\u05d8.\u05d9\u05ea \u05dc\u05e6\u05d5\u05d5\u05ea SecOps Core",
+   "location": "Haifa District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4498732428/",
+   "student": true,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "Tailor Brands",
+   "title": "Looking for Something Else? Let\u2019s Keep in Touch!",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4507892783/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -7775,9 +7795,7 @@
  "tg_offset": 188715569,
  "fail_since": {
   "Red Hat": 1797342445.87123,
-  "PTC": 1798853498.6421363,
-  "Intel": 1798853529.3999805,
-  "LinkedIn": 1798853571.9438133
+  "Intel": 1798853529.3999805
  },
  "fail_alerted": {
   "Red Hat": 1798783363.4131124
