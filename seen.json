@@ -650,6 +650,7 @@
   "LinkedIn:4437899292",
   "LinkedIn:4437922854",
   "LinkedIn:4438259179",
+  "LinkedIn:4438742904",
   "LinkedIn:4438788314",
   "LinkedIn:4438983294",
   "LinkedIn:4439670616",
@@ -1072,6 +1073,7 @@
   "LinkedIn:4474069818",
   "LinkedIn:4474256617",
   "LinkedIn:4474287882",
+  "LinkedIn:4474436520",
   "LinkedIn:4474505261",
   "LinkedIn:4474642615",
   "LinkedIn:4474655104",
@@ -1399,6 +1401,7 @@
   "LinkedIn:4484507764",
   "LinkedIn:4484511023",
   "LinkedIn:4484583957",
+  "LinkedIn:4484586224",
   "LinkedIn:4484673179",
   "LinkedIn:4484706316",
   "LinkedIn:4484795709",
@@ -1414,6 +1417,7 @@
   "LinkedIn:4484987857",
   "LinkedIn:4484988155",
   "LinkedIn:4484991366",
+  "LinkedIn:4484994501",
   "LinkedIn:4484995879",
   "LinkedIn:4485006433",
   "LinkedIn:4485080020",
@@ -2007,6 +2011,7 @@
   "LinkedIn:4491617899",
   "LinkedIn:4491618696",
   "LinkedIn:4491625853",
+  "LinkedIn:4491628936",
   "LinkedIn:4491648633",
   "LinkedIn:4491656214",
   "LinkedIn:4491667331",
@@ -2119,7 +2124,9 @@
   "LinkedIn:4492557915",
   "LinkedIn:4492558307",
   "LinkedIn:4492560309",
+  "LinkedIn:4492562333",
   "LinkedIn:4492564197",
+  "LinkedIn:4492568412",
   "LinkedIn:4492581466",
   "LinkedIn:4492599505",
   "LinkedIn:4492599750",
@@ -2134,6 +2141,7 @@
   "LinkedIn:4492691327",
   "LinkedIn:4492697895",
   "LinkedIn:4492699773",
+  "LinkedIn:4492729958",
   "LinkedIn:4492739590",
   "LinkedIn:4492742523",
   "LinkedIn:4492800760",
@@ -4623,6 +4631,9 @@
   "LinkedIn:4507831199",
   "LinkedIn:4507890491",
   "LinkedIn:4507892783",
+  "LinkedIn:4507946419",
+  "LinkedIn:4507960990",
+  "LinkedIn:4507974304",
   "Marvell:2603477",
   "Marvell:2604465",
   "Marvell:2604479",
@@ -6209,24 +6220,9 @@
   "Yael Group:26369"
  ],
  "fails": {
-  "Red Hat": 1774,
-  "PTC": 1
+  "Red Hat": 1775
  },
  "matches": [
-  {
-   "company": "Nvidia",
-   "title": "Security and Networking Research Student, Data Science and AI",
-   "location": "Israel, Tel Aviv; Israel, Raanana; Israel, Beer Sheva; Israel, Yokneam",
-   "url": "https://jobs.nvidia.com/careers/job/893399081518",
-   "student": true
-  },
-  {
-   "company": "InfinityLabs R&D",
-   "title": "Junior Software Engineer - Defense Technology Career Path",
-   "location": "South District, Israel",
-   "url": "https://www.linkedin.com/jobs/view/4505917215/",
-   "student": false
-  },
   {
    "company": "InfinityLabs R&D",
    "title": "Junior Software Engineer - Career Path for Natural Sciences Graduates",
@@ -7780,6 +7776,22 @@
    "url": "https://www.linkedin.com/jobs/view/4507892783/",
    "student": false,
    "via": "LinkedIn"
+  },
+  {
+   "company": "Deloitte",
+   "title": "Data Engineer",
+   "location": "Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4507960990/",
+   "student": false,
+   "via": "LinkedIn"
+  },
+  {
+   "company": "Nuvei",
+   "title": "Data Platform Engineer ( Kafka Oriented)",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "url": "https://www.linkedin.com/jobs/view/4492568412/",
+   "student": false,
+   "via": "LinkedIn"
   }
  ],
  "subs": [
@@ -7794,8 +7806,7 @@
  "dou_off": false,
  "tg_offset": 188715569,
  "fail_since": {
-  "Red Hat": 1797342445.87123,
-  "PTC": 1798907500.13143
+  "Red Hat": 1797342445.87123
  },
  "fail_alerted": {
   "Red Hat": 1798783363.4131124
